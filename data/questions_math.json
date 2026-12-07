@@ -1,295 +1,474 @@
 {
   "subject": "math",
-  "label": "數學",
-  "description": "香港中學文憑試數學必修部分種子題，並預留延伸單元一、二的課題標籤。",
+  "label": "Mathematics",
+  "description": "HKDSE Mathematics Compulsory Part. Filter by a topic within each strand.",
   "topics": [
     {
-      "id": "math-na",
-      "name": "數與代數",
-      "strand": "數與代數",
+      "id": "math-na-indices",
+      "name": "Laws of indices",
+      "strand": "Number and Algebra",
       "module": "compulsory",
       "learningObjectives": [
-        "運用指數定律化簡代數式。",
-        "解二次方程，並用判別式判斷根的性質。",
-        "處理正變、反變及其圖像關係。",
-        "求等差數列、等比數列的通項與首 n 項和。",
-        "解一元一次不等式，並用餘式定理解多項式。"
+        "Simplify expressions using the laws of indices, including negative indices.",
+        "Apply the laws only when the bases are the same."
       ],
       "keyFormulas": [
         {
-          "label": "指數定律",
-          "latex": "a^m\\cdot a^n=a^{m+n},\\quad (a^m)^n=a^{mn},\\quad a^m/a^n=a^{m-n}"
+          "label": "Product, quotient and power",
+          "latex": "a^m\\cdot a^n=a^{m+n},\\quad \\dfrac{a^m}{a^n}=a^{m-n},\\quad (a^m)^n=a^{mn}"
         },
         {
-          "label": "二次方程求根公式",
+          "label": "Negative index",
+          "latex": "a^{-n}=\\dfrac{1}{a^n}\\ (a\\neq 0)"
+        }
+      ],
+      "notes": "When dividing, subtract the index in the denominator. A negative index means a reciprocal, not a negative number."
+    },
+    {
+      "id": "math-na-poly",
+      "name": "More about polynomials",
+      "strand": "Number and Algebra",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Use the remainder theorem to find the remainder on division by x − a.",
+        "Determine an unknown coefficient from a given remainder."
+      ],
+      "keyFormulas": [
+        {
+          "label": "Remainder theorem",
+          "latex": "\\text{The remainder when }f(x)\\text{ is divided by }x-a\\text{ is }f(a)."
+        }
+      ],
+      "notes": "The remainder theorem avoids polynomial long division when the divisor is linear."
+    },
+    {
+      "id": "math-na-quad",
+      "name": "Quadratic equations in one unknown",
+      "strand": "Number and Algebra",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Solve quadratic equations by factorisation or the quadratic formula.",
+        "Use the discriminant to describe the nature of the roots."
+      ],
+      "keyFormulas": [
+        {
+          "label": "Quadratic formula",
           "latex": "x=\\dfrac{-b\\pm\\sqrt{b^2-4ac}}{2a}"
         },
         {
-          "label": "判別式",
+          "label": "Discriminant",
           "latex": "\\Delta=b^2-4ac"
-        },
+        }
+      ],
+      "notes": "If the expression factorises, check the expansion before using the formula."
+    },
+    {
+      "id": "math-na-ineq",
+      "name": "Inequalities",
+      "strand": "Number and Algebra",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Solve linear inequalities in one unknown.",
+        "Reverse the inequality sign when multiplying or dividing by a negative number."
+      ],
+      "keyFormulas": [
         {
-          "label": "等差數列",
-          "latex": "T_n=a+(n-1)d,\\quad S_n=\\dfrac{n}{2}\\bigl(2a+(n-1)d\\bigr)"
-        },
+          "label": "Reversal",
+          "latex": "\\text{If }c<0\\text{ and }a\\le b,\\text{ then }ac\\ge bc."
+        }
+      ],
+      "notes": "Write the solution both as an inequality and in interval notation when asked."
+    },
+    {
+      "id": "math-na-var",
+      "name": "Variations",
+      "strand": "Number and Algebra",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Set up equations for direct and inverse variation, including powers of the variable.",
+        "Find the variation constant before substituting a new value."
+      ],
+      "keyFormulas": [
         {
-          "label": "等比數列",
-          "latex": "T_n=ar^{n-1},\\quad S_n=\\dfrac{a(r^n-1)}{r-1}\\ (r\\neq 1)"
-        },
-        {
-          "label": "正變與反變",
+          "label": "Direct and inverse variation",
           "latex": "y=kx,\\quad y=\\dfrac{k}{x},\\quad y=kx^2,\\quad y=\\dfrac{k}{x^2}"
         }
       ],
-      "notes": "種子題集中在必修部分。變分、數列與不等式都是文憑試常見題型。"
+      "notes": "If y varies directly as x squared, divide by x squared, not by x, to find k."
     },
     {
-      "id": "math-fn",
-      "name": "函數與圖像",
-      "strand": "函數與圖像",
+      "id": "math-na-seq",
+      "name": "Arithmetic and geometric sequences",
+      "strand": "Number and Algebra",
       "module": "compulsory",
       "learningObjectives": [
-        "用函數記號求值，並理解定義域。",
-        "描述圖像平移：y=f(x)+k 與 y=f(x-h)。",
-        "用配方法求二次函數的頂點與極值。",
-        "運用指數與對數的互逆關係解簡單方程。"
+        "Find the general term of an arithmetic or geometric sequence.",
+        "Find the sum of the first n terms."
       ],
       "keyFormulas": [
         {
-          "label": "平移",
-          "latex": "y=f(x)+k\\text{ 向上平移 }k\\text{ 單位},\\quad y=f(x-h)\\text{ 向右平移 }h\\text{ 單位}"
+          "label": "Arithmetic sequence",
+          "latex": "T_n=a+(n-1)d,\\quad S_n=\\dfrac{n}{2}\\bigl(2a+(n-1)d\\bigr)"
         },
         {
-          "label": "二次函數配方",
-          "latex": "y=a(x-h)^2+k\\text{ 的頂點為 }(h,k)"
+          "label": "Geometric sequence",
+          "latex": "T_n=ar^{n-1},\\quad S_n=\\dfrac{a(r^n-1)}{r-1}\\ (r\\neq 1)"
+        }
+      ],
+      "notes": "The number of common differences from the first term to the nth term is n − 1, not n."
+    },
+    {
+      "id": "math-fn-func",
+      "name": "Functions and graphs",
+      "strand": "Functions and Graphs",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Evaluate functions and state the domain.",
+        "Describe translations of the graph of y = f(x)."
+      ],
+      "keyFormulas": [
+        {
+          "label": "Translations",
+          "latex": "y=f(x)+k,\\quad y=f(x-h)"
         },
         {
-          "label": "對數定義",
+          "label": "Domain of a simple rational function",
+          "latex": "\\dfrac{1}{x-a}\\text{ is defined for }x\\neq a"
+        }
+      ],
+      "notes": "The graph of y = f(x − h) is the graph of y = f(x) translated h units to the right."
+    },
+    {
+      "id": "math-fn-quad",
+      "name": "Quadratic functions",
+      "strand": "Functions and Graphs",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Rewrite a quadratic function in the form a(x − h) squared plus k.",
+        "Read off the vertex, the axis of symmetry and the minimum or maximum value.",
+        "Solve a quadratic inequality from the graph or the factorised form."
+      ],
+      "keyFormulas": [
+        {
+          "label": "Completed square",
+          "latex": "y=a(x-h)^2+k\\text{ has vertex }(h,k)"
+        }
+      ],
+      "notes": "For a > 0 the parabola opens upwards, so k is the minimum value."
+    },
+    {
+      "id": "math-fn-exp",
+      "name": "Exponential and logarithmic functions",
+      "strand": "Functions and Graphs",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Convert between exponential and logarithmic form.",
+        "Use the laws of logarithms and solve simple exponential equations."
+      ],
+      "keyFormulas": [
+        {
+          "label": "Definition",
           "latex": "y=\\log_a x\\iff a^y=x\\ (a>0,\\ a\\neq 1,\\ x>0)"
         },
         {
-          "label": "對數運算法則",
+          "label": "Laws",
           "latex": "\\log_a(xy)=\\log_a x+\\log_a y,\\quad \\log_a(x^n)=n\\log_a x"
         }
       ],
-      "notes": "必修課程把函數圖像、二次函數與指數對數放在同一學習線索。"
+      "notes": "Write both sides with the same base before equating indices."
     },
     {
-      "id": "math-geo",
-      "name": "幾何與求積法",
-      "strand": "幾何與求積法",
+      "id": "math-geo-mens",
+      "name": "Mensuration",
+      "strand": "Geometry and Mensuration",
       "module": "compulsory",
       "learningObjectives": [
-        "運用圓的基本性質，包括半圓上的圓周角與圓內接四邊形。",
-        "由相似比求面積比、體積比。",
-        "計算柱體、球體、扇形的弧長與面積。"
+        "Find the volume and surface area of a sphere, and the volume of a cylinder.",
+        "Find the arc length and area of a sector."
       ],
       "keyFormulas": [
         {
-          "label": "半圓上的圓周角",
-          "latex": "\\text{直徑所對的圓周角}=90^\\circ"
-        },
-        {
-          "label": "圓心角與圓周角",
-          "latex": "\\text{同弧所對圓心角}=2\\times\\text{圓周角}"
-        },
-        {
-          "label": "圓內接四邊形",
-          "latex": "\\text{對角之和}=180^\\circ"
-        },
-        {
-          "label": "相似圖形",
-          "latex": "\\text{面積比}=(\\text{對應邊比})^2"
-        },
-        {
-          "label": "球體",
+          "label": "Sphere",
           "latex": "V=\\dfrac{4}{3}\\pi r^3,\\quad A=4\\pi r^2"
         },
         {
-          "label": "扇形",
-          "latex": "\\text{弧長}=\\dfrac{\\theta}{360^\\circ}\\times 2\\pi r,\\quad \\text{面積}=\\dfrac{\\theta}{360^\\circ}\\times\\pi r^2"
+          "label": "Cylinder",
+          "latex": "V=\\pi r^2 h"
+        },
+        {
+          "label": "Sector",
+          "latex": "\\text{arc length}=\\dfrac{\\theta}{360^\\circ}\\times 2\\pi r,\\quad \\text{area}=\\dfrac{\\theta}{360^\\circ}\\times \\pi r^2"
         }
       ],
-      "notes": "求積時要寫單位，並註明答案是否以 π 表示。"
+      "notes": "Give the unit. Leave the answer in terms of π when the question says so."
     },
     {
-      "id": "math-trig",
-      "name": "三角學",
-      "strand": "三角學",
+      "id": "math-geo-plane",
+      "name": "Plane geometry",
+      "strand": "Geometry and Mensuration",
       "module": "compulsory",
       "learningObjectives": [
-        "運用正弦、餘弦、正切及同角公式。",
-        "用正弦公式、餘弦公式解三角形。",
-        "用 ½ab sin C 求三角形面積。"
+        "Use the angle sum of a triangle and the base angles of an isosceles triangle.",
+        "Use the properties of parallel lines where a diagram gives them."
       ],
       "keyFormulas": [
         {
-          "label": "同角公式",
-          "latex": "\\sin^2\\theta+\\cos^2\\theta=1"
+          "label": "Angle sum of a triangle",
+          "latex": "A+B+C=180^\\circ"
+        }
+      ],
+      "notes": "Name the equal sides before deciding which angles are equal."
+    },
+    {
+      "id": "math-geo-sim",
+      "name": "Congruent and similar triangles",
+      "strand": "Geometry and Mensuration",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Use the conditions for congruent and similar triangles.",
+        "Find an area ratio from a corresponding-length ratio."
+      ],
+      "keyFormulas": [
+        {
+          "label": "Areas of similar figures",
+          "latex": "\\dfrac{\\text{area of }A}{\\text{area of }B}=\\left(\\dfrac{\\text{corresponding length in }A}{\\text{corresponding length in }B}\\right)^2"
+        }
+      ],
+      "notes": "Square the length ratio for areas. Cube it only when the question asks for volumes."
+    },
+    {
+      "id": "math-geo-circ",
+      "name": "Basic properties of circles",
+      "strand": "Geometry and Mensuration",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Use the angle in a semicircle and the opposite angles of a cyclic quadrilateral.",
+        "Use the fact that the angle at the centre is twice the angle at the circumference, standing on the same arc."
+      ],
+      "keyFormulas": [
+        {
+          "label": "Angle in a semicircle",
+          "latex": "\\text{The angle in a semicircle is }90^\\circ"
         },
         {
-          "label": "正弦公式",
+          "label": "Angle at the centre",
+          "latex": "\\text{angle at the centre}=2\\times\\text{angle at the circumference}"
+        },
+        {
+          "label": "Cyclic quadrilateral",
+          "latex": "\\text{opposite angles sum to }180^\\circ"
+        }
+      ],
+      "notes": "State which arc the angles stand on before doubling."
+    },
+    {
+      "id": "math-trig-ratio",
+      "name": "Trigonometric ratios and identities",
+      "strand": "Trigonometry",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Use exact values of sine, cosine and tangent for 30°, 45° and 60°.",
+        "Use the identity sin squared θ plus cos squared θ equals 1."
+      ],
+      "keyFormulas": [
+        {
+          "label": "Pythagorean identity",
+          "latex": "\\sin^2\\theta+\\cos^2\\theta=1"
+        }
+      ],
+      "notes": "For an acute angle, sine and cosine are positive. Do not confuse the identity with the double-angle formula."
+    },
+    {
+      "id": "math-trig-sc",
+      "name": "Sine and cosine formulae",
+      "strand": "Trigonometry",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Use the sine formula and the cosine formula to find sides and angles.",
+        "Find the area of a triangle from two sides and the included angle."
+      ],
+      "keyFormulas": [
+        {
+          "label": "Sine formula",
           "latex": "\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}=\\dfrac{c}{\\sin C}"
         },
         {
-          "label": "餘弦公式",
+          "label": "Cosine formula",
           "latex": "c^2=a^2+b^2-2ab\\cos C"
         },
         {
-          "label": "面積",
-          "latex": "\\text{面積}=\\dfrac{1}{2}ab\\sin C"
+          "label": "Area",
+          "latex": "\\text{area}=\\dfrac{1}{2}ab\\sin C"
         }
       ],
-      "notes": "文憑試常用度數制。銳角的正弦、餘弦可藉畢氏定理由已知比求出。"
+      "notes": "In the area formula, C must be the included angle between sides a and b."
     },
     {
-      "id": "math-coord",
-      "name": "坐標幾何",
-      "strand": "坐標幾何",
+      "id": "math-trig-app",
+      "name": "Trigonometry in two and three dimensions",
+      "strand": "Trigonometry",
       "module": "compulsory",
       "learningObjectives": [
-        "求斜率、中點、兩點距離及直線方程。",
-        "由一般式求直線斜率。",
-        "把圓的一般式配成圓心半徑式。",
-        "求點到直線的垂直距離。"
+        "Solve problems on angles of elevation and depression.",
+        "Relate a right-angled triangle in a vertical plane to a horizontal distance."
       ],
       "keyFormulas": [
         {
-          "label": "斜率",
+          "label": "Right-angled triangle",
+          "latex": "\\tan\\theta=\\dfrac{\\text{opposite}}{\\text{adjacent}}"
+        }
+      ],
+      "notes": "The angle of depression from A to B equals the angle of elevation from B to A when the horizontal lines are parallel."
+    },
+    {
+      "id": "math-coord-dms",
+      "name": "Distance, midpoint and slope",
+      "strand": "Coordinate Geometry",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Find the slope, the midpoint and the distance between two points."
+      ],
+      "keyFormulas": [
+        {
+          "label": "Slope",
           "latex": "m=\\dfrac{y_2-y_1}{x_2-x_1}"
         },
         {
-          "label": "中點",
+          "label": "Midpoint",
           "latex": "\\left(\\dfrac{x_1+x_2}{2},\\dfrac{y_1+y_2}{2}\\right)"
         },
         {
-          "label": "距離",
+          "label": "Distance",
           "latex": "d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}"
+        }
+      ],
+      "notes": "Slope is the change in y divided by the change in x. Do not swap the numerator and the denominator."
+    },
+    {
+      "id": "math-coord-line",
+      "name": "Equations of straight lines",
+      "strand": "Coordinate Geometry",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Find the equation of a straight line from a point and a slope, or from two points.",
+        "Rewrite the general form to read off the slope, and find the distance from a point to a line."
+      ],
+      "keyFormulas": [
+        {
+          "label": "Point-slope form",
+          "latex": "y-y_1=m(x-x_1)"
         },
         {
-          "label": "點到直線距離",
+          "label": "Slope of a general line",
+          "latex": "ax+by+c=0\\ \\text{has slope}\\ -\\dfrac{a}{b}\\ (b\\neq 0)"
+        },
+        {
+          "label": "Distance from a point to a line",
           "latex": "d=\\dfrac{|Ax_1+By_1+C|}{\\sqrt{A^2+B^2}}"
-        },
+        }
+      ],
+      "notes": "In the general form, move every term to one side. A positive coefficient of x is the usual way to write the answer."
+    },
+    {
+      "id": "math-coord-circ",
+      "name": "Equations of circles",
+      "strand": "Coordinate Geometry",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Rewrite the general equation of a circle in centre-radius form by completing the square.",
+        "State the centre and the radius."
+      ],
+      "keyFormulas": [
         {
-          "label": "圓",
+          "label": "Centre-radius form",
           "latex": "(x-h)^2+(y-k)^2=r^2"
         }
       ],
-      "notes": "直線一般式 ax+by+c=0 與圓的一般式都要先整理，再讀出幾何量。"
+      "notes": "The term +6y completes to (y + 3) squared, so the y-coordinate of the centre is −3."
     },
     {
-      "id": "math-stat",
-      "name": "統計與概率",
-      "strand": "統計與概率",
+      "id": "math-stat-cent",
+      "name": "Measures of central tendency",
+      "strand": "Statistics and Probability",
       "module": "compulsory",
       "learningObjectives": [
-        "求平均數、中位數，並分辨二者。",
-        "用總體標準差描述分散程度。",
-        "計算互斥與獨立事件的概率。",
-        "計算組合數，並理解排列與組合的分別。"
+        "Find the mean and the median of a set of data.",
+        "Choose the appropriate average for the question being asked."
       ],
       "keyFormulas": [
         {
-          "label": "平均數",
+          "label": "Mean",
           "latex": "\\bar x=\\dfrac{\\sum x}{n}"
-        },
+        }
+      ],
+      "notes": "For an odd number of ordered data, the median is the middle value. For an even number, it is the mean of the two middle values."
+    },
+    {
+      "id": "math-stat-disp",
+      "name": "Measures of dispersion",
+      "strand": "Statistics and Probability",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Find the population variance and standard deviation.",
+        "Describe how adding a constant to every datum affects the mean and the standard deviation."
+      ],
+      "keyFormulas": [
         {
-          "label": "總體標準差",
+          "label": "Population standard deviation",
           "latex": "\\sigma=\\sqrt{\\dfrac{\\sum (x-\\bar x)^2}{n}}"
+        }
+      ],
+      "notes": "These items use the population formula, with n in the denominator. Adding the same constant to every datum does not change the standard deviation."
+    },
+    {
+      "id": "math-stat-chart",
+      "name": "Statistical charts",
+      "strand": "Statistics and Probability",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Choose a suitable chart for categorical data or for continuous grouped data.",
+        "Read a median from a cumulative frequency curve."
+      ],
+      "keyFormulas": [
+        {
+          "label": "Median from a cumulative frequency curve",
+          "latex": "\\text{Read the value at cumulative frequency }\\dfrac{n}{2}."
+        }
+      ],
+      "notes": "A bar chart is for separate categories. A histogram is for continuous data in class intervals. A cumulative frequency curve is used to estimate medians and quartiles."
+    },
+    {
+      "id": "math-stat-prob",
+      "name": "Probability",
+      "strand": "Statistics and Probability",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Find the probability of an event as a fraction in its simplest form.",
+        "Use the addition and multiplication laws, including the case of independent events.",
+        "Evaluate combinations when the order does not matter."
+      ],
+      "keyFormulas": [
+        {
+          "label": "Addition and independence",
+          "latex": "P(A\\cup B)=P(A)+P(B)-P(A\\cap B),\\quad P(A\\cap B)=P(A)P(B)\\text{ if }A,B\\text{ are independent}"
         },
         {
-          "label": "加法法則",
-          "latex": "P(A\\cup B)=P(A)+P(B)-P(A\\cap B)"
-        },
-        {
-          "label": "獨立事件",
-          "latex": "P(A\\cap B)=P(A)P(B)"
-        },
-        {
-          "label": "組合",
+          "label": "Combination",
           "latex": "{}^{n}C_{r}=\\dfrac{n!}{r!(n-r)!}"
         }
       ],
-      "notes": "本站種子題的標準差按文憑試常用的總體公式，分母為 n。若數據平移，標準差不變。"
-    },
-    {
-      "id": "math-m1-binom",
-      "name": "二項式展開",
-      "strand": "進階：二項式",
-      "module": "m1",
-      "learningObjectives": [
-        "（M1）用二項式定理展開 (a+b)^n，並求指定項。"
-      ],
-      "keyFormulas": [
-        {
-          "label": "二項式定理",
-          "latex": "(a+b)^n=\\sum_{r=0}^{n}{}^{n}C_{r}a^{n-r}b^r"
-        }
-      ],
-      "notes": "延伸單元一的預留課題，種子題庫未附題目，可用批次補上。"
-    },
-    {
-      "id": "math-m1-dist",
-      "name": "概率分布",
-      "strand": "進階：概率",
-      "module": "m1",
-      "learningObjectives": [
-        "（M1）認識二項分布、正態分布的期望與方差。"
-      ],
-      "keyFormulas": [
-        {
-          "label": "二項分布",
-          "latex": "E(X)=np,\\quad \\mathrm{Var}(X)=np(1-p)"
-        }
-      ],
-      "notes": "延伸單元一的預留課題。"
-    },
-    {
-      "id": "math-m2-calc",
-      "name": "微積分",
-      "strand": "進階：微積分",
-      "module": "m2",
-      "learningObjectives": [
-        "（M2）求基本函數的導數與不定積分。"
-      ],
-      "keyFormulas": [
-        {
-          "label": "導數",
-          "latex": "\\dfrac{d}{dx}x^n=nx^{n-1}"
-        },
-        {
-          "label": "不定積分",
-          "latex": "\\int x^n\\,dx=\\dfrac{x^{n+1}}{n+1}+C\\ (n\\neq -1)"
-        }
-      ],
-      "notes": "延伸單元二的預留課題。"
-    },
-    {
-      "id": "math-m2-vec",
-      "name": "向量",
-      "strand": "進階：向量",
-      "module": "m2",
-      "learningObjectives": [
-        "（M2）用向量的內積判斷垂直與計算夾角。"
-      ],
-      "keyFormulas": [
-        {
-          "label": "內積",
-          "latex": "\\mathbf a\\cdot\\mathbf b=|\\mathbf a||\\mathbf b|\\cos\\theta"
-        }
-      ],
-      "notes": "延伸單元二的預留課題。"
+      "notes": "A probability cannot exceed 1. Use a combination, not a permutation, when the order of selection is irrelevant."
     }
   ],
   "questions": [
     {
       "id": "math-na-mc-001",
       "subject": "math",
-      "topicId": "math-na",
-      "topicLabel": "數與代數",
+      "topicId": "math-na-indices",
+      "topicLabel": "Laws of indices",
       "type": "mc",
       "difficulty": "easy",
-      "stem": "化簡 $\\dfrac{(2a^{2}b^{-3})^{3}}{4a^{-1}b^{2}}$。",
+      "stem": "Simplify $\\dfrac{(2a^{2}b^{-3})^{3}}{4a^{-1}b^{2}}$.",
       "options": {
         "A": "$\\dfrac{2a^{7}}{b^{11}}$",
         "B": "$\\dfrac{2a^{5}}{b^{11}}$",
@@ -298,44 +477,44 @@
       },
       "correct": "A",
       "solutionSteps": [
-        "分子：$(2a^{2}b^{-3})^{3}=8a^{6}b^{-9}$。",
-        "除以 $4a^{-1}b^{2}$：係數 $8/4=2$，指數 $a^{6-(-1)}=a^{7}$，$b^{-9-2}=b^{-11}$。",
-        "所以結果是 $\\dfrac{2a^{7}}{b^{11}}$。"
+        "Numerator: $(2a^{2}b^{-3})^{3}=8a^{6}b^{-9}$.",
+        "Divide by $4a^{-1}b^{2}$: the coefficient is $8/4=2$, the index of $a$ is $6-(-1)=7$, and the index of $b$ is $-9-2=-11$.",
+        "Hence the expression equals $\\dfrac{2a^{7}}{b^{11}}$."
       ],
-      "explanation": "指數相除時要把分母的指數變號。b 的指數是 -9 減 2，不是 -9 減 -2。",
-      "source": "原創練習"
+      "explanation": "When dividing powers of the same base, subtract the indices. The index of b is −9 minus 2, not −9 minus −2.",
+      "source": "Original practice"
     },
     {
       "id": "math-na-mc-002",
       "subject": "math",
-      "topicId": "math-na",
-      "topicLabel": "數與代數",
+      "topicId": "math-na-quad",
+      "topicLabel": "Quadratic equations in one unknown",
       "type": "mc",
       "difficulty": "easy",
-      "stem": "方程 $2x^{2}-7x+3=0$ 的根是",
+      "stem": "The roots of the equation $2x^{2}-7x+3=0$ are",
       "options": {
-        "A": "$3$ 或 $\\dfrac{1}{2}$",
-        "B": "$-3$ 或 $-\\dfrac{1}{2}$",
-        "C": "$3$ 或 $2$",
-        "D": "$\\dfrac{7}{2}$ 或 $3$"
+        "A": "$3$ or $\\dfrac{1}{2}$",
+        "B": "$-3$ or $-\\dfrac{1}{2}$",
+        "C": "$3$ or $2$",
+        "D": "$\\dfrac{7}{2}$ or $3$"
       },
       "correct": "A",
       "solutionSteps": [
-        "因式分解：$2x^{2}-7x+3=(2x-1)(x-3)$。",
-        "$2x-1=0$ 得 $x=\\dfrac{1}{2}$；$x-3=0$ 得 $x=3$。",
-        "或用求根公式：$\\Delta=49-24=25$，$x=\\dfrac{7\\pm 5}{4}$。"
+        "Factorise: $2x^{2}-7x+3=(2x-1)(x-3)$.",
+        "$2x-1=0$ gives $x=\\dfrac{1}{2}$, and $x-3=0$ gives $x=3$.",
+        "Alternatively, $\\Delta=49-24=25$ and $x=\\dfrac{7\\pm 5}{4}$."
       ],
-      "explanation": "先檢查能否因式分解，再核對展開是否回到原式。",
-      "source": "原創練習"
+      "explanation": "Check that the factors expand back to the original quadratic before reading off the roots.",
+      "source": "Original practice"
     },
     {
       "id": "math-na-mc-003",
       "subject": "math",
-      "topicId": "math-na",
-      "topicLabel": "數與代數",
+      "topicId": "math-na-var",
+      "topicLabel": "Variations",
       "type": "mc",
       "difficulty": "medium",
-      "stem": "$y$ 與 $x^{2}$ 成正變。若 $x=3$ 時 $y=18$，則 $x=5$ 時 $y=$",
+      "stem": "$y$ varies directly as $x^{2}$. When $x=3$, $y=18$. Find the value of $y$ when $x=5$.",
       "options": {
         "A": "$30$",
         "B": "$50$",
@@ -344,20 +523,20 @@
       },
       "correct": "B",
       "solutionSteps": [
-        "設 $y=kx^{2}$。$18=k\\cdot 9$，故 $k=2$。",
-        "$x=5$ 時，$y=2\\cdot 25=50$。"
+        "Let $y=kx^{2}$. Then $18=k\\cdot 9$, so $k=2$.",
+        "When $x=5$, $y=2\\cdot 25=50$."
       ],
-      "explanation": "正變於平方時，變分常數要用 x 的平方去除，不能用 x=3 直接除 18。",
-      "source": "原創練習"
+      "explanation": "Because y varies directly as the square of x, divide 18 by 3 squared to find k. Do not divide by 3.",
+      "source": "Original practice"
     },
     {
       "id": "math-na-mc-004",
       "subject": "math",
-      "topicId": "math-na",
-      "topicLabel": "數與代數",
+      "topicId": "math-na-seq",
+      "topicLabel": "Arithmetic and geometric sequences",
       "type": "mc",
       "difficulty": "easy",
-      "stem": "等差數列的首項是 $5$，公差是 $3$。第 $15$ 項是",
+      "stem": "The first term of an arithmetic sequence is $5$ and the common difference is $3$. The 15th term is",
       "options": {
         "A": "$44$",
         "B": "$47$",
@@ -366,109 +545,109 @@
       },
       "correct": "B",
       "solutionSteps": [
-        "$T_n=a+(n-1)d$。",
-        "$T_{15}=5+(15-1)\\cdot 3=5+42=47$。"
+        "$T_n=a+(n-1)d$.",
+        "$T_{15}=5+(15-1)\\cdot 3=5+42=47$."
       ],
-      "explanation": "第 n 項加上的公差個數是 n-1，不是 n。",
-      "source": "原創練習"
+      "explanation": "From the first term to the nth term there are n − 1 common differences, not n.",
+      "source": "Original practice"
     },
     {
       "id": "math-na-sq-001",
       "subject": "math",
-      "topicId": "math-na",
-      "topicLabel": "數與代數",
+      "topicId": "math-na-ineq",
+      "topicLabel": "Inequalities",
       "type": "short",
       "difficulty": "medium",
-      "stem": "解不等式 $3(x-1)\\le 5x+7$，並用區間表示解集。",
+      "stem": "Solve the inequality $3(x-1)\\le 5x+7$, and express the solution set in interval notation.",
       "solutionSteps": [
-        "展開：$3x-3\\le 5x+7$。",
-        "移項：$3x-5x\\le 7+3$，即 $-2x\\le 10$。",
-        "兩邊除以 $-2$，不等號轉向：$x\\ge -5$。"
+        "Expand: $3x-3\\le 5x+7$.",
+        "Collect like terms: $3x-5x\\le 7+3$, that is $-2x\\le 10$.",
+        "Divide both sides by $-2$ and reverse the inequality sign: $x\\ge -5$."
       ],
-      "finalAnswer": "$x\\ge -5$，即 $[-5,\\infty)$。",
-      "explanation": "除以負數時必須把不等號轉向。",
-      "source": "原創練習"
+      "finalAnswer": "$x\\ge -5$, or $[-5,\\infty)$.",
+      "explanation": "Reverse the inequality sign when you multiply or divide both sides by a negative number.",
+      "source": "Original practice"
     },
     {
       "id": "math-na-sq-002",
       "subject": "math",
-      "topicId": "math-na",
-      "topicLabel": "數與代數",
+      "topicId": "math-na-poly",
+      "topicLabel": "More about polynomials",
       "type": "short",
       "difficulty": "medium",
-      "stem": "設 $f(x)=x^{3}-4x^{2}+kx+6$。$f(x)$ 除以 $x-2$ 的餘數是 $4$，求 $k$。",
+      "stem": "Let $f(x)=x^{3}-4x^{2}+kx+6$. When $f(x)$ is divided by $x-2$, the remainder is $4$. Find the value of $k$.",
       "solutionSteps": [
-        "由餘式定理，餘數等於 $f(2)$。",
-        "$f(2)=8-16+2k+6=2k-2$。",
-        "$2k-2=4$，所以 $2k=6$，$k=3$。"
+        "By the remainder theorem, the remainder is $f(2)$.",
+        "$f(2)=8-16+2k+6=2k-2$.",
+        "$2k-2=4$, so $2k=6$ and $k=3$."
       ],
-      "finalAnswer": "$k=3$。",
-      "explanation": "多項式除以 x-a 的餘數是 f(a)，不必做長除法。",
-      "source": "原創練習"
+      "finalAnswer": "$k=3$.",
+      "explanation": "The remainder when a polynomial is divided by $x-a$ is $f(a)$. Long division is not required.",
+      "source": "Original practice"
     },
     {
       "id": "math-na-lq-001",
       "subject": "math",
-      "topicId": "math-na",
-      "topicLabel": "數與代數",
+      "topicId": "math-na-seq",
+      "topicLabel": "Arithmetic and geometric sequences",
       "type": "long",
       "difficulty": "medium",
-      "stem": "某等差數列的首三項分別是 $2k-1$、$3k+1$、$5k-1$，其中 $k$ 為常數。",
+      "stem": "The first three terms of an arithmetic sequence are $2k-1$, $3k+1$ and $5k-1$, where $k$ is a constant.",
       "parts": [
         {
           "label": "a",
-          "stem": "求 $k$ 的值。",
+          "stem": "Find the value of $k$.",
           "marks": 2,
           "solutionSteps": [
-            "等差數列中，兩倍中項等於首尾之和。",
-            "$2(3k+1)=(2k-1)+(5k-1)$。",
-            "$6k+2=7k-2$，故 $k=4$。"
+            "In an arithmetic sequence, twice the middle term equals the sum of the terms on either side.",
+            "$2(3k+1)=(2k-1)+(5k-1)$.",
+            "$6k+2=7k-2$, so $k=4$."
           ],
-          "answer": "$k=4$。",
+          "answer": "$k=4$.",
           "markingPoints": [
-            "寫出 $2\\times$ 中項 $=$ 首項 $+$ 第三項（1分）",
-            "解得 $k=4$（1分）"
+            "Uses twice the middle term equal to the sum of the other two terms (1 mark)",
+            "Obtains $k=4$ (1 mark)"
           ]
         },
         {
           "label": "b",
-          "stem": "求該數列的通項 $T_n$。",
+          "stem": "Find the general term $T_n$ of the sequence.",
           "marks": 2,
           "solutionSteps": [
-            "$k=4$ 時，首三項是 $7$、$13$、$19$，公差 $d=6$。",
-            "$T_n=7+(n-1)\\cdot 6=6n+1$。"
+            "When $k=4$, the first three terms are $7$, $13$ and $19$, so the common difference is $6$.",
+            "$T_n=7+(n-1)\\cdot 6=6n+1$."
           ],
-          "answer": "$T_n=6n+1$。",
+          "answer": "$T_n=6n+1$.",
           "markingPoints": [
-            "求出首項 $7$ 與公差 $6$（1分）",
-            "寫出通項 $6n+1$（1分）"
+            "Finds the first term $7$ and the common difference $6$ (1 mark)",
+            "Writes the general term $6n+1$ (1 mark)"
           ]
         },
         {
           "label": "c",
-          "stem": "求首 $20$ 項之和。",
+          "stem": "Find the sum of the first 20 terms.",
           "marks": 2,
           "solutionSteps": [
-            "$S_n=\\dfrac{n}{2}\\bigl(2a+(n-1)d\\bigr)$。",
-            "$S_{20}=\\dfrac{20}{2}\\bigl(14+19\\cdot 6\\bigr)=10\\cdot 128=1280$。"
+            "$S_n=\\dfrac{n}{2}\\bigl(2a+(n-1)d\\bigr)$.",
+            "$S_{20}=\\dfrac{20}{2}\\bigl(14+19\\cdot 6\\bigr)=10\\cdot 128=1280$."
           ],
-          "answer": "$1280$。",
+          "answer": "$1280$.",
           "markingPoints": [
-            "正確代入求和公式（1分）",
-            "得 $1280$（1分）"
+            "Substitutes correctly into the sum formula (1 mark)",
+            "Obtains $1280$ (1 mark)"
           ]
         }
       ],
-      "source": "原創練習"
+      "source": "Original practice"
     },
     {
       "id": "math-fn-mc-001",
       "subject": "math",
-      "topicId": "math-fn",
-      "topicLabel": "函數與圖像",
+      "topicId": "math-fn-func",
+      "topicLabel": "Functions and graphs",
       "type": "mc",
       "difficulty": "easy",
-      "stem": "若 $f(x)=2x+1$，則 $f(3)-f(-1)=$",
+      "stem": "If $f(x)=2x+1$, then $f(3)-f(-1)=$",
       "options": {
         "A": "$6$",
         "B": "$8$",
@@ -477,61 +656,61 @@
       },
       "correct": "B",
       "solutionSteps": [
-        "$f(3)=7$，$f(-1)=-1$。",
-        "$7-(-1)=8$。"
+        "$f(3)=7$ and $f(-1)=-1$.",
+        "$7-(-1)=8$."
       ],
-      "explanation": "減去負數等於加上它的絕對值。",
-      "source": "原創練習"
+      "explanation": "Subtracting a negative number is the same as adding its opposite.",
+      "source": "Original practice"
     },
     {
       "id": "math-fn-mc-002",
       "subject": "math",
-      "topicId": "math-fn",
-      "topicLabel": "函數與圖像",
+      "topicId": "math-fn-func",
+      "topicLabel": "Functions and graphs",
       "type": "mc",
       "difficulty": "medium",
-      "stem": "$y=f(x-2)$ 的圖像，相對 $y=f(x)$ 的圖像是",
+      "stem": "The graph of $y=f(x-2)$, relative to the graph of $y=f(x)$, is",
       "options": {
-        "A": "向右平移 $2$ 單位",
-        "B": "向左平移 $2$ 單位",
-        "C": "向上平移 $2$ 單位",
-        "D": "沿 $x$ 軸放大至 $2$ 倍"
+        "A": "a translation of $2$ units to the right",
+        "B": "a translation of $2$ units to the left",
+        "C": "a translation of $2$ units upwards",
+        "D": "a stretch by a factor of $2$ parallel to the $x$-axis"
       },
       "correct": "A",
       "solutionSteps": [
-        "括號內是 $x-h$ 時，圖像向右平移 $h$ 單位。",
-        "這裏 $h=2$，所以向右平移 $2$ 單位。"
+        "Replacing $x$ by $x-h$ translates the graph $h$ units to the right.",
+        "Here $h=2$, so the translation is $2$ units to the right."
       ],
-      "explanation": "方向容易記反：x-2 要在 x 較大時才得到原來的函數值，所以圖像向右移。",
-      "source": "原創練習"
+      "explanation": "The input must be larger by 2 before it produces the original output, so the graph moves to the right, not to the left.",
+      "source": "Original practice"
     },
     {
       "id": "math-fn-mc-003",
       "subject": "math",
-      "topicId": "math-fn",
-      "topicLabel": "函數與圖像",
+      "topicId": "math-fn-func",
+      "topicLabel": "Functions and graphs",
       "type": "mc",
       "difficulty": "easy",
-      "stem": "函數 $f(x)=\\dfrac{1}{x-2}$ 的定義域是",
+      "stem": "The domain of $f(x)=\\dfrac{1}{x-2}$ is",
       "options": {
         "A": "$x\\neq 0$",
         "B": "$x\\neq 2$",
         "C": "$x>2$",
-        "D": "所有實數"
+        "D": "all real numbers"
       },
       "correct": "B",
       "solutionSteps": [
-        "分母不可為零。",
-        "$x-2\\neq 0$，即 $x\\neq 2$。"
+        "The denominator cannot be zero.",
+        "$x-2\\neq 0$, so $x\\neq 2$."
       ],
-      "explanation": "定義域是使式子有意義的 x 值，不是值域。",
-      "source": "原創練習"
+      "explanation": "The domain is the set of values of x for which the expression is defined. It is not the range.",
+      "source": "Original practice"
     },
     {
       "id": "math-fn-mc-004",
       "subject": "math",
-      "topicId": "math-fn",
-      "topicLabel": "函數與圖像",
+      "topicId": "math-fn-exp",
+      "topicLabel": "Exponential and logarithmic functions",
       "type": "mc",
       "difficulty": "easy",
       "stem": "$\\log_{2}8+\\log_{2}4=$",
@@ -543,107 +722,107 @@
       },
       "correct": "A",
       "solutionSteps": [
-        "$\\log_{2}8=3$，因為 $2^{3}=8$。",
-        "$\\log_{2}4=2$，因為 $2^{2}=4$。",
-        "和是 $5$。"
+        "$\\log_{2}8=3$, since $2^{3}=8$.",
+        "$\\log_{2}4=2$, since $2^{2}=4$.",
+        "The sum is $5$."
       ],
-      "explanation": "同底對數相加是真數相乘的對數，3+2=5，而 log2(32)=5，亦可核對。",
-      "source": "原創練習"
+      "explanation": "The sum of logarithms of the same base is the logarithm of the product. Also, $3+2=5$ and $\\log_{2}32=5$.",
+      "source": "Original practice"
     },
     {
       "id": "math-fn-sq-001",
       "subject": "math",
-      "topicId": "math-fn",
-      "topicLabel": "函數與圖像",
+      "topicId": "math-fn-quad",
+      "topicLabel": "Quadratic functions",
       "type": "short",
       "difficulty": "medium",
-      "stem": "把 $f(x)=x^{2}-4x+1$ 配成 $a(x-h)^{2}+k$，並寫出最小值。",
+      "stem": "Express $f(x)=x^{2}-4x+1$ in the form $a(x-h)^{2}+k$, and state its minimum value.",
       "solutionSteps": [
-        "$f(x)=x^{2}-4x+4-4+1=(x-2)^{2}-3$。",
-        "平方項最小是 $0$，故最小值為 $-3$，在 $x=2$ 時取得。"
+        "$f(x)=x^{2}-4x+4-4+1=(x-2)^{2}-3$.",
+        "The squared term is at least $0$, so the minimum value is $-3$, attained when $x=2$."
       ],
-      "finalAnswer": "$f(x)=(x-2)^{2}-3$；最小值是 $-3$。",
-      "explanation": "配方時加上又減去一次項係數一半的平方。",
-      "source": "原創練習"
+      "finalAnswer": "$f(x)=(x-2)^{2}-3$. The minimum value is $-3$.",
+      "explanation": "To complete the square, add and subtract the square of half the coefficient of x.",
+      "source": "Original practice"
     },
     {
       "id": "math-fn-sq-002",
       "subject": "math",
-      "topicId": "math-fn",
-      "topicLabel": "函數與圖像",
+      "topicId": "math-fn-exp",
+      "topicLabel": "Exponential and logarithmic functions",
       "type": "short",
       "difficulty": "medium",
-      "stem": "解方程 $2^{x+1}=16$。",
+      "stem": "Solve the equation $2^{x+1}=16$.",
       "solutionSteps": [
-        "$16=2^{4}$。",
-        "所以 $x+1=4$，$x=3$。"
+        "$16=2^{4}$.",
+        "Hence $x+1=4$, so $x=3$."
       ],
-      "finalAnswer": "$x=3$。",
-      "explanation": "先把兩邊寫成同底的指數式，再比較指數。",
-      "source": "原創練習"
+      "finalAnswer": "$x=3$.",
+      "explanation": "Write both sides as powers of the same base, then equate the indices.",
+      "source": "Original practice"
     },
     {
       "id": "math-fn-lq-001",
       "subject": "math",
-      "topicId": "math-fn",
-      "topicLabel": "函數與圖像",
+      "topicId": "math-fn-quad",
+      "topicLabel": "Quadratic functions",
       "type": "long",
       "difficulty": "medium",
-      "stem": "設 $f(x)=x^{2}-6x+5$。",
+      "stem": "Let $f(x)=x^{2}-6x+5$.",
       "parts": [
         {
           "label": "a",
-          "stem": "把 $f(x)$ 寫成 $a(x-h)^{2}+k$。",
+          "stem": "Express $f(x)$ in the form $a(x-h)^{2}+k$.",
           "marks": 2,
           "solutionSteps": [
-            "$f(x)=x^{2}-6x+9-9+5=(x-3)^{2}-4$。"
+            "$f(x)=x^{2}-6x+9-9+5=(x-3)^{2}-4$."
           ],
-          "answer": "$f(x)=(x-3)^{2}-4$。",
+          "answer": "$f(x)=(x-3)^{2}-4$.",
           "markingPoints": [
-            "正確完成配方（2分）"
+            "Completes the square correctly (2 marks)"
           ]
         },
         {
           "label": "b",
-          "stem": "由此寫出圖像的頂點及對稱軸。",
+          "stem": "Hence write down the vertex of the graph and the equation of the axis of symmetry.",
           "marks": 2,
           "solutionSteps": [
-            "頂點是 $(3,-4)$。",
-            "對稱軸是直線 $x=3$。"
+            "The vertex is $(3,-4)$.",
+            "The axis of symmetry is the line $x=3$."
           ],
-          "answer": "頂點 $(3,-4)$，對稱軸 $x=3$。",
+          "answer": "Vertex $(3,-4)$; axis of symmetry $x=3$.",
           "markingPoints": [
-            "頂點正確（1分）",
-            "對稱軸正確（1分）"
+            "States the vertex correctly (1 mark)",
+            "States the axis of symmetry correctly (1 mark)"
           ]
         },
         {
           "label": "c",
-          "stem": "解 $f(x)\\le 0$。",
+          "stem": "Solve $f(x)\\le 0$.",
           "marks": 3,
           "solutionSteps": [
-            "$(x-3)^{2}-4\\le 0$，$(x-3)^{2}\\le 4$。",
-            "$|x-3|\\le 2$，即 $1\\le x\\le 5$。",
-            "或因式分解 $(x-1)(x-5)\\le 0$。"
+            "$(x-3)^{2}-4\\le 0$, so $(x-3)^{2}\\le 4$.",
+            "$|x-3|\\le 2$, that is $1\\le x\\le 5$.",
+            "Alternatively, $(x-1)(x-5)\\le 0$."
           ],
-          "answer": "$1\\le x\\le 5$。",
+          "answer": "$1\\le x\\le 5$.",
           "markingPoints": [
-            "得出兩根 $1$ 與 $5$（1分）",
-            "判斷兩根之間的區間（1分）",
-            "寫出 $1\\le x\\le 5$（1分）"
+            "Obtains the roots $1$ and $5$ (1 mark)",
+            "Identifies the closed interval between the roots (1 mark)",
+            "Writes $1\\le x\\le 5$ (1 mark)"
           ]
         }
       ],
-      "source": "原創練習"
+      "source": "Original practice"
     },
     {
       "id": "math-geo-mc-001",
       "subject": "math",
-      "topicId": "math-geo",
-      "topicLabel": "幾何與求積法",
+      "topicId": "math-geo-circ",
+      "topicLabel": "Basic properties of circles",
       "type": "mc",
       "difficulty": "easy",
-      "stem": "AB 是圓的直徑，C 是圓周上另一點。∠ACB 等於",
+      "stem": "$AB$ is a diameter of a circle and $C$ is a point on the circumference. $\\angle ACB=$",
       "options": {
         "A": "$90^\\circ$",
         "B": "$45^\\circ$",
@@ -652,20 +831,20 @@
       },
       "correct": "A",
       "solutionSteps": [
-        "直徑所對的圓周角是直角。",
-        "所以 $\\angle ACB=90^\\circ$。"
+        "The angle in a semicircle is a right angle.",
+        "Hence $\\angle ACB=90^\\circ$."
       ],
-      "explanation": "這是半圓上的圓周角定理，與 C 在哪一個半圓上無關，只要 C 在圓周上且 AB 為直徑。",
-      "source": "原創練習"
+      "explanation": "This holds for any point C on the circumference, on either side of the diameter AB.",
+      "source": "Original practice"
     },
     {
       "id": "math-geo-mc-002",
       "subject": "math",
-      "topicId": "math-geo",
-      "topicLabel": "幾何與求積法",
+      "topicId": "math-geo-circ",
+      "topicLabel": "Basic properties of circles",
       "type": "mc",
       "difficulty": "easy",
-      "stem": "圓內接四邊形 $ABCD$ 中，$\\angle A=70^\\circ$。$\\angle C=$",
+      "stem": "In the cyclic quadrilateral $ABCD$, $\\angle A=70^\\circ$. $\\angle C=$",
       "options": {
         "A": "$70^\\circ$",
         "B": "$110^\\circ$",
@@ -674,20 +853,20 @@
       },
       "correct": "B",
       "solutionSteps": [
-        "圓內接四邊形的對角互補。",
-        "$\\angle C=180^\\circ-70^\\circ=110^\\circ$。"
+        "Opposite angles of a cyclic quadrilateral are supplementary.",
+        "$\\angle C=180^\\circ-70^\\circ=110^\\circ$."
       ],
-      "explanation": "對角相加是 180°，不是相等，也不是同旁內角那一套。",
-      "source": "原創練習"
+      "explanation": "Opposite angles add up to 180°. They are not equal.",
+      "source": "Original practice"
     },
     {
       "id": "math-geo-mc-003",
       "subject": "math",
-      "topicId": "math-geo",
-      "topicLabel": "幾何與求積法",
+      "topicId": "math-geo-mens",
+      "topicLabel": "Mensuration",
       "type": "mc",
       "difficulty": "easy",
-      "stem": "圓柱的底半徑是 $3\\ \\mathrm{cm}$，高是 $10\\ \\mathrm{cm}$。體積是",
+      "stem": "The base radius of a cylinder is $3\\ \\mathrm{cm}$ and its height is $10\\ \\mathrm{cm}$. Its volume is",
       "options": {
         "A": "$90\\pi\\ \\mathrm{cm}^{3}$",
         "B": "$30\\pi\\ \\mathrm{cm}^{3}$",
@@ -696,19 +875,19 @@
       },
       "correct": "A",
       "solutionSteps": [
-        "$V=\\pi r^{2}h=\\pi\\cdot 9\\cdot 10=90\\pi$。"
+        "$V=\\pi r^{2}h=\\pi\\cdot 9\\cdot 10=90\\pi$."
       ],
-      "explanation": "體積用底面積乘高。圓周長 2πr 不應拿來乘高，那是側面積的算法。",
-      "source": "原創練習"
+      "explanation": "The volume is the base area multiplied by the height. Multiplying the circumference by the height gives the curved surface area, not the volume.",
+      "source": "Original practice"
     },
     {
       "id": "math-geo-mc-004",
       "subject": "math",
-      "topicId": "math-geo",
-      "topicLabel": "幾何與求積法",
+      "topicId": "math-geo-sim",
+      "topicLabel": "Congruent and similar triangles",
       "type": "mc",
       "difficulty": "medium",
-      "stem": "兩個相似三角形的對應邊比是 $2:3$。它們的面積比是",
+      "stem": "The corresponding sides of two similar triangles are in the ratio $2:3$. The ratio of their areas is",
       "options": {
         "A": "$2:3$",
         "B": "$4:9$",
@@ -717,102 +896,102 @@
       },
       "correct": "B",
       "solutionSteps": [
-        "相似圖形的面積比等於對應邊比的平方。",
-        "$(2/3)^{2}=4/9$。"
+        "The ratio of the areas of similar figures is the square of the ratio of corresponding lengths.",
+        "$\\left(\\dfrac{2}{3}\\right)^{2}=\\dfrac{4}{9}$."
       ],
-      "explanation": "體積比才是邊比的立方。平面圖形用平方。",
-      "source": "原創練習"
+      "explanation": "Cube the length ratio only for volumes of similar solids. For plane figures, square it.",
+      "source": "Original practice"
     },
     {
       "id": "math-geo-sq-001",
       "subject": "math",
-      "topicId": "math-geo",
-      "topicLabel": "幾何與求積法",
+      "topicId": "math-geo-mens",
+      "topicLabel": "Mensuration",
       "type": "short",
       "difficulty": "medium",
-      "stem": "球的半徑是 $6\\ \\mathrm{cm}$。求體積及表面面積，答案以 $\\pi$ 表示。",
+      "stem": "The radius of a sphere is $6\\ \\mathrm{cm}$. Find its volume and its surface area, leaving your answers in terms of $\\pi$.",
       "solutionSteps": [
-        "體積 $=\\dfrac{4}{3}\\pi r^{3}=\\dfrac{4}{3}\\pi\\cdot 216=288\\pi$。",
-        "表面面積 $=4\\pi r^{2}=4\\pi\\cdot 36=144\\pi$。"
+        "Volume $=\\dfrac{4}{3}\\pi r^{3}=\\dfrac{4}{3}\\pi\\cdot 216=288\\pi$.",
+        "Surface area $=4\\pi r^{2}=4\\pi\\cdot 36=144\\pi$."
       ],
-      "finalAnswer": "體積 $288\\pi\\ \\mathrm{cm}^{3}$，表面面積 $144\\pi\\ \\mathrm{cm}^{2}$。",
-      "explanation": "r^3 是 216，不是 36。表面面積才用 r 的平方。",
-      "source": "原創練習"
+      "finalAnswer": "Volume $288\\pi\\ \\mathrm{cm}^{3}$; surface area $144\\pi\\ \\mathrm{cm}^{2}$.",
+      "explanation": "$r^{3}=216$, not $36$. The surface area uses $r^{2}$.",
+      "source": "Original practice"
     },
     {
       "id": "math-geo-sq-002",
       "subject": "math",
-      "topicId": "math-geo",
-      "topicLabel": "幾何與求積法",
+      "topicId": "math-geo-mens",
+      "topicLabel": "Mensuration",
       "type": "short",
       "difficulty": "medium",
-      "stem": "扇形的半徑是 $9\\ \\mathrm{cm}$，圓心角是 $120^\\circ$。求弧長及面積，答案以 $\\pi$ 表示。",
+      "stem": "A sector has radius $9\\ \\mathrm{cm}$ and angle $120^\\circ$. Find the arc length and the area, leaving your answers in terms of $\\pi$.",
       "solutionSteps": [
-        "弧長 $=\\dfrac{120}{360}\\times 2\\pi\\cdot 9=6\\pi$。",
-        "面積 $=\\dfrac{120}{360}\\times\\pi\\cdot 81=27\\pi$。"
+        "Arc length $=\\dfrac{120}{360}\\times 2\\pi\\cdot 9=6\\pi$.",
+        "Area $=\\dfrac{120}{360}\\times\\pi\\cdot 81=27\\pi$."
       ],
-      "finalAnswer": "弧長 $6\\pi\\ \\mathrm{cm}$，面積 $27\\pi\\ \\mathrm{cm}^{2}$。",
-      "explanation": "120° 是全圓的三分之一。弧長是圓周的三分之一，面積是圓面積的三分之一。",
-      "source": "原創練習"
+      "finalAnswer": "Arc length $6\\pi\\ \\mathrm{cm}$; area $27\\pi\\ \\mathrm{cm}^{2}$.",
+      "explanation": "An angle of 120° is one third of a full turn, so both the arc and the area are one third of those of the full circle.",
+      "source": "Original practice"
     },
     {
       "id": "math-geo-lq-001",
       "subject": "math",
-      "topicId": "math-geo",
-      "topicLabel": "幾何與求積法",
+      "topicId": "math-geo-circ",
+      "topicLabel": "Basic properties of circles",
       "type": "long",
       "difficulty": "medium",
-      "stem": "AB 是圓的直徑，C 在圓周上，$O$ 是圓心，且 $\\angle BAC=35^\\circ$。",
+      "stem": "$AB$ is a diameter of a circle with centre $O$, and $C$ is a point on the circumference. $\\angle BAC=35^\\circ$.",
       "parts": [
         {
           "label": "a",
-          "stem": "求 $\\angle ACB$。",
+          "stem": "Find $\\angle ACB$.",
           "marks": 1,
           "solutionSteps": [
-            "AB 是直徑，直徑所對的圓周角是直角。",
-            "$\\angle ACB=90^\\circ$。"
+            "AB is a diameter, so the angle in a semicircle is a right angle.",
+            "$\\angle ACB=90^\\circ$."
           ],
-          "answer": "$90^\\circ$。",
+          "answer": "$90^\\circ$.",
           "markingPoints": [
-            "寫出半圓上的圓周角是 $90^\\circ$（1分）"
+            "States that the angle in a semicircle is $90^\\circ$ (1 mark)"
           ]
         },
         {
           "label": "b",
-          "stem": "求 $\\angle ABC$。",
+          "stem": "Find $\\angle ABC$.",
           "marks": 2,
           "solutionSteps": [
-            "三角形內角和是 $180^\\circ$。",
-            "$\\angle ABC=180^\\circ-90^\\circ-35^\\circ=55^\\circ$。"
+            "The sum of the interior angles of a triangle is $180^\\circ$.",
+            "$\\angle ABC=180^\\circ-90^\\circ-35^\\circ=55^\\circ$."
           ],
-          "answer": "$55^\\circ$。",
+          "answer": "$55^\\circ$.",
           "markingPoints": [
-            "用內角和（1分）",
-            "得 $55^\\circ$（1分）"
+            "Uses the angle sum of a triangle (1 mark)",
+            "Obtains $55^\\circ$ (1 mark)"
           ]
         },
         {
           "label": "c",
-          "stem": "求圓心角 $\\angle AOC$。",
+          "stem": "Find $\\angle AOC$.",
           "marks": 2,
           "solutionSteps": [
-            "$\\angle ABC$ 與 $\\angle AOC$ 對同一段弧 AC。",
-            "圓心角是圓周角的兩倍，所以 $\\angle AOC=2\\times 55^\\circ=110^\\circ$。"
+            "$\\angle ABC$ and $\\angle AOC$ stand on the same arc $AC$.",
+            "The angle at the centre is twice the angle at the circumference, so $\\angle AOC=2\\times 55^\\circ=110^\\circ$."
           ],
-          "answer": "$110^\\circ$。",
+          "answer": "$110^\\circ$.",
           "markingPoints": [
-            "指出同弧的圓心角是圓周角的兩倍（1分）",
-            "得 $110^\\circ$（1分）"
+            "States that the angle at the centre is twice the angle at the circumference on the same arc (1 mark)",
+            "Obtains $110^\\circ$ (1 mark)"
           ]
         }
       ],
-      "source": "原創練習"
+      "source": "Original practice"
     },
     {
       "id": "math-trig-mc-001",
       "subject": "math",
-      "topicId": "math-trig",
-      "topicLabel": "三角學",
+      "topicId": "math-trig-ratio",
+      "topicLabel": "Trigonometric ratios and identities",
       "type": "mc",
       "difficulty": "easy",
       "stem": "$\\sin^{2}40^\\circ+\\cos^{2}40^\\circ=$",
@@ -824,20 +1003,20 @@
       },
       "correct": "B",
       "solutionSteps": [
-        "同角公式：$\\sin^{2}\\theta+\\cos^{2}\\theta=1$。",
-        "與角度是不是 $40^\\circ$ 無關。"
+        "By the Pythagorean identity, $\\sin^{2}\\theta+\\cos^{2}\\theta=1$.",
+        "The identity does not depend on the angle being $40^\\circ$."
       ],
-      "explanation": "不要把這條公式和二倍角 sin 2θ = 2 sinθ cosθ 混淆。",
-      "source": "原創練習"
+      "explanation": "Do not confuse this identity with the double-angle formula $\\sin 2\\theta=2\\sin\\theta\\cos\\theta$.",
+      "source": "Original practice"
     },
     {
       "id": "math-trig-mc-002",
       "subject": "math",
-      "topicId": "math-trig",
-      "topicLabel": "三角學",
+      "topicId": "math-trig-sc",
+      "topicLabel": "Sine and cosine formulae",
       "type": "mc",
       "difficulty": "medium",
-      "stem": "在 $\\triangle ABC$ 中，$a=8$，$\\angle A=30^\\circ$，$\\angle B=45^\\circ$。用正弦公式，$b=$",
+      "stem": "In $\\triangle ABC$, $a=8$, $\\angle A=30^\\circ$ and $\\angle B=45^\\circ$. Using the sine formula, $b=$",
       "options": {
         "A": "$8\\sqrt{2}$",
         "B": "$4\\sqrt{2}$",
@@ -846,17 +1025,17 @@
       },
       "correct": "A",
       "solutionSteps": [
-        "$\\dfrac{b}{\\sin 45^\\circ}=\\dfrac{8}{\\sin 30^\\circ}$。",
-        "$b=8\\cdot\\dfrac{\\sqrt{2}/2}{1/2}=8\\sqrt{2}$。"
+        "$\\dfrac{b}{\\sin 45^\\circ}=\\dfrac{8}{\\sin 30^\\circ}$.",
+        "$b=8\\cdot\\dfrac{\\sqrt{2}/2}{1/2}=8\\sqrt{2}$."
       ],
-      "explanation": "正弦公式是邊與對角的正弦成比例，不要把 8 乘到 sin 30° 上。",
-      "source": "原創練習"
+      "explanation": "The sine formula pairs each side with the sine of the opposite angle. Do not multiply 8 by sin 30°.",
+      "source": "Original practice"
     },
     {
       "id": "math-trig-mc-003",
       "subject": "math",
-      "topicId": "math-trig",
-      "topicLabel": "三角學",
+      "topicId": "math-trig-ratio",
+      "topicLabel": "Trigonometric ratios and identities",
       "type": "mc",
       "difficulty": "easy",
       "stem": "$\\tan 45^\\circ+\\cos 60^\\circ=$",
@@ -868,20 +1047,20 @@
       },
       "correct": "B",
       "solutionSteps": [
-        "$\\tan 45^\\circ=1$，$\\cos 60^\\circ=\\dfrac{1}{2}$。",
-        "和是 $\\dfrac{3}{2}$。"
+        "$\\tan 45^\\circ=1$ and $\\cos 60^\\circ=\\dfrac{1}{2}$.",
+        "The sum is $\\dfrac{3}{2}$."
       ],
-      "explanation": "特殊角要記熟：30°、45°、60° 的正弦、餘弦、正切。",
-      "source": "原創練習"
+      "explanation": "Use the exact values for 30°, 45° and 60°.",
+      "source": "Original practice"
     },
     {
       "id": "math-trig-mc-004",
       "subject": "math",
-      "topicId": "math-trig",
-      "topicLabel": "三角學",
+      "topicId": "math-trig-ratio",
+      "topicLabel": "Trigonometric ratios and identities",
       "type": "mc",
       "difficulty": "easy",
-      "stem": "$\\theta$ 是銳角，且 $\\cos\\theta=\\dfrac{3}{5}$。$\\sin\\theta=$",
+      "stem": "$\\theta$ is acute and $\\cos\\theta=\\dfrac{3}{5}$. $\\sin\\theta=$",
       "options": {
         "A": "$\\dfrac{4}{5}$",
         "B": "$\\dfrac{3}{4}$",
@@ -890,107 +1069,107 @@
       },
       "correct": "A",
       "solutionSteps": [
-        "$\\sin^{2}\\theta=1-\\cos^{2}\\theta=1-\\dfrac{9}{25}=\\dfrac{16}{25}$。",
-        "$\\theta$ 是銳角，正弦為正，所以 $\\sin\\theta=\\dfrac{4}{5}$。"
+        "$\\sin^{2}\\theta=1-\\cos^{2}\\theta=1-\\dfrac{9}{25}=\\dfrac{16}{25}$.",
+        "Since $\\theta$ is acute, $\\sin\\theta$ is positive, so $\\sin\\theta=\\dfrac{4}{5}$."
       ],
-      "explanation": "3-4-5 直角三角形：鄰邊 3、斜邊 5，對邊就是 4。",
-      "source": "原創練習"
+      "explanation": "This is a 3-4-5 triangle: the adjacent side is 3, the hypotenuse is 5, and the opposite side is 4.",
+      "source": "Original practice"
     },
     {
       "id": "math-trig-sq-001",
       "subject": "math",
-      "topicId": "math-trig",
-      "topicLabel": "三角學",
+      "topicId": "math-trig-sc",
+      "topicLabel": "Sine and cosine formulae",
       "type": "short",
       "difficulty": "medium",
-      "stem": "在 $\\triangle ABC$ 中，$a=7$、$b=8$、$\\angle C=60^\\circ$。求 $c^{2}$，並寫出 $c$。",
+      "stem": "In $\\triangle ABC$, $a=7$, $b=8$ and $\\angle C=60^\\circ$. Find $c^{2}$, and hence find $c$.",
       "solutionSteps": [
-        "餘弦公式：$c^{2}=a^{2}+b^{2}-2ab\\cos C$。",
-        "$c^{2}=49+64-2\\cdot 7\\cdot 8\\cdot \\dfrac{1}{2}=113-56=57$。",
-        "$c=\\sqrt{57}$。"
+        "By the cosine formula, $c^{2}=a^{2}+b^{2}-2ab\\cos C$.",
+        "$c^{2}=49+64-2\\cdot 7\\cdot 8\\cdot \\dfrac{1}{2}=113-56=57$.",
+        "$c=\\sqrt{57}$."
       ],
-      "finalAnswer": "$c^{2}=57$，$c=\\sqrt{57}$。",
-      "explanation": "夾角是 60° 時，cos 60° = 1/2，所以減去的是 ab，不是 2ab。",
-      "source": "原創練習"
+      "finalAnswer": "$c^{2}=57$ and $c=\\sqrt{57}$.",
+      "explanation": "Since $\\cos 60^\\circ=\\dfrac{1}{2}$, the term subtracted is $ab$, not $2ab$.",
+      "source": "Original practice"
     },
     {
       "id": "math-trig-sq-002",
       "subject": "math",
-      "topicId": "math-trig",
-      "topicLabel": "三角學",
+      "topicId": "math-trig-sc",
+      "topicLabel": "Sine and cosine formulae",
       "type": "short",
       "difficulty": "medium",
-      "stem": "三角形的兩邊長 $10\\ \\mathrm{cm}$ 和 $6\\ \\mathrm{cm}$，夾角是 $30^\\circ$。求面積。",
+      "stem": "Two sides of a triangle have lengths $10\\ \\mathrm{cm}$ and $6\\ \\mathrm{cm}$, and the included angle is $30^\\circ$. Find the area of the triangle.",
       "solutionSteps": [
-        "面積 $=\\dfrac{1}{2}ab\\sin C=\\dfrac{1}{2}\\cdot 10\\cdot 6\\cdot \\sin 30^\\circ$。",
-        "$=30\\cdot \\dfrac{1}{2}=15$。"
+        "Area $=\\dfrac{1}{2}ab\\sin C=\\dfrac{1}{2}\\cdot 10\\cdot 6\\cdot \\sin 30^\\circ$.",
+        "$=30\\cdot \\dfrac{1}{2}=15$."
       ],
-      "finalAnswer": "$15\\ \\mathrm{cm}^{2}$。",
-      "explanation": "公式用的是夾角，不是另外一個角。",
-      "source": "原創練習"
+      "finalAnswer": "$15\\ \\mathrm{cm}^{2}$.",
+      "explanation": "Use the included angle, not one of the other angles.",
+      "source": "Original practice"
     },
     {
       "id": "math-trig-lq-001",
       "subject": "math",
-      "topicId": "math-trig",
-      "topicLabel": "三角學",
+      "topicId": "math-trig-sc",
+      "topicLabel": "Sine and cosine formulae",
       "type": "long",
       "difficulty": "medium",
-      "stem": "在 $\\triangle ABC$ 中，$AB=13\\ \\mathrm{cm}$，$AC=14\\ \\mathrm{cm}$，$BC=15\\ \\mathrm{cm}$。",
+      "stem": "In $\\triangle ABC$, $AB=13\\ \\mathrm{cm}$, $AC=14\\ \\mathrm{cm}$ and $BC=15\\ \\mathrm{cm}$.",
       "parts": [
         {
           "label": "a",
-          "stem": "用餘弦公式求 $\\cos A$。",
+          "stem": "Find $\\cos A$, using the cosine formula.",
           "marks": 3,
           "solutionSteps": [
-            "設 $a=BC=15$、$b=AC=14$、$c=AB=13$。",
-            "$\\cos A=\\dfrac{b^{2}+c^{2}-a^{2}}{2bc}=\\dfrac{196+169-225}{2\\cdot 14\\cdot 13}=\\dfrac{140}{364}=\\dfrac{5}{13}$。"
+            "Let $a=BC=15$, $b=AC=14$ and $c=AB=13$.",
+            "$\\cos A=\\dfrac{b^{2}+c^{2}-a^{2}}{2bc}=\\dfrac{196+169-225}{2\\cdot 14\\cdot 13}=\\dfrac{140}{364}=\\dfrac{5}{13}$."
           ],
-          "answer": "$\\cos A=\\dfrac{5}{13}$。",
+          "answer": "$\\cos A=\\dfrac{5}{13}$.",
           "markingPoints": [
-            "正確寫出餘弦公式（1分）",
-            "代入正確的邊（1分）",
-            "得 $\\dfrac{5}{13}$（1分）"
+            "Quotes the cosine formula correctly (1 mark)",
+            "Substitutes the correct sides (1 mark)",
+            "Obtains $\\dfrac{5}{13}$ (1 mark)"
           ]
         },
         {
           "label": "b",
-          "stem": "求 $\\sin A$。",
+          "stem": "Find $\\sin A$.",
           "marks": 2,
           "solutionSteps": [
-            "$A$ 是三角形內角且餘弦為正，故 $A$ 為銳角。",
-            "$\\sin A=\\sqrt{1-\\dfrac{25}{169}}=\\sqrt{\\dfrac{144}{169}}=\\dfrac{12}{13}$。"
+            "$A$ is an angle of a triangle and $\\cos A$ is positive, so $A$ is acute.",
+            "$\\sin A=\\sqrt{1-\\dfrac{25}{169}}=\\sqrt{\\dfrac{144}{169}}=\\dfrac{12}{13}$."
           ],
-          "answer": "$\\sin A=\\dfrac{12}{13}$。",
+          "answer": "$\\sin A=\\dfrac{12}{13}$.",
           "markingPoints": [
-            "用同角公式（1分）",
-            "取正值 $\\dfrac{12}{13}$（1分）"
+            "Uses the Pythagorean identity (1 mark)",
+            "Takes the positive value $\\dfrac{12}{13}$ (1 mark)"
           ]
         },
         {
           "label": "c",
-          "stem": "求三角形面積。",
+          "stem": "Find the area of the triangle.",
           "marks": 2,
           "solutionSteps": [
-            "面積 $=\\dfrac{1}{2}bc\\sin A=\\dfrac{1}{2}\\cdot 14\\cdot 13\\cdot \\dfrac{12}{13}=84$。"
+            "Area $=\\dfrac{1}{2}bc\\sin A=\\dfrac{1}{2}\\cdot 14\\cdot 13\\cdot \\dfrac{12}{13}=84$."
           ],
-          "answer": "$84\\ \\mathrm{cm}^{2}$。",
+          "answer": "$84\\ \\mathrm{cm}^{2}$.",
           "markingPoints": [
-            "使用 $\\dfrac{1}{2}bc\\sin A$（1分）",
-            "得 $84\\ \\mathrm{cm}^{2}$（1分）"
+            "Uses $\\dfrac{1}{2}bc\\sin A$ (1 mark)",
+            "Obtains $84\\ \\mathrm{cm}^{2}$ (1 mark)"
           ]
         }
       ],
-      "source": "原創練習"
+      "source": "Original practice"
     },
     {
       "id": "math-coord-mc-001",
       "subject": "math",
-      "topicId": "math-coord",
-      "topicLabel": "坐標幾何",
+      "topicId": "math-coord-dms",
+      "topicLabel": "Distance, midpoint and slope",
       "type": "mc",
       "difficulty": "easy",
-      "stem": "$A(1,2)$、$B(5,5)$。直線 $AB$ 的斜率是",
+      "stem": "$A$ is the point $(1,2)$ and $B$ is the point $(5,5)$. The slope of $AB$ is",
       "options": {
         "A": "$\\dfrac{3}{4}$",
         "B": "$\\dfrac{4}{3}$",
@@ -999,19 +1178,19 @@
       },
       "correct": "A",
       "solutionSteps": [
-        "$m=\\dfrac{5-2}{5-1}=\\dfrac{3}{4}$。"
+        "$m=\\dfrac{5-2}{5-1}=\\dfrac{3}{4}$."
       ],
-      "explanation": "斜率是縱向改變除以橫向改變，分子分母不要對調。",
-      "source": "原創練習"
+      "explanation": "Slope is the change in y divided by the change in x. Do not interchange them.",
+      "source": "Original practice"
     },
     {
       "id": "math-coord-mc-002",
       "subject": "math",
-      "topicId": "math-coord",
-      "topicLabel": "坐標幾何",
+      "topicId": "math-coord-dms",
+      "topicLabel": "Distance, midpoint and slope",
       "type": "mc",
       "difficulty": "easy",
-      "stem": "$A(1,2)$ 與 $B(5,5)$ 的中點是",
+      "stem": "The midpoint of $A(1,2)$ and $B(5,5)$ is",
       "options": {
         "A": "$\\left(3,\\dfrac{7}{2}\\right)$",
         "B": "$\\left(4,\\dfrac{7}{2}\\right)$",
@@ -1020,19 +1199,19 @@
       },
       "correct": "A",
       "solutionSteps": [
-        "中點 $=\\left(\\dfrac{1+5}{2},\\dfrac{2+5}{2}\\right)=\\left(3,\\dfrac{7}{2}\\right)$。"
+        "Midpoint $=\\left(\\dfrac{1+5}{2},\\dfrac{2+5}{2}\\right)=\\left(3,\\dfrac{7}{2}\\right)$."
       ],
-      "explanation": "中點是平均，不是兩坐標相加而不除以 2。",
-      "source": "原創練習"
+      "explanation": "The midpoint uses the average of the coordinates. Do not add the coordinates without dividing by 2.",
+      "source": "Original practice"
     },
     {
       "id": "math-coord-mc-003",
       "subject": "math",
-      "topicId": "math-coord",
-      "topicLabel": "坐標幾何",
+      "topicId": "math-coord-line",
+      "topicLabel": "Equations of straight lines",
       "type": "mc",
       "difficulty": "medium",
-      "stem": "直線 $2x-3y+6=0$ 的斜率是",
+      "stem": "The slope of the straight line $2x-3y+6=0$ is",
       "options": {
         "A": "$\\dfrac{2}{3}$",
         "B": "$-\\dfrac{2}{3}$",
@@ -1041,20 +1220,20 @@
       },
       "correct": "A",
       "solutionSteps": [
-        "改寫成 $y=\\dfrac{2}{3}x+2$。",
-        "斜率是 $\\dfrac{2}{3}$。"
+        "Rewrite the equation as $y=\\dfrac{2}{3}x+2$.",
+        "The slope is $\\dfrac{2}{3}$."
       ],
-      "explanation": "一般式 ax+by+c=0 的斜率是 -a/b。這裏 -2/(-3)=2/3。",
-      "source": "原創練習"
+      "explanation": "The line $ax+by+c=0$ has slope $-\\dfrac{a}{b}$. Here $-\\dfrac{2}{-3}=\\dfrac{2}{3}$.",
+      "source": "Original practice"
     },
     {
       "id": "math-coord-mc-004",
       "subject": "math",
-      "topicId": "math-coord",
-      "topicLabel": "坐標幾何",
+      "topicId": "math-coord-dms",
+      "topicLabel": "Distance, midpoint and slope",
       "type": "mc",
       "difficulty": "easy",
-      "stem": "點 $(2,-1)$ 與原點的距離是",
+      "stem": "The distance between the point $(2,-1)$ and the origin is",
       "options": {
         "A": "$\\sqrt{5}$",
         "B": "$5$",
@@ -1063,107 +1242,107 @@
       },
       "correct": "A",
       "solutionSteps": [
-        "$d=\\sqrt{2^{2}+(-1)^{2}}=\\sqrt{5}$。"
+        "$d=\\sqrt{2^{2}+(-1)^{2}}=\\sqrt{5}$."
       ],
-      "explanation": "負坐標先平方，距離一定非負。",
-      "source": "原創練習"
+      "explanation": "Square the coordinates first. A distance cannot be negative.",
+      "source": "Original practice"
     },
     {
       "id": "math-coord-sq-001",
       "subject": "math",
-      "topicId": "math-coord",
-      "topicLabel": "坐標幾何",
+      "topicId": "math-coord-line",
+      "topicLabel": "Equations of straight lines",
       "type": "short",
       "difficulty": "medium",
-      "stem": "求通過 $(1,4)$、斜率為 $-2$ 的直線的一般式。",
+      "stem": "Find the general form of the equation of the straight line which passes through $(1,4)$ and has slope $-2$.",
       "solutionSteps": [
-        "點斜式：$y-4=-2(x-1)$。",
-        "$y-4=-2x+2$。",
-        "$2x+y-6=0$。"
+        "Point-slope form: $y-4=-2(x-1)$.",
+        "$y-4=-2x+2$.",
+        "$2x+y-6=0$."
       ],
-      "finalAnswer": "$2x+y-6=0$。",
-      "explanation": "一般式通常把 x 項寫成正係數，並把常數移到左邊。",
-      "source": "原創練習"
+      "finalAnswer": "$2x+y-6=0$.",
+      "explanation": "In the general form, it is usual to make the coefficient of x positive and to bring every term to one side.",
+      "source": "Original practice"
     },
     {
       "id": "math-coord-sq-002",
       "subject": "math",
-      "topicId": "math-coord",
-      "topicLabel": "坐標幾何",
+      "topicId": "math-coord-circ",
+      "topicLabel": "Equations of circles",
       "type": "short",
       "difficulty": "medium",
-      "stem": "圓的方程是 $x^{2}+y^{2}-4x+6y-12=0$。求圓心及半徑。",
+      "stem": "The equation of a circle is $x^{2}+y^{2}-4x+6y-12=0$. Find the coordinates of the centre and the radius.",
       "solutionSteps": [
-        "配方：$(x-2)^{2}-4+(y+3)^{2}-9-12=0$。",
-        "$(x-2)^{2}+(y+3)^{2}=25$。",
-        "圓心 $(2,-3)$，半徑 $5$。"
+        "Complete the square: $(x-2)^{2}-4+(y+3)^{2}-9-12=0$.",
+        "$(x-2)^{2}+(y+3)^{2}=25$.",
+        "The centre is $(2,-3)$ and the radius is $5$."
       ],
-      "finalAnswer": "圓心 $(2,-3)$，半徑 $5$。",
-      "explanation": "y 項是 +6y，配方後是 (y+3)^2，圓心的 y 坐標是 -3。",
-      "source": "原創練習"
+      "finalAnswer": "Centre $(2,-3)$, radius $5$.",
+      "explanation": "The term $+6y$ completes to $(y+3)^{2}$, so the y-coordinate of the centre is $-3$.",
+      "source": "Original practice"
     },
     {
       "id": "math-coord-lq-001",
       "subject": "math",
-      "topicId": "math-coord",
-      "topicLabel": "坐標幾何",
+      "topicId": "math-coord-line",
+      "topicLabel": "Equations of straight lines",
       "type": "long",
       "difficulty": "medium",
-      "stem": "直線 $L$ 通過 $A(0,3)$ 及 $B(6,0)$。",
+      "stem": "The straight line $L$ passes through $A(0,3)$ and $B(6,0)$.",
       "parts": [
         {
           "label": "a",
-          "stem": "求 $L$ 的一般式。",
+          "stem": "Find the general form of the equation of $L$.",
           "marks": 2,
           "solutionSteps": [
-            "斜率 $m=\\dfrac{0-3}{6-0}=-\\dfrac{1}{2}$。",
-            "$y-3=-\\dfrac{1}{2}x$，即 $x+2y-6=0$。"
+            "Slope $m=\\dfrac{0-3}{6-0}=-\\dfrac{1}{2}$.",
+            "$y-3=-\\dfrac{1}{2}x$, so $x+2y-6=0$."
           ],
-          "answer": "$x+2y-6=0$。",
+          "answer": "$x+2y-6=0$.",
           "markingPoints": [
-            "斜率正確（1分）",
-            "一般式正確（1分）"
+            "Finds the slope correctly (1 mark)",
+            "Writes a correct general form (1 mark)"
           ]
         },
         {
           "label": "b",
-          "stem": "求 $L$ 與兩軸所圍三角形的面積。",
+          "stem": "Find the area of the triangle bounded by $L$ and the two coordinate axes.",
           "marks": 2,
           "solutionSteps": [
-            "$x$ 截距是 $6$，$y$ 截距是 $3$。",
-            "面積 $=\\dfrac{1}{2}\\times 6\\times 3=9$。"
+            "The x-intercept is $6$ and the y-intercept is $3$.",
+            "Area $=\\dfrac{1}{2}\\times 6\\times 3=9$."
           ],
-          "answer": "$9$。",
+          "answer": "$9$.",
           "markingPoints": [
-            "兩個截距正確（1分）",
-            "面積為 $9$（1分）"
+            "States both intercepts correctly (1 mark)",
+            "Obtains the area $9$ (1 mark)"
           ]
         },
         {
           "label": "c",
-          "stem": "求 $C(2,5)$ 到 $L$ 的距離。",
+          "stem": "Find the distance from $C(2,5)$ to $L$.",
           "marks": 3,
           "solutionSteps": [
-            "距離 $=\\dfrac{|2+2\\cdot 5-6|}{\\sqrt{1^{2}+2^{2}}}=\\dfrac{6}{\\sqrt{5}}=\\dfrac{6\\sqrt{5}}{5}$。"
+            "Distance $=\\dfrac{|2+2\\cdot 5-6|}{\\sqrt{1^{2}+2^{2}}}=\\dfrac{6}{\\sqrt{5}}=\\dfrac{6\\sqrt{5}}{5}$."
           ],
-          "answer": "$\\dfrac{6\\sqrt{5}}{5}$。",
+          "answer": "$\\dfrac{6\\sqrt{5}}{5}$.",
           "markingPoints": [
-            "代入點到直線公式（1分）",
-            "分子絕對值為 $6$（1分）",
-            "有理化得 $\\dfrac{6\\sqrt{5}}{5}$（1分）"
+            "Substitutes into the point-to-line formula (1 mark)",
+            "Obtains a numerator of $6$ (1 mark)",
+            "Rationalises to $\\dfrac{6\\sqrt{5}}{5}$ (1 mark)"
           ]
         }
       ],
-      "source": "原創練習"
+      "source": "Original practice"
     },
     {
       "id": "math-stat-mc-001",
       "subject": "math",
-      "topicId": "math-stat",
-      "topicLabel": "統計與概率",
+      "topicId": "math-stat-cent",
+      "topicLabel": "Measures of central tendency",
       "type": "mc",
       "difficulty": "easy",
-      "stem": "數據 $2,5,5,8,10$ 的平均數是",
+      "stem": "The mean of the data $2, 5, 5, 8, 10$ is",
       "options": {
         "A": "$5$",
         "B": "$6$",
@@ -1172,19 +1351,19 @@
       },
       "correct": "B",
       "solutionSteps": [
-        "總和 $=30$，平均數 $=30/5=6$。"
+        "The sum is $30$, so the mean is $30/5=6$."
       ],
-      "explanation": "平均數受每一個數據影響。這裏它和中位數不同。",
-      "source": "原創練習"
+      "explanation": "The mean uses every value. Here it is not equal to the median.",
+      "source": "Original practice"
     },
     {
       "id": "math-stat-mc-002",
       "subject": "math",
-      "topicId": "math-stat",
-      "topicLabel": "統計與概率",
+      "topicId": "math-stat-cent",
+      "topicLabel": "Measures of central tendency",
       "type": "mc",
       "difficulty": "easy",
-      "stem": "數據 $2,5,5,8,10$ 的中位數是",
+      "stem": "The median of the data $2, 5, 5, 8, 10$ is",
       "options": {
         "A": "$5$",
         "B": "$6$",
@@ -1193,19 +1372,19 @@
       },
       "correct": "A",
       "solutionSteps": [
-        "已按大小排列，共 5 個數據，中位數是第 3 個，即 5。"
+        "The data are already in order. There are 5 values, so the median is the 3rd value, which is 5."
       ],
-      "explanation": "奇數個數據時，中位數是正中一個，不必再平均。",
-      "source": "原創練習"
+      "explanation": "For an odd number of ordered data, the median is the middle value. Do not average it with a neighbour.",
+      "source": "Original practice"
     },
     {
       "id": "math-stat-mc-003",
       "subject": "math",
-      "topicId": "math-stat",
-      "topicLabel": "統計與概率",
+      "topicId": "math-stat-prob",
+      "topicLabel": "Probability",
       "type": "mc",
       "difficulty": "easy",
-      "stem": "袋中有 $3$ 個紅球和 $2$ 個藍球。隨機抽出一球，抽到紅球的概率是",
+      "stem": "A bag contains $3$ red balls and $2$ blue balls. A ball is drawn at random. The probability that it is red is",
       "options": {
         "A": "$\\dfrac{3}{5}$",
         "B": "$\\dfrac{2}{5}$",
@@ -1214,19 +1393,19 @@
       },
       "correct": "A",
       "solutionSteps": [
-        "總數是 $5$，紅球 $3$ 個，概率 $=\\dfrac{3}{5}$。"
+        "There are $5$ balls, of which $3$ are red, so the probability is $\\dfrac{3}{5}$."
       ],
-      "explanation": "概率是有利結果除以所有可能結果，不會大於 1。",
-      "source": "原創練習"
+      "explanation": "A probability is the number of favourable outcomes divided by the number of possible outcomes. It cannot be greater than 1.",
+      "source": "Original practice"
     },
     {
       "id": "math-stat-mc-004",
       "subject": "math",
-      "topicId": "math-stat",
-      "topicLabel": "統計與概率",
+      "topicId": "math-stat-prob",
+      "topicLabel": "Probability",
       "type": "mc",
       "difficulty": "medium",
-      "stem": "從 $5$ 人中選出 $2$ 人的組合數 ${}^{5}C_{2}=$",
+      "stem": "The number of ways of choosing $2$ people from $5$ is ${}^{5}C_{2}=$",
       "options": {
         "A": "$10$",
         "B": "$20$",
@@ -1235,100 +1414,217 @@
       },
       "correct": "A",
       "solutionSteps": [
-        "${}^{5}C_{2}=\\dfrac{5!}{2!\\,3!}=\\dfrac{5\\times 4}{2}=10$。"
+        "${}^{5}C_{2}=\\dfrac{5!}{2!\\,3!}=\\dfrac{5\\times 4}{2}=10$."
       ],
-      "explanation": "組合不計次序。若問排列，才是 5×4=20。",
-      "source": "原創練習"
+      "explanation": "A combination does not count order. If the question asked for arrangements, the answer would be $5\\times 4=20$.",
+      "source": "Original practice"
     },
     {
       "id": "math-stat-sq-001",
       "subject": "math",
-      "topicId": "math-stat",
-      "topicLabel": "統計與概率",
+      "topicId": "math-stat-disp",
+      "topicLabel": "Measures of dispersion",
       "type": "short",
       "difficulty": "medium",
-      "stem": "數據 $4,6,8$。求平均數，以及總體標準差 $\\sigma=\\sqrt{\\dfrac{\\sum(x-\\bar x)^{2}}{n}}$。",
+      "stem": "The data are $4, 6, 8$. Find the mean and the population standard deviation $\\sigma=\\sqrt{\\dfrac{\\sum(x-\\bar x)^{2}}{n}}$.",
       "solutionSteps": [
-        "平均數 $=(4+6+8)/3=6$。",
-        "偏差是 $-2,0,2$，平方和是 $8$。",
-        "方差 $=8/3$，標準差 $=\\sqrt{8/3}=\\dfrac{2\\sqrt{6}}{3}$。"
+        "The mean is $(4+6+8)/3=6$.",
+        "The deviations are $-2, 0, 2$, and the sum of their squares is $8$.",
+        "The variance is $8/3$, so the standard deviation is $\\sqrt{8/3}=\\dfrac{2\\sqrt{6}}{3}$."
       ],
-      "finalAnswer": "平均數 $6$，標準差 $\\dfrac{2\\sqrt{6}}{3}$。",
-      "explanation": "分母是數據個數 n。化簡時把根號內的 8/3 寫成 24/9，再開方。",
-      "source": "原創練習"
+      "finalAnswer": "Mean $6$; standard deviation $\\dfrac{2\\sqrt{6}}{3}$.",
+      "explanation": "The denominator is the number of data, $n$. Write $\\dfrac{8}{3}$ as $\\dfrac{24}{9}$ before taking the square root.",
+      "source": "Original practice"
     },
     {
       "id": "math-stat-sq-002",
       "subject": "math",
-      "topicId": "math-stat",
-      "topicLabel": "統計與概率",
+      "topicId": "math-stat-prob",
+      "topicLabel": "Probability",
       "type": "short",
       "difficulty": "medium",
-      "stem": "$A$ 與 $B$ 獨立，$P(A)=0.4$，$P(B)=0.5$。求 $P(A\\cap B)$ 及 $P(A\\cup B)$。",
+      "stem": "$A$ and $B$ are independent events, $P(A)=0.4$ and $P(B)=0.5$. Find $P(A\\cap B)$ and $P(A\\cup B)$.",
       "solutionSteps": [
-        "獨立，所以 $P(A\\cap B)=0.4\\times 0.5=0.2$。",
-        "$P(A\\cup B)=0.4+0.5-0.2=0.7$。"
+        "Since the events are independent, $P(A\\cap B)=0.4\\times 0.5=0.2$.",
+        "$P(A\\cup B)=0.4+0.5-0.2=0.7$."
       ],
-      "finalAnswer": "$P(A\\cap B)=0.2$，$P(A\\cup B)=0.7$。",
-      "explanation": "獨立才能把概率相乘。加法法則仍然要減去交集，避免重複計算。",
-      "source": "原創練習"
+      "finalAnswer": "$P(A\\cap B)=0.2$ and $P(A\\cup B)=0.7$.",
+      "explanation": "Independence allows the probabilities to be multiplied. The addition law still subtracts the intersection, so that it is not counted twice.",
+      "source": "Original practice"
     },
     {
       "id": "math-stat-lq-001",
       "subject": "math",
-      "topicId": "math-stat",
-      "topicLabel": "統計與概率",
+      "topicId": "math-stat-disp",
+      "topicLabel": "Measures of dispersion",
       "type": "long",
       "difficulty": "medium",
-      "stem": "某班 $6$ 名學生的測驗分數是 $6,8,8,10,12,16$。",
+      "stem": "The test marks of 6 students are $6, 8, 8, 10, 12, 16$.",
       "parts": [
         {
           "label": "a",
-          "stem": "求平均數及中位數。",
+          "stem": "Find the mean and the median.",
           "marks": 2,
           "solutionSteps": [
-            "總和 $=60$，平均數 $=10$。",
-            "排序後正中兩數是 $8$ 和 $10$，中位數 $=9$。"
+            "The sum is $60$, so the mean is $10$.",
+            "In order, the two middle values are $8$ and $10$, so the median is $9$."
           ],
-          "answer": "平均數 $10$，中位數 $9$。",
+          "answer": "Mean $10$; median $9$.",
           "markingPoints": [
-            "平均數 $10$（1分）",
-            "中位數 $9$（1分）"
+            "Obtains the mean $10$ (1 mark)",
+            "Obtains the median $9$ (1 mark)"
           ]
         },
         {
           "label": "b",
-          "stem": "求總體方差及標準差。方差 $=\\dfrac{\\sum(x-\\bar x)^{2}}{n}$。",
+          "stem": "Find the population variance and the population standard deviation. The variance is $\\dfrac{\\sum(x-\\bar x)^{2}}{n}$.",
           "marks": 3,
           "solutionSteps": [
-            "偏差：$-4,-2,-2,0,2,6$。",
-            "平方和 $=16+4+4+0+4+36=64$。",
-            "方差 $=64/6=\\dfrac{32}{3}$，標準差 $=\\sqrt{\\dfrac{32}{3}}=\\dfrac{4\\sqrt{6}}{3}$。"
+            "The deviations are $-4, -2, -2, 0, 2, 6$.",
+            "The sum of squares is $16+4+4+0+4+36=64$.",
+            "The variance is $64/6=\\dfrac{32}{3}$, and the standard deviation is $\\sqrt{\\dfrac{32}{3}}=\\dfrac{4\\sqrt{6}}{3}$."
           ],
-          "answer": "方差 $\\dfrac{32}{3}$，標準差 $\\dfrac{4\\sqrt{6}}{3}$。",
+          "answer": "Variance $\\dfrac{32}{3}$; standard deviation $\\dfrac{4\\sqrt{6}}{3}$.",
           "markingPoints": [
-            "平方和 $64$（1分）",
-            "方差 $\\dfrac{32}{3}$（1分）",
-            "標準差 $\\dfrac{4\\sqrt{6}}{3}$（1分）"
+            "Obtains the sum of squares $64$ (1 mark)",
+            "Obtains the variance $\\dfrac{32}{3}$ (1 mark)",
+            "Obtains the standard deviation $\\dfrac{4\\sqrt{6}}{3}$ (1 mark)"
           ]
         },
         {
           "label": "c",
-          "stem": "若每名學生的分數都加 $4$ 分，新的平均數和標準差各是多少？請說明理由。",
+          "stem": "If 4 marks are added to each student's score, find the new mean and the new standard deviation. Explain your answer.",
           "marks": 3,
           "solutionSteps": [
-            "每個數據加 $4$，平均數也加 $4$，新平均數是 $14$。",
-            "全體數據平移不改變分散程度，標準差仍是 $\\dfrac{4\\sqrt{6}}{3}$。"
+            "Adding $4$ to every datum adds $4$ to the mean, so the new mean is $14$.",
+            "A translation of the whole set does not change the spread, so the standard deviation is still $\\dfrac{4\\sqrt{6}}{3}$."
           ],
-          "answer": "新平均數 $14$，標準差不變，仍是 $\\dfrac{4\\sqrt{6}}{3}$。",
+          "answer": "The new mean is $14$. The standard deviation is unchanged and is still $\\dfrac{4\\sqrt{6}}{3}$.",
           "markingPoints": [
-            "新平均數 $14$（1分）",
-            "指出標準差不變（1分）",
-            "理由是整體平移不改變偏差（1分）"
+            "States that the new mean is $14$ (1 mark)",
+            "States that the standard deviation is unchanged (1 mark)",
+            "Explains that a translation does not change the deviations from the mean (1 mark)"
           ]
         }
       ],
-      "source": "原創練習"
+      "source": "Original practice"
+    },
+    {
+      "id": "math-geo-plane-mc-001",
+      "subject": "math",
+      "topicId": "math-geo-plane",
+      "type": "mc",
+      "difficulty": "easy",
+      "stem": "The interior angles of a triangle are in the ratio $2:3:4$. The largest interior angle is",
+      "options": {
+        "A": "$80^\\circ$",
+        "B": "$40^\\circ$",
+        "C": "$60^\\circ$",
+        "D": "$90^\\circ$"
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "The sum of the interior angles of a triangle is $180^\\circ$.",
+        "There are $2+3+4=9$ parts, so one part is $180^\\circ/9=20^\\circ$.",
+        "The largest angle is $4\\times 20^\\circ=80^\\circ$."
+      ],
+      "explanation": "The numbers in the ratio are shares of $180^\\circ$. They are not the angles in degrees.",
+      "topicLabel": "Plane geometry",
+      "source": "Original practice"
+    },
+    {
+      "id": "math-geo-plane-sq-001",
+      "subject": "math",
+      "topicId": "math-geo-plane",
+      "type": "short",
+      "difficulty": "easy",
+      "stem": "In $\\triangle ABC$, $AB=AC$ and $\\angle BAC=40^\\circ$. Find $\\angle ABC$.",
+      "solutionSteps": [
+        "The base angles of an isosceles triangle are equal, so $\\angle ABC=\\angle ACB$.",
+        "$\\angle ABC=\\dfrac{180^\\circ-40^\\circ}{2}=70^\\circ$."
+      ],
+      "finalAnswer": "$70^\\circ$.",
+      "explanation": "The vertex angle is the angle between the equal sides. Each base angle is half of what remains.",
+      "topicLabel": "Plane geometry",
+      "source": "Original practice"
+    },
+    {
+      "id": "math-trig-app-mc-001",
+      "subject": "math",
+      "topicId": "math-trig-app",
+      "type": "mc",
+      "difficulty": "medium",
+      "stem": "A tower stands on level ground. From a point $40\\ \\mathrm{m}$ from the foot of the tower, the angle of elevation of the top is $30^\\circ$. The height of the tower is",
+      "options": {
+        "A": "$\\dfrac{40\\sqrt{3}}{3}\\ \\mathrm{m}$",
+        "B": "$40\\sqrt{3}\\ \\mathrm{m}$",
+        "C": "$20\\ \\mathrm{m}$",
+        "D": "$40\\ \\mathrm{m}$"
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "Let the height be $h\\ \\mathrm{m}$. Then $\\tan 30^\\circ=\\dfrac{h}{40}$.",
+        "$\\tan 30^\\circ=\\dfrac{1}{\\sqrt{3}}$, so $h=\\dfrac{40}{\\sqrt{3}}=\\dfrac{40\\sqrt{3}}{3}$."
+      ],
+      "explanation": "The opposite side is the height and the adjacent side is $40\\ \\mathrm{m}$. Using $\\tan 60^\\circ$, or swapping opposite and adjacent, gives $40\\sqrt{3}$.",
+      "topicLabel": "Trigonometry in two and three dimensions",
+      "source": "Original practice"
+    },
+    {
+      "id": "math-trig-app-sq-001",
+      "subject": "math",
+      "topicId": "math-trig-app",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "From the top of a vertical cliff $50\\ \\mathrm{m}$ above sea level, the angle of depression of a boat is $45^\\circ$. Find the horizontal distance from the boat to the foot of the cliff.",
+      "solutionSteps": [
+        "The angle of depression equals the angle of elevation of the top of the cliff from the boat.",
+        "In the right-angled triangle, $\\tan 45^\\circ=\\dfrac{50}{d}$.",
+        "Since $\\tan 45^\\circ=1$, $d=50$."
+      ],
+      "finalAnswer": "$50\\ \\mathrm{m}$.",
+      "explanation": "Draw the horizontal from the top of the cliff. The angle of depression and the angle at the boat are alternate angles.",
+      "topicLabel": "Trigonometry in two and three dimensions",
+      "source": "Original practice"
+    },
+    {
+      "id": "math-stat-chart-mc-001",
+      "subject": "math",
+      "topicId": "math-stat-chart",
+      "type": "mc",
+      "difficulty": "easy",
+      "stem": "A teacher wants to show how many students joined each of four clubs. The most suitable diagram is",
+      "options": {
+        "A": "a bar chart",
+        "B": "a cumulative frequency polygon",
+        "C": "a scatter diagram",
+        "D": "a histogram"
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "The clubs are separate categories, and the data are frequencies.",
+        "A bar chart displays the frequency of each category.",
+        "A histogram is for continuous data grouped in class intervals, and a scatter diagram needs paired numerical data."
+      ],
+      "explanation": "Do not use a histogram when the horizontal axis is a list of names rather than a continuous scale.",
+      "topicLabel": "Statistical charts",
+      "source": "Original practice"
+    },
+    {
+      "id": "math-stat-chart-sq-001",
+      "subject": "math",
+      "topicId": "math-stat-chart",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "The cumulative frequency curve of the test marks of 80 students is drawn. The mark corresponding to a cumulative frequency of 40 is 62. Find the median mark.",
+      "solutionSteps": [
+        "For 80 students, the median is the mark at cumulative frequency $n/2=40$.",
+        "That mark is given as 62, so the median is 62."
+      ],
+      "finalAnswer": "$62$ marks.",
+      "explanation": "On a cumulative frequency curve, read the median at cumulative frequency $n/2$, and the quartiles at $n/4$ and $3n/4$.",
+      "topicLabel": "Statistical charts",
+      "source": "Original practice"
     }
   ]
 }

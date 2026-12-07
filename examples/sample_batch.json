@@ -13,19 +13,33 @@
       "sourceText": "君子求諸己，小人求諸人。",
       "standardTranslation": "君子要求自己，小人要求別人。",
       "scoringPoints": [
-        { "point": "君子把責任放在自己身上", "keywords": ["要求自己", "反求自己", "責求自己"] },
-        { "point": "小人把責任推向別人", "keywords": ["要求別人", "責求別人", "推向別人"] }
+        {
+          "point": "君子把責任放在自己身上",
+          "keywords": [
+            "要求自己",
+            "反求自己",
+            "責求自己"
+          ]
+        },
+        {
+          "point": "小人把責任推向別人",
+          "keywords": [
+            "要求別人",
+            "責求別人",
+            "推向別人"
+          ]
+        }
       ],
       "source": "示例批次"
     },
     {
       "id": "math-na-mc-901",
       "subject": "math",
-      "topicId": "math-na",
-      "topicLabel": "數與代數",
+      "topicId": "math-na-indices",
+      "topicLabel": "Laws of indices",
       "type": "mc",
       "difficulty": "easy",
-      "stem": "計算 $3^{2}\\times 3^{3}$。",
+      "stem": "Find the value of $3^{2}\\times 3^{3}$.",
       "options": {
         "A": "$243$",
         "B": "$3^{6}$",
@@ -34,34 +48,34 @@
       },
       "correct": "A",
       "solutionSteps": [
-        "同底數相乘，指數相加：$3^{2}\\times 3^{3}=3^{5}$。",
-        "$3^{5}=243$。"
+        "When multiplying powers with the same base, add the indices: $3^{2}\\times 3^{3}=3^{5}$.",
+        "$3^{5}=243$."
       ],
-      "explanation": "底數相同才可以把指數相加。結果是 3 的 5 次方，不是 3 的 6 次方，也不是先把 3 乘 3 再忽略指數。",
-      "source": "示例批次"
+      "explanation": "The bases are the same, so the indices are added. The value is the fifth power of 3, not the sixth power, and the bases themselves are not multiplied.",
+      "source": "Extra practice"
     },
     {
       "id": "ict-soc-mc-901",
       "subject": "ict",
       "topicId": "ict-soc",
-      "topicLabel": "資訊及通訊科技對社會的影響",
+      "topicLabel": "Social Implications",
       "type": "mc",
       "difficulty": "medium",
-      "stem": "勒索軟件可能同時加密電腦本機和當時已連接的外置硬碟。哪一種備份較能應付這種情況？",
+      "stem": "Ransomware may encrypt both the local drive and any external hard disk that is connected at the time. Which backup is best placed to survive this?",
       "options": {
-        "A": "一份平時不連接電腦、只在備份時短暫接上的離線副本",
-        "B": "把唯一副本放在永遠插着的同一部外置硬碟",
-        "C": "只靠回收站",
-        "D": "把密碼貼在螢幕邊，方便還原"
+        "A": "An offline copy that is left disconnected except while a backup is being made",
+        "B": "The only copy, kept on an external disk that is always plugged in",
+        "C": "The Recycle Bin alone",
+        "D": "The password written beside the screen so that the files can be restored"
       },
       "correct": "A",
       "solutionSteps": [
-        "已連接的磁碟會和本機一起落入加密範圍。",
-        "離線副本在攻擊發生時沒有接上，勒索軟件接觸不到。",
-        "回收站和張貼密碼都不能還原被加密的檔案，也不安全。"
+        "A disk that is connected at the time of the attack can be encrypted together with the local drive.",
+        "An offline copy is not connected during the attack, so the ransomware cannot reach it.",
+        "The Recycle Bin cannot restore encrypted files, and writing a password on the screen is not a backup."
       ],
-      "explanation": "有效備份要能在事故發生時仍然保持一份未受影響的副本。長期連接的磁碟不等於離線備份。",
-      "source": "示例批次"
+      "explanation": "A useful backup still has one unaffected copy when an incident happens. A disk that stays connected is not an offline backup.",
+      "source": "Extra practice"
     }
   ]
 }

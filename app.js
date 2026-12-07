@@ -3,24 +3,102 @@
   const STORAGE_KEY = "hkdse-revision-progress-v1";
   const UI_KEY = "hkdse-revision-ui-v1";
 
-  const TYPE_LABEL = {
-    translation: "語譯",
-    mc: "選擇題",
-    short: "短題目",
-    long: "長題目",
-  };
-  const STATUS_LABEL = {
-    unanswered: "未做",
-    review: "需重溫",
-    mastered: "已掌握",
-  };
-  const DIFF_LABEL = { easy: "易", medium: "中", hard: "難" };
   const SUBJECTS = [
-    { id: "chinese", label: "中國語文" },
-    { id: "math", label: "數學" },
-    { id: "ict", label: "ICT" },
-    { id: "overview", label: "課程大綱與進度總覽" },
+    { id: "chinese" },
+    { id: "math" },
+    { id: "ict" },
+    { id: "overview" },
   ];
+
+  const COPY = {
+    zh: {
+      all: "全部",
+      topic: "課題",
+      textTopic: "篇目",
+      typeLabel: "題型",
+      masteryLabel: "掌握程度",
+      types: { translation: "語譯", mc: "選擇題", short: "短題目", long: "長題目" },
+      status: { unanswered: "未做", review: "需重溫", mastered: "已掌握" },
+      diff: { easy: "易", medium: "中", hard: "難" },
+      markMastered: "標為已掌握",
+      markReview: "標為需重溫",
+      clearRecord: "清除記錄",
+      backList: "← 返回題目列表",
+      correct: "答對了。",
+      wrong: "未選中正確答案。正確答案是 ",
+      wrongEnd: "。",
+      tryAgain: "再答一次",
+      options: "選項",
+      stepsDone: "步驟已全部顯示",
+      refAnswer: "參考答案",
+      showScheme: "顯示評分參考",
+      hideScheme: "隱藏評分參考",
+      markingPoints: "評分要點",
+      unknownType: "未能顯示此題型。",
+      selfMark: "自評",
+      emptyFilter: "沒有符合篩選條件的題目。可改選「全部」，或到其他課題看看。",
+      pickQuestion: "從左方選擇一題。選擇題會即時批改；短題目逐步揭曉；長題目按分題顯示評分參考。語譯題請自行對照得分點。",
+      emptyTopic: "此課題尚未有題目。",
+      noneYet: "尚未有題目",
+      eyebrow: "香港中學文憑試 · 溫習室",
+      footer1: "經典原文依香港高中指定文言範圍的通行文本整理。練習題為原創仿 DSE 題型，並非考評局試卷，亦不代替教師評分。",
+      footer2: "進度只儲存在這部裝置的瀏覽器。數學以 KaTeX 顯示。",
+      skip: "跳至主要內容",
+      title: "試硯｜中國語文",
+      extra: "補充",
+      practise: "前往練習",
+    },
+    en: {
+      all: "All",
+      topic: "Topic",
+      textTopic: "Topic",
+      typeLabel: "Question type",
+      masteryLabel: "Mastery",
+      types: { translation: "Translation", mc: "Multiple choice", short: "Short questions", long: "Long questions" },
+      status: { unanswered: "Not started", review: "Review", mastered: "Mastered" },
+      diff: { easy: "Easy", medium: "Medium", hard: "Hard" },
+      markMastered: "Mark as mastered",
+      markReview: "Mark for review",
+      clearRecord: "Clear record",
+      backList: "← Back to questions",
+      correct: "Correct.",
+      wrong: "Incorrect. The correct answer is ",
+      wrongEnd: ".",
+      tryAgain: "Try again",
+      options: "Options",
+      stepsDone: "All steps shown",
+      refAnswer: "Reference answer",
+      showScheme: "Show marking scheme",
+      hideScheme: "Hide marking scheme",
+      markingPoints: "Marking points",
+      unknownType: "This question type cannot be displayed.",
+      selfMark: "Your own marking",
+      emptyFilter: "No questions match these filters. Choose All, or try another topic.",
+      pickQuestion: "Choose a question on the left. Multiple-choice items are marked at once. Short questions reveal one step at a time. Long questions show the marking scheme part by part.",
+      emptyTopic: "No questions in this topic yet.",
+      noneYet: "No questions yet",
+      eyebrow: "HKDSE · Revision",
+      footer1: "Practice questions are original items in the style of the HKDSE. They are not HKEAA papers and do not replace a teacher's marking.",
+      footer2: "Your progress is stored only in this browser. Mathematics is displayed with KaTeX.",
+      skip: "Skip to content",
+      title: "試硯 | HKDSE Mathematics and ICT",
+      extra: "Extra",
+      practise: "Practise",
+    },
+  };
+
+  function isEn() {
+    return state.subject === "math" || state.subject === "ict";
+  }
+
+  function L() {
+    return isEn() ? COPY.en : COPY.zh;
+  }
+
+  function marksText(n) {
+    if (isEn()) return Number(n) === 1 ? "1 mark" : String(n) + " marks";
+    return String(n) + " 分";
+  }
 
   const state = {
     subject: "chinese",
@@ -171,7 +249,8 @@
     const subjectTopics = data.topics.filter((t) => t.subject === state.subject);
     const opts = subjectTopics.map((t) => ({
       id: t.id,
-      name: t.module && t.module !== "compulsory" ? t.name + "（" + t.module.toUpperCase() + "）" : t.name,
+      name: t.name,
+      strand: t.strand || "",
     }));
     const known = new Set(opts.map((o) => o.id));
     questionsBySubject(state.subject).forEach((q) => {
@@ -187,14 +266,36 @@
     const c = counts(data.questions);
     const note = $("#header-stats");
     if (!note) return;
-    note.textContent =
-      "已載入 " +
-      data.questions.length +
-      " 題 · 已掌握 " +
-      c.mastered +
-      " · 需重溫 " +
-      c.review +
-      (data.batchNotes.length ? " · 批次 " + data.batchNotes.length : "");
+    const n = data.questions.length;
+    if (isEn()) note.textContent = n + " questions · Mastered " + c.mastered + " · Review " + c.review;
+    else if (state.subject === "overview") note.textContent = "共 " + n + " 題 · Mastered " + c.mastered + " · Review " + c.review;
+    else note.textContent = "已載入 " + n + " 題 · 已掌握 " + c.mastered + " · 需重溫 " + c.review;
+  }
+
+  function applyChrome() {
+    const en = isEn();
+    const overview = state.subject === "overview";
+    document.documentElement.lang = en ? "en" : "zh-Hant";
+    const tabs = document.querySelector(".tablist");
+    if (tabs) tabs.setAttribute("aria-label", en ? "Subjects" : "科目");
+    const eyebrow = $("#header-eyebrow");
+    const foot1 = $("#footer-note");
+    const foot2 = $("#footer-storage");
+    const skip = document.querySelector(".skip");
+    const pack = en ? COPY.en : COPY.zh;
+    if (eyebrow) eyebrow.textContent = overview ? "香港中學文憑試 · HKDSE" : pack.eyebrow;
+    if (foot1) {
+      foot1.textContent = overview
+        ? "中國語文以中文顯示；Mathematics 與 ICT 以英文顯示。練習題為原創題，並非考評局試卷，亦不代替教師評分。"
+        : pack.footer1;
+    }
+    if (foot2) {
+      foot2.textContent = overview
+        ? "進度只儲存在這部裝置的瀏覽器。Progress stays on this device."
+        : pack.footer2;
+    }
+    if (skip) skip.textContent = overview ? "跳至主要內容 · Skip to content" : pack.skip;
+    document.title = overview ? "試硯｜大綱 · Overview" : pack.title;
   }
 
   function persistUi() {
@@ -264,14 +365,39 @@
     });
 
     const topicLabel = $("#topic-label");
-    topicLabel.textContent = state.subject === "chinese" ? "篇目" : "課題";
+    topicLabel.textContent = state.subject === "chinese" ? L().textTopic : L().topic;
+    $("#type-label").textContent = L().typeLabel;
+    $("#mastery-label").textContent = L().masteryLabel;
     const select = $("#topic-filter");
     const opts = topicOptions();
-    const sig = state.subject + "|" + opts.map((o) => o.id).join(",");
+    const sig = state.subject + "|" + opts.map((o) => o.id + ":" + o.name).join(",");
     if (select.dataset.sig !== sig) {
-      select.innerHTML =
-        '<option value="all">全部</option>' +
-        opts.map((o) => '<option value="' + esc(o.id) + '">' + esc(o.name) + "</option>").join("");
+      const allOpt = '<option value="all">' + esc(L().all) + "</option>";
+      let rest = "";
+      if (state.subject === "math") {
+        const order = [];
+        const groups = new Map();
+        opts.forEach((o) => {
+          const key = o.strand || "Topics";
+          if (!groups.has(key)) {
+            groups.set(key, []);
+            order.push(key);
+          }
+          groups.get(key).push(o);
+        });
+        rest = order
+          .map((key) => {
+            const items = groups
+              .get(key)
+              .map((o) => '<option value="' + esc(o.id) + '">' + esc(o.name) + "</option>")
+              .join("");
+            return '<optgroup label="' + esc(key) + '">' + items + "</optgroup>";
+          })
+          .join("");
+      } else {
+        rest = opts.map((o) => '<option value="' + esc(o.id) + '">' + esc(o.name) + "</option>").join("");
+      }
+      select.innerHTML = allOpt + rest;
       select.dataset.sig = sig;
     }
     if (![...select.options].some((o) => o.value === state.topicId)) state.topicId = "all";
@@ -289,7 +415,7 @@
       if (!types.includes(state.typeFilter)) state.typeFilter = "all";
       $("#type-filter").innerHTML = types
         .map((t) => {
-          const label = t === "all" ? "全部" : TYPE_LABEL[t];
+          const label = t === "all" ? L().all : L().types[t];
           return (
             '<button type="button" data-type="' +
             t +
@@ -304,7 +430,7 @@
       const masters = ["all", "unanswered", "review", "mastered"];
       $("#mastery-filter").innerHTML = masters
         .map((m) => {
-          const label = m === "all" ? "全部" : STATUS_LABEL[m];
+          const label = m === "all" ? L().all : L().status[m];
           return (
             '<button type="button" data-mastery="' +
             m +
@@ -324,11 +450,16 @@
     return '<span class="pill ' + cls + '">' + esc(text) + "</span>";
   }
 
-  function stackbar(c) {
-    if (!c.total) return '<div class="stackbar" role="img" aria-label="尚未有題目"></div>';
+  function stackbar(c, lang) {
+    const en = lang === "en";
+    if (!c.total) {
+      return '<div class="stackbar" role="img" aria-label="' + (en ? "No questions yet" : "尚未有題目") + '"></div>';
+    }
     const m = (c.mastered / c.total) * 100;
     const r = (c.review / c.total) * 100;
-    const label = "已掌握 " + c.mastered + "，需重溫 " + c.review + "，未做 " + c.unanswered + "，共 " + c.total + " 題";
+    const label = en
+      ? "Mastered " + c.mastered + ", review " + c.review + ", not started " + c.unanswered + ", " + c.total + " questions"
+      : "已掌握 " + c.mastered + "，需重溫 " + c.review + "，未做 " + c.unanswered + "，共 " + c.total + " 題";
     return (
       '<div class="stackbar" role="img" aria-label="' +
       esc(label) +
@@ -442,7 +573,7 @@
           '<button type="button" class="btn" data-action="open-question" data-id="' +
           esc(q.id) +
           '">' +
-          esc(TYPE_LABEL[q.type] || q.type) +
+          esc(L().types[q.type] || q.type) +
           " · " +
           esc((q.stem || "").replace(/\s+/g, " ").slice(0, 28)) +
           "</button>"
@@ -483,10 +614,10 @@
     const rec = record(q.id);
     const head =
       '<div class="row">' +
-      pill(q.type, TYPE_LABEL[q.type] || q.type) +
-      (q.difficulty ? pill(q.difficulty, DIFF_LABEL[q.difficulty] || q.difficulty) : "") +
-      pill(st, STATUS_LABEL[st]) +
-      (q.batch ? pill("batch", "批次") : "") +
+      pill(q.type, L().types[q.type] || q.type) +
+      (q.difficulty ? pill(q.difficulty, L().diff[q.difficulty] || q.difficulty) : "") +
+      pill(st, L().status[st]) +
+      (q.batch ? pill("batch", L().extra) : "") +
       '<span class="muted">' +
       esc(q.topicLabel || topicName(q.topicId)) +
       (q.source ? " · " + esc(q.source) : "") +
@@ -496,25 +627,35 @@
     else if (q.type === "short") body = renderShort(q);
     else if (q.type === "long") body = renderLong(q);
     else if (q.type === "translation") body = renderTranslation(q, rec);
-    else body = "<p>未能顯示此題型。</p>";
+    else body = "<p>" + esc(L().unknownType) + "</p>";
     const manual =
       q.type === "mc"
         ? ""
-        : '<div class="actions" aria-label="自評">' +
+        : '<div class="actions" aria-label="' +
+          esc(L().selfMark) +
+          '">' +
           '<button type="button" class="btn good" data-action="mark" data-status="mastered" data-id="' +
           esc(q.id) +
-          '">標為已掌握</button>' +
+          '">' +
+          esc(L().markMastered) +
+          '</button>' +
           '<button type="button" class="btn warn" data-action="mark" data-status="review" data-id="' +
           esc(q.id) +
-          '">標為需重溫</button>' +
+          '">' +
+          esc(L().markReview) +
+          '</button>' +
           '<button type="button" class="btn ghost" data-action="mark" data-status="unanswered" data-id="' +
           esc(q.id) +
-          '">清除記錄</button></div>';
+          '">' +
+          esc(L().clearRecord) +
+          "</button></div>";
     return (
       '<article class="q-detail panel" data-qid="' +
       esc(q.id) +
       '">' +
-      '<button type="button" class="back mobile-back" data-action="close-question">← 返回題目列表</button>' +
+      '<button type="button" class="back mobile-back" data-action="close-question">' +
+      esc(L().backList) +
+      "</button>" +
       head +
       '<div class="stem">' +
       rich(q.stem || "") +
@@ -559,14 +700,16 @@
         '<div class="result ' +
         (ok ? "ok" : "bad") +
         '" role="status">' +
-        (ok ? "答對了。" : "未選中正確答案。正確答案是 " + esc(q.correct) + "。") +
+        (ok ? esc(L().correct) : esc(L().wrong) + esc(q.correct) + esc(L().wrongEnd)) +
         (q.explanation ? "<p>" + rich(q.explanation) + "</p>" : "") +
         (steps ? "<ol class=\"steps\">" + steps + "</ol>" : "") +
         '<div class="actions"><button type="button" class="btn" data-action="retry" data-id="' +
         esc(q.id) +
-        '">再答一次</button></div></div>';
+        '">' +
+        esc(L().tryAgain) +
+        "</button></div></div>";
     }
-    return '<div class="options" role="group" aria-label="選項">' + buttons + "</div>" + result;
+    return '<div class="options" role="group" aria-label="' + esc(L().options) + '">' + buttons + "</div>" + result;
   }
 
   function renderShort(q) {
@@ -580,11 +723,13 @@
       '"' +
       (shown >= steps.length ? " disabled" : "") +
       ">" +
-      (shown >= steps.length ? "步驟已全部顯示" : "顯示下一步（" + (shown + 1) + "/" + steps.length + "）") +
+      (shown >= steps.length
+        ? esc(L().stepsDone)
+        : esc(isEn() ? "Show the next step" : "顯示下一步") + " (" + (shown + 1) + "/" + steps.length + ")") +
       "</button></div>" +
       (visible.length ? "<ol class=\"steps\">" + visible.map((s) => "<li>" + rich(s) + "</li>").join("") + "</ol>" : "") +
       (done && q.finalAnswer
-        ? '<div class="result ok"><strong>參考答案</strong><p>' + rich(q.finalAnswer) + "</p>" +
+        ? '<div class="result ok"><strong>' + esc(L().refAnswer) + "</strong><p>" + rich(q.finalAnswer) + "</p>" +
           (q.explanation ? "<p>" + rich(q.explanation) + "</p>" : "") +
           "</div>"
         : "")
@@ -595,7 +740,7 @@
     const parts = q.parts || [];
     const total = parts.reduce((sum, p) => sum + (Number(p.marks) || 0), 0);
     return (
-      (total ? '<p class="marks">全題 ' + total + " 分</p>" : "") +
+      (total ? '<p class="marks">' + (isEn() ? esc(marksText(total)) + " in total" : "全題 " + total + " 分") + "</p>" : "") +
       parts
         .map((p, idx) => {
           const key = q.id + "::" + idx;
@@ -606,20 +751,20 @@
             '<section class="part"><h3>(' +
             esc(p.label || String.fromCharCode(97 + idx)) +
             ") <span class=\"marks\">" +
-            esc(p.marks ?? "") +
-            " 分</span></h3><div class=\"part-stem\">" +
+            esc(isEn() ? marksText(p.marks ?? "") : (p.marks ?? "") + " 分") +
+            "</span></h3><div class=\"part-stem\">" +
             rich(p.stem || "") +
             "</div>" +
             '<button type="button" class="btn" data-action="reveal-part" data-key="' +
             esc(key) +
             '">' +
-            (open ? "隱藏評分參考" : "顯示評分參考") +
+            esc(open ? L().hideScheme : L().showScheme) +
             "</button>" +
             (open
               ? '<div class="result">' +
                 (steps ? "<ol class=\"steps\">" + steps + "</ol>" : "") +
-                (p.answer ? "<p><strong>參考答案　</strong>" + rich(p.answer) + "</p>" : "") +
-                (points ? "<p><strong>評分要點</strong></p><ul class=\"points\">" + points + "</ul>" : "") +
+                (p.answer ? "<p><strong>" + esc(L().refAnswer) + "</strong> " + rich(p.answer) + "</p>" : "") +
+                (points ? "<p><strong>" + esc(L().markingPoints) + "</strong></p><ul class=\"points\">" + points + "</ul>" : "") +
                 "</div>"
               : "") +
             "</section>"
@@ -687,7 +832,6 @@
         esc(topic.name) +
         "</h2><p class=\"meta-line\">" +
         esc(topic.strand || "") +
-        (topic.module ? " · " + esc(topic.module === "compulsory" ? "必修" : topic.module.toUpperCase()) : "") +
         "</p>" +
         (topic.learningObjectives && topic.learningObjectives.length
           ? "<ul class=\"objectives\">" +
@@ -696,7 +840,7 @@
           : "") +
         (topic.keyFormulas || []).map(formulaBlock).join("") +
         (topic.notes ? "<p>" + esc(topic.notes) + "</p>" : "") +
-        (!list.length ? "<p class=\"muted\">此課題尚未有題目，日後可經批次檔加入。</p>" : "") +
+        (!list.length ? "<p class=\"muted\">" + esc(L().emptyTopic) + "</p>" : "") +
         "</section>"
       : "";
     const items = list.length
@@ -709,20 +853,20 @@
               '" aria-current="' +
               (q.id === state.activeQuestionId ? "true" : "false") +
               '"><span class="row">' +
-              pill(q.type, TYPE_LABEL[q.type] || q.type) +
-              pill(statusOf(q.id), STATUS_LABEL[statusOf(q.id)]) +
+              pill(q.type, L().types[q.type] || q.type) +
+              pill(statusOf(q.id), L().status[statusOf(q.id)]) +
               "</span><span class=\"stem-preview\">" +
               esc(preview) +
               "</span></button>"
             );
           })
           .join("")
-      : '<div class="empty"><p>沒有符合篩選條件的題目。可改選「全部」，或到其他課題看看。</p></div>';
+      : '<div class="empty"><p>' + esc(L().emptyFilter) + "</p></div>";
     const active = list.find((q) => q.id === state.activeQuestionId) || questionMap().get(state.activeQuestionId);
     const inList = active && list.some((q) => q.id === active.id);
     const detail = inList
       ? renderQuestion(active)
-      : '<div class="q-detail panel empty"><p>從左方選擇一題。選擇題會即時批改；短題目逐步揭曉；長題目按分題顯示評分參考。語譯題請自行對照得分點。</p></div>';
+      : '<div class="q-detail panel empty"><p>' + esc(L().pickQuestion) + "</p></div>";
     const opened = inList ? " has-open" : "";
     return (
       syllabus +
@@ -736,15 +880,62 @@
     );
   }
 
+  function groupedTopics(subject) {
+    const order = [];
+    const groups = new Map();
+    data.topics
+      .filter((t) => t.subject === subject)
+      .forEach((t) => {
+        const key = t.strand || "";
+        if (!groups.has(key)) {
+          groups.set(key, []);
+          order.push(key);
+        }
+        groups.get(key).push(t);
+      });
+    return order.map((strand) => ({ strand, topics: groups.get(strand) }));
+  }
+
+  function topicBlock(t, lang) {
+    const en = lang === "en";
+    const list = data.questions.filter((q) => q.topicId === t.id);
+    const c = counts(list);
+    const countLabel = en ? c.total + (c.total === 1 ? " question" : " questions") : c.total + " 題";
+    return (
+      "<details class=\"topic-block\"><summary><h3>" +
+      esc(t.name) +
+      "</h3><span class=\"module\">" +
+      esc(countLabel) +
+      "</span></summary>" +
+      stackbar(c, lang) +
+      (t.learningObjectives && t.learningObjectives.length
+        ? "<ul class=\"objectives\">" + t.learningObjectives.map((x) => "<li>" + esc(x) + "</li>").join("") + "</ul>"
+        : "") +
+      (t.keyFormulas || []).map(formulaBlock).join("") +
+      (t.notes ? "<p>" + esc(t.notes) + "</p>" : "") +
+      '<div class="actions"><button type="button" class="btn" data-action="goto-topic" data-subject="' +
+      esc(t.subject) +
+      '" data-id="' +
+      esc(t.id) +
+      '">' +
+      (en ? "Practise" : "前往練習") +
+      "</button></div></details>"
+    );
+  }
+
   function renderOverview() {
     const subjects = [
-      { id: "chinese", label: "中國語文" },
-      { id: "math", label: "數學" },
-      { id: "ict", label: "ICT" },
+      { id: "chinese", label: "中國語文", lang: "zh" },
+      { id: "math", label: "Mathematics", lang: "en" },
+      { id: "ict", label: "Information and Communication Technology", lang: "en" },
     ];
     const cards = subjects
       .map((s) => {
         const c = counts(questionsBySubject(s.id));
+        const line =
+          s.lang === "en"
+            ? "Mastered " + c.mastered + " · Review " + c.review + " · Not started " + c.unanswered
+            : "已掌握 " + c.mastered + " · 需重溫 " + c.review + " · 未做 " + c.unanswered;
         return (
           '<article class="stat panel"><span>' +
           esc(s.label) +
@@ -753,19 +944,15 @@
           "/" +
           c.total +
           "</strong>" +
-          stackbar(c) +
-          "<p class=\"muted\">已掌握 " +
-          c.mastered +
-          " · 需重溫 " +
-          c.review +
-          " · 未做 " +
-          c.unanswered +
+          stackbar(c, s.lang) +
+          '<p class="muted">' +
+          line +
           "</p></article>"
         );
       })
       .join("");
     const legend =
-      '<p class="legend"><span><b class="m"></b>已掌握</span><span><b class="r"></b>需重溫</span><span><b class="u"></b>未做</span></p>';
+      '<p class="legend"><span><b class="m"></b>已掌握 Mastered</span><span><b class="r"></b>需重溫 Review</span><span><b class="u"></b>未做 Not started</span></p>';
     const chineseTopics = data.texts
       .map((t) => {
         const list = data.questions.filter((q) => q.topicId === t.id);
@@ -776,7 +963,7 @@
           '">' +
           esc(t.title) +
           "</button>" +
-          stackbar(c) +
+          stackbar(c, "zh") +
           '<p class="muted">' +
           c.mastered +
           "/" +
@@ -787,55 +974,34 @@
         );
       })
       .join("");
-    const syllabus = data.topics
-      .map((t) => {
-        const list = data.questions.filter((q) => q.topicId === t.id);
-        const c = counts(list);
-        const moduleLabel = t.module === "compulsory" ? "必修" : (t.module || "").toUpperCase();
-        return (
-          "<details class=\"topic-block\"><summary><h3>" +
-          esc(t.name) +
-          "</h3><span class=\"module\">" +
-          esc(t.subject === "math" ? "數學" : "ICT") +
-          " · " +
-          esc(moduleLabel) +
-          " · " +
-          c.total +
-          " 題</span></summary>" +
-          stackbar(c) +
-          (t.learningObjectives && t.learningObjectives.length
-            ? "<ul class=\"objectives\">" + t.learningObjectives.map((x) => "<li>" + esc(x) + "</li>").join("") + "</ul>"
-            : "") +
-          (t.keyFormulas || []).map(formulaBlock).join("") +
-          (t.notes ? "<p>" + esc(t.notes) + "</p>" : "") +
-          '<div class="actions"><button type="button" class="btn" data-action="goto-topic" data-subject="' +
-          esc(t.subject) +
-          '" data-id="' +
-          esc(t.id) +
-          '">前往練習</button></div></details>'
-        );
-      })
+    const mathSyllabus = groupedTopics("math")
+      .map(
+        (g) =>
+          "<h3>" +
+          esc(g.strand) +
+          "</h3>" +
+          g.topics.map((t) => topicBlock(t, "en")).join("")
+      )
       .join("");
-    const batchLine = data.batchNotes.length
-      ? "<p class=\"muted\">已併入 " + data.batchNotes.length + " 個補充批次。新題會出現在所屬課題裏。</p>"
-      : "<p class=\"muted\">目前沒有額外批次，或 manifest 為空。缺少的批次檔會被略過。</p>";
-    const errors = data.batchErrors.length
-      ? '<p class="muted">略過的批次：' + esc(data.batchErrors.join("、")) + "</p>"
-      : "";
+    const ictSyllabus = data.topics
+      .filter((t) => t.subject === "ict")
+      .map((t) => topicBlock(t, "en"))
+      .join("");
     return (
-      "<section><h2>進度</h2>" +
+      "<section><h2>進度 Progress</h2>" +
       legend +
       '<div class="overview-grid">' +
       cards +
       "</div>" +
-      batchLine +
-      errors +
-      '<div class="actions"><button type="button" class="btn ghost" data-action="reset-progress">清除本機全部進度</button></div></section>' +
+      '<div class="actions"><button type="button" class="btn ghost" data-action="reset-progress">清除本機全部進度 · Clear progress on this device</button></div></section>' +
       '<section><h2>中國語文 · 十二篇</h2>' +
       chineseTopics +
       "</section>" +
-      "<section><h2>數學與 ICT 課程大綱</h2>" +
-      syllabus +
+      "<section><h2>Mathematics · Compulsory Part</h2>" +
+      mathSyllabus +
+      "</section>" +
+      "<section><h2>Information and Communication Technology</h2>" +
+      ictSyllabus +
       "</section>"
     );
   }
@@ -858,6 +1024,7 @@
   function render(opts) {
     renderTabs();
     renderFilters();
+    applyChrome();
     renderMain(Boolean(opts && opts.keepScroll));
     updateHeader();
   }
@@ -993,7 +1160,7 @@
         state.activeQuestionId = null;
         render();
       } else if (action === "reset-progress") {
-        if (window.confirm("清除這部裝置上的全部做題進度？題目與語譯草稿會一併移除。")) {
+        if (window.confirm("清除這部裝置上的全部做題進度？題目與語譯草稿會一併移除。\nClear all progress on this device, including translation drafts?")) {
           state.progress = {};
           saveProgress();
           render();
@@ -1074,9 +1241,9 @@
 
   function showFatal(message) {
     main().innerHTML =
-      '<div class="error-box"><h2>題庫未能載入</h2><p>' +
+      '<div class="error-box"><h2>題庫未能載入 The question bank could not be loaded</h2><p>' +
       esc(message) +
-      "</p><p>請用本地 HTTP 伺服器開啟本站，例如 <code>python3 -m http.server</code>。不要直接雙擊 index.html，否則瀏覽器會阻擋讀取 JSON。</p></div>";
+      "</p><p>請用本地 HTTP 伺服器開啟本站，例如 <code>python3 -m http.server</code>。不要直接雙擊 index.html。</p></div>";
   }
 
   async function init() {
@@ -1098,7 +1265,9 @@
     if (typeof renderMathInElement !== "function") {
       const note = document.createElement("p");
       note.className = "muted";
-      note.textContent = "KaTeX 未能從 CDN 載入，數式會以 LaTeX 原文顯示。請檢查網絡。";
+      note.textContent = isEn()
+        ? "KaTeX could not be loaded from the CDN. Formulae are shown as LaTeX source. Check your connection."
+        : "KaTeX 未能從 CDN 載入，數式會以 LaTeX 原文顯示。請檢查網絡。";
       document.body.insertBefore(note, main());
     }
     render();

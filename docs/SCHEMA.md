@@ -16,7 +16,7 @@
 | `data/incoming/*.json` | 尚未收錄的批次。排程工作流程會交給 `scripts/add_batch.mjs` |
 | `examples/sample_batch.json` | 一份可直接拿來測試腳本的範例 |
 
-`app.js` 先讀三份核心檔，再讀 manifest，然後逐個讀取列出的批次。題目以 `id` 合併：先出現的保留，後出現的相同 `id` 略過。某個批次檔缺失或無法解析時，頁面仍會打開，並在總覽標明略過了哪個檔。
+`app.js` 先讀三份核心檔，再讀 manifest，然後逐個讀取列出的批次。題目以 `id` 合併：先出現的保留，後出現的相同 `id` 略過。某個批次檔缺失或無法解析時，頁面仍會打開。
 
 ## 課題 `topics[]`
 
@@ -24,10 +24,10 @@
 
 | 欄位 | 必須 | 說明 |
 | --- | --- | --- |
-| `id` | 是 | 穩定代號，例如 `math-na`、`ict-net`。題目的 `topicId` 對應這裏 |
+| `id` | 是 | 穩定代號，例如 `math-na-quad`、`ict-net`。題目的 `topicId` 對應這裏 |
 | `name` | 是 | 顯示名稱 |
-| `strand` | 否 | 學習範疇 |
-| `module` | 否 | `compulsory`、`m1` 或 `m2`。頁面會把非必修顯示成延伸單元 |
+| `strand` | 否 | 學習範疇。數學頁用它把較細的課題分成組 |
+| `module` | 否 | 只使用 `compulsory`。 |
 | `learningObjectives` | 否 | 字串陣列 |
 | `keyFormulas` | 否 | 字串，或 `{ "label": "名稱", "latex": "不含錢號的 LaTeX" }` |
 | `notes` | 否 | 一段補充說明 |

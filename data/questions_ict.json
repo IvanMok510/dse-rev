@@ -1,91 +1,91 @@
 {
   "subject": "ict",
-  "label": "資訊及通訊科技",
-  "description": "香港中學文憑試資訊及通訊科技種子題，涵蓋資訊處理、系統、網絡、多媒體、數據庫與編程概念，以及社會影響。",
+  "label": "Information and Communication Technology",
+  "description": "HKDSE Information and Communication Technology practice, arranged by topic.",
   "topics": [
     {
       "id": "ict-ip",
-      "name": "資訊處理",
-      "strand": "資訊處理",
+      "name": "Information Processing",
+      "strand": "Information Processing",
       "module": "compulsory",
       "learningObjectives": [
-        "區分數據與資訊。",
-        "說明輸入、處理、輸出、儲存的資訊系統流程。",
-        "分辨數據驗證與數據核對。",
-        "在試算表使用相對參照與絕對參照。"
+        "Distinguish data from information.",
+        "Describe input, processing, storage and output in an information system.",
+        "Distinguish validation from verification.",
+        "Use relative and absolute references in a spreadsheet."
       ],
       "keyFormulas": [],
-      "notes": "文憑試把試算表、數據收集和資訊系統流程都放在資訊處理。驗證檢查數據是否合理，核對檢查數據是否抄錄正確。"
+      "notes": "Validation asks whether a value is reasonable. Verification asks whether it was copied correctly."
     },
     {
       "id": "ict-cs",
-      "name": "電腦系統基礎",
-      "strand": "電腦系統基礎",
+      "name": "Computer System Fundamentals",
+      "strand": "Computer System Fundamentals",
       "module": "compulsory",
       "learningObjectives": [
-        "指出中央處理器的主要部分及其功能。",
-        "比較主記憶體與輔助儲存裝置。",
-        "進行簡單的二進制與十進制轉換。",
-        "說明操作系統的主要功能。"
+        "Identify the roles of the control unit and the arithmetic and logic unit.",
+        "Distinguish RAM from ROM, and primary memory from secondary storage.",
+        "Convert between binary and denary.",
+        "Distinguish operating-system functions from those of application software."
       ],
       "keyFormulas": [],
-      "notes": "硬件名詞用香港課程用語：中央處理器、主記憶體、輔助儲存、輸入輸出裝置。"
+      "notes": "A program is loaded from secondary storage into RAM before the CPU can use it at speed. RAM is volatile."
     },
     {
       "id": "ict-net",
-      "name": "數據通訊及建網",
-      "strand": "數據通訊及建網",
+      "name": "Data Communications and Networking",
+      "strand": "Data Communications and Networking",
       "module": "compulsory",
       "learningObjectives": [
-        "比較常見網絡拓撲的單點故障後果。",
-        "區分 IP 地址與 MAC 地址。",
-        "說明 DNS 與 HTTPS 的用途。",
-        "解釋頻寬與延遲對使用體驗的影響。"
+        "Describe the effect of a fault in a star or ring topology.",
+        "Explain the roles of DNS, an IP address and a MAC address.",
+        "State what HTTPS protects, and what it does not guarantee.",
+        "Distinguish bandwidth from latency."
       ],
       "keyFormulas": [],
-      "notes": "建網題常問中央設備故障、地址的層次，以及為甚麼網址不等於 IP 地址。"
+      "notes": "A fault in one workstation of a star network is not the same as a fault in the central switch."
     },
     {
       "id": "ict-mm",
-      "name": "多媒體製作及網站建構",
-      "strand": "多媒體製作及網站建構",
+      "name": "Multimedia Production and Web Site Development",
+      "strand": "Multimedia Production and Web Site Development",
       "module": "compulsory",
       "learningObjectives": [
-        "比較有損壓縮與無損壓縮。",
-        "分辨 HTML 與 CSS 的角色。",
-        "用解像度與色深說明圖像檔案大小。",
-        "指出網站可用性和版權方面的基本要求。"
+        "Choose JPEG or PNG for a given image, and explain the choice.",
+        "Separate the roles of HTML and CSS.",
+        "Relate resolution and colour depth to the size of an uncompressed bitmap.",
+        "State usability, copyright and privacy requirements for a public web page."
       ],
       "keyFormulas": [],
-      "notes": "檔案大小大致隨像素數量和每像素位元數上升。JPEG 適合相片，PNG 適合需要透明或清晰線條的圖。"
+      "notes": "JPEG is lossy and suits photographs. PNG is lossless and can keep sharp text and transparency."
     },
     {
       "id": "ict-db",
-      "name": "數據庫與編程概念",
-      "strand": "數據庫與編程概念",
+      "name": "Database, Programming and Algorithms",
+      "strand": "Database, Programming and Algorithms",
       "module": "compulsory",
       "learningObjectives": [
-        "說明主鍵與外鍵的用途。",
-        "分辨記錄、欄位和表。",
-        "用序列、選擇和迭代描述簡單算法。",
-        "辨認流程圖中決策符號的意義。"
+        "Choose a primary key and explain a foreign key.",
+        "Explain why repeating a field in many records causes update problems.",
+        "Use sequence, selection and iteration, including a decision in a flowchart.",
+        "Describe a linear search of an unsorted list."
       ],
       "keyFormulas": [],
-      "notes": "本課題合併數據庫概念與編程入門，對應文憑試對資料組織和算法思維的要求。不要求背誦完整 SQL 語法，但要懂得選出正確數據。"
+      "notes": "A primary key identifies one record. A foreign key refers to the primary key of another table."
     },
     {
       "id": "ict-soc",
-      "name": "資訊及通訊科技對社會的影響",
-      "strand": "資訊及通訊科技對社會的影響",
+      "name": "Social Implications",
+      "strand": "Social Implications",
       "module": "compulsory",
       "learningObjectives": [
-        "解釋數碼鴻溝及其可能後果。",
-        "分辨版權、專利和商標。",
-        "列出收集個人資料時應考慮的原則。",
-        "說明數碼足跡和網絡欺凌的風險。"
+        "Explain the digital divide in terms of access and the ability to use digital services.",
+        "Distinguish copyright, patents and trade marks.",
+        "Apply the idea that personal data collected should be necessary for the purpose and not excessive.",
+        "Describe digital footprints and a suitable response to cyberbullying."
       ],
       "keyFormulas": [],
-      "notes": "社會影響題要寫具體後果和對策，不宜只寫「有好有壞」。個人資料原則包括收集目的、資料質素、使用、保安、透明和查閱。"
+      "notes": "Copyright protects original expression. A patent protects an invention. A trade mark identifies the source of goods or services."
     }
   ],
   "questions": [
@@ -93,56 +93,56 @@
       "id": "ict-ip-mc-001",
       "subject": "ict",
       "topicId": "ict-ip",
-      "topicLabel": "資訊處理",
+      "topicLabel": "Information Processing",
       "type": "mc",
       "difficulty": "easy",
-      "stem": "下列哪一項最能說明「數據」和「資訊」的分別？",
+      "stem": "Which of the following best describes the difference between data and information?",
       "options": {
-        "A": "數據是未經處理的原始事實，資訊是經處理後對使用者有意義的結果。",
-        "B": "數據一定是數字，資訊一定是文字。",
-        "C": "數據儲存在紙上，資訊儲存在電腦內。",
-        "D": "數據沒有版權，資訊一定有版權。"
+        "A": "Data are raw facts that have not yet been processed. Information is the result of processing data so that it has meaning for the user.",
+        "B": "Data must be numbers, and information must be text.",
+        "C": "Data are stored on paper, and information is stored in a computer.",
+        "D": "Data have no copyright, whereas information always has copyright."
       },
       "correct": "A",
       "solutionSteps": [
-        "先看有沒有經過處理，以及對接收者是否產生意義。",
-        "數據可以是文字、圖像或聲音，不一定是數字。",
-        "所以分別在於是否成為可用的資訊，不在於媒介。"
+        "Look at whether the facts have been processed, and whether they mean something to the person using them.",
+        "Data may be text, images or sound. They do not have to be numbers.",
+        "The difference is meaning after processing, not the medium used to store the facts."
       ],
-      "explanation": "同一組數字在不同情境可以仍是數據，也可以成為資訊。關鍵是處理和意義。",
-      "source": "原創練習"
+      "explanation": "The same set of numbers can remain data, or become information, depending on the context. Processing and meaning are what matter.",
+      "source": "Original practice"
     },
     {
       "id": "ict-ip-mc-002",
       "subject": "ict",
       "topicId": "ict-ip",
-      "topicLabel": "資訊處理",
+      "topicLabel": "Information Processing",
       "type": "mc",
       "difficulty": "medium",
-      "stem": "學校用電腦檢查入學申請的出生日期是否可能，例如月份不是 1 至 12 就拒絕。這主要是",
+      "stem": "A school system rejects an admission form if the month of birth is not from 1 to 12. This check is mainly an example of",
       "options": {
-        "A": "數據驗證",
-        "B": "數據核對",
-        "C": "數據加密",
-        "D": "數據壓縮"
+        "A": "data validation",
+        "B": "data verification",
+        "C": "data encryption",
+        "D": "data compression"
       },
       "correct": "A",
       "solutionSteps": [
-        "驗證按規則檢查數據是否合理、完整或屬於允許範圍。",
-        "核對是把輸入與原來的來源比較，例如雙重輸入。",
-        "檢查月份範圍沒有拿另一份正本對讀，所以是驗證。"
+        "Validation checks data against a rule: whether a value is reasonable, complete, or inside an allowed range.",
+        "Verification compares an entry with another copy, for example by double entry.",
+        "Checking that the month lies in a range does not compare the entry with a second copy, so it is validation."
       ],
-      "explanation": "驗證問「合不合理」，核對問「抄得對不對」。",
-      "source": "原創練習"
+      "explanation": "Validation asks whether the value is acceptable. Verification asks whether it was transcribed correctly.",
+      "source": "Original practice"
     },
     {
       "id": "ict-ip-mc-003",
       "subject": "ict",
       "topicId": "ict-ip",
-      "topicLabel": "資訊處理",
+      "topicLabel": "Information Processing",
       "type": "mc",
       "difficulty": "medium",
-      "stem": "試算表中，儲存格 C1 的公式是 =$A$1*B1。把公式複製到 C2 後，C2 的公式是",
+      "stem": "In a spreadsheet, cell C1 contains the formula =$A$1*B1. After the formula is copied to C2, the formula in C2 is",
       "options": {
         "A": "=$A$1*B2",
         "B": "=$A$2*B2",
@@ -151,181 +151,181 @@
       },
       "correct": "A",
       "solutionSteps": [
-        "$A$1 是絕對參照，複製時列號和欄號都不變。",
-        "B1 是相對參照，由第 1 列複製到第 2 列，會變成 B2。",
-        "所以 C2 是 =$A$1*B2。"
+        "$A$1 is an absolute reference. Neither the column nor the row changes when the formula is copied.",
+        "B1 is a relative reference. Copied from row 1 to row 2, it becomes B2.",
+        "Therefore C2 contains =$A$1*B2."
       ],
-      "explanation": "美元符號鎖住的是緊接其後的欄或列。$A$1 兩個都鎖住。",
-      "source": "原創練習"
+      "explanation": "A dollar sign locks the column letter or row number that follows it. In $A$1 both are locked.",
+      "source": "Original practice"
     },
     {
       "id": "ict-ip-mc-004",
       "subject": "ict",
       "topicId": "ict-ip",
-      "topicLabel": "資訊處理",
+      "topicLabel": "Information Processing",
       "type": "mc",
       "difficulty": "easy",
-      "stem": "一個資訊系統把感應器讀到的氣溫寫入數據庫，再產生每日平均圖表。圖表屬於流程中的哪一步？",
+      "stem": "A system records temperatures from a sensor in a database and then produces a daily average chart. The chart belongs to which stage?",
       "options": {
-        "A": "輸出",
-        "B": "輸入",
-        "C": "處理",
-        "D": "僅屬收集硬件，不算系統的一部分"
+        "A": "Output",
+        "B": "Input",
+        "C": "Processing",
+        "D": "It is only a piece of collection hardware, not part of the system"
       },
       "correct": "A",
       "solutionSteps": [
-        "感應器讀數是輸入。",
-        "計算平均是處理，寫入數據庫是儲存。",
-        "把結果繪成圖表給人閱讀，是輸出。"
+        "The sensor reading is input.",
+        "Calculating the average is processing, and writing the values to the database is storage.",
+        "Presenting the result as a chart for a person to read is output."
       ],
-      "explanation": "輸出不一定是列印紙。螢幕上的圖表、匯出的檔案都可以是輸出。",
-      "source": "原創練習"
+      "explanation": "Output need not be printed. A chart on screen, or an exported file, can be output.",
+      "source": "Original practice"
     },
     {
       "id": "ict-ip-sq-001",
       "subject": "ict",
       "topicId": "ict-ip",
-      "topicLabel": "資訊處理",
+      "topicLabel": "Information Processing",
       "type": "short",
       "difficulty": "medium",
-      "stem": "試舉一個適合用「雙重輸入」核對數據的情況，並說明它不能發現哪一類錯誤。",
+      "stem": "Give one situation in which double entry is a suitable way to verify data. State one type of error that it cannot detect.",
       "solutionSteps": [
-        "雙重輸入是由兩人（或同一人兩次）輸入同一批數據，系統比較兩次是否一致。",
-        "例如輸入公開考試分數：兩次不同就標出再查。",
-        "若來源表格本身印錯，兩次都忠實抄錄，核對仍然會當成正確。"
+        "In double entry, two people (or the same person twice) enter the same data, and the system compares the two copies.",
+        "It is suitable for examination marks: any disagreement is flagged and checked.",
+        "If the source document itself is wrong, and both entries copy that error faithfully, verification still accepts it."
       ],
-      "finalAnswer": "可用於成績、帳目等關鍵數字。它能發現抄錄不一致，但不能發現來源本身已經錯誤。",
-      "explanation": "核對對的是輸入過程，不是原始資料的真確性。",
-      "source": "原創練習"
+      "finalAnswer": "It suits critical figures such as marks or accounts. It detects inconsistent transcription, but not an error that is already on the source document.",
+      "explanation": "Verification checks the input process. It does not prove that the original source was true.",
+      "source": "Original practice"
     },
     {
       "id": "ict-ip-sq-002",
       "subject": "ict",
       "topicId": "ict-ip",
-      "topicLabel": "資訊處理",
+      "topicLabel": "Information Processing",
       "type": "short",
       "difficulty": "medium",
-      "stem": "試算表要計算每名學生的分數乘以放在儲存格 B1 的加權。公式會向下複製 100 列。B1 應該怎樣參照？為甚麼？",
+      "stem": "A spreadsheet multiplies each student's mark by a weighting stored in B1. The formula will be copied down 100 rows. How should B1 be referenced, and why?",
       "solutionSteps": [
-        "加權在複製時必須保持指向 B1。",
-        "應寫成 $B$1，或至少把列鎖成 B$1。",
-        "若寫成 B1，複製到下一列會變成 B2，乘到空白或其他數據。"
+        "The weighting must still refer to B1 after the formula is copied.",
+        "Use $B$1, or at least lock the row as B$1.",
+        "If the reference is written as B1, the next row changes it to B2 and multiplies by a blank cell or by the wrong value."
       ],
-      "finalAnswer": "加權儲存格要用絕對參照，例如 $B$1。",
-      "explanation": "會隨着列移動的分數用相對參照，固定的加權用絕對參照。",
-      "source": "原創練習"
+      "finalAnswer": "The weighting cell needs an absolute reference, for example $B$1.",
+      "explanation": "Use a relative reference for the mark, which should move with the row, and an absolute reference for the fixed weighting.",
+      "source": "Original practice"
     },
     {
       "id": "ict-ip-lq-001",
       "subject": "ict",
       "topicId": "ict-ip",
-      "topicLabel": "資訊處理",
+      "topicLabel": "Information Processing",
       "type": "long",
       "difficulty": "medium",
-      "stem": "某社團用網上表格收集會員的姓名、電話和出生年份，再以試算表整理。",
+      "stem": "A club collects members' names, telephone numbers and years of birth on an online form, then organises the data in a spreadsheet.",
       "parts": [
         {
           "label": "a",
-          "stem": "說明數據驗證可以怎樣檢查「出生年份」。舉一項規則即可。",
+          "stem": "Describe one validation rule that could check the year of birth.",
           "marks": 2,
           "solutionSteps": [
-            "驗證在輸入時或匯入時檢查數值是否落在合理範圍。",
-            "例如出生年份必須是 1900 至今年之間的整數，否則拒絕。"
+            "Validation checks, on entry or import, whether a value lies in a sensible range.",
+            "For example, the year of birth must be an integer from 1900 to the current year; otherwise it is rejected."
           ],
-          "answer": "可規定出生年份為 1900 至本年度之間的整數；超出範圍或不是數字就拒絕。",
+          "answer": "Require the year of birth to be an integer from 1900 to the current year. Reject the entry if it is outside that range or is not a number.",
           "markingPoints": [
-            "提出一項清晰、可執行的規則（1分）",
-            "指出不符合時應拒絕或標示（1分）"
+            "Gives one clear rule that can be applied (1 mark)",
+            "States that a failing entry is rejected or flagged (1 mark)"
           ]
         },
         {
           "label": "b",
-          "stem": "如果兩名幹事各自把同一份紙本表格輸入電腦，再用系統比較差異，這是驗證還是核對？它發現的是甚麼問題？",
+          "stem": "Two officers each type the same paper form into the computer, and the system compares the two copies. Is this validation or verification? What kind of problem does it detect?",
           "marks": 3,
           "solutionSteps": [
-            "這是拿兩次輸入互相比較，屬於核對。",
-            "它發現的是抄錄或鍵入不一致，不是出生年份本身是否合理。"
+            "The system compares two entries of the same data, so this is verification.",
+            "It detects inconsistent keying. It does not, by itself, show whether the year written on the paper form was reasonable."
           ],
-          "answer": "這是數據核對。它發現兩次輸入不一致的鍵入錯誤，不能單靠這方法證明紙本上的年份正確。",
+          "answer": "This is data verification. It detects keying differences between the two entries. It cannot, on its own, prove that the year on the paper form was correct.",
           "markingPoints": [
-            "判斷為核對（1分）",
-            "說明比較的是兩次輸入（1分）",
-            "指出不能保證來源正確（1分）"
+            "Identifies verification (1 mark)",
+            "Explains that the two entries are being compared (1 mark)",
+            "States that the source itself is not proved correct (1 mark)"
           ]
         },
         {
           "label": "c",
-          "stem": "試算表用儲存格 A1 存放今年年份，C 欄存放出生年份，D 欄計算年齡，公式要向下複製。寫出 D2 一個合適的公式，並解釋參照方式。",
+          "stem": "Cell A1 stores the current year, column C stores the year of birth, and column D calculates an age. The formula must be copied down. Write a suitable formula for D2 and explain the references.",
           "marks": 3,
           "solutionSteps": [
-            "年齡可用今年減出生年份，屬粗略計算。",
-            "今年必須鎖住，出生年份隨列改變。",
-            "D2 可寫 =$A$1-C2。"
+            "A rough age is the current year minus the year of birth.",
+            "The current year must stay fixed, while the year of birth changes with the row.",
+            "D2 can be =$A$1-C2."
           ],
-          "answer": "D2 可為 =$A$1-C2。$A$1 是絕對參照，複製時仍指今年；C2 是相對參照，到 D3 會變成 C3。",
+          "answer": "D2 can be =$A$1-C2. $A$1 is an absolute reference, so it still points to the current year when copied. C2 is a relative reference, so in D3 it becomes C3.",
           "markingPoints": [
-            "公式能用今年減該列出生年份（1分）",
-            "今年使用絕對參照（1分）",
-            "出生年份使用相對參照並說明複製結果（1分）"
+            "The formula subtracts that row's year of birth from the current year (1 mark)",
+            "The current year uses an absolute reference (1 mark)",
+            "The year of birth uses a relative reference, and the effect of copying is explained (1 mark)"
           ]
         }
       ],
-      "source": "原創練習"
+      "source": "Original practice"
     },
     {
       "id": "ict-cs-mc-001",
       "subject": "ict",
       "topicId": "ict-cs",
-      "topicLabel": "電腦系統基礎",
+      "topicLabel": "Computer System Fundamentals",
       "type": "mc",
       "difficulty": "easy",
-      "stem": "中央處理器內，負責加法和比較大小的主要是",
+      "stem": "Inside the CPU, addition and comparison are carried out mainly by the",
       "options": {
-        "A": "算術及邏輯單元",
-        "B": "控制單元",
-        "C": "唯讀記憶體",
-        "D": "輔助儲存裝置"
+        "A": "arithmetic and logic unit",
+        "B": "control unit",
+        "C": "read-only memory",
+        "D": "secondary storage device"
       },
       "correct": "A",
       "solutionSteps": [
-        "算術及邏輯單元執行算術和邏輯運算。",
-        "控制單元負責提取和解碼指令，並協調其他部分。",
-        "唯讀記憶體和硬碟都不是處理器內部的運算單元。"
+        "The arithmetic and logic unit performs arithmetic and logical operations.",
+        "The control unit fetches and decodes instructions and coordinates the other parts.",
+        "ROM and a hard disk are not the calculating parts of the processor."
       ],
-      "explanation": "三者常被同時提及：控制單元、算術及邏輯單元、暫存器。題目問的是運算。",
-      "source": "原創練習"
+      "explanation": "The processor is usually described in terms of the control unit, the arithmetic and logic unit, and the registers. This question asks where the calculation is done.",
+      "source": "Original practice"
     },
     {
       "id": "ict-cs-mc-002",
       "subject": "ict",
       "topicId": "ict-cs",
-      "topicLabel": "電腦系統基礎",
+      "topicLabel": "Computer System Fundamentals",
       "type": "mc",
       "difficulty": "medium",
-      "stem": "關於隨機存取記憶體（RAM）和唯讀記憶體（ROM），哪一項正確？",
+      "stem": "Which of the following statements about RAM and ROM is correct?",
       "options": {
-        "A": "RAM 通常可讀寫，但電源關閉後內容消失；ROM 的內容在一般操作中只供讀取，電源關閉後仍然保留。",
-        "B": "RAM 和 ROM 都是輔助儲存，容量一定比硬碟大。",
-        "C": "ROM 用來暫時存放正在編輯的文件，RAM 用來存放開機程式。",
-        "D": "兩者都必須每天由用戶重新寫入。"
+        "A": "RAM can normally be read and written, but its contents are lost when the power is turned off. ROM is read during normal operation, and its contents are kept when the power is turned off.",
+        "B": "Both RAM and ROM are secondary storage, and both must have a larger capacity than a hard disk.",
+        "C": "ROM holds the document currently being edited, and RAM holds the start-up program.",
+        "D": "The user must rewrite both of them every day."
       },
       "correct": "A",
       "solutionSteps": [
-        "RAM 是主記憶體，供處理器快速讀寫正在使用的程式和數據，屬於揮發性記憶體。",
-        "ROM 保留啟動所需的程式，一般不被用戶日常改寫。",
-        "硬碟、固態硬碟才是輔助儲存。"
+        "RAM is primary memory. The processor reads and writes the programs and data in current use there. It is volatile.",
+        "ROM keeps the instructions needed at start-up and is not rewritten in ordinary use.",
+        "A hard disk or SSD is secondary storage."
       ],
-      "explanation": "開機時會把程式從輔助儲存載入 RAM。ROM 不是拿來存正在寫的作文。",
-      "source": "原創練習"
+      "explanation": "At start-up, programs are loaded from secondary storage into RAM. ROM is not where an essay being typed is stored.",
+      "source": "Original practice"
     },
     {
       "id": "ict-cs-mc-003",
       "subject": "ict",
       "topicId": "ict-cs",
-      "topicLabel": "電腦系統基礎",
+      "topicLabel": "Computer System Fundamentals",
       "type": "mc",
       "difficulty": "easy",
-      "stem": "二進制數 1011 等於十進制的",
+      "stem": "The binary number 1011 is equal to the denary number",
       "options": {
         "A": "11",
         "B": "13",
@@ -334,857 +334,857 @@
       },
       "correct": "A",
       "solutionSteps": [
-        "各位權值是 8、4、2、1。",
-        "1011 = 8+0+2+1 = 11。"
+        "The place values are 8, 4, 2 and 1.",
+        "1011 = 8 + 0 + 2 + 1 = 11."
       ],
-      "explanation": "由右至左的權值是 2 的 0 次方、1 次方、2 次方，如此類推。",
-      "source": "原創練習"
+      "explanation": "From the right, the place values are 2 to the power 0, 1, 2, and so on.",
+      "source": "Original practice"
     },
     {
       "id": "ict-cs-mc-004",
       "subject": "ict",
       "topicId": "ict-cs",
-      "topicLabel": "電腦系統基礎",
+      "topicLabel": "Computer System Fundamentals",
       "type": "mc",
       "difficulty": "easy",
-      "stem": "下列哪一項是操作系統的功能，而不是文書處理軟件的典型功能？",
+      "stem": "Which of the following is a function of an operating system, rather than a typical function of word-processing software?",
       "options": {
-        "A": "管理記憶體，並決定哪個程式可以使用處理器",
-        "B": "設定段落對齊",
-        "C": "插入頁碼",
-        "D": "計算字數"
+        "A": "Managing memory and deciding which program may use the processor",
+        "B": "Setting paragraph alignment",
+        "C": "Inserting page numbers",
+        "D": "Counting words"
       },
       "correct": "A",
       "solutionSteps": [
-        "操作系統管理硬件資源、檔案、記憶體和處理器時間，並提供用戶界面。",
-        "對齊、頁碼和字數是應用軟件的功能。"
+        "An operating system manages hardware resources, files, memory and processor time, and provides a user interface.",
+        "Alignment, page numbers and a word count are functions of application software."
       ],
-      "explanation": "沒有操作系統，應用軟件也難以直接、安全地使用硬件。",
-      "source": "原創練習"
+      "explanation": "Without an operating system, application software cannot use the hardware directly and safely.",
+      "source": "Original practice"
     },
     {
       "id": "ict-cs-sq-001",
       "subject": "ict",
       "topicId": "ict-cs",
-      "topicLabel": "電腦系統基礎",
+      "topicLabel": "Computer System Fundamentals",
       "type": "short",
       "difficulty": "medium",
-      "stem": "把十進制 25 轉成 8 位元二進制數。",
+      "stem": "Convert the denary number 25 into an 8-bit binary number.",
       "solutionSteps": [
-        "25 = 16 + 8 + 1 = 2^4 + 2^3 + 2^0。",
-        "對應位元由右起第 0、3、4 位為 1。",
-        "8 位元寫成 00011001。"
+        "25 = 16 + 8 + 1 = 2^4 + 2^3 + 2^0.",
+        "The bits of weights 1, 8 and 16 are 1.",
+        "As an 8-bit number this is 00011001."
       ],
-      "finalAnswer": "00011001。",
-      "explanation": "不足 8 位要在左邊補 0。25 小於 32，所以最高的兩個位元是 0。",
-      "source": "原創練習"
+      "finalAnswer": "00011001.",
+      "explanation": "Pad with zeros on the left to make 8 bits. Since 25 is less than 32, the two highest bits are 0.",
+      "source": "Original practice"
     },
     {
       "id": "ict-cs-sq-002",
       "subject": "ict",
       "topicId": "ict-cs",
-      "topicLabel": "電腦系統基礎",
+      "topicLabel": "Computer System Fundamentals",
       "type": "short",
       "difficulty": "medium",
-      "stem": "為甚麼正在編輯的文件要「儲存」，而不能只靠留在 RAM？",
+      "stem": "Why must a document that is being edited be saved, rather than left only in RAM?",
       "solutionSteps": [
-        "RAM 是揮發性主記憶體，電源中斷或當機後內容消失。",
-        "儲存是把數據寫到輔助儲存，例如固態硬碟，關閉電源後仍然保留。",
-        "所以未儲存的修改只存在 RAM，有遺失風險。"
+        "RAM is volatile primary memory. Its contents are lost if the power fails or the computer crashes.",
+        "Saving writes the data to secondary storage, such as an SSD, which keeps the data when the power is off.",
+        "Unsaved changes exist only in RAM and can be lost."
       ],
-      "finalAnswer": "RAM 斷電後不保留數據，必須寫入輔助儲存才可長期保存。",
-      "explanation": "自動回復檔有時能減輕損失，但不能改變 RAM 揮發這個特性。",
-      "source": "原創練習"
+      "finalAnswer": "RAM does not keep data after the power is turned off. The data must be written to secondary storage if they are to be kept.",
+      "explanation": "An auto-recovery file can reduce the loss, but it does not change the fact that RAM is volatile.",
+      "source": "Original practice"
     },
     {
       "id": "ict-cs-lq-001",
       "subject": "ict",
       "topicId": "ict-cs",
-      "topicLabel": "電腦系統基礎",
+      "topicLabel": "Computer System Fundamentals",
       "type": "long",
       "difficulty": "medium",
-      "stem": "一部電腦開機、開啟瀏覽器和瀏覽網頁。",
+      "stem": "A computer is switched on, a browser is opened, and a web page is viewed.",
       "parts": [
         {
           "label": "a",
-          "stem": "開機時，處理器最初從哪一類記憶體取得啟動指示？為甚麼不是從已經關機的 RAM？",
+          "stem": "When the computer is switched on, from which type of memory does the CPU first obtain the start-up instructions? Why can this not be the RAM, which was empty after the previous shutdown?",
           "marks": 2,
           "solutionSteps": [
-            "啟動程式放在斷電後仍保留內容的 ROM 或同類非揮發記憶體。",
-            "RAM 關機後內容消失，不能單獨承擔第一次啟動。"
+            "The start-up program is held in ROM, or in similar non-volatile memory, which keeps its contents when the power is off.",
+            "RAM loses its contents at shutdown, so it cannot by itself supply the first start-up instructions."
           ],
-          "answer": "最初從 ROM（或主板上一類非揮發記憶體）取得啟動指示，因為 RAM 在關機後不保留數據。",
+          "answer": "The CPU first reads the start-up instructions from ROM (or other non-volatile memory on the mainboard). RAM does not retain data after the computer is switched off.",
           "markingPoints": [
-            "指出 ROM 或非揮發啟動記憶體（1分）",
-            "說明 RAM 揮發，不能保存關機前的啟動程式（1分）"
+            "Names ROM or other non-volatile start-up memory (1 mark)",
+            "Explains that RAM is volatile and cannot keep the start-up program (1 mark)"
           ]
         },
         {
           "label": "b",
-          "stem": "瀏覽器程式原本放在固態硬碟。用戶開啟它之後，程式主要在哪裏供處理器快速讀取？",
+          "stem": "The browser program is stored on the SSD. Once the user opens it, where is it held for the CPU to read quickly?",
           "marks": 2,
           "solutionSteps": [
-            "輔助儲存速度遠慢於主記憶體。",
-            "操作系統會把需要執行的程式載入 RAM。"
+            "Secondary storage is much slower than primary memory.",
+            "The operating system loads the program that is to be run into RAM."
           ],
-          "answer": "主要載入 RAM，讓中央處理器快速讀取指令和數據。",
+          "answer": "It is loaded into RAM, so that the CPU can read the instructions and data quickly.",
           "markingPoints": [
-            "指出載入 RAM（1分）",
-            "說明原因是供處理器快速存取（1分）"
+            "States that it is loaded into RAM (1 mark)",
+            "Explains that this is for fast access by the processor (1 mark)"
           ]
         },
         {
           "label": "c",
-          "stem": "若這部電腦的 RAM 容量不足，同時開啟很多分頁會出現甚麼現象？試從記憶體管理說明。",
+          "stem": "If the RAM is too small and many tabs are opened at once, what happens? Explain your answer in terms of memory management.",
           "marks": 3,
           "solutionSteps": [
-            "操作系統可能把部分記憶體內容暫時換到輔助儲存。",
-            "輔助儲存較慢，所以系統明顯變慢，甚至程式停止回應。"
+            "The operating system may swap some memory contents out to secondary storage.",
+            "Secondary storage is slower, so the system becomes noticeably slow and a program may stop responding."
           ],
-          "answer": "操作系統會把暫時不用的記憶體內容交換到輔助儲存。由於輔助儲存比 RAM 慢，分頁切換和程式執行都會變慢，嚴重時出現長時間沒有回應。",
+          "answer": "The operating system swaps memory contents that are not immediately needed out to secondary storage. Because that storage is slower than RAM, switching tabs and running programs both slow down. In a severe case the computer stops responding for a long time.",
           "markingPoints": [
-            "指出記憶體不足（1分）",
-            "提到使用輔助儲存作交換或虛擬記憶體（1分）",
-            "說明因此變慢或失去回應（1分）"
+            "Recognises that there is not enough memory (1 mark)",
+            "Mentions swapping or virtual memory on secondary storage (1 mark)",
+            "Explains the resulting delay or loss of response (1 mark)"
           ]
         }
       ],
-      "source": "原創練習"
+      "source": "Original practice"
     },
     {
       "id": "ict-net-mc-001",
       "subject": "ict",
       "topicId": "ict-net",
-      "topicLabel": "數據通訊及建網",
+      "topicLabel": "Data Communications and Networking",
       "type": "mc",
       "difficulty": "medium",
-      "stem": "在星狀拓撲中，若一部電腦的網線鬆脫，最可能的後果是",
+      "stem": "In a star topology, the network cable of one computer comes loose. The most likely result is that",
       "options": {
-        "A": "只有該部電腦不能連網，其他電腦仍可透過中央交換器通訊。",
-        "B": "整個網絡必定立即停頓。",
-        "C": "所有電腦的硬碟數據會被刪除。",
-        "D": "網絡會自動變成環狀拓撲。"
+        "A": "only that computer loses its connection. The others can still communicate through the central switch.",
+        "B": "the whole network must stop at once.",
+        "C": "the data on every computer's hard disk are deleted.",
+        "D": "the network automatically becomes a ring."
       },
       "correct": "A",
       "solutionSteps": [
-        "星狀網絡的每部電腦各自連接中央設備。",
-        "單一端點故障通常只影響自己。",
-        "若故障的是中央交換器，才會使整個網絡中斷。"
+        "In a star, each computer has its own link to the central device.",
+        "A fault at one endpoint usually affects only that computer.",
+        "The whole network is interrupted if the central switch itself fails."
       ],
-      "explanation": "要分清「端點故障」和「中央設備故障」。題目說的是一部電腦的網線。",
-      "source": "原創練習"
+      "explanation": "Distinguish a fault at one computer from a fault in the central device. This question is about one computer's cable.",
+      "source": "Original practice"
     },
     {
       "id": "ict-net-mc-002",
       "subject": "ict",
       "topicId": "ict-net",
-      "topicLabel": "數據通訊及建網",
+      "topicLabel": "Data Communications and Networking",
       "type": "mc",
       "difficulty": "easy",
-      "stem": "域名系統（DNS）的主要作用是",
+      "stem": "The main purpose of the Domain Name System (DNS) is to",
       "options": {
-        "A": "把域名轉換成 IP 地址",
-        "B": "把 MAC 地址轉換成域名",
-        "C": "壓縮網頁圖像",
-        "D": "為電郵自動加密"
+        "A": "translate a domain name into an IP address",
+        "B": "translate a MAC address into a domain name",
+        "C": "compress images on a web page",
+        "D": "encrypt email automatically"
       },
       "correct": "A",
       "solutionSteps": [
-        "人使用域名，路由器和主機通訊需要 IP 地址。",
-        "DNS 負責查詢域名對應的 IP 地址。",
-        "MAC 地址是網絡介面的硬件地址，不是 DNS 的主要查詢對象。"
+        "People use domain names, but hosts communicate using IP addresses.",
+        "DNS looks up the IP address that corresponds to a domain name.",
+        "A MAC address is the hardware address of a network interface. It is not what DNS is mainly asked to find."
       ],
-      "explanation": "沒有 DNS 時，用戶就要自己記住 IP 地址。",
-      "source": "原創練習"
+      "explanation": "Without DNS, the user would have to remember the IP address.",
+      "source": "Original practice"
     },
     {
       "id": "ict-net-mc-003",
       "subject": "ict",
       "topicId": "ict-net",
-      "topicLabel": "數據通訊及建網",
+      "topicLabel": "Data Communications and Networking",
       "type": "mc",
       "difficulty": "medium",
-      "stem": "瀏覽器網址以 https:// 開頭，最能說明",
+      "stem": "A web address begins with https://. This best shows that",
       "options": {
-        "A": "瀏覽器與網站之間的通訊經過加密，並會檢查網站的數碼證書。",
-        "B": "網站內容一定沒有錯誤。",
-        "C": "網站不會收集任何個人資料。",
-        "D": "傳輸速度一定比 http 快一倍。"
+        "A": "communication between the browser and the site is encrypted, and the site's digital certificate is checked.",
+        "B": "the content of the site must be free of errors.",
+        "C": "the site does not collect any personal data.",
+        "D": "the transfer is always twice as fast as http."
       },
       "correct": "A",
       "solutionSteps": [
-        "HTTPS 在 HTTP 之上使用 TLS 加密。",
-        "證書用來核對網站身份，減低假冒網站的風險。",
-        "加密不等於內容真實，也不等於網站不收集資料。"
+        "HTTPS uses TLS encryption on top of HTTP.",
+        "The certificate helps to check the identity of the site and reduces the risk of an impostor.",
+        "Encryption does not make the content true, and it does not mean the site collects no data."
       ],
-      "explanation": "鎖頭表示通道受保護，不表示網頁上的話一定屬實。",
-      "source": "原創練習"
+      "explanation": "The padlock means the channel is protected. It does not mean that every statement on the page is true.",
+      "source": "Original practice"
     },
     {
       "id": "ict-net-mc-004",
       "subject": "ict",
       "topicId": "ict-net",
-      "topicLabel": "數據通訊及建網",
+      "topicLabel": "Data Communications and Networking",
       "type": "mc",
       "difficulty": "medium",
-      "stem": "同一網絡上，IP 地址和 MAC 地址的分別是",
+      "stem": "On the same network, the difference between an IP address and a MAC address is that",
       "options": {
-        "A": "IP 地址用於網絡層識別主機，可以按網絡配置改變；MAC 地址通常是網絡介面出廠時的硬件地址。",
-        "B": "兩者都由用戶每次開機隨機產生，沒有固定用途。",
-        "C": "MAC 地址只用於電郵，IP 地址只用於印刷。",
-        "D": "IP 地址一定比 MAC 地址長，因為它包含相片。"
+        "A": "an IP address identifies a host at the network layer and can change with the network configuration; a MAC address is normally the hardware address given to a network interface when it is made.",
+        "B": "both are generated at random every time the computer is switched on, and neither has a fixed use.",
+        "C": "a MAC address is used only for email, and an IP address is used only for printing.",
+        "D": "an IP address is always longer than a MAC address because it contains a photograph."
       },
       "correct": "A",
       "solutionSteps": [
-        "IP 地址讓封包在網絡之間找到目的網絡和主機。",
-        "MAC 地址用於同一鏈路內識別網絡介面。",
-        "更換網絡或由 DHCP 分配時，IP 地址可以改變；MAC 地址通常保持由廠商編定。"
+        "An IP address lets a packet find the destination network and host.",
+        "A MAC address identifies a network interface on the local link.",
+        "An IP address can change when the computer joins another network or receives an address by DHCP. The MAC address is normally assigned by the manufacturer."
       ],
-      "explanation": "兩者都是地址，但層次不同，不能互相代替。",
-      "source": "原創練習"
+      "explanation": "Both are addresses, but they work at different levels and one cannot simply replace the other.",
+      "source": "Original practice"
     },
     {
       "id": "ict-net-sq-001",
       "subject": "ict",
       "topicId": "ict-net",
-      "topicLabel": "數據通訊及建網",
+      "topicLabel": "Data Communications and Networking",
       "type": "short",
       "difficulty": "medium",
-      "stem": "視像會議聲音斷續，但下載一個小檔案仍然很快完成。試用頻寬和延遲各解釋一個可能原因。",
+      "stem": "The sound in a video call keeps breaking up, but a small file still downloads quickly. Using bandwidth and latency, give one possible explanation.",
       "solutionSteps": [
-        "小檔案很快完成，表示短時間內能傳輸的數據量未必不足，頻寬不一定是唯一問題。",
-        "視像會議需要封包持續、及時到達。延遲高或延遲不穩定，就會令聲音斷續。",
-        "所以可能是延遲或抖動太大，而不是單純頻寬不足。"
+        "A small file finishing quickly suggests that the amount of data transferred in a short time may be adequate, so bandwidth need not be the only problem.",
+        "A video call needs packets to arrive steadily and in time. High or uneven delay makes the sound break up.",
+        "The breakup is therefore better explained by high or unstable latency than by a lack of bandwidth alone."
       ],
-      "finalAnswer": "頻寬影響單位時間能傳多少數據；延遲影響封包要多久才到達。聲音斷續較能用高延遲或不穩定延遲解釋。",
-      "explanation": "即時通訊對延遲敏感，檔案下載則較受頻寬和總數據量影響。",
-      "source": "原創練習"
+      "finalAnswer": "Bandwidth limits how much data can be sent in a given time. Latency is how long a packet takes to arrive. Broken sound is better explained by high or uneven latency.",
+      "explanation": "Real-time communication is sensitive to delay. A file download depends more on bandwidth and on the total amount of data.",
+      "source": "Original practice"
     },
     {
       "id": "ict-net-sq-002",
       "subject": "ict",
       "topicId": "ict-net",
-      "topicLabel": "數據通訊及建網",
+      "topicLabel": "Data Communications and Networking",
       "type": "short",
       "difficulty": "medium",
-      "stem": "學校網絡的中央交換器故障。為甚麼星狀網絡裏的電腦不能再互相通訊？環狀網絡又有甚麼不同的弱點？",
+      "stem": "The central switch of a school network fails. Why can the computers in this star network no longer communicate with one another? What different weakness does a ring network have?",
       "solutionSteps": [
-        "星狀網絡的通訊都經過中央交換器，中央設備停頓，端點之間就失去轉接。",
-        "環狀網絡沒有單一中央交換器，但環上任何一處斷開，若沒有雙環或備用路徑，整個環的通訊也會中斷。"
+        "In a star, communication passes through the central switch. When that device stops, the endpoints have nothing to forward their traffic.",
+        "A ring has no single central switch, but if the ring is broken at one point and there is no second ring or backup path, communication around the whole ring stops."
       ],
-      "finalAnswer": "星狀的弱點是中央設備；環狀的弱點是環上單一斷點可以影響全環。",
-      "explanation": "沒有一種簡單拓撲完全沒有單點故障，設計時要看故障會影響誰。",
-      "source": "原創練習"
+      "finalAnswer": "The weakness of a star is the central device. The weakness of a ring is that a single break can stop the whole ring.",
+      "explanation": "No simple topology is free of a single point of failure. The design question is whose work that failure stops.",
+      "source": "Original practice"
     },
     {
       "id": "ict-net-lq-001",
       "subject": "ict",
       "topicId": "ict-net",
-      "topicLabel": "數據通訊及建網",
+      "topicLabel": "Data Communications and Networking",
       "type": "long",
       "difficulty": "medium",
-      "stem": "同學在家輸入學校網站的域名，瀏覽器顯示一把鎖，並開啟課業系統。",
+      "stem": "At home, a student types the domain name of the school website. The browser shows a padlock and opens the homework system.",
       "parts": [
         {
           "label": "a",
-          "stem": "由輸入域名到找到網站伺服器，DNS 做了甚麼？",
+          "stem": "What does DNS do between the typing of the domain name and the finding of the web server?",
           "marks": 2,
           "solutionSteps": [
-            "瀏覽器需要 IP 地址才能建立連線。",
-            "DNS 把域名查成對應的 IP 地址。"
+            "The browser needs an IP address before it can open a connection.",
+            "DNS translates the domain name into the corresponding IP address."
           ],
-          "answer": "DNS 把學校網站的域名轉換成伺服器的 IP 地址，瀏覽器才能向該地址連線。",
+          "answer": "DNS translates the school website's domain name into the server's IP address, so the browser can connect to that address.",
           "markingPoints": [
-            "指出域名要換成 IP 地址（1分）",
-            "說明這是為了找到伺服器（1分）"
+            "States that the domain name is turned into an IP address (1 mark)",
+            "Explains that this is how the server is found (1 mark)"
           ]
         },
         {
           "label": "b",
-          "stem": "網址使用 HTTPS。這保護了甚麼，又沒有保證甚麼？",
+          "stem": "The address uses HTTPS. What does this protect, and what does it not guarantee?",
           "marks": 3,
           "solutionSteps": [
-            "保護的是傳輸途中的內容不易被偷看或篡改，並幫助確認網站身份。",
-            "不保證網頁文字真實，也不保證用戶不會把自己的密碼交到釣魚頁面以外的其他風險。",
-            "若證書與域名不符，瀏覽器會發出警告。"
+            "It protects the contents in transit from being read or altered easily, and the certificate helps to confirm the site's identity.",
+            "It does not make the words on the page true, and it does not stop the site from storing data after a genuine login.",
+            "If the certificate does not match the domain name, the browser gives a warning."
           ],
-          "answer": "HTTPS 加密瀏覽器與網站之間的通訊，並以證書協助確認網站身份。它不保證網頁內容正確，也不表示網站不會在合法登入後儲存你的資料。",
+          "answer": "HTTPS encrypts communication between the browser and the site, and the certificate helps to confirm the site's identity. It does not guarantee that the page content is correct, and it does not mean the site will not store your data after a proper login.",
           "markingPoints": [
-            "說明加密傳輸（1分）",
-            "提及證書或身份核對（1分）",
-            "指出一項它不保證的事（1分）"
+            "Explains encrypted transfer (1 mark)",
+            "Mentions the certificate or an identity check (1 mark)",
+            "States one thing HTTPS does not guarantee (1 mark)"
           ]
         },
         {
           "label": "c",
-          "stem": "學校交換器位於星狀網絡中央。若它故障，在校內用同一網絡的電腦會怎樣？家中的同學又會否一定打不開學校網站？",
+          "stem": "The school switch is at the centre of a star network. If it fails, what happens to computers using that network inside the school? Must a student at home then be unable to open the school website?",
           "marks": 3,
           "solutionSteps": [
-            "校內電腦倚靠中央交換器互聯，交換器故障時校內互連中斷。",
-            "家中同學經互聯網訪問的是學校對外的伺服器，不一定經過這一部教室交換器。",
-            "若故障的是學校唯一的對外連線設備，外間也會受影響。題目只說校內交換器，應分開討論。"
+            "Computers inside the school rely on the central switch to reach one another. If it fails, that internal communication stops.",
+            "A student at home reaches the school's public server over the Internet, and that path need not pass through this classroom switch.",
+            "If the failed device were the school's only link to the outside, external access would also fail. The question names the internal switch, so the two cases should be separated."
           ],
-          "answer": "校內電腦會因為中央交換器故障而不能經校內網絡通訊。家中同學不一定打不開網站，除非故障同時影響學校對外的連線或伺服器，而不只是課室內的交換器。",
+          "answer": "Computers in the school cannot communicate over the school network while the central switch is down. A student at home is not necessarily unable to open the website, unless the fault also affects the school's external link or the server, and not only the switch in a classroom.",
           "markingPoints": [
-            "說明校內星狀網絡會中斷（1分）",
-            "指出家中路徑不一定經過該交換器（1分）",
-            "能區分校內設備與對外服務（1分）"
+            "Explains that the star network inside the school is interrupted (1 mark)",
+            "Notes that the path from home need not pass through that switch (1 mark)",
+            "Distinguishes equipment inside the school from the service offered to the outside (1 mark)"
           ]
         }
       ],
-      "source": "原創練習"
+      "source": "Original practice"
     },
     {
       "id": "ict-mm-mc-001",
       "subject": "ict",
       "topicId": "ict-mm",
-      "topicLabel": "多媒體製作及網站建構",
+      "topicLabel": "Multimedia Production and Web Site Development",
       "type": "mc",
       "difficulty": "medium",
-      "stem": "要把一幅有大片單色和清晰文字的校徽放到網頁，並保留透明背景。較合適的是",
+      "stem": "A school badge, with large areas of flat colour and sharp text, is to be placed on a web page and must keep a transparent background. The more suitable choice is",
       "options": {
-        "A": "PNG，因為它可以無損壓縮並支持透明。",
-        "B": "只用 JPEG，因為 JPEG 一定不會損失任何像素。",
-        "C": "把圖像轉成純文字檔。",
-        "D": "WAV，因為 WAV 專為標誌設計。"
+        "A": "PNG, because it can be compressed without loss and it supports transparency.",
+        "B": "JPEG only, because JPEG never loses any pixel.",
+        "C": "converting the image into a plain text file.",
+        "D": "WAV, because WAV is designed for logos."
       },
       "correct": "A",
       "solutionSteps": [
-        "校徽有清晰邊緣和透明需要，不適合先用高壓縮的有損格式。",
-        "PNG 支持無損壓縮和透明。",
-        "JPEG 是有損壓縮，也不適合透明；WAV 是音頻格式。"
+        "The badge needs sharp edges and transparency, so a heavily compressed lossy format is a poor first choice.",
+        "PNG supports lossless compression and transparency.",
+        "JPEG is lossy and does not suit transparency. WAV is an audio format."
       ],
-      "explanation": "相片常用 JPEG 以縮小檔案。線條、文字和透明則優先考慮 PNG。",
-      "source": "原創練習"
+      "explanation": "Photographs are often saved as JPEG to reduce the file size. For line art, text and transparency, prefer PNG.",
+      "source": "Original practice"
     },
     {
       "id": "ict-mm-mc-002",
       "subject": "ict",
       "topicId": "ict-mm",
-      "topicLabel": "多媒體製作及網站建構",
+      "topicLabel": "Multimedia Production and Web Site Development",
       "type": "mc",
       "difficulty": "easy",
-      "stem": "網頁中，HTML 和 CSS 的分工最準確的是",
+      "stem": "On a web page, which statement best describes the division of work between HTML and CSS?",
       "options": {
-        "A": "HTML 描述內容結構，CSS 描述外觀和排版。",
-        "B": "HTML 只負責顏色，CSS 只負責文字內容。",
-        "C": "兩者都是圖像壓縮格式。",
-        "D": "CSS 用來代替所有超連結。"
+        "A": "HTML describes the structure of the content, and CSS describes the appearance and layout.",
+        "B": "HTML is responsible only for colour, and CSS is responsible only for the wording.",
+        "C": "Both are image-compression formats.",
+        "D": "CSS is used to replace every hyperlink."
       },
       "correct": "A",
       "solutionSteps": [
-        "HTML 用標題、段落、清單等標記組織內容。",
-        "CSS 控制字體、顏色、間距和版面。",
-        "把外觀和內容分開，便於同一內容在不同螢幕重用。"
+        "HTML uses headings, paragraphs, lists and similar elements to organise the content.",
+        "CSS controls type, colour, spacing and layout.",
+        "Separating appearance from content lets the same content be reused on different screens."
       ],
-      "explanation": "只改 CSS 通常可以改外觀而不必重寫每段文字。",
-      "source": "原創練習"
+      "explanation": "Changing the CSS can usually change the appearance without rewriting every paragraph.",
+      "source": "Original practice"
     },
     {
       "id": "ict-mm-mc-003",
       "subject": "ict",
       "topicId": "ict-mm",
-      "topicLabel": "多媒體製作及網站建構",
+      "topicLabel": "Multimedia Production and Web Site Development",
       "type": "mc",
       "difficulty": "medium",
-      "stem": "一幅未經壓縮的點陣圖，像素數目不變，色深由每像素 8 位元增至 24 位元。檔案中的像素數據大約",
+      "stem": "An uncompressed bitmap keeps the same number of pixels, but the colour depth is increased from 8 bits per pixel to 24 bits per pixel. The pixel data in the file",
       "options": {
-        "A": "增至原來的 3 倍",
-        "B": "減至原來的三分之一",
-        "C": "完全不變",
-        "D": "必定剛好變成 1 KB"
+        "A": "become about 3 times as large",
+        "B": "become about one third as large",
+        "C": "do not change at all",
+        "D": "must become exactly 1 KB"
       },
       "correct": "A",
       "solutionSteps": [
-        "每個像素由 8 位元變為 24 位元，是 3 倍。",
-        "像素數目沒有改變，所以像素數據大約增至 3 倍。",
-        "這還沒有計算檔案頭；若再壓縮，實際檔案未必剛好 3 倍。"
+        "Each pixel changes from 8 bits to 24 bits, which is 3 times as much.",
+        "The number of pixels is unchanged, so the pixel data become about 3 times as large.",
+        "This ignores the file header. If the image is then compressed, the file need not be exactly 3 times as large."
       ],
-      "explanation": "8 位元最多 256 色，24 位元約為一千六百萬色。色深上升，未經壓縮的數據量上升。",
-      "source": "原創練習"
+      "explanation": "8 bits give at most 256 colours. 24 bits give about 16 million colours. For an uncompressed image, a greater colour depth means more data.",
+      "source": "Original practice"
     },
     {
       "id": "ict-mm-mc-004",
       "subject": "ict",
       "topicId": "ict-mm",
-      "topicLabel": "多媒體製作及網站建構",
+      "topicLabel": "Multimedia Production and Web Site Development",
       "type": "mc",
       "difficulty": "easy",
-      "stem": "解像度 1920×1080 的意思是",
+      "stem": "A resolution of 1920 × 1080 means that",
       "options": {
-        "A": "圖像橫向約有 1920 像素、縱向約有 1080 像素。",
-        "B": "圖像檔案一定是 1920 KB。",
-        "C": "圖像只能顯示 1920 種顏色。",
-        "D": "播放時間是 1080 秒。"
+        "A": "the image is about 1920 pixels wide and 1080 pixels high.",
+        "B": "the file must be 1920 KB.",
+        "C": "the image can display only 1920 colours.",
+        "D": "the playing time is 1080 seconds."
       },
       "correct": "A",
       "solutionSteps": [
-        "解像度描述像素的寬和高。",
-        "檔案大小還要看色深和壓縮。",
-        "顏色數目由色深決定，時間則屬於影片或音頻。"
+        "Resolution describes the width and height in pixels.",
+        "The file size also depends on the colour depth and on compression.",
+        "The number of colours depends on the colour depth. Duration belongs to video or audio."
       ],
-      "explanation": "像素愈多，細節愈多，未經壓縮時數據量也愈大。",
-      "source": "原創練習"
+      "explanation": "More pixels can show more detail. An uncompressed image then contains more data.",
+      "source": "Original practice"
     },
     {
       "id": "ict-mm-sq-001",
       "subject": "ict",
       "topicId": "ict-mm",
-      "topicLabel": "多媒體製作及網站建構",
+      "topicLabel": "Multimedia Production and Web Site Development",
       "type": "short",
       "difficulty": "medium",
-      "stem": "同學把班會相片用很高壓縮比例存成 JPEG 後，天空出現一塊一塊的色斑。為甚麼？若要修改後再保存，應注意甚麼？",
+      "stem": "A student saves class photographs as JPEG at a very high compression ratio, and the sky breaks into blocks of colour. Why? What should be done if the photographs still need to be edited?",
       "solutionSteps": [
-        "JPEG 是有損壓縮，會捨棄部分圖像細節，壓縮愈強，色塊愈明顯。",
-        "每次再存成 JPEG 都可能再損失一次。",
-        "應保留無損的原檔，或在完成編輯後才輸出 JPEG。"
+        "JPEG is lossy. It discards some image detail, and stronger compression makes the blocks more obvious.",
+        "Saving as JPEG again can discard detail a second time.",
+        "Keep a lossless master, and export a JPEG only when editing is finished."
       ],
-      "finalAnswer": "色斑來自 JPEG 的有損壓縮。編輯期間應保留無損原檔，避免重複以 JPEG 儲存。",
-      "explanation": "有損壓縮以畫質換檔案大小，適合最終發布，不適合做唯一的工作底稿。",
-      "source": "原創練習"
+      "finalAnswer": "The blocks come from JPEG's lossy compression. During editing, keep a lossless original and avoid saving the working file as JPEG again and again.",
+      "explanation": "Lossy compression trades quality for a smaller file. It suits a final copy for publication, not the only working copy.",
+      "source": "Original practice"
     },
     {
       "id": "ict-mm-sq-002",
       "subject": "ict",
       "topicId": "ict-mm",
-      "topicLabel": "多媒體製作及網站建構",
+      "topicLabel": "Multimedia Production and Web Site Development",
       "type": "short",
       "difficulty": "medium",
-      "stem": "為學校開放日網頁寫兩項可用性要求，並各說明一項對參觀者的好處。",
+      "stem": "State two usability requirements for a school open-day web page. For each, give one benefit to a visitor.",
       "solutionSteps": [
-        "文字和背景要有足夠對比，參觀者在手機陽光下仍可閱讀。",
-        "按鈕和連結要夠大、標籤清楚，參觀者不必猜測「按這裏」指甚麼。",
-        "其他可接受答案包括可用鍵盤操作、圖像有替代文字、版面在窄螢幕上重排。"
+        "Text and background need enough contrast, so that a visitor can still read the page on a phone in sunlight.",
+        "Buttons and links need to be large enough, and their labels need to say where they go, so that the visitor does not have to guess.",
+        "Other acceptable points include keyboard access, alternative text for images, and a layout that reflows on a narrow screen."
       ],
-      "finalAnswer": "例如：足夠的顏色對比，方便閱讀；連結文字寫出目的地，減少誤按。",
-      "explanation": "可用性看的是真實使用者能否完成找路、報名或聯絡，不是只看頁面是否華麗。",
-      "source": "原創練習"
+      "finalAnswer": "For example: enough contrast between text and background, so the page can be read; and link text that names the destination, so visitors are less likely to open the wrong page.",
+      "explanation": "Usability is about whether a real visitor can find the way, register or make contact. It is not only about whether the page looks elaborate.",
+      "source": "Original practice"
     },
     {
       "id": "ict-mm-lq-001",
       "subject": "ict",
       "topicId": "ict-mm",
-      "topicLabel": "多媒體製作及網站建構",
+      "topicLabel": "Multimedia Production and Web Site Development",
       "type": "long",
       "difficulty": "medium",
-      "stem": "班會要把活動相片和一份含校徽的海報放到同一網頁。",
+      "stem": "The class association will put event photographs and a poster containing the school badge on the same web page.",
       "parts": [
         {
           "label": "a",
-          "stem": "相片和校徽應分別考慮哪種壓縮方式？各給一個理由。",
+          "stem": "Which approach to compression is suitable for the photographs, and which for the badge? Give one reason for each.",
           "marks": 3,
           "solutionSteps": [
-            "相片色彩連續，可用 JPEG 有損壓縮以縮小檔案。",
-            "校徽有文字、線條和可能的透明背景，宜用 PNG 一類無損格式。"
+            "Photographs have continuous colour and can use lossy JPEG compression to reduce the file size.",
+            "The badge has text, lines and possibly a transparent background, so a lossless format such as PNG is more suitable."
           ],
-          "answer": "相片可用 JPEG，以有損壓縮換取較小檔案，適合色彩豐富的照片。校徽宜用 PNG，以保留清晰邊緣和透明，並避免文字出現壓縮痕跡。",
+          "answer": "Use JPEG for the photographs: lossy compression gives a smaller file and suits a photograph with many colours. Use PNG for the badge, so that sharp edges and transparency are kept and the text does not show compression artefacts.",
           "markingPoints": [
-            "相片選 JPEG 或有損，並給出理由（1分）",
-            "校徽選 PNG 或無損（1分）",
-            "理由提及文字、邊緣或透明（1分）"
+            "Chooses JPEG or another lossy format for the photographs, with a reason (1 mark)",
+            "Chooses PNG or another lossless format for the badge (1 mark)",
+            "The reason mentions text, edges or transparency (1 mark)"
           ]
         },
         {
           "label": "b",
-          "stem": "網頁用 HTML 放置標題和相片，用 CSS 設定字體和欄寬。若只想把標題改成深綠色，應改哪一種檔案？為甚麼這樣分工？",
+          "stem": "The page uses HTML for the heading and the photographs, and CSS for the typeface and column width. If only the heading colour is to be changed to dark green, which file should be edited, and why is the work divided in this way?",
           "marks": 2,
           "solutionSteps": [
-            "顏色屬外觀，應改 CSS。",
-            "HTML 繼續負責標題這項內容，不必為了改顏色而改動結構。"
+            "Colour is part of the appearance, so the CSS should be edited.",
+            "The HTML continues to hold the heading. The structure does not have to change in order to change a colour."
           ],
-          "answer": "應修改 CSS。HTML 負責內容結構，CSS 負責外觀，改顏色不應重寫標題文字。",
+          "answer": "Edit the CSS. HTML holds the structure of the content and CSS holds the appearance, so a change of colour should not mean rewriting the heading.",
           "markingPoints": [
-            "指出修改 CSS（1分）",
-            "說明內容與外觀分離（1分）"
+            "States that the CSS is edited (1 mark)",
+            "Explains the separation of content and appearance (1 mark)"
           ]
         },
         {
           "label": "c",
-          "stem": "海報上的照片拍攝自街上市民。放到公開網頁前，要考慮哪兩項法律或私隱問題？",
+          "stem": "A photograph on the poster shows people in the street. What two legal or privacy issues should be considered before the photograph is placed on a public web page?",
           "marks": 3,
           "solutionSteps": [
-            "照片可能涉及版權，拍攝者或原作者未授權就不能當作業主作品發布。",
-            "可辨認的市民屬個人資料，公開前要有合法目的和適當通知，必要時取得同意或作模糊處理。"
+            "The photograph may be copyright work. Publishing it without a licence from the photographer or rights holder is not safe.",
+            "A recognisable person is the subject of personal data. There should be a lawful purpose, and where appropriate consent, or the face should be obscured."
           ],
-          "answer": "第一，使用他人照片可能涉及版權，須獲授權。第二，可辨認容貌屬個人資料，公開前要有收集目的，並考慮同意、遮擋容貌和不要超乎需要地展示。",
+          "answer": "First, using someone else's photograph may involve copyright, so permission is needed. Second, a recognisable face is personal data: there should be a purpose for publishing it, and consent or obscuring the face should be considered rather than showing more than is needed.",
           "markingPoints": [
-            "提及版權或授權（1分）",
-            "提及個人資料或私隱（1分）",
-            "提出一項具體處理，例如授權、同意或遮擋（1分）"
+            "Mentions copyright or permission (1 mark)",
+            "Mentions personal data or privacy (1 mark)",
+            "Gives one concrete step, such as obtaining permission, asking for consent, or obscuring a face (1 mark)"
           ]
         }
       ],
-      "source": "原創練習"
+      "source": "Original practice"
     },
     {
       "id": "ict-db-mc-001",
       "subject": "ict",
       "topicId": "ict-db",
-      "topicLabel": "數據庫與編程概念",
+      "topicLabel": "Database, Programming and Algorithms",
       "type": "mc",
       "difficulty": "easy",
-      "stem": "在學生表中，最適合做主鍵的是",
+      "stem": "In a student table, the most suitable primary key is",
       "options": {
-        "A": "不會重複的學生編號",
-        "B": "學生姓名",
-        "C": "班別",
-        "D": "出生月份"
+        "A": "a student number that is never repeated",
+        "B": "the student's name",
+        "C": "the class",
+        "D": "the month of birth"
       },
       "correct": "A",
       "solutionSteps": [
-        "主鍵必須能唯一識別每一筆記錄。",
-        "姓名、班別和出生月份都可能重複。",
-        "學生編號若規定不重複，就可以做主鍵。"
+        "A primary key must identify each record uniquely.",
+        "Names, classes and months of birth can be repeated.",
+        "A student number that is required to be unique can be the primary key."
       ],
-      "explanation": "主鍵可以是一個欄位，也可以是多個欄位合起來唯一。姓名本身通常不夠。",
-      "source": "原創練習"
+      "explanation": "A primary key may be one field, or several fields which are unique together. A name on its own is usually not enough.",
+      "source": "Original practice"
     },
     {
       "id": "ict-db-mc-002",
       "subject": "ict",
       "topicId": "ict-db",
-      "topicLabel": "數據庫與編程概念",
+      "topicLabel": "Database, Programming and Algorithms",
       "type": "mc",
       "difficulty": "medium",
-      "stem": "借書表有一個「學生編號」欄位，數值必須已經存在於學生表。這個欄位最適合設成",
+      "stem": "A loan table has a student-number field, and the value must already exist in the student table. This field is best defined as",
       "options": {
-        "A": "外鍵",
-        "B": "主鍵的替代品，而且借書表不能再有自己的主鍵",
-        "C": "圖像欄位",
-        "D": "壓縮格式"
+        "A": "a foreign key",
+        "B": "a replacement for a primary key, so the loan table can have no primary key of its own",
+        "C": "an image field",
+        "D": "a compression format"
       },
       "correct": "A",
       "solutionSteps": [
-        "外鍵用來參照另一張表的主鍵，建立記錄之間的關係。",
-        "這樣可以避免借書記錄指向不存在的學生。",
-        "借書表仍應有自己的主鍵，例如借書編號。"
+        "A foreign key refers to the primary key of another table and links the records.",
+        "This prevents a loan from pointing to a student who does not exist.",
+        "The loan table should still have its own primary key, for example a loan number."
       ],
-      "explanation": "外鍵保證參照完整，不是用來把兩張表物理上合成一個檔案。",
-      "source": "原創練習"
+      "explanation": "A foreign key protects referential integrity. It does not physically merge the two tables into one file.",
+      "source": "Original practice"
     },
     {
       "id": "ict-db-mc-003",
       "subject": "ict",
       "topicId": "ict-db",
-      "topicLabel": "數據庫與編程概念",
+      "topicLabel": "Database, Programming and Algorithms",
       "type": "mc",
       "difficulty": "easy",
-      "stem": "流程圖中，菱形通常表示",
+      "stem": "In a flowchart, a diamond usually represents",
       "options": {
-        "A": "決策或條件判斷",
-        "B": "輸入輸出",
-        "C": "必定是數據庫",
-        "D": "程式結束"
+        "A": "a decision or condition",
+        "B": "input or output",
+        "C": "a database, without exception",
+        "D": "the end of the program"
       },
       "correct": "A",
       "solutionSteps": [
-        "菱形表示要按條件選擇不同路徑。",
-        "平行四邊形常表示輸入或輸出，圓角矩形常表示開始或結束。",
-        "數據庫不是一種流程圖基本符號。"
+        "A diamond chooses different paths according to a condition.",
+        "A parallelogram often represents input or output, and a rounded rectangle often represents the start or the end.",
+        "A database is not one of the basic flowchart symbols."
       ],
-      "explanation": "符號記得不穩時，可記「菱形要回答是或否」。",
-      "source": "原創練習"
+      "explanation": "A useful check is that a diamond asks a yes-or-no question.",
+      "source": "Original practice"
     },
     {
       "id": "ict-db-mc-004",
       "subject": "ict",
       "topicId": "ict-db",
-      "topicLabel": "數據庫與編程概念",
+      "topicLabel": "Database, Programming and Algorithms",
       "type": "mc",
       "difficulty": "easy",
-      "stem": "要在一列未排序的 100 個姓名中找出有沒有「陳大文」，最直接、保證能得出結論的方法是",
+      "stem": "An unsorted list contains 100 names. Which method is the most direct way to decide, for certain, whether \"Chan Tai Man\" is in the list?",
       "options": {
-        "A": "由頭到尾逐一比較，直到找到或檢查完所有姓名。",
-        "B": "只檢查第 50 個姓名。",
-        "C": "把姓名換成圖像再壓縮。",
-        "D": "隨機看一個姓名，若不是就判定沒有。"
+        "A": "Compare the names one by one from the start until the name is found or every name has been checked.",
+        "B": "Check only the 50th name.",
+        "C": "Turn the names into an image and then compress it.",
+        "D": "Look at one name at random, and if it does not match, conclude that the name is absent."
       },
       "correct": "A",
       "solutionSteps": [
-        "未排序時不能靠二分搜尋。",
-        "線性搜尋逐項比較，最壞情況檢查 100 次，但不會漏掉。",
-        "只看一個位置不能證明名單中沒有這個人。"
+        "A binary search cannot be used while the list is unsorted.",
+        "A linear search compares items in turn. In the worst case it checks all 100 names, and it does not miss the name.",
+        "Looking at one position cannot prove that the name is absent."
       ],
-      "explanation": "數據若已排序，才可以考慮每次排除一半的搜尋。",
-      "source": "原創練習"
+      "explanation": "A search that discards half of the remaining items at each step needs the data to be sorted first.",
+      "source": "Original practice"
     },
     {
       "id": "ict-db-sq-001",
       "subject": "ict",
       "topicId": "ict-db",
-      "topicLabel": "數據庫與編程概念",
+      "topicLabel": "Database, Programming and Algorithms",
       "type": "short",
       "difficulty": "medium",
-      "stem": "學生表有學生編號、姓名；活動報名表有報名編號、學生編號、活動名稱。若要列出參加「義工日」的學生姓名，為甚麼不能只查報名表？",
+      "stem": "A student table stores student number and name. An activity-registration table stores registration number, student number and activity name. Why is it not enough to query only the registration table if the names of students who joined \"Volunteer Day\" are required?",
       "solutionSteps": [
-        "報名表只有學生編號，沒有姓名。",
-        "要用語文上的關係：報名表的學生編號參照學生表的主鍵。",
-        "先找出活動名稱是義工日的報名記錄，再用學生編號到學生表取出姓名。"
+        "The registration table stores the student number, but not the name.",
+        "The student number in the registration table refers to the primary key of the student table.",
+        "Find the registrations whose activity is Volunteer Day, then use the student number to read the name from the student table."
       ],
-      "finalAnswer": "報名表沒有姓名。須以學生編號連結學生表，才能取得對應姓名。",
-      "explanation": "這就是外鍵的用途：用編號把兩張表的記錄接起來，避免在每張表重複儲存姓名。",
-      "source": "原創練習"
+      "finalAnswer": "The registration table has no name. The student number must be used to link each registration to the student table before the name can be read.",
+      "explanation": "This is what a foreign key is for: the number joins records in the two tables, so the name does not have to be stored again in every table.",
+      "source": "Original practice"
     },
     {
       "id": "ict-db-sq-002",
       "subject": "ict",
       "topicId": "ict-db",
-      "topicLabel": "數據庫與編程概念",
+      "topicLabel": "Database, Programming and Algorithms",
       "type": "short",
       "difficulty": "medium",
-      "stem": "用序列、選擇和迭代，描述「輸入一個整數，若是偶數就顯示『偶數』，否則顯示『奇數』；重複直到用戶輸入 0 為止」。",
+      "stem": "Using sequence, selection and iteration, describe this process: input an integer; if it is even, display \"even\", otherwise display \"odd\"; repeat until the user enters 0.",
       "solutionSteps": [
-        "外層用迭代：當輸入不是 0 就繼續。",
-        "每次迭代先輸入一個整數。",
-        "用選擇判斷能否被 2 整除，分別輸出偶數或奇數。",
-        "輸入 0 時結束。0 本身可按題意不再顯示。"
+        "The outer structure is iteration: continue while the input is not 0.",
+        "On each pass, input an integer first.",
+        "A selection tests whether the integer is divisible by 2, and displays even or odd accordingly.",
+        "Stop when the input is 0. Under this wording, 0 itself is not displayed."
       ],
-      "finalAnswer": "重複輸入；若數值是 0 就停止；否則若能被 2 整除則顯示偶數，否則顯示奇數。",
-      "explanation": "迭代是重複，選擇是分支，序列是一步接一步。三者可以嵌套。",
-      "source": "原創練習"
+      "finalAnswer": "Repeat the input. If the value is 0, stop. Otherwise, if it is divisible by 2 display \"even\"; if not, display \"odd\".",
+      "explanation": "Iteration repeats, selection branches, and sequence places one step after another. The three can be nested.",
+      "source": "Original practice"
     },
     {
       "id": "ict-db-lq-001",
       "subject": "ict",
       "topicId": "ict-db",
-      "topicLabel": "數據庫與編程概念",
+      "topicLabel": "Database, Programming and Algorithms",
       "type": "long",
       "difficulty": "medium",
-      "stem": "圖書館用兩張表：圖書（圖書編號、書名、館藏數量）和借閱（借閱編號、圖書編號、讀者編號、借出日期）。",
+      "stem": "A library uses two tables: Book (book number, title, number of copies) and Loan (loan number, book number, reader number, date borrowed).",
       "parts": [
         {
           "label": "a",
-          "stem": "指出每張表適合的主鍵，並說明圖書編號在借閱表中的角色。",
+          "stem": "State a suitable primary key for each table, and state the role of the book number in the Loan table.",
           "marks": 3,
           "solutionSteps": [
-            "圖書編號唯一識別一本書，適合作圖書表主鍵。",
-            "借閱編號唯一識別一次借閱。",
-            "借閱表中的圖書編號是外鍵，參照圖書表。"
+            "The book number identifies one book, so it is a suitable primary key for Book.",
+            "The loan number identifies one loan.",
+            "In Loan, the book number is a foreign key referring to Book."
           ],
-          "answer": "圖書表主鍵可用圖書編號，借閱表主鍵可用借閱編號。借閱表的圖書編號是外鍵，表示這次借閱對應哪一本已存在的圖書。",
+          "answer": "The primary key of Book can be the book number, and the primary key of Loan can be the loan number. The book number in Loan is a foreign key: it states which existing book that loan concerns.",
           "markingPoints": [
-            "兩張表的主鍵都正確（1分）",
-            "說明主鍵能唯一識別（1分）",
-            "指出借閱表的圖書編號是外鍵（1分）"
+            "Gives a correct primary key for both tables (1 mark)",
+            "Explains that a primary key identifies a record uniquely (1 mark)",
+            "States that the book number in Loan is a foreign key (1 mark)"
           ]
         },
         {
           "label": "b",
-          "stem": "有人建議刪去圖書表，把書名抄到每一筆借閱記錄。這樣會造成甚麼問題？",
+          "stem": "Someone suggests deleting the Book table and copying the title into every loan record. What problem does this cause?",
           "marks": 3,
           "solutionSteps": [
-            "書名會重複儲存，浪費空間。",
-            "書名更正時要改很多列，容易改漏，造成同一本書有不同書名。",
-            "這是資料重複帶來的更新異常。"
+            "The title is stored repeatedly, which wastes space.",
+            "A correction to the title has to be made on many rows and is easily missed, so the same book can appear under different titles.",
+            "This is an update anomaly caused by redundant data."
           ],
-          "answer": "書名會在多筆借閱中重複。若書名需要更正，就要修改每一筆，容易出現前後不一致。分開存放並用圖書編號連結，可以只在圖書表改一次。",
+          "answer": "The title would be repeated in many loan records. If the title has to be corrected, every copy must be edited, and the records can become inconsistent. Storing the title once in Book, and linking it by the book number, means the correction is made in one place.",
           "markingPoints": [
-            "指出數據重複（1分）",
-            "指出更新時容易不一致（1分）",
-            "說明用編號連結可以避免（1分）"
+            "Points out the repeated data (1 mark)",
+            "Points out that an update can leave the records inconsistent (1 mark)",
+            "Explains that linking by the book number avoids this (1 mark)"
           ]
         },
         {
           "label": "c",
-          "stem": "系統在借出前檢查館藏數量是否大於 0。用流程圖的決策概念說明這一步，並寫出兩條不同出路。",
+          "stem": "Before a book is lent, the system checks whether the number of copies is greater than 0. Describe this step as a decision, and state the two paths.",
           "marks": 3,
           "solutionSteps": [
-            "這是一個條件判斷，流程圖用菱形。",
-            "若數量大於 0，建立借閱記錄並把館藏減 1。",
-            "否則拒絕借出，並顯示沒有館藏。"
+            "This is a condition, shown by a diamond in a flowchart.",
+            "If the number of copies is greater than 0, create a loan record and subtract 1 from the number of copies.",
+            "Otherwise refuse the loan and state that no copy is available."
           ],
-          "answer": "用菱形判斷「館藏數量是否大於 0」。是：新增借閱記錄並把數量減 1。否：拒絕借出並提示沒有存貨。",
+          "answer": "Use a decision to test whether the number of copies is greater than 0. Yes: add a loan record and decrease the number of copies by 1. No: refuse the loan and report that no copy is in stock.",
           "markingPoints": [
-            "指出這是決策（1分）",
-            "寫出數量大於 0 時的處理（1分）",
-            "寫出否則拒絕（1分）"
+            "Identifies a decision (1 mark)",
+            "States what happens when the number of copies is greater than 0 (1 mark)",
+            "States that the loan is otherwise refused (1 mark)"
           ]
         }
       ],
-      "source": "原創練習"
+      "source": "Original practice"
     },
     {
       "id": "ict-soc-mc-001",
       "subject": "ict",
       "topicId": "ict-soc",
-      "topicLabel": "資訊及通訊科技對社會的影響",
+      "topicLabel": "Social Implications",
       "type": "mc",
       "difficulty": "easy",
-      "stem": "數碼鴻溝主要是指",
+      "stem": "The digital divide refers mainly to",
       "options": {
-        "A": "不同人群在接觸和使用資訊科技的機會上並不均等。",
-        "B": "兩部電腦的時鐘不一致。",
-        "C": "螢幕上相鄰像素的顏色差。",
-        "D": "數據庫兩張表之間沒有外鍵。"
+        "A": "unequal opportunities among groups of people to access and use information technology.",
+        "B": "two computers whose clocks do not agree.",
+        "C": "the colour difference between neighbouring pixels.",
+        "D": "two database tables with no foreign key."
       },
       "correct": "A",
       "solutionSteps": [
-        "數碼鴻溝可以來自收入、地區、年齡、殘疾或語文等因素。",
-        "結果是有些人較難使用網上學習、醫療或政府服務。",
-        "它不是硬件時鐘或像素問題。"
+        "A digital divide can arise from income, location, age, disability or language.",
+        "As a result, some people find it harder to use online learning, healthcare or government services.",
+        "It is not a fault in a hardware clock or in a pixel."
       ],
-      "explanation": "只說「有人不用電腦」不夠，要看到使用機會和能力的差距。",
-      "source": "原創練習"
+      "explanation": "It is not enough to say that some people do not use computers. The gap is in the opportunity and the ability to use them.",
+      "source": "Original practice"
     },
     {
       "id": "ict-soc-mc-002",
       "subject": "ict",
       "topicId": "ict-soc",
-      "topicLabel": "資訊及通訊科技對社會的影響",
+      "topicLabel": "Social Implications",
       "type": "mc",
       "difficulty": "medium",
-      "stem": "下列哪一項最符合版權所保護的對象？",
+      "stem": "Which of the following is the best example of what copyright protects?",
       "options": {
-        "A": "原創的文章、相片、音樂或程式碼",
-        "B": "一項新的工業製造方法的專利權本身",
-        "C": "用來辨認商店的註冊商標名稱",
-        "D": "一個未寫下來的數學事實"
+        "A": "An original article, photograph, piece of music or program code",
+        "B": "The patent right in a new industrial process",
+        "C": "A registered trade mark used to identify a shop",
+        "D": "A mathematical fact that has not been written down"
       },
       "correct": "A",
       "solutionSteps": [
-        "版權保護文學、藝術、音樂、軟件等原創表達。",
-        "新發明的技術方案較接近專利。",
-        "用來識別商品來源的標誌較接近商標。"
+        "Copyright protects original expression, such as literature, art, music and software.",
+        "A new technical solution is closer to a patent.",
+        "A sign that identifies the source of goods is closer to a trade mark."
       ],
-      "explanation": "三種知識產權保護的東西不同，答題時不要混稱「版權專利」。",
-      "source": "原創練習"
+      "explanation": "The three forms of intellectual property protect different things. Do not treat copyright and a patent as the same.",
+      "source": "Original practice"
     },
     {
       "id": "ict-soc-mc-003",
       "subject": "ict",
       "topicId": "ict-soc",
-      "topicLabel": "資訊及通訊科技對社會的影響",
+      "topicLabel": "Social Implications",
       "type": "mc",
       "difficulty": "medium",
-      "stem": "學校手機應用程式要求學生提供住址，但功能只是顯示圖書館開放時間。這最主要違反哪一項個人資料原則？",
+      "stem": "A school mobile app asks students for their home addresses, but its only function is to display library opening hours. Which personal-data principle does this most clearly breach?",
       "options": {
-        "A": "收集的資料應與目的有關，不應過度收集。",
-        "B": "資料必須永久公開在互聯網上。",
-        "C": "所有個人資料都要轉成二進制後才可收集。",
-        "D": "學校不可以使用任何電腦。"
+        "A": "The data collected should be relevant to the purpose and not excessive.",
+        "B": "Personal data must be published permanently on the Internet.",
+        "C": "All personal data must be converted to binary before they may be collected.",
+        "D": "A school may not use any computer."
       },
       "correct": "A",
       "solutionSteps": [
-        "收集目的是顯示開放時間，並不需要住址。",
-        "個人資料原則要求收集與目的相關、不過度。",
-        "公開所有資料反而可能違反使用和保安原則。"
+        "The purpose is to display opening hours, which does not require a home address.",
+        "Personal data should be collected only where they are relevant to the purpose, and the collection should not be excessive.",
+        "Publishing all of the data could itself breach principles of use and security."
       ],
-      "explanation": "即使資料最後沒有外洩，過度收集本身已經不恰當。",
-      "source": "原創練習"
+      "explanation": "Excessive collection is already inappropriate, even if the data are never leaked.",
+      "source": "Original practice"
     },
     {
       "id": "ict-soc-mc-004",
       "subject": "ict",
       "topicId": "ict-soc",
-      "topicLabel": "資訊及通訊科技對社會的影響",
+      "topicLabel": "Social Implications",
       "type": "mc",
       "difficulty": "easy",
-      "stem": "數碼足跡是指",
+      "stem": "A digital footprint is",
       "options": {
-        "A": "一個人在使用數碼服務時留下、日後仍可能被找到的紀錄。",
-        "B": "滑鼠在桌面上移動的物理痕跡。",
-        "C": "硬碟的轉速。",
-        "D": "只有紙本出席表上的簽名。"
+        "A": "the record a person leaves while using digital services, which may still be found later.",
+        "B": "the physical track of a mouse moving across a desk.",
+        "C": "the spin speed of a hard disk.",
+        "D": "only a signature on a paper attendance sheet."
       },
       "correct": "A",
       "solutionSteps": [
-        "瀏覽紀錄、帖文、位置和登入紀錄都可能構成數碼足跡。",
-        "刪除畫面不表示伺服器和其他人的副本同時消失。",
-        "因此張貼前要考慮日後的升學、求職和人際影響。"
+        "Browsing history, posts, location and login records can all form a digital footprint.",
+        "Deleting something from the screen does not mean that the server, and other people's copies, disappear at the same time.",
+        "Before posting, consider later applications, jobs and relationships."
       ],
-      "explanation": "足跡可以是主動留下的帖文，也可以是系統被動記錄的活動。",
-      "source": "原創練習"
+      "explanation": "A footprint may be a post the person chose to make, or a record the system kept of an activity.",
+      "source": "Original practice"
     },
     {
       "id": "ict-soc-sq-001",
       "subject": "ict",
       "topicId": "ict-soc",
-      "topicLabel": "資訊及通訊科技對社會的影響",
+      "topicLabel": "Social Implications",
       "type": "short",
       "difficulty": "medium",
-      "stem": "同學把別人的醜照配上侮辱性文字，在群組不斷傳發。說明這為何構成網絡欺凌，並提出一項即時應做的事。",
+      "stem": "A student adds insulting words to an unflattering photograph of a classmate and keeps forwarding it in a group. Explain why this is cyberbullying, and state one thing that should be done at once.",
       "solutionSteps": [
-        "欺凌是重複或公開的傷害行為，網上轉發會擴大觀眾和持續時間。",
-        "侮辱性改圖針對特定同學，造成羞辱。",
-        "即時應停止轉發、保留證據、告知信任的成年人或老師，並使用平台的舉報功能。"
+        "Bullying is repeated or public harm. Forwarding online widens the audience and makes the harm last.",
+        "An insulting edited image aimed at a particular classmate is humiliating.",
+        "Stop forwarding it at once, keep the evidence, tell a trusted adult or teacher, and use the platform's report function."
       ],
-      "finalAnswer": "公開、重複地羞辱他人就是網絡欺凌。應停止轉發、保留證據並告訴信任的成年人或使用舉報機制。",
-      "explanation": "不要建議以同樣方式報復。證據可以用來尋求協助，而不是再公開一次。",
-      "source": "原創練習"
+      "finalAnswer": "Public, repeated humiliation of another person is cyberbullying. Stop forwarding the image, keep the evidence, and tell a trusted adult or use the report function.",
+      "explanation": "Do not reply with the same kind of attack. Evidence is for getting help, not for publishing the image again.",
+      "source": "Original practice"
     },
     {
       "id": "ict-soc-sq-002",
       "subject": "ict",
       "topicId": "ict-soc",
-      "topicLabel": "資訊及通訊科技對社會的影響",
+      "topicLabel": "Social Implications",
       "type": "short",
       "difficulty": "medium",
-      "stem": "比較版權和專利：各保護甚麼？學校寫作比賽的得獎文章，較適用哪一種？",
+      "stem": "Compare copyright and a patent: what does each protect? Which one applies to the winning article in a school writing competition?",
       "solutionSteps": [
-        "版權保護原創表達，例如文章、圖像、音樂，一般在作品創作完成時已經存在。",
-        "專利保護新的發明或技術方案，要符合新穎性和申請程序。",
-        "得獎文章是文字作品，受版權保護，不是因為它是工業發明而取得專利。"
+        "Copyright protects original expression, such as an article, an image or music. It generally exists when the work is created.",
+        "A patent protects a new invention or technical solution, and it requires novelty and an application.",
+        "A winning article is a written work. It is protected by copyright. It is not patented as an industrial invention."
       ],
-      "finalAnswer": "版權保護原創表達，專利保護發明。得獎文章適用版權。",
-      "explanation": "文章即使沒有印上版權符號，原創表達仍然可以受版權保護。使用時仍要尊重作者。",
-      "source": "原創練習"
+      "finalAnswer": "Copyright protects original expression. A patent protects an invention. The winning article is protected by copyright.",
+      "explanation": "An original article can be protected by copyright even if it carries no copyright symbol. Users should still respect the author.",
+      "source": "Original practice"
     },
     {
       "id": "ict-soc-lq-001",
       "subject": "ict",
       "topicId": "ict-soc",
-      "topicLabel": "資訊及通訊科技對社會的影響",
+      "topicLabel": "Social Implications",
       "type": "long",
       "difficulty": "medium",
-      "stem": "社區中心要開辦長者上網課程，並用應用程式為學員報名。",
+      "stem": "A community centre will run an Internet course for older adults and will use an app for enrolment.",
       "parts": [
         {
           "label": "a",
-          "stem": "說明這項課程如何縮小數碼鴻溝。指出一項僅提供電腦但仍然不足的地方。",
+          "stem": "Explain how the course can narrow the digital divide. State one reason why simply providing a computer is still not enough.",
           "marks": 3,
           "solutionSteps": [
-            "課程若教授搜尋、視像通話和辨認詐騙，能提升使用能力，而不只是增加設備。",
-            "只放一部電腦在中心，沒有教學、無障礙設計或持續支援，長者仍可能無法使用。"
+            "If the course teaches searching, video calls and how to recognise a scam, it builds the ability to use services, not only the stock of equipment.",
+            "A computer in the centre, with no teaching, no accessible design and no continued support, may still leave older adults unable to use it."
           ],
-          "answer": "課程能提升長者實際使用網絡服務的能力和信心，從而縮小使用差距。只提供電腦並不足夠，因為沒有指導、合適字體或持續支援時，設備本身不會自動變成可用的服務。",
+          "answer": "The course can improve older adults' ability and confidence in using online services, and so narrow the gap in use. Providing a computer is not enough: without instruction, a suitable type size or continued support, the equipment does not by itself become a service they can use.",
           "markingPoints": [
-            "說明課程提升的是使用能力或機會（1分）",
-            "指出只提供硬件不足（1分）",
-            "給出一項具體不足，例如無教學或無障礙（1分）"
+            "Explains that the course improves ability or opportunity (1 mark)",
+            "States that hardware alone is not enough (1 mark)",
+            "Gives one concrete gap, such as a lack of teaching or of accessible design (1 mark)"
           ]
         },
         {
           "label": "b",
-          "stem": "報名應用程式要收集姓名、電話和緊急聯絡人。試寫兩項應遵守的個人資料做法。",
+          "stem": "The enrolment app collects a name, a telephone number and an emergency contact. State two personal-data practices it should follow.",
           "marks": 3,
           "solutionSteps": [
-            "向學員清楚說明收集目的和誰可以查閱。",
-            "採取密碼、權限等保安措施，並在不再需要時刪除。",
-            "亦可寫查閱更正權利，或不把資料用於推銷。"
+            "Tell participants clearly why the data are collected and who may see them.",
+            "Protect the data with passwords and access control, and delete them when they are no longer needed.",
+            "It is also acceptable to mention the right to request access and correction, or a ban on using the data for marketing."
           ],
-          "answer": "應清楚說明收集目的，只讓有需要的職員查閱，並以密碼和權限保護資料。課程結束、不再需要時應刪除，同時容許學員要求查閱和更正。",
+          "answer": "State the purpose of collection clearly, let only staff who need the data see them, and protect them with passwords and access control. Delete the data when the course is over and they are no longer needed, and allow participants to request access and correction.",
           "markingPoints": [
-            "提及目的說明或不過度收集（1分）",
-            "提及保安或權限（1分）",
-            "再提出一項，例如保留期限、查閱或不得改作推銷（1分）"
+            "Mentions a statement of purpose, or collection that is not excessive (1 mark)",
+            "Mentions security or access control (1 mark)",
+            "Gives one further point, such as a retention period, access, or not using the data for marketing (1 mark)"
           ]
         },
         {
           "label": "c",
-          "stem": "有學員把課堂練習的帳號密碼貼到社交平台詢問。試說明一項風險，以及導師應如何回應。",
+          "stem": "A participant posts a practice account's password on social media to ask for help. State one risk, and state how the tutor should respond.",
           "marks": 2,
           "solutionSteps": [
-            "密碼公開後，其他人可能登入並冒認學員，或利用相同密碼嘗試其他帳戶。",
-            "導師應立即請他刪除帖文、更改密碼，並以後改以私下方式協助，同時提醒不要再公開憑證。"
+            "Once the password is public, someone else may sign in as that participant, or try the same password on other accounts.",
+            "The tutor should ask for the post to be deleted and the password changed at once, then help in private, and remind the class not to publish credentials."
           ],
-          "answer": "風險是他人可登入該帳戶，甚至用同一密碼嘗試其他服務。導師應請學員立刻刪帖和改密碼，並私下解決問題，同時教導不可公開密碼。",
+          "answer": "The risk is that someone else can sign in to the account, and may try the same password on other services. The tutor should ask the participant to delete the post and change the password immediately, help in private, and teach the class not to publish a password.",
           "markingPoints": [
-            "指出帳戶被盜用或密碼重用風險（1分）",
-            "提出刪帖、改密碼或改為私下協助（1分）"
+            "Identifies account misuse or reuse of the password (1 mark)",
+            "Suggests deleting the post, changing the password, or giving help in private (1 mark)"
           ]
         }
       ],
-      "source": "原創練習"
+      "source": "Original practice"
     }
   ]
 }

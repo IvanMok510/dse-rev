@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#7d2a26">
   <title>試硯｜HKDSE 中文、數學、ICT 溫習</title>
-  <meta name="description" content="香港中學文憑試溫習站：十二篇指定文言經典、數學必修部分與資訊及通訊科技。語譯、選擇題、短題目與長題目，進度儲存在本機。">
+  <meta name="description" content="香港中學文憑試溫習站。中國語文以中文顯示；Mathematics 與 ICT 以英文顯示。進度儲存在本機。">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%237d2a26'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-size='16' fill='%23f6f1e7' font-family='serif'%3E硯%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,7 +19,7 @@
     <div class="brand">
       <span class="seal" aria-hidden="true">硯</span>
       <div>
-        <p class="eyebrow">香港中學文憑試 · 溫習室</p>
+        <p class="eyebrow" id="header-eyebrow">香港中學文憑試 · 溫習室</p>
         <h1>試硯</h1>
       </div>
     </div>
@@ -28,9 +28,9 @@
 
   <div class="tablist" role="tablist" aria-label="科目">
     <button type="button" class="tab" role="tab" id="tab-chinese" aria-controls="main" aria-selected="true" data-subject="chinese">中國語文</button>
-    <button type="button" class="tab" role="tab" id="tab-math" aria-controls="main" aria-selected="false" data-subject="math" tabindex="-1">數學</button>
+    <button type="button" class="tab" role="tab" id="tab-math" aria-controls="main" aria-selected="false" data-subject="math" tabindex="-1">Mathematics</button>
     <button type="button" class="tab" role="tab" id="tab-ict" aria-controls="main" aria-selected="false" data-subject="ict" tabindex="-1">ICT</button>
-    <button type="button" class="tab" role="tab" id="tab-overview" aria-controls="main" aria-selected="false" data-subject="overview" tabindex="-1">課程大綱與進度總覽</button>
+    <button type="button" class="tab" role="tab" id="tab-overview" aria-controls="main" aria-selected="false" data-subject="overview" tabindex="-1">大綱 · Overview</button>
   </div>
 
   <div class="filters" id="filters" hidden>
@@ -60,8 +60,8 @@
   </main>
 
   <footer class="site-footer">
-    <p>經典原文依香港高中指定文言範圍的通行文本整理。練習題為原創仿 DSE 題型，並非考評局試卷，亦不代替教師評分。</p>
-    <p>進度只儲存在這部裝置的瀏覽器（localStorage）。數學以 KaTeX 顯示。</p>
+    <p id="footer-note">經典原文依香港高中指定文言範圍的通行文本整理。練習題為原創仿 DSE 題型，並非考評局試卷，亦不代替教師評分。</p>
+    <p id="footer-storage">進度只儲存在這部裝置的瀏覽器。數學以 KaTeX 顯示。</p>
   </footer>
 
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
