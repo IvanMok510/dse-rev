@@ -41,8 +41,6 @@
       emptyTopic: "此課題尚未有題目。",
       noneYet: "尚未有題目",
       eyebrow: "香港中學文憑試 · 溫習室",
-      footer1: "經典原文依香港高中指定文言範圍的通行文本整理。練習題為原創仿 DSE 題型，並非考評局試卷，亦不代替教師評分。",
-      footer2: "進度只儲存在這部裝置的瀏覽器。數學以 KaTeX 顯示。",
       skip: "跳至主要內容",
       title: "試硯｜中國語文",
       extra: "補充",
@@ -78,8 +76,6 @@
       emptyTopic: "No questions in this topic yet.",
       noneYet: "No questions yet",
       eyebrow: "HKDSE · Revision",
-      footer1: "Practice questions are original items in the style of the HKDSE. They are not HKEAA papers and do not replace a teacher's marking.",
-      footer2: "Your progress is stored only in this browser. Mathematics is displayed with KaTeX.",
       skip: "Skip to content",
       title: "試硯 | HKDSE Mathematics and ICT",
       extra: "Extra",
@@ -279,21 +275,9 @@
     const tabs = document.querySelector(".tablist");
     if (tabs) tabs.setAttribute("aria-label", en ? "Subjects" : "科目");
     const eyebrow = $("#header-eyebrow");
-    const foot1 = $("#footer-note");
-    const foot2 = $("#footer-storage");
     const skip = document.querySelector(".skip");
     const pack = en ? COPY.en : COPY.zh;
     if (eyebrow) eyebrow.textContent = overview ? "香港中學文憑試 · HKDSE" : pack.eyebrow;
-    if (foot1) {
-      foot1.textContent = overview
-        ? "中國語文以中文顯示；Mathematics 與 ICT 以英文顯示。練習題為原創題，並非考評局試卷，亦不代替教師評分。"
-        : pack.footer1;
-    }
-    if (foot2) {
-      foot2.textContent = overview
-        ? "進度只儲存在這部裝置的瀏覽器。Progress stays on this device."
-        : pack.footer2;
-    }
     if (skip) skip.textContent = overview ? "跳至主要內容 · Skip to content" : pack.skip;
     document.title = overview ? "試硯｜大綱 · Overview" : pack.title;
   }

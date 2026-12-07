@@ -487,12 +487,51 @@ textarea.answer {
 
 .site-footer {
   max-width: 1180px;
-  margin: 0 auto;
-  padding: 0 1.25rem 2rem;
-  color: var(--muted);
-  font-size: 0.85rem;
+  margin: 1.75rem auto 0;
+  padding: 0 1.25rem 2.4rem;
+  color: var(--ink-soft);
+  font-size: 0.84rem;
+  line-height: 1.62;
+}
+
+.disclaimer {
+  border-top: 1px solid var(--line);
+  padding-top: 1.15rem;
   display: grid;
-  gap: 0.25rem;
+  gap: 0.85rem;
+}
+
+.disclaimer h2 {
+  font-size: 0.98rem;
+  color: var(--ink);
+}
+
+.disclaimer h2 span {
+  margin-left: 0.35rem;
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.disclaimer-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.9rem 1.75rem;
+}
+
+.disclaimer-col {
+  display: grid;
+  gap: 0.45rem;
+  align-content: start;
+}
+
+.disclaimer-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--gold);
 }
 
 :focus-visible {
@@ -519,7 +558,7 @@ textarea.answer {
   .q-list { max-height: none; }
   .practice-layout.has-open .q-list { display: none; }
   .practice-layout:not(.has-open) .q-detail { display: none; }
-  .overview-grid, .compare { grid-template-columns: 1fr; }
+  .overview-grid, .compare, .disclaimer-grid { grid-template-columns: 1fr; }
   .filters { align-items: stretch; }
   .filter-field select { width: 100%; }
 }

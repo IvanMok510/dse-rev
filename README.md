@@ -18,4 +18,18 @@
 
 ## 使用提示
 
-練習題是按文憑試題型編寫的原創題，不是考評局正式試卷，也不能代替老師評分。建議先自己作答，再看參考。
+建議先自己作答，再看參考。
+
+## 免責聲明 / Disclaimer
+
+試硯是非官方的免費溫習資源，與香港考試及評核局、教育局或任何教科書出版社並無隸屬、授權或認可關係。「HKDSE」等名稱僅作識別科目用途。
+
+指定文言經典為古代作品，屬公有領域。本站的語譯、字詞解釋、練習題和評分參考均為學習用途的原創內容，並非考評局試卷、教科書或正式評卷參考，亦不能代替教師評分。
+
+內容只供參考，不保證完整或正確。溫習進度只儲存在這部裝置的瀏覽器。
+
+Shi Yan is an unofficial free study aid. It is not affiliated with, endorsed by, or connected to the Hong Kong Examinations and Assessment Authority (HKEAA), the Education Bureau, or any textbook publisher. Names such as HKDSE are used only to identify the subjects.
+
+The prescribed classical texts are historical works in the public domain. Vernacular translations, notes, practice questions, and marking points on this site are original materials for study. They are not official examination papers or textbook content, and they do not replace a teacher or official marking.
+
+The material is provided for reference only, with no guarantee of completeness or accuracy. Progress is stored only in this device's browser.
