@@ -1,0 +1,57 @@
+name: 題庫排程檢查
+
+# 只使用 GitHub Actions 自動提供的 GITHUB_TOKEN。不要在這裡寫入 PAT 或其他密鑰。
+# 不監聽 pull_request / pull_request_target，因此不會用寫入權限去取出未信任的 PR 程式。
+on:
+  schedule:
+    # 每週一 16:00 UTC。若要改時間，只改這一行 cron。
+    - cron: "0 16 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-update-main
+  cancel-in-progress: false
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: 檢查現有題庫
+        run: node scripts/add_batch.mjs --check
+
+      - name: 題目產生器占位
+        run: node scripts/generate_batch_stub.mjs
+
+      - name: 收錄 data/incoming 裏的批次
+        shell: bash
+        run: |
+          shopt -s nullglob
+          mkdir -p data/incoming/processed
+          for f in data/incoming/*.json; do
+            node scripts/add_batch.mjs "$f"
+            mv "$f" data/incoming/processed/
+          done
+
+      - name: 若題庫有變就提交到 main
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/batches data/incoming
+          if git diff --cached --quiet; then
+            echo "沒有新的題目批次。"
+          else
+            git commit -m "chore: 收錄 incoming 題目批次"
+            git push
+          fi

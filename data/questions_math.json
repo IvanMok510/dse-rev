@@ -1,0 +1,1334 @@
+{
+  "subject": "math",
+  "label": "數學",
+  "description": "香港中學文憑試數學必修部分種子題，並預留延伸單元一、二的課題標籤。",
+  "topics": [
+    {
+      "id": "math-na",
+      "name": "數與代數",
+      "strand": "數與代數",
+      "module": "compulsory",
+      "learningObjectives": [
+        "運用指數定律化簡代數式。",
+        "解二次方程，並用判別式判斷根的性質。",
+        "處理正變、反變及其圖像關係。",
+        "求等差數列、等比數列的通項與首 n 項和。",
+        "解一元一次不等式，並用餘式定理解多項式。"
+      ],
+      "keyFormulas": [
+        {
+          "label": "指數定律",
+          "latex": "a^m\\cdot a^n=a^{m+n},\\quad (a^m)^n=a^{mn},\\quad a^m/a^n=a^{m-n}"
+        },
+        {
+          "label": "二次方程求根公式",
+          "latex": "x=\\dfrac{-b\\pm\\sqrt{b^2-4ac}}{2a}"
+        },
+        {
+          "label": "判別式",
+          "latex": "\\Delta=b^2-4ac"
+        },
+        {
+          "label": "等差數列",
+          "latex": "T_n=a+(n-1)d,\\quad S_n=\\dfrac{n}{2}\\bigl(2a+(n-1)d\\bigr)"
+        },
+        {
+          "label": "等比數列",
+          "latex": "T_n=ar^{n-1},\\quad S_n=\\dfrac{a(r^n-1)}{r-1}\\ (r\\neq 1)"
+        },
+        {
+          "label": "正變與反變",
+          "latex": "y=kx,\\quad y=\\dfrac{k}{x},\\quad y=kx^2,\\quad y=\\dfrac{k}{x^2}"
+        }
+      ],
+      "notes": "種子題集中在必修部分。變分、數列與不等式都是文憑試常見題型。"
+    },
+    {
+      "id": "math-fn",
+      "name": "函數與圖像",
+      "strand": "函數與圖像",
+      "module": "compulsory",
+      "learningObjectives": [
+        "用函數記號求值，並理解定義域。",
+        "描述圖像平移：y=f(x)+k 與 y=f(x-h)。",
+        "用配方法求二次函數的頂點與極值。",
+        "運用指數與對數的互逆關係解簡單方程。"
+      ],
+      "keyFormulas": [
+        {
+          "label": "平移",
+          "latex": "y=f(x)+k\\text{ 向上平移 }k\\text{ 單位},\\quad y=f(x-h)\\text{ 向右平移 }h\\text{ 單位}"
+        },
+        {
+          "label": "二次函數配方",
+          "latex": "y=a(x-h)^2+k\\text{ 的頂點為 }(h,k)"
+        },
+        {
+          "label": "對數定義",
+          "latex": "y=\\log_a x\\iff a^y=x\\ (a>0,\\ a\\neq 1,\\ x>0)"
+        },
+        {
+          "label": "對數運算法則",
+          "latex": "\\log_a(xy)=\\log_a x+\\log_a y,\\quad \\log_a(x^n)=n\\log_a x"
+        }
+      ],
+      "notes": "必修課程把函數圖像、二次函數與指數對數放在同一學習線索。"
+    },
+    {
+      "id": "math-geo",
+      "name": "幾何與求積法",
+      "strand": "幾何與求積法",
+      "module": "compulsory",
+      "learningObjectives": [
+        "運用圓的基本性質，包括半圓上的圓周角與圓內接四邊形。",
+        "由相似比求面積比、體積比。",
+        "計算柱體、球體、扇形的弧長與面積。"
+      ],
+      "keyFormulas": [
+        {
+          "label": "半圓上的圓周角",
+          "latex": "\\text{直徑所對的圓周角}=90^\\circ"
+        },
+        {
+          "label": "圓心角與圓周角",
+          "latex": "\\text{同弧所對圓心角}=2\\times\\text{圓周角}"
+        },
+        {
+          "label": "圓內接四邊形",
+          "latex": "\\text{對角之和}=180^\\circ"
+        },
+        {
+          "label": "相似圖形",
+          "latex": "\\text{面積比}=(\\text{對應邊比})^2"
+        },
+        {
+          "label": "球體",
+          "latex": "V=\\dfrac{4}{3}\\pi r^3,\\quad A=4\\pi r^2"
+        },
+        {
+          "label": "扇形",
+          "latex": "\\text{弧長}=\\dfrac{\\theta}{360^\\circ}\\times 2\\pi r,\\quad \\text{面積}=\\dfrac{\\theta}{360^\\circ}\\times\\pi r^2"
+        }
+      ],
+      "notes": "求積時要寫單位，並註明答案是否以 π 表示。"
+    },
+    {
+      "id": "math-trig",
+      "name": "三角學",
+      "strand": "三角學",
+      "module": "compulsory",
+      "learningObjectives": [
+        "運用正弦、餘弦、正切及同角公式。",
+        "用正弦公式、餘弦公式解三角形。",
+        "用 ½ab sin C 求三角形面積。"
+      ],
+      "keyFormulas": [
+        {
+          "label": "同角公式",
+          "latex": "\\sin^2\\theta+\\cos^2\\theta=1"
+        },
+        {
+          "label": "正弦公式",
+          "latex": "\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}=\\dfrac{c}{\\sin C}"
+        },
+        {
+          "label": "餘弦公式",
+          "latex": "c^2=a^2+b^2-2ab\\cos C"
+        },
+        {
+          "label": "面積",
+          "latex": "\\text{面積}=\\dfrac{1}{2}ab\\sin C"
+        }
+      ],
+      "notes": "文憑試常用度數制。銳角的正弦、餘弦可藉畢氏定理由已知比求出。"
+    },
+    {
+      "id": "math-coord",
+      "name": "坐標幾何",
+      "strand": "坐標幾何",
+      "module": "compulsory",
+      "learningObjectives": [
+        "求斜率、中點、兩點距離及直線方程。",
+        "由一般式求直線斜率。",
+        "把圓的一般式配成圓心半徑式。",
+        "求點到直線的垂直距離。"
+      ],
+      "keyFormulas": [
+        {
+          "label": "斜率",
+          "latex": "m=\\dfrac{y_2-y_1}{x_2-x_1}"
+        },
+        {
+          "label": "中點",
+          "latex": "\\left(\\dfrac{x_1+x_2}{2},\\dfrac{y_1+y_2}{2}\\right)"
+        },
+        {
+          "label": "距離",
+          "latex": "d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}"
+        },
+        {
+          "label": "點到直線距離",
+          "latex": "d=\\dfrac{|Ax_1+By_1+C|}{\\sqrt{A^2+B^2}}"
+        },
+        {
+          "label": "圓",
+          "latex": "(x-h)^2+(y-k)^2=r^2"
+        }
+      ],
+      "notes": "直線一般式 ax+by+c=0 與圓的一般式都要先整理，再讀出幾何量。"
+    },
+    {
+      "id": "math-stat",
+      "name": "統計與概率",
+      "strand": "統計與概率",
+      "module": "compulsory",
+      "learningObjectives": [
+        "求平均數、中位數，並分辨二者。",
+        "用總體標準差描述分散程度。",
+        "計算互斥與獨立事件的概率。",
+        "計算組合數，並理解排列與組合的分別。"
+      ],
+      "keyFormulas": [
+        {
+          "label": "平均數",
+          "latex": "\\bar x=\\dfrac{\\sum x}{n}"
+        },
+        {
+          "label": "總體標準差",
+          "latex": "\\sigma=\\sqrt{\\dfrac{\\sum (x-\\bar x)^2}{n}}"
+        },
+        {
+          "label": "加法法則",
+          "latex": "P(A\\cup B)=P(A)+P(B)-P(A\\cap B)"
+        },
+        {
+          "label": "獨立事件",
+          "latex": "P(A\\cap B)=P(A)P(B)"
+        },
+        {
+          "label": "組合",
+          "latex": "{}^{n}C_{r}=\\dfrac{n!}{r!(n-r)!}"
+        }
+      ],
+      "notes": "本站種子題的標準差按文憑試常用的總體公式，分母為 n。若數據平移，標準差不變。"
+    },
+    {
+      "id": "math-m1-binom",
+      "name": "二項式展開",
+      "strand": "進階：二項式",
+      "module": "m1",
+      "learningObjectives": [
+        "（M1）用二項式定理展開 (a+b)^n，並求指定項。"
+      ],
+      "keyFormulas": [
+        {
+          "label": "二項式定理",
+          "latex": "(a+b)^n=\\sum_{r=0}^{n}{}^{n}C_{r}a^{n-r}b^r"
+        }
+      ],
+      "notes": "延伸單元一的預留課題，種子題庫未附題目，可用批次補上。"
+    },
+    {
+      "id": "math-m1-dist",
+      "name": "概率分布",
+      "strand": "進階：概率",
+      "module": "m1",
+      "learningObjectives": [
+        "（M1）認識二項分布、正態分布的期望與方差。"
+      ],
+      "keyFormulas": [
+        {
+          "label": "二項分布",
+          "latex": "E(X)=np,\\quad \\mathrm{Var}(X)=np(1-p)"
+        }
+      ],
+      "notes": "延伸單元一的預留課題。"
+    },
+    {
+      "id": "math-m2-calc",
+      "name": "微積分",
+      "strand": "進階：微積分",
+      "module": "m2",
+      "learningObjectives": [
+        "（M2）求基本函數的導數與不定積分。"
+      ],
+      "keyFormulas": [
+        {
+          "label": "導數",
+          "latex": "\\dfrac{d}{dx}x^n=nx^{n-1}"
+        },
+        {
+          "label": "不定積分",
+          "latex": "\\int x^n\\,dx=\\dfrac{x^{n+1}}{n+1}+C\\ (n\\neq -1)"
+        }
+      ],
+      "notes": "延伸單元二的預留課題。"
+    },
+    {
+      "id": "math-m2-vec",
+      "name": "向量",
+      "strand": "進階：向量",
+      "module": "m2",
+      "learningObjectives": [
+        "（M2）用向量的內積判斷垂直與計算夾角。"
+      ],
+      "keyFormulas": [
+        {
+          "label": "內積",
+          "latex": "\\mathbf a\\cdot\\mathbf b=|\\mathbf a||\\mathbf b|\\cos\\theta"
+        }
+      ],
+      "notes": "延伸單元二的預留課題。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "math-na-mc-001",
+      "subject": "math",
+      "topicId": "math-na",
+      "topicLabel": "數與代數",
+      "type": "mc",
+      "difficulty": "easy",
+      "stem": "化簡 $\\dfrac{(2a^{2}b^{-3})^{3}}{4a^{-1}b^{2}}$。",
+      "options": {
+        "A": "$\\dfrac{2a^{7}}{b^{11}}$",
+        "B": "$\\dfrac{2a^{5}}{b^{11}}$",
+        "C": "$\\dfrac{8a^{7}}{b^{7}}$",
+        "D": "$2a^{7}b^{11}$"
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "分子：$(2a^{2}b^{-3})^{3}=8a^{6}b^{-9}$。",
+        "除以 $4a^{-1}b^{2}$：係數 $8/4=2$，指數 $a^{6-(-1)}=a^{7}$，$b^{-9-2}=b^{-11}$。",
+        "所以結果是 $\\dfrac{2a^{7}}{b^{11}}$。"
+      ],
+      "explanation": "指數相除時要把分母的指數變號。b 的指數是 -9 減 2，不是 -9 減 -2。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-na-mc-002",
+      "subject": "math",
+      "topicId": "math-na",
+      "topicLabel": "數與代數",
+      "type": "mc",
+      "difficulty": "easy",
+      "stem": "方程 $2x^{2}-7x+3=0$ 的根是",
+      "options": {
+        "A": "$3$ 或 $\\dfrac{1}{2}$",
+        "B": "$-3$ 或 $-\\dfrac{1}{2}$",
+        "C": "$3$ 或 $2$",
+        "D": "$\\dfrac{7}{2}$ 或 $3$"
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "因式分解：$2x^{2}-7x+3=(2x-1)(x-3)$。",
+        "$2x-1=0$ 得 $x=\\dfrac{1}{2}$；$x-3=0$ 得 $x=3$。",
+        "或用求根公式：$\\Delta=49-24=25$，$x=\\dfrac{7\\pm 5}{4}$。"
+      ],
+      "explanation": "先檢查能否因式分解，再核對展開是否回到原式。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-na-mc-003",
+      "subject": "math",
+      "topicId": "math-na",
+      "topicLabel": "數與代數",
+      "type": "mc",
+      "difficulty": "medium",
+      "stem": "$y$ 與 $x^{2}$ 成正變。若 $x=3$ 時 $y=18$，則 $x=5$ 時 $y=$",
+      "options": {
+        "A": "$30$",
+        "B": "$50$",
+        "C": "$90$",
+        "D": "$10$"
+      },
+      "correct": "B",
+      "solutionSteps": [
+        "設 $y=kx^{2}$。$18=k\\cdot 9$，故 $k=2$。",
+        "$x=5$ 時，$y=2\\cdot 25=50$。"
+      ],
+      "explanation": "正變於平方時，變分常數要用 x 的平方去除，不能用 x=3 直接除 18。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-na-mc-004",
+      "subject": "math",
+      "topicId": "math-na",
+      "topicLabel": "數與代數",
+      "type": "mc",
+      "difficulty": "easy",
+      "stem": "等差數列的首項是 $5$，公差是 $3$。第 $15$ 項是",
+      "options": {
+        "A": "$44$",
+        "B": "$47$",
+        "C": "$50$",
+        "D": "$42$"
+      },
+      "correct": "B",
+      "solutionSteps": [
+        "$T_n=a+(n-1)d$。",
+        "$T_{15}=5+(15-1)\\cdot 3=5+42=47$。"
+      ],
+      "explanation": "第 n 項加上的公差個數是 n-1，不是 n。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-na-sq-001",
+      "subject": "math",
+      "topicId": "math-na",
+      "topicLabel": "數與代數",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "解不等式 $3(x-1)\\le 5x+7$，並用區間表示解集。",
+      "solutionSteps": [
+        "展開：$3x-3\\le 5x+7$。",
+        "移項：$3x-5x\\le 7+3$，即 $-2x\\le 10$。",
+        "兩邊除以 $-2$，不等號轉向：$x\\ge -5$。"
+      ],
+      "finalAnswer": "$x\\ge -5$，即 $[-5,\\infty)$。",
+      "explanation": "除以負數時必須把不等號轉向。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-na-sq-002",
+      "subject": "math",
+      "topicId": "math-na",
+      "topicLabel": "數與代數",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "設 $f(x)=x^{3}-4x^{2}+kx+6$。$f(x)$ 除以 $x-2$ 的餘數是 $4$，求 $k$。",
+      "solutionSteps": [
+        "由餘式定理，餘數等於 $f(2)$。",
+        "$f(2)=8-16+2k+6=2k-2$。",
+        "$2k-2=4$，所以 $2k=6$，$k=3$。"
+      ],
+      "finalAnswer": "$k=3$。",
+      "explanation": "多項式除以 x-a 的餘數是 f(a)，不必做長除法。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-na-lq-001",
+      "subject": "math",
+      "topicId": "math-na",
+      "topicLabel": "數與代數",
+      "type": "long",
+      "difficulty": "medium",
+      "stem": "某等差數列的首三項分別是 $2k-1$、$3k+1$、$5k-1$，其中 $k$ 為常數。",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "求 $k$ 的值。",
+          "marks": 2,
+          "solutionSteps": [
+            "等差數列中，兩倍中項等於首尾之和。",
+            "$2(3k+1)=(2k-1)+(5k-1)$。",
+            "$6k+2=7k-2$，故 $k=4$。"
+          ],
+          "answer": "$k=4$。",
+          "markingPoints": [
+            "寫出 $2\\times$ 中項 $=$ 首項 $+$ 第三項（1分）",
+            "解得 $k=4$（1分）"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "求該數列的通項 $T_n$。",
+          "marks": 2,
+          "solutionSteps": [
+            "$k=4$ 時，首三項是 $7$、$13$、$19$，公差 $d=6$。",
+            "$T_n=7+(n-1)\\cdot 6=6n+1$。"
+          ],
+          "answer": "$T_n=6n+1$。",
+          "markingPoints": [
+            "求出首項 $7$ 與公差 $6$（1分）",
+            "寫出通項 $6n+1$（1分）"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "求首 $20$ 項之和。",
+          "marks": 2,
+          "solutionSteps": [
+            "$S_n=\\dfrac{n}{2}\\bigl(2a+(n-1)d\\bigr)$。",
+            "$S_{20}=\\dfrac{20}{2}\\bigl(14+19\\cdot 6\\bigr)=10\\cdot 128=1280$。"
+          ],
+          "answer": "$1280$。",
+          "markingPoints": [
+            "正確代入求和公式（1分）",
+            "得 $1280$（1分）"
+          ]
+        }
+      ],
+      "source": "原創練習"
+    },
+    {
+      "id": "math-fn-mc-001",
+      "subject": "math",
+      "topicId": "math-fn",
+      "topicLabel": "函數與圖像",
+      "type": "mc",
+      "difficulty": "easy",
+      "stem": "若 $f(x)=2x+1$，則 $f(3)-f(-1)=$",
+      "options": {
+        "A": "$6$",
+        "B": "$8$",
+        "C": "$4$",
+        "D": "$10$"
+      },
+      "correct": "B",
+      "solutionSteps": [
+        "$f(3)=7$，$f(-1)=-1$。",
+        "$7-(-1)=8$。"
+      ],
+      "explanation": "減去負數等於加上它的絕對值。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-fn-mc-002",
+      "subject": "math",
+      "topicId": "math-fn",
+      "topicLabel": "函數與圖像",
+      "type": "mc",
+      "difficulty": "medium",
+      "stem": "$y=f(x-2)$ 的圖像，相對 $y=f(x)$ 的圖像是",
+      "options": {
+        "A": "向右平移 $2$ 單位",
+        "B": "向左平移 $2$ 單位",
+        "C": "向上平移 $2$ 單位",
+        "D": "沿 $x$ 軸放大至 $2$ 倍"
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "括號內是 $x-h$ 時，圖像向右平移 $h$ 單位。",
+        "這裏 $h=2$，所以向右平移 $2$ 單位。"
+      ],
+      "explanation": "方向容易記反：x-2 要在 x 較大時才得到原來的函數值，所以圖像向右移。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-fn-mc-003",
+      "subject": "math",
+      "topicId": "math-fn",
+      "topicLabel": "函數與圖像",
+      "type": "mc",
+      "difficulty": "easy",
+      "stem": "函數 $f(x)=\\dfrac{1}{x-2}$ 的定義域是",
+      "options": {
+        "A": "$x\\neq 0$",
+        "B": "$x\\neq 2$",
+        "C": "$x>2$",
+        "D": "所有實數"
+      },
+      "correct": "B",
+      "solutionSteps": [
+        "分母不可為零。",
+        "$x-2\\neq 0$，即 $x\\neq 2$。"
+      ],
+      "explanation": "定義域是使式子有意義的 x 值，不是值域。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-fn-mc-004",
+      "subject": "math",
+      "topicId": "math-fn",
+      "topicLabel": "函數與圖像",
+      "type": "mc",
+      "difficulty": "easy",
+      "stem": "$\\log_{2}8+\\log_{2}4=$",
+      "options": {
+        "A": "$5$",
+        "B": "$6$",
+        "C": "$12$",
+        "D": "$\\log_{2}12$"
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "$\\log_{2}8=3$，因為 $2^{3}=8$。",
+        "$\\log_{2}4=2$，因為 $2^{2}=4$。",
+        "和是 $5$。"
+      ],
+      "explanation": "同底對數相加是真數相乘的對數，3+2=5，而 log2(32)=5，亦可核對。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-fn-sq-001",
+      "subject": "math",
+      "topicId": "math-fn",
+      "topicLabel": "函數與圖像",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "把 $f(x)=x^{2}-4x+1$ 配成 $a(x-h)^{2}+k$，並寫出最小值。",
+      "solutionSteps": [
+        "$f(x)=x^{2}-4x+4-4+1=(x-2)^{2}-3$。",
+        "平方項最小是 $0$，故最小值為 $-3$，在 $x=2$ 時取得。"
+      ],
+      "finalAnswer": "$f(x)=(x-2)^{2}-3$；最小值是 $-3$。",
+      "explanation": "配方時加上又減去一次項係數一半的平方。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-fn-sq-002",
+      "subject": "math",
+      "topicId": "math-fn",
+      "topicLabel": "函數與圖像",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "解方程 $2^{x+1}=16$。",
+      "solutionSteps": [
+        "$16=2^{4}$。",
+        "所以 $x+1=4$，$x=3$。"
+      ],
+      "finalAnswer": "$x=3$。",
+      "explanation": "先把兩邊寫成同底的指數式，再比較指數。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-fn-lq-001",
+      "subject": "math",
+      "topicId": "math-fn",
+      "topicLabel": "函數與圖像",
+      "type": "long",
+      "difficulty": "medium",
+      "stem": "設 $f(x)=x^{2}-6x+5$。",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "把 $f(x)$ 寫成 $a(x-h)^{2}+k$。",
+          "marks": 2,
+          "solutionSteps": [
+            "$f(x)=x^{2}-6x+9-9+5=(x-3)^{2}-4$。"
+          ],
+          "answer": "$f(x)=(x-3)^{2}-4$。",
+          "markingPoints": [
+            "正確完成配方（2分）"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "由此寫出圖像的頂點及對稱軸。",
+          "marks": 2,
+          "solutionSteps": [
+            "頂點是 $(3,-4)$。",
+            "對稱軸是直線 $x=3$。"
+          ],
+          "answer": "頂點 $(3,-4)$，對稱軸 $x=3$。",
+          "markingPoints": [
+            "頂點正確（1分）",
+            "對稱軸正確（1分）"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "解 $f(x)\\le 0$。",
+          "marks": 3,
+          "solutionSteps": [
+            "$(x-3)^{2}-4\\le 0$，$(x-3)^{2}\\le 4$。",
+            "$|x-3|\\le 2$，即 $1\\le x\\le 5$。",
+            "或因式分解 $(x-1)(x-5)\\le 0$。"
+          ],
+          "answer": "$1\\le x\\le 5$。",
+          "markingPoints": [
+            "得出兩根 $1$ 與 $5$（1分）",
+            "判斷兩根之間的區間（1分）",
+            "寫出 $1\\le x\\le 5$（1分）"
+          ]
+        }
+      ],
+      "source": "原創練習"
+    },
+    {
+      "id": "math-geo-mc-001",
+      "subject": "math",
+      "topicId": "math-geo",
+      "topicLabel": "幾何與求積法",
+      "type": "mc",
+      "difficulty": "easy",
+      "stem": "AB 是圓的直徑，C 是圓周上另一點。∠ACB 等於",
+      "options": {
+        "A": "$90^\\circ$",
+        "B": "$45^\\circ$",
+        "C": "$60^\\circ$",
+        "D": "$180^\\circ$"
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "直徑所對的圓周角是直角。",
+        "所以 $\\angle ACB=90^\\circ$。"
+      ],
+      "explanation": "這是半圓上的圓周角定理，與 C 在哪一個半圓上無關，只要 C 在圓周上且 AB 為直徑。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-geo-mc-002",
+      "subject": "math",
+      "topicId": "math-geo",
+      "topicLabel": "幾何與求積法",
+      "type": "mc",
+      "difficulty": "easy",
+      "stem": "圓內接四邊形 $ABCD$ 中，$\\angle A=70^\\circ$。$\\angle C=$",
+      "options": {
+        "A": "$70^\\circ$",
+        "B": "$110^\\circ$",
+        "C": "$20^\\circ$",
+        "D": "$140^\\circ$"
+      },
+      "correct": "B",
+      "solutionSteps": [
+        "圓內接四邊形的對角互補。",
+        "$\\angle C=180^\\circ-70^\\circ=110^\\circ$。"
+      ],
+      "explanation": "對角相加是 180°，不是相等，也不是同旁內角那一套。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-geo-mc-003",
+      "subject": "math",
+      "topicId": "math-geo",
+      "topicLabel": "幾何與求積法",
+      "type": "mc",
+      "difficulty": "easy",
+      "stem": "圓柱的底半徑是 $3\\ \\mathrm{cm}$，高是 $10\\ \\mathrm{cm}$。體積是",
+      "options": {
+        "A": "$90\\pi\\ \\mathrm{cm}^{3}$",
+        "B": "$30\\pi\\ \\mathrm{cm}^{3}$",
+        "C": "$60\\pi\\ \\mathrm{cm}^{3}$",
+        "D": "$180\\pi\\ \\mathrm{cm}^{3}$"
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "$V=\\pi r^{2}h=\\pi\\cdot 9\\cdot 10=90\\pi$。"
+      ],
+      "explanation": "體積用底面積乘高。圓周長 2πr 不應拿來乘高，那是側面積的算法。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-geo-mc-004",
+      "subject": "math",
+      "topicId": "math-geo",
+      "topicLabel": "幾何與求積法",
+      "type": "mc",
+      "difficulty": "medium",
+      "stem": "兩個相似三角形的對應邊比是 $2:3$。它們的面積比是",
+      "options": {
+        "A": "$2:3$",
+        "B": "$4:9$",
+        "C": "$8:27$",
+        "D": "$3:2$"
+      },
+      "correct": "B",
+      "solutionSteps": [
+        "相似圖形的面積比等於對應邊比的平方。",
+        "$(2/3)^{2}=4/9$。"
+      ],
+      "explanation": "體積比才是邊比的立方。平面圖形用平方。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-geo-sq-001",
+      "subject": "math",
+      "topicId": "math-geo",
+      "topicLabel": "幾何與求積法",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "球的半徑是 $6\\ \\mathrm{cm}$。求體積及表面面積，答案以 $\\pi$ 表示。",
+      "solutionSteps": [
+        "體積 $=\\dfrac{4}{3}\\pi r^{3}=\\dfrac{4}{3}\\pi\\cdot 216=288\\pi$。",
+        "表面面積 $=4\\pi r^{2}=4\\pi\\cdot 36=144\\pi$。"
+      ],
+      "finalAnswer": "體積 $288\\pi\\ \\mathrm{cm}^{3}$，表面面積 $144\\pi\\ \\mathrm{cm}^{2}$。",
+      "explanation": "r^3 是 216，不是 36。表面面積才用 r 的平方。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-geo-sq-002",
+      "subject": "math",
+      "topicId": "math-geo",
+      "topicLabel": "幾何與求積法",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "扇形的半徑是 $9\\ \\mathrm{cm}$，圓心角是 $120^\\circ$。求弧長及面積，答案以 $\\pi$ 表示。",
+      "solutionSteps": [
+        "弧長 $=\\dfrac{120}{360}\\times 2\\pi\\cdot 9=6\\pi$。",
+        "面積 $=\\dfrac{120}{360}\\times\\pi\\cdot 81=27\\pi$。"
+      ],
+      "finalAnswer": "弧長 $6\\pi\\ \\mathrm{cm}$，面積 $27\\pi\\ \\mathrm{cm}^{2}$。",
+      "explanation": "120° 是全圓的三分之一。弧長是圓周的三分之一，面積是圓面積的三分之一。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-geo-lq-001",
+      "subject": "math",
+      "topicId": "math-geo",
+      "topicLabel": "幾何與求積法",
+      "type": "long",
+      "difficulty": "medium",
+      "stem": "AB 是圓的直徑，C 在圓周上，$O$ 是圓心，且 $\\angle BAC=35^\\circ$。",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "求 $\\angle ACB$。",
+          "marks": 1,
+          "solutionSteps": [
+            "AB 是直徑，直徑所對的圓周角是直角。",
+            "$\\angle ACB=90^\\circ$。"
+          ],
+          "answer": "$90^\\circ$。",
+          "markingPoints": [
+            "寫出半圓上的圓周角是 $90^\\circ$（1分）"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "求 $\\angle ABC$。",
+          "marks": 2,
+          "solutionSteps": [
+            "三角形內角和是 $180^\\circ$。",
+            "$\\angle ABC=180^\\circ-90^\\circ-35^\\circ=55^\\circ$。"
+          ],
+          "answer": "$55^\\circ$。",
+          "markingPoints": [
+            "用內角和（1分）",
+            "得 $55^\\circ$（1分）"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "求圓心角 $\\angle AOC$。",
+          "marks": 2,
+          "solutionSteps": [
+            "$\\angle ABC$ 與 $\\angle AOC$ 對同一段弧 AC。",
+            "圓心角是圓周角的兩倍，所以 $\\angle AOC=2\\times 55^\\circ=110^\\circ$。"
+          ],
+          "answer": "$110^\\circ$。",
+          "markingPoints": [
+            "指出同弧的圓心角是圓周角的兩倍（1分）",
+            "得 $110^\\circ$（1分）"
+          ]
+        }
+      ],
+      "source": "原創練習"
+    },
+    {
+      "id": "math-trig-mc-001",
+      "subject": "math",
+      "topicId": "math-trig",
+      "topicLabel": "三角學",
+      "type": "mc",
+      "difficulty": "easy",
+      "stem": "$\\sin^{2}40^\\circ+\\cos^{2}40^\\circ=$",
+      "options": {
+        "A": "$0$",
+        "B": "$1$",
+        "C": "$2$",
+        "D": "$\\sin 80^\\circ$"
+      },
+      "correct": "B",
+      "solutionSteps": [
+        "同角公式：$\\sin^{2}\\theta+\\cos^{2}\\theta=1$。",
+        "與角度是不是 $40^\\circ$ 無關。"
+      ],
+      "explanation": "不要把這條公式和二倍角 sin 2θ = 2 sinθ cosθ 混淆。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-trig-mc-002",
+      "subject": "math",
+      "topicId": "math-trig",
+      "topicLabel": "三角學",
+      "type": "mc",
+      "difficulty": "medium",
+      "stem": "在 $\\triangle ABC$ 中，$a=8$，$\\angle A=30^\\circ$，$\\angle B=45^\\circ$。用正弦公式，$b=$",
+      "options": {
+        "A": "$8\\sqrt{2}$",
+        "B": "$4\\sqrt{2}$",
+        "C": "$16$",
+        "D": "$8\\sqrt{3}$"
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "$\\dfrac{b}{\\sin 45^\\circ}=\\dfrac{8}{\\sin 30^\\circ}$。",
+        "$b=8\\cdot\\dfrac{\\sqrt{2}/2}{1/2}=8\\sqrt{2}$。"
+      ],
+      "explanation": "正弦公式是邊與對角的正弦成比例，不要把 8 乘到 sin 30° 上。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-trig-mc-003",
+      "subject": "math",
+      "topicId": "math-trig",
+      "topicLabel": "三角學",
+      "type": "mc",
+      "difficulty": "easy",
+      "stem": "$\\tan 45^\\circ+\\cos 60^\\circ=$",
+      "options": {
+        "A": "$1$",
+        "B": "$\\dfrac{3}{2}$",
+        "C": "$\\dfrac{1}{2}$",
+        "D": "$2$"
+      },
+      "correct": "B",
+      "solutionSteps": [
+        "$\\tan 45^\\circ=1$，$\\cos 60^\\circ=\\dfrac{1}{2}$。",
+        "和是 $\\dfrac{3}{2}$。"
+      ],
+      "explanation": "特殊角要記熟：30°、45°、60° 的正弦、餘弦、正切。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-trig-mc-004",
+      "subject": "math",
+      "topicId": "math-trig",
+      "topicLabel": "三角學",
+      "type": "mc",
+      "difficulty": "easy",
+      "stem": "$\\theta$ 是銳角，且 $\\cos\\theta=\\dfrac{3}{5}$。$\\sin\\theta=$",
+      "options": {
+        "A": "$\\dfrac{4}{5}$",
+        "B": "$\\dfrac{3}{4}$",
+        "C": "$\\dfrac{5}{4}$",
+        "D": "$\\dfrac{5}{3}$"
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "$\\sin^{2}\\theta=1-\\cos^{2}\\theta=1-\\dfrac{9}{25}=\\dfrac{16}{25}$。",
+        "$\\theta$ 是銳角，正弦為正，所以 $\\sin\\theta=\\dfrac{4}{5}$。"
+      ],
+      "explanation": "3-4-5 直角三角形：鄰邊 3、斜邊 5，對邊就是 4。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-trig-sq-001",
+      "subject": "math",
+      "topicId": "math-trig",
+      "topicLabel": "三角學",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "在 $\\triangle ABC$ 中，$a=7$、$b=8$、$\\angle C=60^\\circ$。求 $c^{2}$，並寫出 $c$。",
+      "solutionSteps": [
+        "餘弦公式：$c^{2}=a^{2}+b^{2}-2ab\\cos C$。",
+        "$c^{2}=49+64-2\\cdot 7\\cdot 8\\cdot \\dfrac{1}{2}=113-56=57$。",
+        "$c=\\sqrt{57}$。"
+      ],
+      "finalAnswer": "$c^{2}=57$，$c=\\sqrt{57}$。",
+      "explanation": "夾角是 60° 時，cos 60° = 1/2，所以減去的是 ab，不是 2ab。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-trig-sq-002",
+      "subject": "math",
+      "topicId": "math-trig",
+      "topicLabel": "三角學",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "三角形的兩邊長 $10\\ \\mathrm{cm}$ 和 $6\\ \\mathrm{cm}$，夾角是 $30^\\circ$。求面積。",
+      "solutionSteps": [
+        "面積 $=\\dfrac{1}{2}ab\\sin C=\\dfrac{1}{2}\\cdot 10\\cdot 6\\cdot \\sin 30^\\circ$。",
+        "$=30\\cdot \\dfrac{1}{2}=15$。"
+      ],
+      "finalAnswer": "$15\\ \\mathrm{cm}^{2}$。",
+      "explanation": "公式用的是夾角，不是另外一個角。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-trig-lq-001",
+      "subject": "math",
+      "topicId": "math-trig",
+      "topicLabel": "三角學",
+      "type": "long",
+      "difficulty": "medium",
+      "stem": "在 $\\triangle ABC$ 中，$AB=13\\ \\mathrm{cm}$，$AC=14\\ \\mathrm{cm}$，$BC=15\\ \\mathrm{cm}$。",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "用餘弦公式求 $\\cos A$。",
+          "marks": 3,
+          "solutionSteps": [
+            "設 $a=BC=15$、$b=AC=14$、$c=AB=13$。",
+            "$\\cos A=\\dfrac{b^{2}+c^{2}-a^{2}}{2bc}=\\dfrac{196+169-225}{2\\cdot 14\\cdot 13}=\\dfrac{140}{364}=\\dfrac{5}{13}$。"
+          ],
+          "answer": "$\\cos A=\\dfrac{5}{13}$。",
+          "markingPoints": [
+            "正確寫出餘弦公式（1分）",
+            "代入正確的邊（1分）",
+            "得 $\\dfrac{5}{13}$（1分）"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "求 $\\sin A$。",
+          "marks": 2,
+          "solutionSteps": [
+            "$A$ 是三角形內角且餘弦為正，故 $A$ 為銳角。",
+            "$\\sin A=\\sqrt{1-\\dfrac{25}{169}}=\\sqrt{\\dfrac{144}{169}}=\\dfrac{12}{13}$。"
+          ],
+          "answer": "$\\sin A=\\dfrac{12}{13}$。",
+          "markingPoints": [
+            "用同角公式（1分）",
+            "取正值 $\\dfrac{12}{13}$（1分）"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "求三角形面積。",
+          "marks": 2,
+          "solutionSteps": [
+            "面積 $=\\dfrac{1}{2}bc\\sin A=\\dfrac{1}{2}\\cdot 14\\cdot 13\\cdot \\dfrac{12}{13}=84$。"
+          ],
+          "answer": "$84\\ \\mathrm{cm}^{2}$。",
+          "markingPoints": [
+            "使用 $\\dfrac{1}{2}bc\\sin A$（1分）",
+            "得 $84\\ \\mathrm{cm}^{2}$（1分）"
+          ]
+        }
+      ],
+      "source": "原創練習"
+    },
+    {
+      "id": "math-coord-mc-001",
+      "subject": "math",
+      "topicId": "math-coord",
+      "topicLabel": "坐標幾何",
+      "type": "mc",
+      "difficulty": "easy",
+      "stem": "$A(1,2)$、$B(5,5)$。直線 $AB$ 的斜率是",
+      "options": {
+        "A": "$\\dfrac{3}{4}$",
+        "B": "$\\dfrac{4}{3}$",
+        "C": "$\\dfrac{3}{5}$",
+        "D": "$1$"
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "$m=\\dfrac{5-2}{5-1}=\\dfrac{3}{4}$。"
+      ],
+      "explanation": "斜率是縱向改變除以橫向改變，分子分母不要對調。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-coord-mc-002",
+      "subject": "math",
+      "topicId": "math-coord",
+      "topicLabel": "坐標幾何",
+      "type": "mc",
+      "difficulty": "easy",
+      "stem": "$A(1,2)$ 與 $B(5,5)$ 的中點是",
+      "options": {
+        "A": "$\\left(3,\\dfrac{7}{2}\\right)$",
+        "B": "$\\left(4,\\dfrac{7}{2}\\right)$",
+        "C": "$(3,3)$",
+        "D": "$(6,7)$"
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "中點 $=\\left(\\dfrac{1+5}{2},\\dfrac{2+5}{2}\\right)=\\left(3,\\dfrac{7}{2}\\right)$。"
+      ],
+      "explanation": "中點是平均，不是兩坐標相加而不除以 2。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-coord-mc-003",
+      "subject": "math",
+      "topicId": "math-coord",
+      "topicLabel": "坐標幾何",
+      "type": "mc",
+      "difficulty": "medium",
+      "stem": "直線 $2x-3y+6=0$ 的斜率是",
+      "options": {
+        "A": "$\\dfrac{2}{3}$",
+        "B": "$-\\dfrac{2}{3}$",
+        "C": "$\\dfrac{3}{2}$",
+        "D": "$-\\dfrac{3}{2}$"
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "改寫成 $y=\\dfrac{2}{3}x+2$。",
+        "斜率是 $\\dfrac{2}{3}$。"
+      ],
+      "explanation": "一般式 ax+by+c=0 的斜率是 -a/b。這裏 -2/(-3)=2/3。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-coord-mc-004",
+      "subject": "math",
+      "topicId": "math-coord",
+      "topicLabel": "坐標幾何",
+      "type": "mc",
+      "difficulty": "easy",
+      "stem": "點 $(2,-1)$ 與原點的距離是",
+      "options": {
+        "A": "$\\sqrt{5}$",
+        "B": "$5$",
+        "C": "$3$",
+        "D": "$\\sqrt{3}$"
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "$d=\\sqrt{2^{2}+(-1)^{2}}=\\sqrt{5}$。"
+      ],
+      "explanation": "負坐標先平方，距離一定非負。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-coord-sq-001",
+      "subject": "math",
+      "topicId": "math-coord",
+      "topicLabel": "坐標幾何",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "求通過 $(1,4)$、斜率為 $-2$ 的直線的一般式。",
+      "solutionSteps": [
+        "點斜式：$y-4=-2(x-1)$。",
+        "$y-4=-2x+2$。",
+        "$2x+y-6=0$。"
+      ],
+      "finalAnswer": "$2x+y-6=0$。",
+      "explanation": "一般式通常把 x 項寫成正係數，並把常數移到左邊。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-coord-sq-002",
+      "subject": "math",
+      "topicId": "math-coord",
+      "topicLabel": "坐標幾何",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "圓的方程是 $x^{2}+y^{2}-4x+6y-12=0$。求圓心及半徑。",
+      "solutionSteps": [
+        "配方：$(x-2)^{2}-4+(y+3)^{2}-9-12=0$。",
+        "$(x-2)^{2}+(y+3)^{2}=25$。",
+        "圓心 $(2,-3)$，半徑 $5$。"
+      ],
+      "finalAnswer": "圓心 $(2,-3)$，半徑 $5$。",
+      "explanation": "y 項是 +6y，配方後是 (y+3)^2，圓心的 y 坐標是 -3。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-coord-lq-001",
+      "subject": "math",
+      "topicId": "math-coord",
+      "topicLabel": "坐標幾何",
+      "type": "long",
+      "difficulty": "medium",
+      "stem": "直線 $L$ 通過 $A(0,3)$ 及 $B(6,0)$。",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "求 $L$ 的一般式。",
+          "marks": 2,
+          "solutionSteps": [
+            "斜率 $m=\\dfrac{0-3}{6-0}=-\\dfrac{1}{2}$。",
+            "$y-3=-\\dfrac{1}{2}x$，即 $x+2y-6=0$。"
+          ],
+          "answer": "$x+2y-6=0$。",
+          "markingPoints": [
+            "斜率正確（1分）",
+            "一般式正確（1分）"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "求 $L$ 與兩軸所圍三角形的面積。",
+          "marks": 2,
+          "solutionSteps": [
+            "$x$ 截距是 $6$，$y$ 截距是 $3$。",
+            "面積 $=\\dfrac{1}{2}\\times 6\\times 3=9$。"
+          ],
+          "answer": "$9$。",
+          "markingPoints": [
+            "兩個截距正確（1分）",
+            "面積為 $9$（1分）"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "求 $C(2,5)$ 到 $L$ 的距離。",
+          "marks": 3,
+          "solutionSteps": [
+            "距離 $=\\dfrac{|2+2\\cdot 5-6|}{\\sqrt{1^{2}+2^{2}}}=\\dfrac{6}{\\sqrt{5}}=\\dfrac{6\\sqrt{5}}{5}$。"
+          ],
+          "answer": "$\\dfrac{6\\sqrt{5}}{5}$。",
+          "markingPoints": [
+            "代入點到直線公式（1分）",
+            "分子絕對值為 $6$（1分）",
+            "有理化得 $\\dfrac{6\\sqrt{5}}{5}$（1分）"
+          ]
+        }
+      ],
+      "source": "原創練習"
+    },
+    {
+      "id": "math-stat-mc-001",
+      "subject": "math",
+      "topicId": "math-stat",
+      "topicLabel": "統計與概率",
+      "type": "mc",
+      "difficulty": "easy",
+      "stem": "數據 $2,5,5,8,10$ 的平均數是",
+      "options": {
+        "A": "$5$",
+        "B": "$6$",
+        "C": "$5.5$",
+        "D": "$8$"
+      },
+      "correct": "B",
+      "solutionSteps": [
+        "總和 $=30$，平均數 $=30/5=6$。"
+      ],
+      "explanation": "平均數受每一個數據影響。這裏它和中位數不同。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-stat-mc-002",
+      "subject": "math",
+      "topicId": "math-stat",
+      "topicLabel": "統計與概率",
+      "type": "mc",
+      "difficulty": "easy",
+      "stem": "數據 $2,5,5,8,10$ 的中位數是",
+      "options": {
+        "A": "$5$",
+        "B": "$6$",
+        "C": "$8$",
+        "D": "$2$"
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "已按大小排列，共 5 個數據，中位數是第 3 個，即 5。"
+      ],
+      "explanation": "奇數個數據時，中位數是正中一個，不必再平均。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-stat-mc-003",
+      "subject": "math",
+      "topicId": "math-stat",
+      "topicLabel": "統計與概率",
+      "type": "mc",
+      "difficulty": "easy",
+      "stem": "袋中有 $3$ 個紅球和 $2$ 個藍球。隨機抽出一球，抽到紅球的概率是",
+      "options": {
+        "A": "$\\dfrac{3}{5}$",
+        "B": "$\\dfrac{2}{5}$",
+        "C": "$\\dfrac{3}{2}$",
+        "D": "$\\dfrac{1}{2}$"
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "總數是 $5$，紅球 $3$ 個，概率 $=\\dfrac{3}{5}$。"
+      ],
+      "explanation": "概率是有利結果除以所有可能結果，不會大於 1。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-stat-mc-004",
+      "subject": "math",
+      "topicId": "math-stat",
+      "topicLabel": "統計與概率",
+      "type": "mc",
+      "difficulty": "medium",
+      "stem": "從 $5$ 人中選出 $2$ 人的組合數 ${}^{5}C_{2}=$",
+      "options": {
+        "A": "$10$",
+        "B": "$20$",
+        "C": "$5$",
+        "D": "$25$"
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "${}^{5}C_{2}=\\dfrac{5!}{2!\\,3!}=\\dfrac{5\\times 4}{2}=10$。"
+      ],
+      "explanation": "組合不計次序。若問排列，才是 5×4=20。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-stat-sq-001",
+      "subject": "math",
+      "topicId": "math-stat",
+      "topicLabel": "統計與概率",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "數據 $4,6,8$。求平均數，以及總體標準差 $\\sigma=\\sqrt{\\dfrac{\\sum(x-\\bar x)^{2}}{n}}$。",
+      "solutionSteps": [
+        "平均數 $=(4+6+8)/3=6$。",
+        "偏差是 $-2,0,2$，平方和是 $8$。",
+        "方差 $=8/3$，標準差 $=\\sqrt{8/3}=\\dfrac{2\\sqrt{6}}{3}$。"
+      ],
+      "finalAnswer": "平均數 $6$，標準差 $\\dfrac{2\\sqrt{6}}{3}$。",
+      "explanation": "分母是數據個數 n。化簡時把根號內的 8/3 寫成 24/9，再開方。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-stat-sq-002",
+      "subject": "math",
+      "topicId": "math-stat",
+      "topicLabel": "統計與概率",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "$A$ 與 $B$ 獨立，$P(A)=0.4$，$P(B)=0.5$。求 $P(A\\cap B)$ 及 $P(A\\cup B)$。",
+      "solutionSteps": [
+        "獨立，所以 $P(A\\cap B)=0.4\\times 0.5=0.2$。",
+        "$P(A\\cup B)=0.4+0.5-0.2=0.7$。"
+      ],
+      "finalAnswer": "$P(A\\cap B)=0.2$，$P(A\\cup B)=0.7$。",
+      "explanation": "獨立才能把概率相乘。加法法則仍然要減去交集，避免重複計算。",
+      "source": "原創練習"
+    },
+    {
+      "id": "math-stat-lq-001",
+      "subject": "math",
+      "topicId": "math-stat",
+      "topicLabel": "統計與概率",
+      "type": "long",
+      "difficulty": "medium",
+      "stem": "某班 $6$ 名學生的測驗分數是 $6,8,8,10,12,16$。",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "求平均數及中位數。",
+          "marks": 2,
+          "solutionSteps": [
+            "總和 $=60$，平均數 $=10$。",
+            "排序後正中兩數是 $8$ 和 $10$，中位數 $=9$。"
+          ],
+          "answer": "平均數 $10$，中位數 $9$。",
+          "markingPoints": [
+            "平均數 $10$（1分）",
+            "中位數 $9$（1分）"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "求總體方差及標準差。方差 $=\\dfrac{\\sum(x-\\bar x)^{2}}{n}$。",
+          "marks": 3,
+          "solutionSteps": [
+            "偏差：$-4,-2,-2,0,2,6$。",
+            "平方和 $=16+4+4+0+4+36=64$。",
+            "方差 $=64/6=\\dfrac{32}{3}$，標準差 $=\\sqrt{\\dfrac{32}{3}}=\\dfrac{4\\sqrt{6}}{3}$。"
+          ],
+          "answer": "方差 $\\dfrac{32}{3}$，標準差 $\\dfrac{4\\sqrt{6}}{3}$。",
+          "markingPoints": [
+            "平方和 $64$（1分）",
+            "方差 $\\dfrac{32}{3}$（1分）",
+            "標準差 $\\dfrac{4\\sqrt{6}}{3}$（1分）"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "若每名學生的分數都加 $4$ 分，新的平均數和標準差各是多少？請說明理由。",
+          "marks": 3,
+          "solutionSteps": [
+            "每個數據加 $4$，平均數也加 $4$，新平均數是 $14$。",
+            "全體數據平移不改變分散程度，標準差仍是 $\\dfrac{4\\sqrt{6}}{3}$。"
+          ],
+          "answer": "新平均數 $14$，標準差不變，仍是 $\\dfrac{4\\sqrt{6}}{3}$。",
+          "markingPoints": [
+            "新平均數 $14$（1分）",
+            "指出標準差不變（1分）",
+            "理由是整體平移不改變偏差（1分）"
+          ]
+        }
+      ],
+      "source": "原創練習"
+    }
+  ]
+}

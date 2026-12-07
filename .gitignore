@@ -1,0 +1,34 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.swp
+*~
+
+node_modules/
+
+# Secrets and credentials. Never commit these.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+id_ecdsa
+id_ecdsa.*
+credentials
+credentials.json
+credentials.*
+secrets/
+.secrets/
+
+# Editor and agent local state
+.cursor/
+.vscode/
+
+data/incoming/processed/
