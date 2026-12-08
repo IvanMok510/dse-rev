@@ -1,6 +1,7 @@
 {
   "version": 1,
   "batches": [
-    "sample_batch.json"
+    "sample_batch.json",
+    "daily_2026-12-08.json"
   ]
 }
