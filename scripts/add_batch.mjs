@@ -6,9 +6,12 @@
  *   node scripts/add_batch.mjs --check
  *
  * A batch file is either `{ "questions": [ ... ] }` or a bare array.
- * Duplicate ids are skipped. Schema errors are fatal: nothing is written.
- * Exit 0 when a valid batch is applied, or when every new id was a duplicate.
- * Exit 1 on fatal validation errors.
+ * Duplicate ids are skipped. These are fatal and nothing is written:
+ * schema errors, unknown topicIds, Chinese translation sourceText that
+ * matches an earlier question after norm(), Math/ICT stems that match after
+ * collapsing whitespace, and translation keywords that never appear in
+ * standardTranslation. Exit 0 when a valid batch is applied, or when every
+ * new id was a duplicate. Exit 1 on fatal validation errors.
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -56,7 +59,41 @@ function nonEmpty(value) {
   return typeof value === "string" && value.trim().length > 0;
 }
 
-function validateQuestion(q, index) {
+// Keep in step with app.js norm(): strip whitespace, then common Chinese and
+// English punctuation. Used for translation sourceText and keyword self-checks.
+function norm(s) {
+  return String(s || "").replace(/\s+/g, "").replace(/[，。、；：「」『』（）(),.！？!?]/g, "");
+}
+
+function collapseWs(s) {
+  return String(s || "").replace(/\s+/g, " ").trim();
+}
+
+function looseStem(s) {
+  return collapseWs(s).toLowerCase().replace(/[，。、；：「」『』（）(),.！？!?'"“”]/g, "");
+}
+
+function topicSet(file, select) {
+  try {
+    if (!fs.existsSync(file)) return null;
+    const payload = readJson(file);
+    const items = select(payload);
+    if (!Array.isArray(items)) return new Set();
+    return new Set(items.map((item) => (item && nonEmpty(item.id) ? item.id : null)).filter(Boolean));
+  } catch {
+    return null;
+  }
+}
+
+function loadTopicIds() {
+  return {
+    chinese: topicSet(path.join(dataDir, "chinese_12_texts.json"), (payload) => payload && payload.texts),
+    math: topicSet(path.join(dataDir, "questions_math.json"), (payload) => payload && payload.topics),
+    ict: topicSet(path.join(dataDir, "questions_ict.json"), (payload) => payload && payload.topics),
+  };
+}
+
+function validateQuestion(q, index, topicIds) {
   const where = "第 " + (index + 1) + " 題" + (q && q.id ? "（" + q.id + "）" : "");
   const errors = [];
   if (!q || typeof q !== "object" || Array.isArray(q)) {
@@ -70,6 +107,12 @@ function validateQuestion(q, index) {
   if (!TYPES.has(q.type)) errors.push(where + "的 type 必須是 translation、mc、short 或 long。");
   if (!nonEmpty(q.stem)) errors.push(where + "缺少 stem。");
   if (!nonEmpty(q.topicId)) errors.push(where + "缺少 topicId。");
+  else if (topicIds && SUBJECTS.has(q.subject)) {
+    const known = topicIds[q.subject];
+    if (known && !known.has(q.topicId)) {
+      errors.push(where + "的 topicId「" + q.topicId + "」不在該科課題清單中。");
+    }
+  }
   if (!nonEmpty(q.topicLabel)) errors.push(where + "缺少 topicLabel。");
   if (q.difficulty != null && !["easy", "medium", "hard"].includes(q.difficulty)) {
     errors.push(where + "的 difficulty 必須是 easy、medium 或 hard。");
@@ -128,11 +171,63 @@ function validateQuestion(q, index) {
           if (!nonEmpty(pt)) errors.push(where + "的得分點 " + (i + 1) + " 為空。");
         } else if (!pt || typeof pt !== "object" || !nonEmpty(pt.point)) {
           errors.push(where + "的得分點 " + (i + 1) + " 必須是字串或 { point }。");
+        } else if (Array.isArray(pt.keywords) && pt.keywords.length > 0) {
+          const std = norm(q.standardTranslation);
+          const hit = pt.keywords.some((k) => typeof k === "string" && norm(k) && std.includes(norm(k)));
+          if (!hit) {
+            errors.push(where + "的得分點 " + (i + 1) + " 有 keywords，但沒有任何一個出現在 standardTranslation。");
+          }
         }
       });
     }
   }
   return errors;
+}
+
+function freshContentState() {
+  return { sources: new Map(), stems: new Map(), loose: new Map(), errors: [], warnings: [] };
+}
+
+function owned(origin) {
+  return origin === "本批次" ? "本批次" : origin + " ";
+}
+
+function noteContent(q, origin, state, report) {
+  if (!q || typeof q !== "object") return;
+  const id = q.id || "（無 id）";
+  const here = id + "（" + origin + "）";
+
+  if (q.subject === "chinese" && q.type === "translation" && nonEmpty(q.sourceText)) {
+    const key = norm(q.sourceText);
+    if (state.sources.has(key)) {
+      if (report) {
+        state.errors.push(owned(origin) + "的語譯原文與既有題目重複：" + id + "（亦見於 " + state.sources.get(key) + "）");
+      }
+    } else {
+      state.sources.set(key, here);
+    }
+  }
+
+  if ((q.subject === "math" || q.subject === "ict") && nonEmpty(q.stem)) {
+    const exact = q.subject + "\n" + collapseWs(q.stem);
+    const loose = q.subject + "\n" + looseStem(q.stem);
+    if (state.stems.has(exact)) {
+      if (report) {
+        state.errors.push(owned(origin) + "的題幹與既有題目重複：" + id + "（亦見於 " + state.stems.get(exact) + "）");
+      }
+    } else {
+      state.stems.set(exact, here);
+      if (loose.trim()) {
+        if (state.loose.has(loose)) {
+          if (report) {
+            state.warnings.push(owned(origin) + "的題幹與 " + state.loose.get(loose) + " 在忽略標點與大小寫後相同：" + id);
+          }
+        } else {
+          state.loose.set(loose, here);
+        }
+      }
+    }
+  }
 }
 
 function loadManifest() {
@@ -144,36 +239,40 @@ function loadManifest() {
   return manifest;
 }
 
-function existingIds(excludeFile) {
-  const found = new Map();
-  const add = (id, origin) => {
-    if (!found.has(id)) found.set(id, origin);
-  };
+function eachExistingQuestion(excludeFile, visit) {
   for (const name of CORE_FILES) {
     const file = path.join(dataDir, name);
     if (!fs.existsSync(file)) continue;
-    const payload = readJson(file);
-    asQuestions(payload, name).forEach((q) => {
-      if (q && q.id) add(q.id, name);
-    });
+    asQuestions(readJson(file), name).forEach((q) => visit(q, name));
   }
   const manifest = loadManifest();
   for (const name of manifest.batches) {
     if (excludeFile && name === excludeFile) continue;
     const file = path.join(batchDir, name);
     if (!fs.existsSync(file)) continue;
-    const payload = readJson(file);
-    asQuestions(payload, name).forEach((q) => {
-      if (q && q.id) add(q.id, "batches/" + name);
-    });
+    asQuestions(readJson(file), name).forEach((q) => visit(q, "batches/" + name));
   }
+}
+
+function existingIds(excludeFile) {
+  const found = new Map();
+  eachExistingQuestion(excludeFile, (q, origin) => {
+    if (q && q.id && !found.has(q.id)) found.set(q.id, origin);
+  });
   return found;
+}
+
+function contentStateFromExisting(excludeFile) {
+  const state = freshContentState();
+  eachExistingQuestion(excludeFile, (q, origin) => noteContent(q, origin, state, false));
+  return state;
 }
 
 function tally(list) {
   const bySubject = {};
   const byType = {};
   for (const q of list) {
+    if (!q || typeof q !== "object") continue;
     bySubject[q.subject] = (bySubject[q.subject] || 0) + 1;
     byType[q.type] = (byType[q.type] || 0) + 1;
   }
@@ -186,6 +285,11 @@ function formatMap(map) {
   return keys.map((k) => k + " " + map[k]).join("，");
 }
 
+function printErrors(errors) {
+  console.error("驗證失敗，未寫入任何檔案：");
+  errors.forEach((msg) => console.error(" - " + msg));
+}
+
 function safeBase(filePath) {
   const base = path.basename(filePath).replace(/[^A-Za-z0-9._-]/g, "_");
   const withExt = base.toLowerCase().endsWith(".json") ? base : base + ".json";
@@ -196,6 +300,9 @@ function safeBase(filePath) {
 function checkBanks() {
   const errors = [];
   const seen = new Map();
+  const content = freshContentState();
+  const topicIds = loadTopicIds();
+  const all = [];
   let questionCount = 0;
   for (const name of CORE_FILES) {
     const file = path.join(dataDir, name);
@@ -219,7 +326,9 @@ function checkBanks() {
     }
     questions.forEach((q, i) => {
       questionCount += 1;
-      validateQuestion(q, i).forEach((msg) => errors.push(name + " " + msg));
+      all.push(q);
+      validateQuestion(q, i, topicIds).forEach((msg) => errors.push(name + " " + msg));
+      noteContent(q, name, content, true);
       if (q && q.id) {
         if (seen.has(q.id)) errors.push(name + " 的 id 重複：" + q.id + "（亦見於 " + seen.get(q.id) + "）");
         else seen.set(q.id, name);
@@ -262,7 +371,9 @@ function checkBanks() {
       const questions = asQuestions(readJson(file), name);
       questions.forEach((q, i) => {
         questionCount += 1;
-        validateQuestion(q, i).forEach((msg) => errors.push(name + " " + msg));
+        all.push(q);
+        validateQuestion(q, i, topicIds).forEach((msg) => errors.push(name + " " + msg));
+        noteContent(q, "batches/" + name, content, true);
         if (q && q.id) {
           if (seen.has(q.id)) errors.push(name + " 的 id 與既有題目重複：" + q.id + "（" + seen.get(q.id) + "）");
           else seen.set(q.id, "batches/" + name);
@@ -272,12 +383,20 @@ function checkBanks() {
       errors.push(err.message);
     }
   });
+  errors.push(...content.errors);
   if (errors.length) {
     console.error("檢查失敗，共 " + errors.length + " 項：");
     errors.forEach((msg) => console.error(" - " + msg));
     process.exit(1);
   }
+  const stats = tally(all);
   console.log("檢查通過。核心與批次合共 " + questionCount + " 題，唯一 id " + seen.size + " 個，批次 " + (manifest.batches || []).length + " 個。");
+  console.log("按科目：" + formatMap(stats.bySubject));
+  console.log("按題型：" + formatMap(stats.byType));
+  if (content.warnings.length) {
+    console.log("結構相近提示 " + content.warnings.length + " 項（不影響通過）：");
+    content.warnings.forEach((msg) => console.log(" - " + msg));
+  }
 }
 
 function addBatch(inputPath) {
@@ -297,14 +416,6 @@ function addBatch(inputPath) {
   }
   if (!questions.length) die("批次沒有任何題目。");
 
-  const schemaErrors = [];
-  questions.forEach((q, i) => schemaErrors.push(...validateQuestion(q, i)));
-  if (schemaErrors.length) {
-    console.error("驗證失敗，未寫入任何檔案：");
-    schemaErrors.forEach((msg) => console.error(" - " + msg));
-    process.exit(1);
-  }
-
   fs.mkdirSync(batchDir, { recursive: true });
   let filename = safeBase(absolute);
   const targetGuess = path.join(batchDir, filename);
@@ -314,6 +425,28 @@ function addBatch(inputPath) {
     let n = 2;
     while (fs.existsSync(path.join(batchDir, stem + "-" + n + ".json"))) n += 1;
     filename = stem + "-" + n + ".json";
+  }
+
+  const topicIds = loadTopicIds();
+  const schemaErrors = [];
+  questions.forEach((q, i) => schemaErrors.push(...validateQuestion(q, i, topicIds)));
+
+  let content;
+  try {
+    content = contentStateFromExisting(filename);
+  } catch (err) {
+    die(err.message);
+  }
+  questions.forEach((q) => noteContent(q, "本批次", content, true));
+
+  const errors = schemaErrors.concat(content.errors);
+  if (errors.length) {
+    printErrors(errors);
+    process.exit(1);
+  }
+  if (content.warnings.length) {
+    console.log("結構相近提示（不阻擋寫入）" + content.warnings.length + " 項：");
+    content.warnings.forEach((msg) => console.log("  - " + msg));
   }
 
   let known;
