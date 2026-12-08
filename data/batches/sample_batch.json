@@ -57,8 +57,8 @@
     {
       "id": "ict-soc-mc-901",
       "subject": "ict",
-      "topicId": "ict-soc",
-      "topicLabel": "Social Implications",
+      "topicId": "ict-net-security",
+      "topicLabel": "Threats and Security on the Internet",
       "type": "mc",
       "difficulty": "medium",
       "stem": "Ransomware may encrypt both the local drive and any external hard disk that is connected at the time. Which backup is best placed to survive this?",

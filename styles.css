@@ -473,6 +473,8 @@ textarea.answer {
 .topic-block { padding: 0.85rem 1rem; margin: 0.55rem 0; }
 .topic-block summary { cursor: pointer; font-weight: 700; }
 .topic-block summary h3 { display: inline; font-size: 1.05rem; }
+.syllabus-part { margin: 1.15rem 0 0.2rem; font-size: 1.2rem; }
+.syllabus-strand { margin: 0.75rem 0 0.15rem; font-size: 1.02rem; color: var(--ink-soft); }
 .module {
   margin-left: 0.4rem;
   font-size: 0.75rem;

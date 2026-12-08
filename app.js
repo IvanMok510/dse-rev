@@ -247,6 +247,7 @@
       id: t.id,
       name: t.name,
       strand: t.strand || "",
+      module: t.module || "",
     }));
     const known = new Set(opts.map((o) => o.id));
     questionsBySubject(state.subject).forEach((q) => {
@@ -358,11 +359,15 @@
     if (select.dataset.sig !== sig) {
       const allOpt = '<option value="all">' + esc(L().all) + "</option>";
       let rest = "";
-      if (state.subject === "math") {
+      if (state.subject === "math" || state.subject === "ict") {
+        const usesElective = opts.some((o) => o.module === "elective");
         const order = [];
         const groups = new Map();
         opts.forEach((o) => {
-          const key = o.strand || "Topics";
+          const strand = o.strand || "Topics";
+          const key = usesElective
+            ? (o.module === "elective" ? "Elective · " : "Compulsory · ") + strand
+            : strand;
           if (!groups.has(key)) {
             groups.set(key, []);
             order.push(key);
@@ -808,6 +813,14 @@
     );
   }
 
+  function topicMeta(topic) {
+    if (topic.subject === "ict" && (topic.module === "compulsory" || topic.module === "elective")) {
+      const part = topic.module === "elective" ? "Elective" : "Compulsory";
+      return topic.strand ? part + " · " + topic.strand : part;
+    }
+    return topic.strand || "";
+  }
+
   function renderPractice() {
     const list = visibleQuestions();
     const topic = data.topics.find((t) => t.id === state.topicId && t.subject === state.subject);
@@ -815,7 +828,7 @@
       ? '<section class="panel syllabus-card"><h2>' +
         esc(topic.name) +
         "</h2><p class=\"meta-line\">" +
-        esc(topic.strand || "") +
+        esc(topicMeta(topic)) +
         "</p>" +
         (topic.learningObjectives && topic.learningObjectives.length
           ? "<ul class=\"objectives\">" +
@@ -864,20 +877,33 @@
     );
   }
 
-  function groupedTopics(subject) {
-    const order = [];
-    const groups = new Map();
-    data.topics
-      .filter((t) => t.subject === subject)
-      .forEach((t) => {
-        const key = t.strand || "";
-        if (!groups.has(key)) {
-          groups.set(key, []);
-          order.push(key);
-        }
-        groups.get(key).push(t);
-      });
-    return order.map((strand) => ({ strand, topics: groups.get(strand) }));
+  function syllabusHtml(subject) {
+    const topics = data.topics.filter((t) => t.subject === subject);
+    const usesElective = topics.some((t) => t.module === "elective");
+    const groups = [];
+    topics.forEach((t) => {
+      const part = usesElective ? (t.module === "elective" ? "Elective Part" : "Compulsory Part") : "";
+      const strand = t.strand || "";
+      const last = groups[groups.length - 1];
+      if (!last || last.part !== part || last.strand !== strand) groups.push({ part, strand, topics: [t] });
+      else last.topics.push(t);
+    });
+    if (!usesElective) {
+      return groups
+        .map((g) => "<h3>" + esc(g.strand) + "</h3>" + g.topics.map((t) => topicBlock(t, "en")).join(""))
+        .join("");
+    }
+    let html = "";
+    let shown = "";
+    groups.forEach((g) => {
+      if (g.part !== shown) {
+        html += '<h3 class="syllabus-part">' + esc(g.part) + "</h3>";
+        shown = g.part;
+      }
+      html += '<h4 class="syllabus-strand">' + esc(g.strand) + "</h4>";
+      html += g.topics.map((t) => topicBlock(t, "en")).join("");
+    });
+    return html;
   }
 
   function topicBlock(t, lang) {
@@ -958,19 +984,8 @@
         );
       })
       .join("");
-    const mathSyllabus = groupedTopics("math")
-      .map(
-        (g) =>
-          "<h3>" +
-          esc(g.strand) +
-          "</h3>" +
-          g.topics.map((t) => topicBlock(t, "en")).join("")
-      )
-      .join("");
-    const ictSyllabus = data.topics
-      .filter((t) => t.subject === "ict")
-      .map((t) => topicBlock(t, "en"))
-      .join("");
+    const mathSyllabus = syllabusHtml("math");
+    const ictSyllabus = syllabusHtml("ict");
     return (
       "<section><h2>進度 Progress</h2>" +
       legend +

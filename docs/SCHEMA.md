@@ -24,10 +24,10 @@
 
 | 欄位 | 必須 | 說明 |
 | --- | --- | --- |
-| `id` | 是 | 穩定代號，例如 `math-na-quad`、`ict-net`。題目的 `topicId` 對應這裏 |
+| `id` | 是 | 穩定代號，例如 `math-na-quad`、`ict-net-basics`。題目的 `topicId` 對應這裏 |
 | `name` | 是 | 顯示名稱 |
-| `strand` | 否 | 學習範疇。數學頁用它把較細的課題分成組 |
-| `module` | 否 | 只使用 `compulsory`。 |
+| `strand` | 否 | 學習範疇。數學和 ICT 用它把較細的課題分成組。ICT 必修部分的 `strand` 是單元名稱（例如 Information Processing）；選修部分的 `strand` 是選項名稱（例如 Databases） |
+| `module` | 否 | 數學只用 `compulsory`。ICT 可用 `compulsory`（必修部分）或 `elective`（選修部分） |
 | `learningObjectives` | 否 | 字串陣列 |
 | `keyFormulas` | 否 | 字串，或 `{ "label": "名稱", "latex": "不含錢號的 LaTeX" }` |
 | `notes` | 否 | 一段補充說明 |
@@ -77,7 +77,7 @@
 
 | 欄位 | 必須 | 說明 |
 | --- | --- | --- |
-| `id` | 是 | 穩定唯一字串。建議 `科目-課題-題型-編號`，例如 `chi-ren-tr-001`、`math-na-mc-001`、`ict-net-lq-001`。只可用英數、連字號、底線、點、冒號 |
+| `id` | 是 | 穩定唯一字串。建議 `科目-課題-題型-編號`，例如 `chi-ren-tr-001`、`math-na-mc-001`、`ict-net-basics-lq-001`。只可用英數、連字號、底線、點、冒號 |
 | `subject` | 是 | `chinese`、`math` 或 `ict` |
 | `topicId` | 是 | 對應篇章或課題 |
 | `topicLabel` | 是 | 篩選和題卡上顯示的名稱 |

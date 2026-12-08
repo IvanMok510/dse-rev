@@ -1,99 +1,302 @@
 {
   "subject": "ict",
   "label": "Information and Communication Technology",
-  "description": "HKDSE Information and Communication Technology practice, arranged by topic.",
+  "description": "HKDSE Information and Communication Technology practice. Topics follow the Compulsory Part and the Elective Part at the same grain as the curriculum hours table.",
   "topics": [
     {
-      "id": "ict-ip",
-      "name": "Information Processing",
+      "id": "ict-ip-intro",
+      "name": "Introduction to Information Processing",
       "strand": "Information Processing",
       "module": "compulsory",
       "learningObjectives": [
-        "Distinguish data from information.",
-        "Describe input, processing, storage and output in an information system.",
-        "Distinguish validation from verification.",
-        "Use relative and absolute references in a spreadsheet."
+        "Name the parts of an information system, including purpose, data, processes, technologies and people.",
+        "Distinguish data from information, and recognise text, numbers, images, audio and video as types of data.",
+        "Tell collection, organisation, analysis, storage, processing, transmission and presentation apart."
       ],
-      "keyFormulas": [],
-      "notes": "Validation asks whether a value is reasonable. Verification asks whether it was copied correctly."
+      "notes": "Data are the facts collected. Information is what those facts mean to someone after they have been organised for a purpose."
     },
     {
-      "id": "ict-cs",
-      "name": "Computer System Fundamentals",
+      "id": "ict-ip-org",
+      "name": "Data Organisation and Data Control",
+      "strand": "Information Processing",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Place data, fields, records, files and databases in the usual hierarchy.",
+        "Compare direct access with sequential access.",
+        "Use validation and verification, and describe what a parity check can detect."
+      ],
+      "notes": "Validation checks a value against a rule. Verification checks that a value was copied correctly. A range check does not prove the source document was true."
+    },
+    {
+      "id": "ict-ip-repr",
+      "name": "Data Representation",
+      "strand": "Information Processing",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Convert whole numbers between denary, binary and hexadecimal, and use two's complement for a negative integer.",
+        "Add and subtract binary values and recognise an overflow.",
+        "Relate bits to the number of patterns they can represent, including characters and an uncompressed bitmap."
+      ],
+      "notes": "Three bits can stand for eight patterns. An uncompressed bitmap grows with the number of pixels and with the bits stored for each pixel."
+    },
+    {
+      "id": "ict-ip-manip",
+      "name": "Data Manipulation and Analysis",
+      "strand": "Information Processing",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Use relative and absolute cell references, and mathematical, logical and relational operators, in a spreadsheet.",
+        "Filter, search and sort data, including across more than one worksheet.",
+        "Use a pivot table, a chart and a what-if change to look for a trend, and trace a simple query on one table."
+      ],
+      "notes": "A dollar sign locks the column or the row that follows it. A relative reference shifts when the formula is copied."
+    },
+    {
+      "id": "ict-cs-machine",
+      "name": "Basic Machine Organisation",
       "strand": "Computer System Fundamentals",
       "module": "compulsory",
       "learningObjectives": [
-        "Identify the roles of the control unit and the arithmetic and logic unit.",
-        "Distinguish RAM from ROM, and primary memory from secondary storage.",
-        "Convert between binary and denary.",
-        "Distinguish operating-system functions from those of application software."
+        "State the roles of input and output devices, the CPU, buses and storage.",
+        "Outline the fetch-decode-execute cycle and the roles of the main CPU components.",
+        "Distinguish RAM, ROM and cache, and compare storage by access, volatility, transfer rate and capacity."
       ],
-      "keyFormulas": [],
-      "notes": "A program is loaded from secondary storage into RAM before the CPU can use it at speed. RAM is volatile."
+      "notes": "The CPU fetches an instruction, decodes it and executes it. RAM holds the working program and data while the power is on. ROM can hold the instructions used at start-up."
     },
     {
-      "id": "ict-net",
-      "name": "Data Communications and Networking",
-      "strand": "Data Communications and Networking",
+      "id": "ict-cs-os",
+      "name": "System Software",
+      "strand": "Computer System Fundamentals",
       "module": "compulsory",
       "learningObjectives": [
-        "Describe the effect of a fault in a star or ring topology.",
-        "Explain the roles of DNS, an IP address and a MAC address.",
-        "State what HTTPS protects, and what it does not guarantee.",
-        "Distinguish bandwidth from latency."
+        "Separate system software from application software, and place the user, the software and the hardware in order.",
+        "State basic operating-system jobs such as managing memory, files, devices and processes.",
+        "Give a use for a utility or a driver, and distinguish batch, real-time, parallel, distributed and virtualised operation."
       ],
-      "keyFormulas": [],
-      "notes": "A fault in one workstation of a star network is not the same as a fault in the central switch."
+      "notes": "System software, including the operating system and utility programs, manages the machine. Application software does a task for the user."
     },
     {
-      "id": "ict-mm",
-      "name": "Multimedia Production and Web Site Development",
-      "strand": "Multimedia Production and Web Site Development",
+      "id": "ict-net-basics",
+      "name": "Networking and Internet Basics",
+      "strand": "Internet and its Applications",
       "module": "compulsory",
       "learningObjectives": [
-        "Choose JPEG or PNG for a given image, and explain the choice.",
-        "Separate the roles of HTML and CSS.",
-        "Relate resolution and colour depth to the size of an uncompressed bitmap.",
-        "State usability, copyright and privacy requirements for a public web page."
+        "Compare a LAN with a WAN, and state the jobs of a switch, a router and a network interface.",
+        "Describe IPv4 and IPv6 addresses, a MAC address, and the difference between bandwidth and delay.",
+        "Explain what DNS, a URL, HTTP and HTTPS are for when a browser opens a page."
       ],
-      "keyFormulas": [],
-      "notes": "JPEG is lossy and suits photographs. PNG is lossless and can keep sharp text and transparency."
+      "notes": "In a star, each device has its own link to the centre. DNS turns a domain name into an IP address. An IP address can change when the host moves; a MAC address is normally given to the interface."
     },
     {
-      "id": "ict-db",
-      "name": "Database, Programming and Algorithms",
-      "strand": "Database, Programming and Algorithms",
+      "id": "ict-net-services",
+      "name": "Internet Services and Applications",
+      "strand": "Internet and its Applications",
       "module": "compulsory",
       "learningObjectives": [
-        "Choose a primary key and explain a foreign key.",
-        "Explain why repeating a field in many records causes update problems.",
-        "Use sequence, selection and iteration, including a decision in a flowchart.",
-        "Describe a linear search of an unsorted list."
+        "Search for a fact and judge whether the page that offers it is a dependable source.",
+        "Choose a graphics, audio or video format that suits a web page.",
+        "Use services such as email, file transfer, chat and streaming, and give an example of a smart-city or cloud use."
       ],
-      "keyFormulas": [],
-      "notes": "A primary key identifies one record. A foreign key refers to the primary key of another table."
+      "notes": "A search box returns candidates. The useful step is to check who published the page, and then to pick a service that can actually carry the message or the media."
     },
     {
-      "id": "ict-soc",
-      "name": "Social Implications",
+      "id": "ict-net-web",
+      "name": "Elementary Web Authoring",
+      "strand": "Internet and its Applications",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Describe the structure of a simple page in HTML without memorising a long list of tags.",
+        "Arrange headings, links, text and media for a named audience.",
+        "Judge contrast, link wording, navigation and text size from the visitor's point of view."
+      ],
+      "notes": "HTML holds the structure of a page. Appearance, such as colour and type, can stay separate so that one change of look does not rewrite the content."
+    },
+    {
+      "id": "ict-net-security",
+      "name": "Threats and Security on the Internet",
+      "strand": "Internet and its Applications",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Describe risks from malware, ransomware, unauthorised access, interception, phishing and denial of service.",
+        "Propose measures such as updates, authentication, access rights, a firewall, wireless protection and a VPN.",
+        "Explain encryption, certificates and what HTTPS does and does not promise."
+      ],
+      "notes": "HTTPS encrypts the channel and uses a certificate to help check the site. It does not make the words on the page true, and it does not stop the site from storing data after a genuine login."
+    },
+    {
+      "id": "ict-ctp-problem",
+      "name": "Problem-Formulation and Analysis",
+      "strand": "Computational Thinking and Programming",
+      "module": "compulsory",
+      "learningObjectives": [
+        "State the scope of a problem before proposing steps.",
+        "Name the inputs, the process and the outputs.",
+        "Break a problem into smaller problems and notice a pattern shared with a similar problem."
+      ],
+      "notes": "Write down the inputs, the process and the outputs before the steps. A large problem is easier to handle once it is split into smaller problems of the same kind."
+    },
+    {
+      "id": "ict-ctp-algo",
+      "name": "Algorithm Design",
+      "strand": "Computational Thinking and Programming",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Represent an algorithm in pseudocode or a program flowchart.",
+        "Choose integer, real, character, Boolean, string or a one-dimensional array to fit the data.",
+        "Use sequence, selection and iteration, and trace variables with a dry run or a trace table."
+      ],
+      "notes": "A flowchart diamond is a decision. Sequence, selection and iteration are enough for many straightforward algorithms, including a linear search of an unsorted list."
+    },
+    {
+      "id": "ict-ctp-dev",
+      "name": "Program Development",
+      "strand": "Computational Thinking and Programming",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Use variables, constants and a one-dimensional list in a short program.",
+        "Apply arithmetic, relational and Boolean operators, and sequence, selection and iteration.",
+        "Produce a program that searches a list, finds a minimum or maximum, or counts items that meet a rule."
+      ],
+      "notes": "A variable keeps a value that the program may change. A constant keeps a value that should stay fixed. A counter usually starts at zero and increases only when the rule is met."
+    },
+    {
+      "id": "ict-ctp-debug",
+      "name": "Program Testing and Debugging",
+      "strand": "Computational Thinking and Programming",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Design test data that includes boundary values.",
+        "Distinguish syntax errors, logic errors and run-time errors.",
+        "Compare two correct programs by the steps they take and the resources they use."
+      ],
+      "notes": "A syntax error breaks the rules of the language. A logic error runs and gives the wrong result. A run-time error appears while a particular case is being handled."
+    },
+    {
+      "id": "ict-soc-innov",
+      "name": "Technological Innovations",
       "strand": "Social Implications",
       "module": "compulsory",
       "learningObjectives": [
-        "Explain the digital divide in terms of access and the ability to use digital services.",
-        "Distinguish copyright, patents and trade marks.",
-        "Apply the idea that personal data collected should be necessary for the purpose and not excessive.",
-        "Describe digital footprints and a suitable response to cyberbullying."
+        "Describe a technological innovation as a new way of capturing, recognising or presenting information.",
+        "Give an everyday use of pattern recognition, 3D printing, augmented reality or virtual reality."
       ],
-      "keyFormulas": [],
-      "notes": "Copyright protects original expression. A patent protects an invention. A trade mark identifies the source of goods or services."
+      "notes": "In this topic an innovation is a new way of capturing, recognising or presenting information, such as a label drawn over a camera view or an object built from a digital model."
+    },
+    {
+      "id": "ict-soc-health",
+      "name": "Health and Ethical Issues",
+      "strand": "Social Implications",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Identify health hazards of ICT use and propose an ergonomic arrangement.",
+        "Explain equity of access, including the digital divide and access for people with a disability.",
+        "Discuss ethical use, including personal data, digital footprints and behaviour toward other people online."
+      ],
+      "notes": "The digital divide is a gap in access and in the ability to use digital services. Personal data should be limited to what the stated purpose needs."
+    },
+    {
+      "id": "ict-soc-ip",
+      "name": "Intellectual Property",
+      "strand": "Social Implications",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Distinguish copyright from other intellectual-property rights such as patents and trade marks.",
+        "Compare freeware, shareware, open-source software and copyrighted software for users and for developers.",
+        "Recognise software and Internet piracy, and ways to reduce theft of digital work."
+      ],
+      "notes": "Copyright protects the expression of a work. A patent protects an invention. A trade mark identifies the source of goods or services."
+    },
+    {
+      "id": "ict-el-db-rel",
+      "name": "Relational Databases Concepts",
+      "strand": "Databases",
+      "module": "elective",
+      "learningObjectives": [
+        "Identify entities, attributes, relationships, domains, indexes and keys in an everyday example.",
+        "Explain a primary key, a foreign key and a candidate key, and entity, referential and domain integrity.",
+        "Organise related data in more than one table and state what a rollback is for."
+      ],
+      "notes": "A primary key identifies one row. A foreign key stores that key in another table so the relationship can be followed."
+    },
+    {
+      "id": "ict-el-db-sql",
+      "name": "SQL",
+      "strand": "Databases",
+      "module": "elective",
+      "learningObjectives": [
+        "Use SQL to add, change and delete rows, and to change a simple table structure.",
+        "Select, filter and sort rows with comparison, logical, IN, BETWEEN and LIKE conditions.",
+        "Use an aggregate or string function, a join of up to three tables, and a single-level subquery."
+      ],
+      "notes": "SELECT chooses columns, FROM names the table, and WHERE keeps the rows that meet a condition. DELETE and UPDATE change stored data."
+    },
+    {
+      "id": "ict-el-db-design",
+      "name": "Database Design Methodology",
+      "strand": "Databases",
+      "module": "elective",
+      "learningObjectives": [
+        "Recognise one-to-one, one-to-many and many-to-many relationships, and resolve a many-to-many relationship.",
+        "Draw a simple ER diagram for a short scenario and turn it into tables.",
+        "Explain redundancy and normalisation up to third normal form, and use access rights for privacy."
+      ],
+      "notes": "Copying the same fact into many rows makes a later correction easy to miss. A separate table, linked by a key, keeps that fact in one place."
+    },
+    {
+      "id": "ict-el-web-net",
+      "name": "Network Services and Implementation",
+      "strand": "Web Application Development",
+      "module": "elective",
+      "learningObjectives": [
+        "Describe a client request and a server response, including ports and HTTP GET and POST.",
+        "State the job of servers such as DHCP, file, proxy, web and database servers.",
+        "Set up a small wired or wireless network, share a resource, and apply read, write or execute permission."
+      ],
+      "notes": "The client asks and the server answers. DHCP can assign addresses. A shared folder should grant the right the task needs, not full control for every user."
+    },
+    {
+      "id": "ict-el-web-prog",
+      "name": "Web Programming and Applications",
+      "strand": "Web Application Development",
+      "module": "elective",
+      "learningObjectives": [
+        "Edit HTML and use CSS so that a set of pages shares one look.",
+        "Distinguish client-side work from server-side work, and validate input in both places.",
+        "Sketch a small web application that reads or updates one table and stores a little information in a cookie."
+      ],
+      "notes": "A check in the browser can help the user, but the server must check again. Anything sent from a browser can be altered before it arrives."
+    },
+    {
+      "id": "ict-el-algo-prog",
+      "name": "Programming",
+      "strand": "Algorithm and Programming",
+      "module": "elective",
+      "learningObjectives": [
+        "Choose a data type, and apply counting, accumulating, swapping, searching, sorting and merging.",
+        "Use nested iteration, arrays for a list, a stack or a queue, and text-file updates.",
+        "Pass parameters to a sub-program and keep a readable style: names, comments and indentation."
+      ],
+      "notes": "Linear search works on an unsorted list. Binary search repeatedly halves a sorted list, so the list has to be in order first. A parameter lets a sub-program receive a value without a global variable."
+    },
+    {
+      "id": "ict-el-algo-apps",
+      "name": "Applications of Programming in Real Life",
+      "strand": "Algorithm and Programming",
+      "module": "elective",
+      "learningObjectives": [
+        "Use a library or module to read a sensor and to control a device such as a motor.",
+        "Write an event handler for a user action or for a sensor crossing a threshold.",
+        "Outline a small program that uses a physical feature such as a button, a light sensor or motion."
+      ],
+      "notes": "An event handler runs when something happens, such as a button press or a sensor reading crossing a set value."
     }
   ],
   "questions": [
     {
       "id": "ict-ip-mc-001",
       "subject": "ict",
-      "topicId": "ict-ip",
-      "topicLabel": "Information Processing",
+      "topicId": "ict-ip-intro",
+      "topicLabel": "Introduction to Information Processing",
       "type": "mc",
       "difficulty": "easy",
       "stem": "Which of the following best describes the difference between data and information?",
@@ -115,8 +318,8 @@
     {
       "id": "ict-ip-mc-002",
       "subject": "ict",
-      "topicId": "ict-ip",
-      "topicLabel": "Information Processing",
+      "topicId": "ict-ip-org",
+      "topicLabel": "Data Organisation and Data Control",
       "type": "mc",
       "difficulty": "medium",
       "stem": "A school system rejects an admission form if the month of birth is not from 1 to 12. This check is mainly an example of",
@@ -138,8 +341,8 @@
     {
       "id": "ict-ip-mc-003",
       "subject": "ict",
-      "topicId": "ict-ip",
-      "topicLabel": "Information Processing",
+      "topicId": "ict-ip-manip",
+      "topicLabel": "Data Manipulation and Analysis",
       "type": "mc",
       "difficulty": "medium",
       "stem": "In a spreadsheet, cell C1 contains the formula =$A$1*B1. After the formula is copied to C2, the formula in C2 is",
@@ -161,8 +364,8 @@
     {
       "id": "ict-ip-mc-004",
       "subject": "ict",
-      "topicId": "ict-ip",
-      "topicLabel": "Information Processing",
+      "topicId": "ict-ip-intro",
+      "topicLabel": "Introduction to Information Processing",
       "type": "mc",
       "difficulty": "easy",
       "stem": "A system records temperatures from a sensor in a database and then produces a daily average chart. The chart belongs to which stage?",
@@ -184,8 +387,8 @@
     {
       "id": "ict-ip-sq-001",
       "subject": "ict",
-      "topicId": "ict-ip",
-      "topicLabel": "Information Processing",
+      "topicId": "ict-ip-org",
+      "topicLabel": "Data Organisation and Data Control",
       "type": "short",
       "difficulty": "medium",
       "stem": "Give one situation in which double entry is a suitable way to verify data. State one type of error that it cannot detect.",
@@ -201,8 +404,8 @@
     {
       "id": "ict-ip-sq-002",
       "subject": "ict",
-      "topicId": "ict-ip",
-      "topicLabel": "Information Processing",
+      "topicId": "ict-ip-manip",
+      "topicLabel": "Data Manipulation and Analysis",
       "type": "short",
       "difficulty": "medium",
       "stem": "A spreadsheet multiplies each student's mark by a weighting stored in B1. The formula will be copied down 100 rows. How should B1 be referenced, and why?",
@@ -218,8 +421,8 @@
     {
       "id": "ict-ip-lq-001",
       "subject": "ict",
-      "topicId": "ict-ip",
-      "topicLabel": "Information Processing",
+      "topicId": "ict-ip-org",
+      "topicLabel": "Data Organisation and Data Control",
       "type": "long",
       "difficulty": "medium",
       "stem": "A club collects members' names, telephone numbers and years of birth on an online form, then organises the data in a spreadsheet.",
@@ -275,8 +478,8 @@
     {
       "id": "ict-cs-mc-001",
       "subject": "ict",
-      "topicId": "ict-cs",
-      "topicLabel": "Computer System Fundamentals",
+      "topicId": "ict-cs-machine",
+      "topicLabel": "Basic Machine Organisation",
       "type": "mc",
       "difficulty": "easy",
       "stem": "Inside the CPU, addition and comparison are carried out mainly by the",
@@ -298,8 +501,8 @@
     {
       "id": "ict-cs-mc-002",
       "subject": "ict",
-      "topicId": "ict-cs",
-      "topicLabel": "Computer System Fundamentals",
+      "topicId": "ict-cs-machine",
+      "topicLabel": "Basic Machine Organisation",
       "type": "mc",
       "difficulty": "medium",
       "stem": "Which of the following statements about RAM and ROM is correct?",
@@ -321,8 +524,8 @@
     {
       "id": "ict-cs-mc-003",
       "subject": "ict",
-      "topicId": "ict-cs",
-      "topicLabel": "Computer System Fundamentals",
+      "topicId": "ict-ip-repr",
+      "topicLabel": "Data Representation",
       "type": "mc",
       "difficulty": "easy",
       "stem": "The binary number 1011 is equal to the denary number",
@@ -343,8 +546,8 @@
     {
       "id": "ict-cs-mc-004",
       "subject": "ict",
-      "topicId": "ict-cs",
-      "topicLabel": "Computer System Fundamentals",
+      "topicId": "ict-cs-os",
+      "topicLabel": "System Software",
       "type": "mc",
       "difficulty": "easy",
       "stem": "Which of the following is a function of an operating system, rather than a typical function of word-processing software?",
@@ -365,8 +568,8 @@
     {
       "id": "ict-cs-sq-001",
       "subject": "ict",
-      "topicId": "ict-cs",
-      "topicLabel": "Computer System Fundamentals",
+      "topicId": "ict-ip-repr",
+      "topicLabel": "Data Representation",
       "type": "short",
       "difficulty": "medium",
       "stem": "Convert the denary number 25 into an 8-bit binary number.",
@@ -382,8 +585,8 @@
     {
       "id": "ict-cs-sq-002",
       "subject": "ict",
-      "topicId": "ict-cs",
-      "topicLabel": "Computer System Fundamentals",
+      "topicId": "ict-cs-machine",
+      "topicLabel": "Basic Machine Organisation",
       "type": "short",
       "difficulty": "medium",
       "stem": "Why must a document that is being edited be saved, rather than left only in RAM?",
@@ -399,8 +602,8 @@
     {
       "id": "ict-cs-lq-001",
       "subject": "ict",
-      "topicId": "ict-cs",
-      "topicLabel": "Computer System Fundamentals",
+      "topicId": "ict-cs-machine",
+      "topicLabel": "Basic Machine Organisation",
       "type": "long",
       "difficulty": "medium",
       "stem": "A computer is switched on, a browser is opened, and a web page is viewed.",
@@ -454,8 +657,8 @@
     {
       "id": "ict-net-mc-001",
       "subject": "ict",
-      "topicId": "ict-net",
-      "topicLabel": "Data Communications and Networking",
+      "topicId": "ict-net-basics",
+      "topicLabel": "Networking and Internet Basics",
       "type": "mc",
       "difficulty": "medium",
       "stem": "In a star topology, the network cable of one computer comes loose. The most likely result is that",
@@ -477,8 +680,8 @@
     {
       "id": "ict-net-mc-002",
       "subject": "ict",
-      "topicId": "ict-net",
-      "topicLabel": "Data Communications and Networking",
+      "topicId": "ict-net-basics",
+      "topicLabel": "Networking and Internet Basics",
       "type": "mc",
       "difficulty": "easy",
       "stem": "The main purpose of the Domain Name System (DNS) is to",
@@ -500,8 +703,8 @@
     {
       "id": "ict-net-mc-003",
       "subject": "ict",
-      "topicId": "ict-net",
-      "topicLabel": "Data Communications and Networking",
+      "topicId": "ict-net-security",
+      "topicLabel": "Threats and Security on the Internet",
       "type": "mc",
       "difficulty": "medium",
       "stem": "A web address begins with https://. This best shows that",
@@ -523,8 +726,8 @@
     {
       "id": "ict-net-mc-004",
       "subject": "ict",
-      "topicId": "ict-net",
-      "topicLabel": "Data Communications and Networking",
+      "topicId": "ict-net-basics",
+      "topicLabel": "Networking and Internet Basics",
       "type": "mc",
       "difficulty": "medium",
       "stem": "On the same network, the difference between an IP address and a MAC address is that",
@@ -546,8 +749,8 @@
     {
       "id": "ict-net-sq-001",
       "subject": "ict",
-      "topicId": "ict-net",
-      "topicLabel": "Data Communications and Networking",
+      "topicId": "ict-net-basics",
+      "topicLabel": "Networking and Internet Basics",
       "type": "short",
       "difficulty": "medium",
       "stem": "The sound in a video call keeps breaking up, but a small file still downloads quickly. Using bandwidth and latency, give one possible explanation.",
@@ -563,8 +766,8 @@
     {
       "id": "ict-net-sq-002",
       "subject": "ict",
-      "topicId": "ict-net",
-      "topicLabel": "Data Communications and Networking",
+      "topicId": "ict-net-basics",
+      "topicLabel": "Networking and Internet Basics",
       "type": "short",
       "difficulty": "medium",
       "stem": "The central switch of a school network fails. Why can the computers in this star network no longer communicate with one another? What different weakness does a ring network have?",
@@ -579,8 +782,8 @@
     {
       "id": "ict-net-lq-001",
       "subject": "ict",
-      "topicId": "ict-net",
-      "topicLabel": "Data Communications and Networking",
+      "topicId": "ict-net-basics",
+      "topicLabel": "Networking and Internet Basics",
       "type": "long",
       "difficulty": "medium",
       "stem": "At home, a student types the domain name of the school website. The browser shows a padlock and opens the homework system.",
@@ -637,8 +840,8 @@
     {
       "id": "ict-mm-mc-001",
       "subject": "ict",
-      "topicId": "ict-mm",
-      "topicLabel": "Multimedia Production and Web Site Development",
+      "topicId": "ict-net-services",
+      "topicLabel": "Internet Services and Applications",
       "type": "mc",
       "difficulty": "medium",
       "stem": "A school badge, with large areas of flat colour and sharp text, is to be placed on a web page and must keep a transparent background. The more suitable choice is",
@@ -660,8 +863,8 @@
     {
       "id": "ict-mm-mc-002",
       "subject": "ict",
-      "topicId": "ict-mm",
-      "topicLabel": "Multimedia Production and Web Site Development",
+      "topicId": "ict-net-web",
+      "topicLabel": "Elementary Web Authoring",
       "type": "mc",
       "difficulty": "easy",
       "stem": "On a web page, which statement best describes the division of work between HTML and CSS?",
@@ -683,8 +886,8 @@
     {
       "id": "ict-mm-mc-003",
       "subject": "ict",
-      "topicId": "ict-mm",
-      "topicLabel": "Multimedia Production and Web Site Development",
+      "topicId": "ict-ip-repr",
+      "topicLabel": "Data Representation",
       "type": "mc",
       "difficulty": "medium",
       "stem": "An uncompressed bitmap keeps the same number of pixels, but the colour depth is increased from 8 bits per pixel to 24 bits per pixel. The pixel data in the file",
@@ -706,8 +909,8 @@
     {
       "id": "ict-mm-mc-004",
       "subject": "ict",
-      "topicId": "ict-mm",
-      "topicLabel": "Multimedia Production and Web Site Development",
+      "topicId": "ict-ip-repr",
+      "topicLabel": "Data Representation",
       "type": "mc",
       "difficulty": "easy",
       "stem": "A resolution of 1920 × 1080 means that",
@@ -729,8 +932,8 @@
     {
       "id": "ict-mm-sq-001",
       "subject": "ict",
-      "topicId": "ict-mm",
-      "topicLabel": "Multimedia Production and Web Site Development",
+      "topicId": "ict-ip-repr",
+      "topicLabel": "Data Representation",
       "type": "short",
       "difficulty": "medium",
       "stem": "A student saves class photographs as JPEG at a very high compression ratio, and the sky breaks into blocks of colour. Why? What should be done if the photographs still need to be edited?",
@@ -746,8 +949,8 @@
     {
       "id": "ict-mm-sq-002",
       "subject": "ict",
-      "topicId": "ict-mm",
-      "topicLabel": "Multimedia Production and Web Site Development",
+      "topicId": "ict-net-web",
+      "topicLabel": "Elementary Web Authoring",
       "type": "short",
       "difficulty": "medium",
       "stem": "State two usability requirements for a school open-day web page. For each, give one benefit to a visitor.",
@@ -763,8 +966,8 @@
     {
       "id": "ict-mm-lq-001",
       "subject": "ict",
-      "topicId": "ict-mm",
-      "topicLabel": "Multimedia Production and Web Site Development",
+      "topicId": "ict-net-web",
+      "topicLabel": "Elementary Web Authoring",
       "type": "long",
       "difficulty": "medium",
       "stem": "The class association will put event photographs and a poster containing the school badge on the same web page.",
@@ -819,8 +1022,8 @@
     {
       "id": "ict-db-mc-001",
       "subject": "ict",
-      "topicId": "ict-db",
-      "topicLabel": "Database, Programming and Algorithms",
+      "topicId": "ict-el-db-rel",
+      "topicLabel": "Relational Databases Concepts",
       "type": "mc",
       "difficulty": "easy",
       "stem": "In a student table, the most suitable primary key is",
@@ -842,8 +1045,8 @@
     {
       "id": "ict-db-mc-002",
       "subject": "ict",
-      "topicId": "ict-db",
-      "topicLabel": "Database, Programming and Algorithms",
+      "topicId": "ict-el-db-rel",
+      "topicLabel": "Relational Databases Concepts",
       "type": "mc",
       "difficulty": "medium",
       "stem": "A loan table has a student-number field, and the value must already exist in the student table. This field is best defined as",
@@ -865,8 +1068,8 @@
     {
       "id": "ict-db-mc-003",
       "subject": "ict",
-      "topicId": "ict-db",
-      "topicLabel": "Database, Programming and Algorithms",
+      "topicId": "ict-ctp-algo",
+      "topicLabel": "Algorithm Design",
       "type": "mc",
       "difficulty": "easy",
       "stem": "In a flowchart, a diamond usually represents",
@@ -888,8 +1091,8 @@
     {
       "id": "ict-db-mc-004",
       "subject": "ict",
-      "topicId": "ict-db",
-      "topicLabel": "Database, Programming and Algorithms",
+      "topicId": "ict-ctp-algo",
+      "topicLabel": "Algorithm Design",
       "type": "mc",
       "difficulty": "easy",
       "stem": "An unsorted list contains 100 names. Which method is the most direct way to decide, for certain, whether \"Chan Tai Man\" is in the list?",
@@ -911,8 +1114,8 @@
     {
       "id": "ict-db-sq-001",
       "subject": "ict",
-      "topicId": "ict-db",
-      "topicLabel": "Database, Programming and Algorithms",
+      "topicId": "ict-el-db-rel",
+      "topicLabel": "Relational Databases Concepts",
       "type": "short",
       "difficulty": "medium",
       "stem": "A student table stores student number and name. An activity-registration table stores registration number, student number and activity name. Why is it not enough to query only the registration table if the names of students who joined \"Volunteer Day\" are required?",
@@ -928,8 +1131,8 @@
     {
       "id": "ict-db-sq-002",
       "subject": "ict",
-      "topicId": "ict-db",
-      "topicLabel": "Database, Programming and Algorithms",
+      "topicId": "ict-ctp-algo",
+      "topicLabel": "Algorithm Design",
       "type": "short",
       "difficulty": "medium",
       "stem": "Using sequence, selection and iteration, describe this process: input an integer; if it is even, display \"even\", otherwise display \"odd\"; repeat until the user enters 0.",
@@ -946,8 +1149,8 @@
     {
       "id": "ict-db-lq-001",
       "subject": "ict",
-      "topicId": "ict-db",
-      "topicLabel": "Database, Programming and Algorithms",
+      "topicId": "ict-el-db-design",
+      "topicLabel": "Database Design Methodology",
       "type": "long",
       "difficulty": "medium",
       "stem": "A library uses two tables: Book (book number, title, number of copies) and Loan (loan number, book number, reader number, date borrowed).",
@@ -1006,8 +1209,8 @@
     {
       "id": "ict-soc-mc-001",
       "subject": "ict",
-      "topicId": "ict-soc",
-      "topicLabel": "Social Implications",
+      "topicId": "ict-soc-health",
+      "topicLabel": "Health and Ethical Issues",
       "type": "mc",
       "difficulty": "easy",
       "stem": "The digital divide refers mainly to",
@@ -1029,8 +1232,8 @@
     {
       "id": "ict-soc-mc-002",
       "subject": "ict",
-      "topicId": "ict-soc",
-      "topicLabel": "Social Implications",
+      "topicId": "ict-soc-ip",
+      "topicLabel": "Intellectual Property",
       "type": "mc",
       "difficulty": "medium",
       "stem": "Which of the following is the best example of what copyright protects?",
@@ -1052,8 +1255,8 @@
     {
       "id": "ict-soc-mc-003",
       "subject": "ict",
-      "topicId": "ict-soc",
-      "topicLabel": "Social Implications",
+      "topicId": "ict-soc-health",
+      "topicLabel": "Health and Ethical Issues",
       "type": "mc",
       "difficulty": "medium",
       "stem": "A school mobile app asks students for their home addresses, but its only function is to display library opening hours. Which personal-data principle does this most clearly breach?",
@@ -1075,8 +1278,8 @@
     {
       "id": "ict-soc-mc-004",
       "subject": "ict",
-      "topicId": "ict-soc",
-      "topicLabel": "Social Implications",
+      "topicId": "ict-soc-health",
+      "topicLabel": "Health and Ethical Issues",
       "type": "mc",
       "difficulty": "easy",
       "stem": "A digital footprint is",
@@ -1098,8 +1301,8 @@
     {
       "id": "ict-soc-sq-001",
       "subject": "ict",
-      "topicId": "ict-soc",
-      "topicLabel": "Social Implications",
+      "topicId": "ict-soc-health",
+      "topicLabel": "Health and Ethical Issues",
       "type": "short",
       "difficulty": "medium",
       "stem": "A student adds insulting words to an unflattering photograph of a classmate and keeps forwarding it in a group. Explain why this is cyberbullying, and state one thing that should be done at once.",
@@ -1115,8 +1318,8 @@
     {
       "id": "ict-soc-sq-002",
       "subject": "ict",
-      "topicId": "ict-soc",
-      "topicLabel": "Social Implications",
+      "topicId": "ict-soc-ip",
+      "topicLabel": "Intellectual Property",
       "type": "short",
       "difficulty": "medium",
       "stem": "Compare copyright and a patent: what does each protect? Which one applies to the winning article in a school writing competition?",
@@ -1132,8 +1335,8 @@
     {
       "id": "ict-soc-lq-001",
       "subject": "ict",
-      "topicId": "ict-soc",
-      "topicLabel": "Social Implications",
+      "topicId": "ict-soc-health",
+      "topicLabel": "Health and Ethical Issues",
       "type": "long",
       "difficulty": "medium",
       "stem": "A community centre will run an Internet course for older adults and will use an app for enrolment.",
@@ -1184,6 +1387,227 @@
           ]
         }
       ],
+      "source": "Original practice"
+    },
+    {
+      "id": "ict-ctp-problem-mc-001",
+      "subject": "ict",
+      "topicId": "ict-ctp-problem",
+      "topicLabel": "Problem-Formulation and Analysis",
+      "type": "mc",
+      "difficulty": "easy",
+      "stem": "A club wants a program that reads how many tickets were sold and the price of one ticket, then shows the total takings. Which statement of the problem is the most useful starting point?",
+      "options": {
+        "A": "Inputs: tickets sold and the price of one ticket. Process: multiply them. Output: the total takings.",
+        "B": "Input: the total takings. Process: guess a price. Output: the club's name.",
+        "C": "Input: a photograph of the club room. Process: print the photograph. Output: the price of one ticket.",
+        "D": "Inputs need not be named, because the program can invent any missing numbers."
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "A useful statement names what comes in, what is done, and what the user should see.",
+        "The tickets sold and the price are the inputs. Multiplying them is the process. The total takings is the output.",
+        "The total is a result, not an input. A photograph of the room is not required for this calculation."
+      ],
+      "explanation": "Stating input, process and output keeps the later steps inside the problem that was actually asked.",
+      "source": "Original practice"
+    },
+    {
+      "id": "ict-ctp-dev-sq-001",
+      "subject": "ict",
+      "topicId": "ict-ctp-dev",
+      "topicLabel": "Program Development",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "A program reads 30 daily step counts and reports how many of them are greater than 8000. What starting value should the counter have, and when should the program add 1 to it?",
+      "solutionSteps": [
+        "The counter stores how many counts have met the rule so far, so it starts at 0.",
+        "Each step count is read in turn.",
+        "Add 1 only when that count is greater than 8000. A count of 8000 does not meet a strict 'greater than' test.",
+        "After all 30 values have been read, the counter is the number to report."
+      ],
+      "finalAnswer": "Start the counter at 0. Add 1 only when a step count is greater than 8000. After 30 values, the counter is the result.",
+      "explanation": "The counter is a variable. It changes only for the cases that meet the condition, and it is not the same as the step count itself.",
+      "source": "Original practice"
+    },
+    {
+      "id": "ict-ctp-debug-lq-001",
+      "subject": "ict",
+      "topicId": "ict-ctp-debug",
+      "topicLabel": "Program Testing and Debugging",
+      "type": "long",
+      "difficulty": "medium",
+      "stem": "A program should read a whole-number mark and display Pass when the mark is from 50 to 100 inclusive, and Fail when the mark is from 0 to 49 inclusive. Any other input should be rejected.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "The user types fifty. The program stops and reports that the input is not a number. Name this kind of error, and explain why it is not a syntax error.",
+          "marks": 2,
+          "solutionSteps": [
+            "The program text can still be valid. The failure happens when this input is handled.",
+            "That is a run-time error, not a mistake in the spelling or grammar of the program."
+          ],
+          "answer": "It is a run-time error. The program text follows the rules of the language. The failure appears only when this input is handled.",
+          "markingPoints": [
+            "Names it as a run-time error (1 mark)",
+            "Explains that the program text itself is valid, or that the failure happens during execution (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "With the input 49 the program displays Pass. Name this kind of error, and state the comparison that should decide Pass.",
+          "marks": 2,
+          "solutionSteps": [
+            "The program runs and produces a result, but the result breaks the rule that was stated.",
+            "Pass should require a mark of at least 50, and not more than 100."
+          ],
+          "answer": "It is a logic error. Pass should be displayed when the mark is greater than or equal to 50 and at most 100.",
+          "markingPoints": [
+            "Names it as a logic error (1 mark)",
+            "States a correct pass comparison, such as mark >= 50 (1 mark)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "Give two boundary values for the pass rule, and state the display expected for each.",
+          "marks": 2,
+          "solutionSteps": [
+            "The rule changes between 49 and 50.",
+            "49 is the highest fail. 50 is the lowest pass."
+          ],
+          "answer": "49 should display Fail. 50 should display Pass.",
+          "markingPoints": [
+            "Gives 49 with Fail (1 mark)",
+            "Gives 50 with Pass (1 mark)"
+          ]
+        }
+      ],
+      "source": "Original practice"
+    },
+    {
+      "id": "ict-soc-innov-mc-001",
+      "subject": "ict",
+      "topicId": "ict-soc-innov",
+      "topicLabel": "Technological Innovations",
+      "type": "mc",
+      "difficulty": "easy",
+      "stem": "Which of the following is the best example of a technological innovation used to present extra information about a real object?",
+      "options": {
+        "A": "A tablet shows the name of a painting over the camera view when the tablet is pointed at that painting.",
+        "B": "A monitor is placed so that the user has to twist their neck to see it.",
+        "C": "A student copies a paragraph and does not name the writer.",
+        "D": "A website asks for a home address that the service never uses."
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "The tablet adds a label to the view of a real painting. That is augmented reality: extra information presented on top of the real object.",
+        "A poorly placed monitor is an ergonomic problem.",
+        "Copying without credit is an intellectual-property issue, and collecting an unused address is a personal-data issue."
+      ],
+      "explanation": "Augmented reality presents digital information on a view of the physical world. The other options are health, copyright and data-collection issues.",
+      "source": "Original practice"
+    },
+    {
+      "id": "ict-el-db-sql-mc-001",
+      "subject": "ict",
+      "topicId": "ict-el-db-sql",
+      "topicLabel": "SQL",
+      "type": "mc",
+      "difficulty": "medium",
+      "stem": "The table Member has the columns MemberID, Name and YearJoined. Which statement lists the names of members who joined in 2024?",
+      "options": {
+        "A": "SELECT Name FROM Member WHERE YearJoined = 2024;",
+        "B": "SELECT Member FROM Name WHERE YearJoined;",
+        "C": "DELETE FROM Member WHERE Name = 2024;",
+        "D": "UPDATE Member SET YearJoined = Name;"
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "SELECT Name chooses the column to show. FROM Member names the table.",
+        "WHERE YearJoined = 2024 keeps only the rows for that year.",
+        "DELETE removes rows, and the UPDATE shown would replace the year with the name."
+      ],
+      "explanation": "A query that only lists names must not delete or rewrite rows. The condition belongs in WHERE, and the column to display belongs in SELECT.",
+      "source": "Original practice"
+    },
+    {
+      "id": "ict-el-web-net-sq-001",
+      "subject": "ict",
+      "topicId": "ict-el-web-net",
+      "topicLabel": "Network Services and Implementation",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "Ten laptops at a one-day fair should obtain IP addresses without anyone typing them, and a shared folder of maps should be readable by visitors but not changed by them. Which server hands out the addresses, and which folder permission fits the maps?",
+      "solutionSteps": [
+        "DHCP assigns an IP address, and related settings, when a device joins the network.",
+        "Visitors need to open the maps, so read permission is enough.",
+        "Write or delete permission would let a visitor change or remove the files."
+      ],
+      "finalAnswer": "A DHCP server can assign the addresses. Give visitors read permission on the folder, and do not give them permission to change or delete the maps.",
+      "explanation": "Address assignment and file rights are separate. A shared folder should grant the right the task needs.",
+      "source": "Original practice"
+    },
+    {
+      "id": "ict-el-web-prog-mc-001",
+      "subject": "ict",
+      "topicId": "ict-el-web-prog",
+      "topicLabel": "Web Programming and Applications",
+      "type": "mc",
+      "difficulty": "medium",
+      "stem": "A web form checks in the browser that a quantity is from 1 to 5. The program on the server repeats the same check. Why is the server check still needed?",
+      "options": {
+        "A": "A person can bypass or alter the check in the browser, so the server must not trust it.",
+        "B": "The browser check makes a server check impossible.",
+        "C": "A server can read only pictures, not numbers.",
+        "D": "Repeating the check doubles the quantity."
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "The browser check is convenient: it can warn the user before the form is sent.",
+        "The page in the browser can be edited, or the request can be sent by another program.",
+        "The server is the place that must enforce the rule, because it is the program the operator controls."
+      ],
+      "explanation": "Client-side checking improves the form. It is not a security boundary. Server-side checking is.",
+      "source": "Original practice"
+    },
+    {
+      "id": "ict-el-algo-prog-mc-001",
+      "subject": "ict",
+      "topicId": "ict-el-algo-prog",
+      "topicLabel": "Programming",
+      "type": "mc",
+      "difficulty": "medium",
+      "stem": "A sub-program works out a discount. The price is passed in as a parameter. Which statement is correct?",
+      "options": {
+        "A": "The sub-program can use that parameter as its input, so the caller does not have to store the price in a global variable.",
+        "B": "A parameter can store only the programmer's name.",
+        "C": "Passing a parameter always deletes the caller's copy of the price.",
+        "D": "A sub-program cannot receive a number."
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "A parameter is a named input to a sub-program.",
+        "The caller supplies the price at the call. The sub-program uses that value.",
+        "A global variable is one way to share data, but it is not required when the value is passed in."
+      ],
+      "explanation": "Parameters keep the data a sub-program needs at the point of the call. They also make the sub-program easier to reuse with a different price.",
+      "source": "Original practice"
+    },
+    {
+      "id": "ict-el-algo-apps-sq-001",
+      "subject": "ict",
+      "topicId": "ict-el-algo-apps",
+      "topicLabel": "Applications of Programming in Real Life",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "A greenhouse controller should open a window when a button is pressed, and also when a temperature sensor goes above 30°C. Describe the two events, and state what the program should do for each. You do not need to name a device library.",
+      "solutionSteps": [
+        "An event handler runs when a stated thing happens, rather than only at the start of the program.",
+        "The first event is the button press. Its handler opens the window.",
+        "The second event is the temperature rising above 30°C. Its handler also opens the window."
+      ],
+      "finalAnswer": "One event is the button press: open the window. The other is the temperature going above 30°C: open the window as well.",
+      "explanation": "The same action can be tied to more than one event. The handler is chosen by what happened, not by a single fixed list of steps at start-up.",
       "source": "Original practice"
     }
   ]

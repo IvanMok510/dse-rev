@@ -4,7 +4,7 @@
 
 - 中國語文（中文）：十二篇指定文言經典（原文、語譯、字詞解釋、語譯練習、長問答）
 - Mathematics（English）：Compulsory Part only. Filter by a specific topic, then try multiple-choice, short and long questions with worked steps
-- Information and Communication Technology（English）：practice by topic, with explanations and reference answers
+- Information and Communication Technology（English）：Compulsory Part and Elective Part, filtered by the fine topics in the curriculum hours table, with explanations and reference answers
 
 ## 怎樣用
 
