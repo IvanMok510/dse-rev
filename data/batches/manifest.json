@@ -3,6 +3,7 @@
   "batches": [
     "sample_batch.json",
     "daily_2026-12-08.json",
-    "daily_2026-12-09.json"
+    "daily_2026-12-09.json",
+    "daily_2026-12-10.json"
   ]
 }
