@@ -7,6 +7,7 @@
     { id: "chinese" },
     { id: "math" },
     { id: "ict" },
+    { id: "bafs" },
     { id: "overview" },
   ];
 
@@ -77,14 +78,14 @@
       noneYet: "No questions yet",
       eyebrow: "HKDSE · Revision",
       skip: "Skip to content",
-      title: "試硯 | HKDSE Mathematics and ICT",
+      title: "試硯 | HKDSE Mathematics, ICT and BAFS",
       extra: "Extra",
       practise: "Practise",
     },
   };
 
   function isEn() {
-    return state.subject === "math" || state.subject === "ict";
+    return state.subject === "math" || state.subject === "ict" || state.subject === "bafs";
   }
 
   function L() {
@@ -359,7 +360,7 @@
     if (select.dataset.sig !== sig) {
       const allOpt = '<option value="all">' + esc(L().all) + "</option>";
       let rest = "";
-      if (state.subject === "math" || state.subject === "ict") {
+      if (state.subject === "math" || state.subject === "ict" || state.subject === "bafs") {
         const usesElective = opts.some((o) => o.module === "elective");
         const order = [];
         const groups = new Map();
@@ -814,7 +815,7 @@
   }
 
   function topicMeta(topic) {
-    if (topic.subject === "ict" && (topic.module === "compulsory" || topic.module === "elective")) {
+    if ((topic.subject === "ict" || topic.subject === "bafs") && (topic.module === "compulsory" || topic.module === "elective")) {
       const part = topic.module === "elective" ? "Elective" : "Compulsory";
       return topic.strand ? part + " · " + topic.strand : part;
     }
@@ -938,6 +939,7 @@
       { id: "chinese", label: "中國語文", lang: "zh" },
       { id: "math", label: "Mathematics", lang: "en" },
       { id: "ict", label: "Information and Communication Technology", lang: "en" },
+      { id: "bafs", label: "BAFS Management", lang: "en" },
     ];
     const cards = subjects
       .map((s) => {
@@ -986,6 +988,7 @@
       .join("");
     const mathSyllabus = syllabusHtml("math");
     const ictSyllabus = syllabusHtml("ict");
+    const bafsSyllabus = syllabusHtml("bafs");
     return (
       "<section><h2>進度 Progress</h2>" +
       legend +
@@ -1001,6 +1004,10 @@
       "</section>" +
       "<section><h2>Information and Communication Technology</h2>" +
       ictSyllabus +
+      "</section>" +
+      "<section><h2>BAFS · Business Management</h2>" +
+      '<p class="muted">Business Management strand: the compulsory part and the Business Management module. The Accounting module is a separate strand and is not included.</p>' +
+      bafsSyllabus +
       "</section>"
     );
   }
@@ -1115,7 +1122,16 @@
         state.subject = q.subject;
         state.chineseView = "practice";
         state.activeQuestionId = id;
-        render();
+        render({ keepScroll: true });
+        requestAnimationFrame(() => {
+          const opened = document.querySelector(".q-detail");
+          if (!opened) return;
+          const rect = opened.getBoundingClientRect();
+          const clearance = 64;
+          if (rect.top < clearance || rect.top > window.innerHeight - 120) {
+            window.scrollTo(0, Math.max(0, rect.top + window.scrollY - clearance));
+          }
+        });
       } else if (action === "close-question") {
         state.activeQuestionId = null;
         render();
@@ -1195,16 +1211,17 @@
   }
 
   async function loadAll() {
-    const [chinese, math, ict] = await Promise.all([
+    const [chinese, math, ict, bafs] = await Promise.all([
       fetchJson("data/chinese_12_texts.json"),
       fetchJson("data/questions_math.json"),
       fetchJson("data/questions_ict.json"),
+      fetchJson("data/questions_bafs.json"),
     ]);
     data.texts = chinese.texts || [];
-    data.topics = [...(math.topics || []), ...(ict.topics || [])].map((t, i, arr) => t);
     math.topics = (math.topics || []).map((t) => ({ ...t, subject: t.subject || "math" }));
     ict.topics = (ict.topics || []).map((t) => ({ ...t, subject: t.subject || "ict" }));
-    data.topics = [...math.topics, ...ict.topics];
+    bafs.topics = (bafs.topics || []).map((t) => ({ ...t, subject: t.subject || "bafs" }));
+    data.topics = [...math.topics, ...ict.topics, ...bafs.topics];
 
     const merged = new Map();
     const take = (list, batchName) => {
@@ -1216,6 +1233,7 @@
     take(chinese.questions);
     take(math.questions);
     take(ict.questions);
+    take(bafs.questions);
 
     let manifest = { batches: [] };
     try {
