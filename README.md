@@ -5,12 +5,13 @@
 - 中國語文（中文）：十二篇指定文言經典（原文、語譯、字詞解釋、語譯練習、長問答）
 - Mathematics（English）：Compulsory Part only. Filter by a specific topic, then try multiple-choice, short and long questions with worked steps
 - Information and Communication Technology（English）：Compulsory Part and Elective Part, filtered by the fine topics in the curriculum hours table, with explanations and reference answers
+- BAFS Management（English）：Business Management strand. Compulsory Part and the Business Management module, filtered by topic. The Accounting module is not included
 
 ## 怎樣用
 
 開啟網站：https://ivanmok510.github.io/dse-rev/
 
-1. 在頂部切換科目，或查看課程大綱與進度。中國語文以中文顯示；數學和 ICT 以英文顯示。
+1. 在頂部切換科目，或查看課程大綱與進度。中國語文以中文顯示；數學、ICT 和 BAFS Management 以英文顯示。
 2. 可按篇章／課題、題型，以及掌握程度篩選。
 3. 選擇題作答後會即時批改，並顯示解題步驟。
 4. 語譯、短題和長題可對照參考答案或評分要點。

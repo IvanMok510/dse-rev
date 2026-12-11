@@ -8,8 +8,8 @@
  * A batch file is either `{ "questions": [ ... ] }` or a bare array.
  * Duplicate ids are skipped. These are fatal and nothing is written:
  * schema errors, unknown topicIds, Chinese translation sourceText that
- * matches an earlier question after norm(), Math/ICT stems that match after
- * collapsing whitespace, and translation keywords that never appear in
+ * matches an earlier question after norm(), Math/ICT/BAFS stems that match
+ * after collapsing whitespace, and translation keywords that never appear in
  * standardTranslation. Exit 0 when a valid batch is applied, or when every
  * new id was a duplicate. Exit 1 on fatal validation errors.
  */
@@ -22,12 +22,13 @@ const dataDir = path.join(root, "data");
 const batchDir = path.join(dataDir, "batches");
 const manifestPath = path.join(batchDir, "manifest.json");
 
-const SUBJECTS = new Set(["chinese", "math", "ict"]);
+const SUBJECTS = new Set(["chinese", "math", "ict", "bafs"]);
 const TYPES = new Set(["translation", "mc", "short", "long"]);
 const CORE_FILES = [
   "chinese_12_texts.json",
   "questions_math.json",
   "questions_ict.json",
+  "questions_bafs.json",
 ];
 
 function die(message, code = 1) {
@@ -90,6 +91,7 @@ function loadTopicIds() {
     chinese: topicSet(path.join(dataDir, "chinese_12_texts.json"), (payload) => payload && payload.texts),
     math: topicSet(path.join(dataDir, "questions_math.json"), (payload) => payload && payload.topics),
     ict: topicSet(path.join(dataDir, "questions_ict.json"), (payload) => payload && payload.topics),
+    bafs: topicSet(path.join(dataDir, "questions_bafs.json"), (payload) => payload && payload.topics),
   };
 }
 
@@ -103,7 +105,7 @@ function validateQuestion(q, index, topicIds) {
   else if (!/^[A-Za-z0-9][A-Za-z0-9._:-]{0,80}$/.test(q.id)) {
     errors.push(where + "的 id 只可用英數、連字號、底線、點或冒號。");
   }
-  if (!SUBJECTS.has(q.subject)) errors.push(where + "的 subject 必須是 chinese、math 或 ict。");
+  if (!SUBJECTS.has(q.subject)) errors.push(where + "的 subject 必須是 chinese、math、ict 或 bafs。");
   if (!TYPES.has(q.type)) errors.push(where + "的 type 必須是 translation、mc、short 或 long。");
   if (!nonEmpty(q.stem)) errors.push(where + "缺少 stem。");
   if (!nonEmpty(q.topicId)) errors.push(where + "缺少 topicId。");
@@ -208,7 +210,7 @@ function noteContent(q, origin, state, report) {
     }
   }
 
-  if ((q.subject === "math" || q.subject === "ict") && nonEmpty(q.stem)) {
+  if ((q.subject === "math" || q.subject === "ict" || q.subject === "bafs") && nonEmpty(q.stem)) {
     const exact = q.subject + "\n" + collapseWs(q.stem);
     const loose = q.subject + "\n" + looseStem(q.stem);
     if (state.stems.has(exact)) {

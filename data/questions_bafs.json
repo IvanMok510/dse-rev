@@ -1,0 +1,1285 @@
+{
+  "subject": "bafs",
+  "label": "BAFS Management",
+  "description": "HKDSE Business, Accounting and Financial Studies, Business Management strand, for the 2025 examination onwards. Topics follow the compulsory part of that strand and the Business Management module. The Accounting module is not included. Money amounts are written as HKD so that a dollar sign is not read as mathematics.",
+  "topics": [
+    {
+      "id": "bafs-be-hk",
+      "name": "Hong Kong Business Environment",
+      "strand": "Business Environment",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Describe the role of business in the Hong Kong economy and the main features of that economy.",
+        "Relate recent developments, including closer links with the Mainland, globalisation and international trade cooperation, to local firms.",
+        "Judge how economic, technological, cultural, physical, social, political and legal factors can change a business decision."
+      ],
+      "notes": "Hong Kong has little primary industry, depends on external trade, and is concentrated in the tertiary sector. It is a free port with a simple tax system. Globalisation can mean keener competition and also wider sourcing, faster flows of capital and information, and technology transfer. CEPA is one channel of closer business links with the Mainland. WTO and APEC are examples of trade cooperation, not departments of a firm."
+    },
+    {
+      "id": "bafs-be-own",
+      "name": "Forms of Business Ownership",
+      "strand": "Business Environment",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Distinguish a sole proprietorship, a partnership and a limited company.",
+        "Compare the advantages and disadvantages of these forms, including liability and control.",
+        "Describe what makes a firm in Hong Kong a multinational corporation."
+      ],
+      "notes": "A sole proprietor has unlimited liability and the business is not a separate legal entity. In a partnership, general partners manage the firm and have unlimited liability. Limited partners have liability limited to what they agreed to contribute and do not take part in management. A limited company is a separate legal entity, so shareholders' liability is limited. A multinational corporation operates in more than one country, often through a parent and overseas units. The steps and documents used to set a firm up are outside this topic."
+    },
+    {
+      "id": "bafs-be-ethics",
+      "name": "Business Ethics and Social Responsibilities",
+      "strand": "Business Environment",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Explain why a firm owes honest and fair treatment to its stakeholders, and how that duty can be carried out.",
+        "Show how an ethical or social concern can change a real decision, including its cost and its reputation."
+      ],
+      "notes": "Stakeholders include owners, employees, customers, suppliers, lenders, government and the community. Ethics is about what ought to be done, not only what is legal. A responsible choice can raise cost in the short run and still protect trust, staff and the firm's place in the community."
+    },
+    {
+      "id": "bafs-acc-role",
+      "name": "Purposes and Role of Accounting",
+      "strand": "Basics of Accounting",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Explain why accounting matters when people make decisions about a business.",
+        "Describe the functions of accounting: recording, classifying, summarising and communicating.",
+        "Outline the flow of the accounting cycle from the first records to the financial statements."
+      ],
+      "notes": "Accounting turns transactions into information that owners, managers and lenders can use. The cycle runs from the books of original entry, through the ledgers and a trial balance, to period-end adjustments and the financial statements. This strand does not ask students to post a full set of books. The Accounting module, which covers financial accounting and cost accounting in depth, is a different strand."
+    },
+    {
+      "id": "bafs-acc-equation",
+      "name": "Accounting Equation and Double Entry",
+      "strand": "Basics of Accounting",
+      "module": "compulsory",
+      "learningObjectives": [
+        "State the accounting equation and keep it in balance.",
+        "Show how a transaction changes assets, liabilities, capital, revenue or expenses without writing up ledger accounts."
+      ],
+      "keyFormulas": [
+        {
+          "label": "Accounting equation",
+          "latex": "C = A - L - (R - E)"
+        },
+        {
+          "label": "Rearranged form",
+          "latex": "A = L + C + R - E"
+        }
+      ],
+      "notes": "Every transaction has two effects, so the equation still balances. In this form, C is the capital balance before the period's profit is folded in. Revenue increases equity and expenses reduce it. Paying a supplier by cash reduces an asset and a liability by the same amount. Drawing cash for the owner's own use is not an expense. Ledger entries are not required here."
+    },
+    {
+      "id": "bafs-acc-tb",
+      "name": "Trial Balance",
+      "strand": "Basics of Accounting",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Explain what a trial balance is for and what errors it cannot show.",
+        "Prepare a trial balance from a list of balances."
+      ],
+      "notes": "A trial balance lists debit balances and credit balances. If the books are arithmetically consistent, the two totals agree. It will not catch a transaction that was left out entirely, the same wrong amount entered on both sides, a debit posted to the wrong debit account, or two errors that cancel. Assets, expenses and drawings are normally debit balances. Liabilities, capital and income are normally credit balances."
+    },
+    {
+      "id": "bafs-acc-fs",
+      "name": "Financial Statements",
+      "strand": "Basics of Accounting",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Prepare an income statement for a sole proprietorship.",
+        "Prepare a statement of financial position and update capital for profit and drawings."
+      ],
+      "notes": "The income statement reports income, expenses and the profit or loss for a period. The statement of financial position reports assets, liabilities and capital at one date. Drawings are not an expense. They are deducted in the capital section. For this strand, do not calculate depreciation, accruals, prepayments or a closing-inventory adjustment unless the question already gives the figures you need."
+    },
+    {
+      "id": "bafs-acc-uses",
+      "name": "Uses of Financial Statements",
+      "strand": "Basics of Accounting",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Name users of financial statements and the information each user needs.",
+        "Explain how the statements can help a decision, and where they fall short."
+      ],
+      "notes": "Owners look at profit and the capital they have in the firm. Lenders and suppliers look at whether the firm can pay. Managers use the figures to control the business. The statements are historical, they depend on accounting choices, and they leave out many non-financial facts. A past profit is not a promise that next year will look the same."
+    },
+    {
+      "id": "bafs-acc-concepts",
+      "name": "Accounting Assumptions, Principles and Conventions",
+      "strand": "Basics of Accounting",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Explain business entity, going concern, historical cost, consistency and accrual.",
+        "Apply each idea to a short business situation."
+      ],
+      "notes": "Business entity keeps the owner's private affairs out of the firm's books. Going concern assumes the firm will carry on, so assets are not stated at forced-sale prices. Historical cost records an asset at what was paid for it. Consistency keeps the same methods from one period to the next so that figures can be compared. Accrual recognises income and expenses in the period they are earned or incurred, not only when cash changes hands."
+    },
+    {
+      "id": "bafs-pf-tvm",
+      "name": "Time Value of Money",
+      "strand": "Basics of Personal Financial Management",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Explain compounding, discounting, present value and future value.",
+        "Compute a net present value for a short series of cash flows, with no more than three compounding periods.",
+        "Distinguish a nominal rate from an effective rate."
+      ],
+      "keyFormulas": [
+        {
+          "label": "Present value",
+          "latex": "PV = \\dfrac{FV}{(1+r)^n}"
+        },
+        {
+          "label": "Net present value",
+          "latex": "NPV = \\sum \\dfrac{C_t}{(1+r)^t} - C_0"
+        },
+        {
+          "label": "Effective annual rate",
+          "latex": "\\left(1+\\dfrac{i}{m}\\right)^m - 1"
+        }
+      ],
+      "notes": "A sum today is worth more than the same sum later, because it can earn a return. Discounting brings a future amount back to today. The net present value is the present value of the inflows minus the amount invested now. A positive net present value means the investment beats the required return. The effective rate is higher than the nominal rate when interest is compounded more than once a year. Annuity tables are not needed."
+    },
+    {
+      "id": "bafs-pf-credit",
+      "name": "Consumer Credit",
+      "strand": "Basics of Personal Financial Management",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Compare a bank overdraft, a credit card and a personal loan.",
+        "Explain why a personal credit record matters."
+      ],
+      "notes": "A personal loan is usually a fixed amount repaid by instalments over an agreed period. A credit card allows spending up to a limit. If the statement is not paid in full, a balance can be carried forward and interest is charged. An overdraft lets the holder spend more than the balance in a current account, up to a limit, and interest is charged on the amount used. Late or missed payments damage the credit record and can make the next loan harder or more expensive."
+    },
+    {
+      "id": "bafs-pf-plan",
+      "name": "Personal Financial Planning and Investment",
+      "strand": "Basics of Personal Financial Management",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Compare the risk and expected return of savings or term deposits, bonds or debentures, and stocks.",
+        "Explain why a personal plan should change with a person's stage of life.",
+        "Describe the rights and responsibilities of employees and self-employed persons under the Mandatory Provident Fund, and of investors and consumers of financial services."
+      ],
+      "notes": "A higher expected return goes with higher risk, but higher risk does not guarantee a higher return. Deposits are the most stable of the three and stocks the least. A plan at an early career stage can accept more investment risk than a plan close to retirement, and it should include protection as well as growth. Under the MPF, employees and self-employed persons generally have to join and contribute, and employers contribute for relevant employees. Members should read their statements. Accrued benefits are for retirement and are preserved, apart from the cases the law allows. An investor may ask why a product was recommended and may complain. Before signing, the investor should read the terms and then check later statements."
+    },
+    {
+      "id": "bafs-pf-stock",
+      "name": "Stock Trading as an Investment",
+      "strand": "Basics of Personal Financial Management",
+      "module": "compulsory",
+      "learningObjectives": [
+        "Explain factors that can move a share price.",
+        "Describe the Main Board and GEM as the two stock-trading platforms in Hong Kong.",
+        "Describe why the Hang Seng Index is watched."
+      ],
+      "notes": "A share price can move with the economy, politics, interest rates, the prospects of the industry, the company's results, its dividend policy and speculation. The Main Board and GEM are separate listing platforms. The Hang Seng Index is a barometer of major shares listed in Hong Kong. A rise in the index does not mean that every company made a profit. Listing rules for new applicants are not required."
+    },
+    {
+      "id": "bafs-im-func",
+      "name": "Management Functions",
+      "strand": "Introduction to Management",
+      "module": "elective",
+      "learningObjectives": [
+        "Explain why management matters in an organisation.",
+        "Describe planning, organising, leading and controlling.",
+        "Apply division of work, unity of command, unity of direction, the balance of authority and responsibility, and management by objectives."
+      ],
+      "notes": "Planning sets objectives and the actions that should reach them. Useful objectives are specific, measurable, achievable, relevant and time-bound. Organising arranges people by level and by authority, and can group work by function, product or location. Leading is the way a manager directs and influences people. Controlling sets a standard, measures results, compares the two and corrects the gap. Unity of command means one person takes orders from one superior. Unity of direction means one plan for activities that share one objective. Management by objectives agrees targets with staff. The detailed paperwork of that system is not required."
+    },
+    {
+      "id": "bafs-im-key",
+      "name": "Key Business Functions",
+      "strand": "Introduction to Management",
+      "module": "elective",
+      "learningObjectives": [
+        "Describe human resources, finance, operations, marketing, information and risk management.",
+        "Explain how these functions depend on one another when a firm solves a problem."
+      ],
+      "notes": "Marketing finds and serves customers. Operations makes or delivers what was promised. Finance finds and controls the money. Human resources provides people with the right skills. Information management supplies the figures and records the others need. Risk management identifies threats and decides how to treat them. A plan that uses only one of these functions usually fails when it meets the others."
+    },
+    {
+      "id": "bafs-im-sme",
+      "name": "Small and Medium Enterprises",
+      "strand": "Introduction to Management",
+      "module": "elective",
+      "learningObjectives": [
+        "Describe the usual characteristics of an SME.",
+        "Explain why SMEs matter to the Hong Kong economy.",
+        "Explain how entrepreneurship supports business development."
+      ],
+      "notes": "An SME is often owned and managed by the same person or a small group. It has more limited capital and staff than a large firm, and it can change direction quickly. SMEs are a large part of Hong Kong business activity and employment, and many larger firms buy from them. Entrepreneurship is the willingness to see an opportunity, take the risk and organise resources to pursue it. It is not limited to multinational corporations."
+    },
+    {
+      "id": "bafs-fm-ratio",
+      "name": "Financial Analysis",
+      "strand": "Financial Management",
+      "module": "elective",
+      "learningObjectives": [
+        "Explain the role of financial management and the general use of accounting ratios.",
+        "Calculate and interpret ratios for profitability, liquidity, solvency and management efficiency.",
+        "Explain the limits of ratio analysis."
+      ],
+      "keyFormulas": [
+        {
+          "label": "Gross profit ratio",
+          "latex": "\\dfrac{\\text{Gross profit}}{\\text{Sales}}\\times 100\\%"
+        },
+        {
+          "label": "Current ratio",
+          "latex": "\\text{Current assets}:\\text{Current liabilities}"
+        },
+        {
+          "label": "Acid test ratio",
+          "latex": "(\\text{Current assets}-\\text{Inventories}):\\text{Current liabilities}"
+        },
+        {
+          "label": "Inventory turnover",
+          "latex": "\\dfrac{\\text{Cost of goods sold}}{\\text{Average inventory}}"
+        },
+        {
+          "label": "Gearing ratio",
+          "latex": "\\dfrac{\\text{Non-current liabilities}+\\text{Preference share capital}}{\\text{Non-current liabilities}+\\text{Shareholders' fund}}\\times 100\\%"
+        }
+      ],
+      "notes": "Also use the net profit ratio (net profit before tax over sales), return on capital employed (profit before interest and tax over average capital employed), trade receivables turnover (credit sales over average trade receivables), trade payables turnover (credit purchases over average trade payables) and total assets turnover (sales over total assets). For a sole proprietorship, capital employed is the capital balance. For a partnership, add the capital and current account balances. For a limited company, capital employed is non-current liabilities plus shareholders' funds. Ratios compare and summarise. They use past accounting figures, they can be distorted by one-off items and by accounting policies, and they ignore non-financial strengths. A proposal for remedial action is not required in this topic."
+    },
+    {
+      "id": "bafs-fm-budget",
+      "name": "Budgeting",
+      "strand": "Financial Management",
+      "module": "elective",
+      "learningObjectives": [
+        "Explain the purposes of budgeting.",
+        "Describe what budgetary control can do and where it is weak.",
+        "Identify a cause of a difference between budget and actual, and suggest a remedy. Do not calculate variances."
+      ],
+      "notes": "A budget plans resources, coordinates departments and gives a figure to compare with later results. Budgetary control is that comparison. Budgets rest on forecasts, can become rigid, take time to prepare, and may tempt managers to pad a target. A difference can come from price, volume, efficiency or an event the forecast did not include. Naming that cause and a sensible response is enough. Variance arithmetic is not required."
+    },
+    {
+      "id": "bafs-fm-source",
+      "name": "Sources of Financing",
+      "strand": "Financial Management",
+      "module": "elective",
+      "learningObjectives": [
+        "Compare debt with equity, short-term finance with long-term finance, and internal finance with external finance.",
+        "Apply cost, risk, control and matching when a firm chooses finance."
+      ],
+      "notes": "Debt has to be repaid and has an interest cost, but the existing owners keep control if no new owners are brought in. Equity is owners' funds. It does not have a compulsory interest payment, but new equity can dilute control, and owners expect a return. Internal finance comes from inside the firm, such as retained earnings. External finance comes from outside. Match the life of the finance to the life of the need: a machine used for several years is a poor match for a few days of trade credit. The fine print of particular instruments is not required."
+    },
+    {
+      "id": "bafs-fm-cia",
+      "name": "Capital Investment Appraisal",
+      "strand": "Financial Management",
+      "module": "elective",
+      "learningObjectives": [
+        "Weigh financial and non-financial factors in a capital decision.",
+        "Apply the payback period and net present value, and compare them with the internal rate of return and the accounting rate of return.",
+        "State the uses and limits of each method. Do not calculate the internal rate of return or the accounting rate of return."
+      ],
+      "keyFormulas": [
+        {
+          "label": "Payback",
+          "latex": "\\text{Years before recovery}+\\dfrac{\\text{Amount still to recover}}{\\text{Cash inflow in the next year}}"
+        }
+      ],
+      "notes": "Payback asks how long the cash inflows take to recover the initial cost. It is simple, but it ignores the time value of money and anything earned after the cut-off. Net present value discounts the cash flows at the required return. A positive result supports accepting the project. The internal rate of return is the discount rate that makes the net present value zero. The accounting rate of return uses accounting profit rather than cash. You should be able to compare these methods. Only payback and net present value are calculated here. A quieter machine, a safer workshop or a better service is a non-financial factor that none of the four numbers can capture."
+    },
+    {
+      "id": "bafs-fm-wc",
+      "name": "Working Capital Management",
+      "strand": "Financial Management",
+      "module": "elective",
+      "learningObjectives": [
+        "Explain why working capital and the cash cycle matter.",
+        "Describe cash management, including why a cash budget is useful, without preparing one.",
+        "Analyse a credit policy, including terms, the five Cs and collection, and a payables policy.",
+        "Apply the economic order quantity and a reorder level."
+      ],
+      "keyFormulas": [
+        {
+          "label": "Economic order quantity",
+          "latex": "EOQ=\\sqrt{\\dfrac{2DS}{H}}"
+        },
+        {
+          "label": "Reorder level without buffer stock",
+          "latex": "\\text{Reorder level}=\\text{usage per period}\\times\\text{lead time}"
+        }
+      ],
+      "notes": "Working capital is current assets minus current liabilities. The operating cycle runs from buying inventory, through sales on credit, to collecting cash. The five Cs used to judge a customer are capital, capacity, collateral, condition and character. The economic order quantity balances the cost of ordering against the cost of holding stock. D is annual demand in units, S is the cost of placing one order, and H is the holding cost of one unit for a year. The reorder level is the usage during the lead time, plus any buffer the firm chooses to keep. Preparing a full cash budget is not required."
+    },
+    {
+      "id": "bafs-fm-risk",
+      "name": "Risk Management",
+      "strand": "Financial Management",
+      "module": "elective",
+      "learningObjectives": [
+        "Distinguish insurable and non-insurable risk, and pure and speculative risk, and trace the effect on the firm.",
+        "Identify insurance a business may use, including comprehensive, motor, fidelity, liability, public liability and employees' compensation insurance.",
+        "Apply risk avoidance, risk assumption, risk reduction and risk transfer."
+      ],
+      "notes": "A pure risk offers loss or no loss, such as a fire. A speculative risk offers loss or gain, such as a new product. Speculative risk is generally not insurable. Avoidance means not taking the activity on. Assumption, or retention, means bearing the loss yourself. Reduction lowers the chance or the size of the loss while the activity continues. Transfer shifts the financial effect to another party, often an insurer. Insurance does not remove the event. It compensates after an insured loss."
+    },
+    {
+      "id": "bafs-hr-plan",
+      "name": "Manpower Planning",
+      "strand": "Human Resources Management",
+      "module": "elective",
+      "learningObjectives": [
+        "Explain why an organisation should plan its manpower.",
+        "Describe the planning process from the forecast of need to a review."
+      ],
+      "notes": "Manpower planning aims to have the right number of people, with the right skills, when the work needs them. The usual path is to forecast demand from the organisation's plans, forecast the supply already in the firm and likely to leave, find the surplus or shortage, decide how to close the gap, and review the result. The detailed methods of job analysis are not required."
+    },
+    {
+      "id": "bafs-hr-staff",
+      "name": "Staffing",
+      "strand": "Human Resources Management",
+      "module": "elective",
+      "learningObjectives": [
+        "Describe the recruitment process from a vacancy to an appointment.",
+        "Compare internal and external methods of recruitment."
+      ],
+      "notes": "A typical process identifies the vacancy, attracts candidates, screens them, selects, and appoints. Internal methods include promotion and transfer. They use people the firm already knows, can motivate staff, and are often quicker, but the pool is smaller and the move leaves another gap. External methods include advertisements, agencies, campus recruiting and public online boards. They widen the pool and can bring new ideas, at more cost and with less knowledge of the person."
+    },
+    {
+      "id": "bafs-hr-appraise",
+      "name": "Performance Appraisal",
+      "strand": "Human Resources Management",
+      "module": "elective",
+      "learningObjectives": [
+        "Describe the objectives of performance appraisal.",
+        "Describe the basic steps from a standard to a follow-up."
+      ],
+      "notes": "Appraisal gives feedback, finds training needs, supports decisions on pay and promotion, and sets the next goals. The steps are to set or confirm the standard, collect evidence, compare the evidence with the standard, discuss it with the employee, and record what will happen next. A surprise judgement with no agreed standard is a weak appraisal."
+    },
+    {
+      "id": "bafs-hr-reward",
+      "name": "Reward Management",
+      "strand": "Human Resources Management",
+      "module": "elective",
+      "learningObjectives": [
+        "Describe monetary and non-monetary rewards and what each can do.",
+        "Compare time-based pay with performance-based pay.",
+        "Explain the purposes of benefits."
+      ],
+      "notes": "Time-based pay, such as an hourly, daily or monthly wage, is predictable and simple. It does not by itself reward extra output. Performance-based pay, such as commission or a bonus tied to results, links reward to output, but a poor measure can hurt quality or feel unfair. Non-monetary rewards include recognition, more responsibility and a better schedule. Benefits such as medical cover or staff discounts help to attract and keep people and to meet needs that pay alone does not. A benefit is not a substitute for a safe and lawful wage."
+    },
+    {
+      "id": "bafs-hr-train",
+      "name": "Training and Development",
+      "strand": "Human Resources Management",
+      "module": "elective",
+      "learningObjectives": [
+        "Explain the objectives of training and development.",
+        "Compare on-the-job and off-the-job training and judge whether a method is likely to work."
+      ],
+      "notes": "Training closes a gap in skills, improves quality and safety, and prepares people for a change in the work. On-the-job methods include coaching, demonstration and job rotation. They happen in the real setting and can pass on bad habits as easily as good ones. Off-the-job methods include courses and workshops away from the desk. They give a safe place to practise and may not feel like the real job. Training has worked if behaviour and results change afterwards, not only if the session was enjoyable."
+    },
+    {
+      "id": "bafs-hr-motivate",
+      "name": "Development of a Quality Workforce",
+      "strand": "Human Resources Management",
+      "module": "elective",
+      "learningObjectives": [
+        "Apply Maslow's hierarchy of needs, Herzberg's dual-factor theory and McGregor's Theory X and Theory Y.",
+        "Suggest internal communication that can improve employee relations."
+      ],
+      "notes": "Maslow's hierarchy moves from physiological needs and safety to social needs, esteem and self-actualisation. A higher need matters more once the lower one is reasonably met. Herzberg treats pay, supervision, policy and working conditions as hygiene factors: they prevent dissatisfaction but do not themselves create motivation. Motivators include achievement, recognition, the work itself, responsibility and advancement. Theory X assumes people dislike work and must be controlled. Theory Y assumes people can seek responsibility and direct themselves if the job allows it. Internal communication includes meetings, briefings, a notice that people actually read, and a one-to-one conversation. Two-way communication supports relations better than an order that never invites a reply."
+    },
+    {
+      "id": "bafs-mk-role",
+      "name": "Role of Marketing",
+      "strand": "Marketing Management",
+      "module": "elective",
+      "learningObjectives": [
+        "Explain the marketing concept and why marketing is a business function.",
+        "Describe the planning, organising, implementing and controlling of marketing activities.",
+        "Relate marketing objectives, strategy and resources."
+      ],
+      "notes": "The marketing concept starts from the needs of a chosen customer, offers something that meets those needs, and aims to do so at a profit. It is not the same as making as much as the factory can and then hunting for buyers. Marketing has to be planned, staffed, carried out and checked. Objectives, the strategy that should reach them, and the money and people available have to fit one another."
+    },
+    {
+      "id": "bafs-mk-research",
+      "name": "Marketing Research",
+      "strand": "Marketing Management",
+      "module": "elective",
+      "learningObjectives": [
+        "Explain why marketing research is done and what its main objectives are.",
+        "Choose a data-collection method and a sampling technique for a simple study. Techniques include random sampling, convenience sampling and stratified random sampling."
+      ],
+      "notes": "Research reduces guesswork before a product, a price or a campaign is chosen. Data can be collected by survey, interview, observation or experiment, from primary sources or from material that already exists. In random sampling each member of the group has a known chance of being chosen. Convenience sampling takes whoever is easy to reach. It is quick and may not represent the market. Stratified random sampling splits the group into subgroups and then draws at random inside each subgroup, so a small subgroup is not missed."
+    },
+    {
+      "id": "bafs-mk-buyer",
+      "name": "Customer Behaviour",
+      "strand": "Marketing Management",
+      "module": "elective",
+      "learningObjectives": [
+        "Describe how an individual customer and a business customer move towards a purchase.",
+        "Analyse factors that affect the decision.",
+        "Identify producers, resellers, governments and institutions as business customers, and distinguish business markets from consumer markets."
+      ],
+      "notes": "A consumer decision often runs from recognising a need, to searching, comparing alternatives, buying, and judging the product afterwards. Culture, family and other reference groups, personal circumstances such as age and income, and psychological factors such as perception and attitude all play a part. Business customers buy for use in production, for resale, or for the work of a government or an institution. Their orders are often larger, fewer and more formal, and the demand is derived from their own customers or their own task."
+    },
+    {
+      "id": "bafs-mk-target",
+      "name": "Target Markets",
+      "strand": "Marketing Management",
+      "module": "elective",
+      "learningObjectives": [
+        "Explain geographic, demographic, psychographic and behavioural segmentation.",
+        "Explain how a firm chooses a target market, including a niche, and how it positions an offer."
+      ],
+      "notes": "Segmentation divides a market into groups that respond in a similar way. Geographic segmentation uses place. Demographic segmentation uses variables such as age, gender, income and occupation. Psychographic segmentation uses lifestyle and personality. Behavioural segmentation uses behaviour such as the occasion of use or the benefits sought. A target is the group the firm chooses to serve. A niche is a narrow group served closely. Positioning is the distinctive place the offer holds in that customer's mind, relative to rivals."
+    },
+    {
+      "id": "bafs-mk-mix",
+      "name": "Marketing Mix",
+      "strand": "Marketing Management",
+      "module": "elective",
+      "learningObjectives": [
+        "Explain the marketing mix for goods: product, price, place and promotion.",
+        "Match mix decisions to the introduction, growth, maturity and decline stages of the product life cycle."
+      ],
+      "notes": "Product covers features, quality, brand and packaging. Price includes skimming, penetration, competitive and cost-based approaches. Place is how and where the customer can obtain the good. Promotion includes advertising, sales promotion, personal selling, public relations and direct contact. At introduction, sales are low and the task is often to inform. In growth, sales rise, rivals appear, distribution widens and the message turns to persuasion. In maturity, the firm differentiates and reminds. In decline, it may harvest or withdraw. A price that fitted a new product with no rivals can be the wrong price once rivals are on the same shelf."
+    },
+    {
+      "id": "bafs-mk-service",
+      "name": "Services Marketing and E-marketing",
+      "strand": "Marketing Management",
+      "module": "elective",
+      "learningObjectives": [
+        "Explain intangibility, inseparability, heterogeneity and perishability, and the effect of each on the marketing mix.",
+        "Compare traditional marketing with e-marketing."
+      ],
+      "notes": "A service cannot be stored or inspected in advance in the way a tin of paint can. It is produced and consumed together, so the member of staff is part of what the customer buys. Quality varies with the person and the occasion, which is why training and a clear process matter. An unused appointment or an empty seat perishes. The mix therefore uses tangible cues, people, process and ways of shifting demand, such as bookings and off-peak prices. E-marketing can reach further, be targeted and be measured, and it invites a reply. It does not reach everyone equally, and a public complaint travels quickly. Traditional promotion, such as a shop display or a printed leaflet, is tangible and personal, and usually narrower."
+    },
+    {
+      "id": "bafs-mk-crm",
+      "name": "Customer Relationship Management",
+      "strand": "Marketing Management",
+      "module": "elective",
+      "learningObjectives": [
+        "Explain why customer relationship management matters in marketing.",
+        "Judge what builds or weakens loyalty, and suggest a strategy that can strengthen it."
+      ],
+      "notes": "Keeping a satisfied customer is often cheaper than winning a new one, and a loyal customer is more likely to return and to recommend the firm. Loyalty rests on satisfaction, trust, the cost and trouble of switching, and how complaints are handled. A points scheme helps only if the reward is worth the effort. A record of what the customer usually buys is useful when it leads to a relevant offer, and unwelcome when it feels like surveillance."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bafs-be-hk-sq-001",
+      "subject": "bafs",
+      "topicId": "bafs-be-hk",
+      "topicLabel": "Hong Kong Business Environment",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "State two characteristics of the Hong Kong economy. Then explain one way in which globalisation can affect a local trading firm.",
+      "solutionSteps": [
+        "Characteristics that fit the curriculum include heavy dependence on external trade, concentration on the tertiary sector, very little primary industry, free trade, and a simple tax system. Any two of these are enough.",
+        "Globalisation is not only 'more competition'. It also covers international flows of capital and information, global sourcing and outsourcing, and technology transfer.",
+        "A trading firm can be affected on the buying side, the selling side, or both. One developed effect is enough."
+      ],
+      "finalAnswer": "Two characteristics: Hong Kong depends heavily on external trade, and its economy is concentrated in the tertiary sector. Other acceptable characteristics are the lack of primary industry, free trade and a simple tax system. Globalisation can let a local trading firm source goods from more countries and compare prices more quickly. The same openness also brings keener competition, because overseas suppliers can reach Hong Kong customers as well.",
+      "explanation": "Name the feature and then apply it. 'Hong Kong is international' is too vague to count as a characteristic or as an effect.",
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-be-own-mc-001",
+      "subject": "bafs",
+      "topicId": "bafs-be-own",
+      "topicLabel": "Forms of Business Ownership",
+      "type": "mc",
+      "difficulty": "easy",
+      "stem": "Which statement about a private limited company is correct?",
+      "options": {
+        "A": "The shareholders usually have unlimited liability for the company's debts.",
+        "B": "The company is a separate legal entity from its shareholders.",
+        "C": "It must have at least twenty general partners before it can trade.",
+        "D": "A shareholder who does not manage the company is called a limited partner."
+      },
+      "correct": "B",
+      "solutionSteps": [
+        "A limited company is incorporated as a person in law, separate from the people who own it.",
+        "Shareholders' liability is limited. They are not general partners, and the word 'limited partner' belongs to partnership law.",
+        "A sole proprietorship, not a limited company, leaves the owner with unlimited liability and no separate legal entity."
+      ],
+      "explanation": "Separate legal entity is the feature that distinguishes a limited company from a sole proprietorship or an ordinary partnership. Limited partners are partners who do not take part in management. They are not a label for silent shareholders.",
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-be-ethics-lq-001",
+      "subject": "bafs",
+      "topicId": "bafs-be-ethics",
+      "topicLabel": "Business Ethics and Social Responsibilities",
+      "type": "long",
+      "difficulty": "medium",
+      "stem": "Lantern & Co. runs three cafes in Hong Kong. The cups it sells as fully recyclable can in fact be recycled only at a plant the city does not have. The cheaper supplier wants the cafes to keep the wording. Switching to cups that can be recycled locally would raise the cost of each drink by a small amount.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Explain the firm's ethical responsibility to its customers, and to one other stakeholder.",
+          "marks": 4,
+          "solutionSteps": [
+            "Customers rely on the claim when they choose the drink. The responsibility is to give information that is not misleading.",
+            "A second stakeholder needs a matching duty. Employees may be told to repeat a claim they know is false. The community is invited to believe the firm is reducing waste when the cups will not be recycled here."
+          ],
+          "answer": "Customers are entitled to a claim they can rely on, so the firm should not describe the cups as fully recyclable when local recycling is impossible. Employees are a second stakeholder: staff should not be instructed to repeat a statement the firm knows is misleading. The community would also be a valid second stakeholder, because the claim presents the firm as reducing a waste problem it is not solving locally.",
+          "markingPoints": [
+            "Identifies the duty to customers and ties it to the misleading claim (2 marks)",
+            "Identifies a second stakeholder and explains a specific responsibility in this case (2 marks)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "Explain one likely business effect of keeping the claim, and one likely business effect of switching cups.",
+          "marks": 4,
+          "solutionSteps": [
+            "Keeping the claim holds the cost down, but the firm is exposed if a customer, a reporter or a regulator checks the claim. Trust and future sales are the business effects, not only a moral comment.",
+            "Switching raises the cost per drink. The firm may accept a lower margin or a slightly higher price. The claim then matches the product and is easier to defend."
+          ],
+          "answer": "Keeping the claim saves the higher cup cost in the short run, but the firm risks a loss of trust and of repeat custom if the wording is challenged. Switching raises the cost of each drink, so profit per cup may fall unless the price changes, but the firm can stand by the claim and is less exposed to a public correction.",
+          "markingPoints": [
+            "Gives a business effect of keeping the claim, not only a moral judgement (2 marks)",
+            "Gives a business effect of switching, including the cost or the gain in credibility (2 marks)"
+          ]
+        }
+      ],
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-acc-role-mc-001",
+      "subject": "bafs",
+      "topicId": "bafs-acc-role",
+      "topicLabel": "Purposes and Role of Accounting",
+      "type": "mc",
+      "difficulty": "easy",
+      "stem": "Which statement best describes the functions of accounting?",
+      "options": {
+        "A": "Recording, classifying, summarising and communicating financial information.",
+        "B": "Fixing, by law, the market price of every product the firm sells.",
+        "C": "Guaranteeing that the business will still be trading in ten years.",
+        "D": "Removing the need for managers to make decisions."
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "The four functions are recording, classifying, summarising and communicating.",
+        "The product of those functions is information for decisions. Accounting does not replace the decision, set a legal selling price, or promise that the firm will survive."
+      ],
+      "explanation": "Going concern is an assumption used in preparing the statements. It is not a guarantee, and it is not one of the four functions.",
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-acc-equation-sq-001",
+      "subject": "bafs",
+      "topicId": "bafs-acc-equation",
+      "topicLabel": "Accounting Equation and Double Entry",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "Harbour Glass Studio, a sole proprietorship, has assets of HKD 240,000, liabilities of HKD 70,000 and capital of HKD 170,000. There is no revenue or expense yet. The firm then (i) pays a supplier HKD 9,000 by cash and (ii) receives HKD 4,000 cash for services. State the assets, liabilities, capital and revenue after both transactions. Do not prepare ledger accounts.",
+      "solutionSteps": [
+        "Check the opening position: assets 240,000 = liabilities 70,000 + capital 170,000.",
+        "Paying a supplier by cash reduces cash and reduces liabilities by 9,000. Assets become 231,000 and liabilities become 61,000. Capital is unchanged.",
+        "Cash received for services increases cash and increases revenue by 4,000. Assets become 235,000. Capital stays 170,000 because the profit has not been closed into the capital account.",
+        "Check: 61,000 + 170,000 + 4,000 = 235,000."
+      ],
+      "finalAnswer": "Assets HKD 235,000; liabilities HKD 61,000; capital HKD 170,000; revenue HKD 4,000; expenses nil.",
+      "explanation": "The payment does not change capital, because an asset and a liability fall together. The fee is revenue, not an increase in the capital balance, until the profit is transferred.",
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-acc-tb-sq-001",
+      "subject": "bafs",
+      "topicId": "bafs-acc-tb",
+      "topicLabel": "Trial Balance",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "The following balances were taken from the books of Mei's Flower Cart on 31 March 2026. Prepare a trial balance and state the debit and credit totals. Drawings HKD 5,400; sales HKD 62,000; equipment HKD 40,000; capital HKD 85,400; bank HKD 28,500; trade payables HKD 9,600; purchases HKD 31,200; cash HKD 12,000; inventory HKD 15,000; rent HKD 6,500; trade receivables HKD 18,400.",
+      "solutionSteps": [
+        "Debit balances: drawings 5,400, equipment 40,000, bank 28,500, purchases 31,200, cash 12,000, inventory 15,000, rent 6,500, trade receivables 18,400.",
+        "Add the debit side: 5,400 + 40,000 + 28,500 + 31,200 + 12,000 + 15,000 + 6,500 + 18,400 = 157,000.",
+        "Credit balances: sales 62,000, capital 85,400, trade payables 9,600. Total 62,000 + 85,400 + 9,600 = 157,000."
+      ],
+      "finalAnswer": "Debit column: drawings 5,400, equipment 40,000, bank 28,500, purchases 31,200, cash 12,000, inventory 15,000, rent 6,500, trade receivables 18,400. Credit column: sales 62,000, capital 85,400, trade payables 9,600. Both totals are HKD 157,000.",
+      "explanation": "Drawings, assets and expenses sit on the debit side. Sales, capital and trade payables sit on the credit side. Equal totals do not prove that every transaction was posted to the right account.",
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-acc-fs-lq-001",
+      "subject": "bafs",
+      "topicId": "bafs-acc-fs",
+      "topicLabel": "Financial Statements",
+      "type": "long",
+      "difficulty": "medium",
+      "stem": "North Point Language Studio is owned by Clara Yuen. The trial balance at 31 December 2025 includes: fees income HKD 96,000; rent HKD 18,000; staff wages HKD 32,000; sundry expenses HKD 7,400; equipment HKD 55,000; cash at bank HKD 21,200; trade receivables HKD 8,400; trade payables HKD 6,000; capital at 1 January 2025 HKD 50,000; drawings HKD 10,000. No period-end adjustments are required.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Prepare the income statement for the year ended 31 December 2025.",
+          "marks": 5,
+          "solutionSteps": [
+            "Heading: name of the business, income statement, for the year ended 31 December 2025.",
+            "Fees income 96,000. Expenses: rent 18,000, staff wages 32,000, sundry expenses 7,400. Total expenses 57,400.",
+            "Net profit = 96,000 − 57,400 = 38,600. Drawings are not an expense."
+          ],
+          "answer": "North Point Language Studio\nIncome statement for the year ended 31 December 2025\nFees income: HKD 96,000\nLess expenses: rent HKD 18,000; staff wages HKD 32,000; sundry expenses HKD 7,400; total expenses HKD 57,400\nNet profit: HKD 38,600",
+          "markingPoints": [
+            "Correct heading, including the business name and the year ended 31 December 2025 (1 mark)",
+            "Fees income of HKD 96,000 (1 mark)",
+            "The three expenses correctly listed (1 mark)",
+            "Net profit of HKD 38,600 (1 mark)",
+            "Expenses total HKD 57,400, so drawings are not treated as an expense (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "Prepare the statement of financial position as at 31 December 2025.",
+          "marks": 7,
+          "solutionSteps": [
+            "Equipment 55,000 is a non-current asset. Trade receivables 8,400 and cash at bank 21,200 are current assets. Current assets total 29,600. Total assets = 84,600.",
+            "Capital: 50,000 + net profit 38,600 − drawings 10,000 = 78,600.",
+            "Trade payables 6,000 are a current liability. Equity and liabilities = 78,600 + 6,000 = 84,600, which matches total assets."
+          ],
+          "answer": "North Point Language Studio\nStatement of financial position as at 31 December 2025\nNon-current assets: equipment HKD 55,000\nCurrent assets: trade receivables HKD 8,400; cash at bank HKD 21,200; total current assets HKD 29,600\nTotal assets: HKD 84,600\nCapital: balance at 1 January 2025 HKD 50,000; add net profit HKD 38,600; less drawings HKD 10,000; closing capital HKD 78,600\nCurrent liabilities: trade payables HKD 6,000\nTotal equity and liabilities: HKD 84,600",
+          "markingPoints": [
+            "Correct heading with the date 31 December 2025 (1 mark)",
+            "Equipment classified as a non-current asset (1 mark)",
+            "Trade receivables and bank classified as current assets (1 mark)",
+            "Closing capital HKD 78,600, with profit added and drawings deducted (2 marks)",
+            "Trade payables shown as a current liability (1 mark)",
+            "Both sides total HKD 84,600 (1 mark)"
+          ]
+        }
+      ],
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-acc-uses-mc-001",
+      "subject": "bafs",
+      "topicId": "bafs-acc-uses",
+      "topicLabel": "Uses of Financial Statements",
+      "type": "mc",
+      "difficulty": "easy",
+      "stem": "Which statement about financial statements is correct?",
+      "options": {
+        "A": "They list every opportunity the firm might take in future, so a decision based on them cannot be wrong.",
+        "B": "A lender can use them to learn about results and financial position, but they leave out much non-financial information.",
+        "C": "Only the owner is allowed to have any interest in the figures.",
+        "D": "The income statement shows the cash in the bank on the last day of the year."
+      },
+      "correct": "B",
+      "solutionSteps": [
+        "Lenders are users. They want to judge whether the firm can meet its obligations. The statements help, and they are not complete.",
+        "The bank balance is an asset on the statement of financial position. It is not the profit on the income statement.",
+        "Managers, lenders, suppliers, employees and government can all be users. The statements are historical and omit many non-financial facts."
+      ],
+      "explanation": "Usefulness and limitation belong in the same answer. A statement that helps a lender is still silent on staff skill, customer loyalty and what will happen next year.",
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-acc-concepts-sq-001",
+      "subject": "bafs",
+      "topicId": "bafs-acc-concepts",
+      "topicLabel": "Accounting Assumptions, Principles and Conventions",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "Name the accounting concept that applies to each case. (i) The owner of a bookshop pays for a family holiday from the business bank account. The bookkeeper records drawings, not an expense. (ii) A delivery van is recorded at the price paid for it, not at today's resale value. (iii) December's rent is included in this year's expenses even though the firm pays the cash in January.",
+      "solutionSteps": [
+        "Private spending is the owner's affair. Treating the business as separate from the owner is the business entity concept.",
+        "Recording the van at the acquisition price, rather than a later valuation, is historical cost.",
+        "Recognising the rent in the period that benefits from the premises, rather than the period of the cash payment, is accrual."
+      ],
+      "finalAnswer": "(i) Business entity. (ii) Historical cost. (iii) Accrual.",
+      "explanation": "Going concern would matter if the van were written down to a forced-sale price because the firm was about to close. Consistency would matter if the firm changed its method from one year to the next. Neither is the concept in (ii) or (iii).",
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-pf-tvm-sq-001",
+      "subject": "bafs",
+      "topicId": "bafs-pf-tvm",
+      "topicLabel": "Time Value of Money",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "Plover Studio can buy a small printing machine today for HKD 2,310. The machine is expected to bring in HKD 1,100 at the end of year 1, HKD 1,210 at the end of year 2 and HKD 1,331 at the end of year 3. The required return is 10% a year. Calculate the net present value and state whether the studio should buy the machine on this test. Ignore tax.",
+      "solutionSteps": [
+        "Present value of the year-1 inflow: 1,100 / 1.1 = 1,000.",
+        "Present value of the year-2 inflow: 1,210 / 1.21 = 1,000.",
+        "Present value of the year-3 inflow: 1,331 / 1.331 = 1,000.",
+        "Total present value of inflows = 3,000. Net present value = 3,000 − 2,310 = 690.",
+        "A positive net present value means the machine earns more than the required 10%. On this test, buy it."
+      ],
+      "finalAnswer": "Net present value is HKD 690. The studio should buy the machine, because the net present value is positive.",
+      "explanation": "The amount paid today is already a present value, so it is not discounted again. Discount the three later inflows only.",
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-pf-credit-mc-001",
+      "subject": "bafs",
+      "topicId": "bafs-pf-credit",
+      "topicLabel": "Consumer Credit",
+      "type": "mc",
+      "difficulty": "easy",
+      "stem": "Which comparison of common types of consumer credit is fair?",
+      "options": {
+        "A": "A personal loan is normally repaid by instalments over an agreed period, while a credit card allows spending up to a limit and may leave a balance to be carried if the statement is not paid in full.",
+        "B": "A bank overdraft never charges interest.",
+        "C": "Missing several credit-card payments improves a personal credit record.",
+        "D": "Holding a credit card obliges the holder to spend the whole limit every month."
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "A personal loan has an agreed amount and a repayment schedule. A credit card is a revolving limit.",
+        "Interest is charged on an overdraft that is used, and on a card balance that is not cleared.",
+        "Missed payments harm a credit record. The limit is a ceiling, not a duty to spend."
+      ],
+      "explanation": "The credit record is the reason the comparison matters. A pattern of late payments can make the next loan harder to obtain or more expensive.",
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-pf-plan-sq-001",
+      "subject": "bafs",
+      "topicId": "bafs-pf-plan",
+      "topicLabel": "Personal Financial Planning and Investment",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "Compare the risk and the expected return of a bank savings deposit with those of a share in a listed company. Then state one responsibility of an employee under the Mandatory Provident Fund.",
+      "solutionSteps": [
+        "A savings deposit is a claim on the bank. The return is relatively low and the value is relatively stable.",
+        "A share is ownership. The price can rise or fall and dividends are not promised. The expected return is higher because the risk is higher. The higher risk does not guarantee that this share will in fact earn more.",
+        "An employee should check MPF statements and follow up if a required contribution is missing. Enrolling when the law requires it is also a valid responsibility."
+      ],
+      "finalAnswer": "A savings deposit has lower risk and a lower expected return than a listed share. The share can gain or lose value, and a higher risk does not guarantee a higher return. One employee responsibility under the MPF is to check the account statements and raise any contribution that should have been made but was not.",
+      "explanation": "Do not describe shares as safe because a company is well known, and do not treat the MPF as an optional savings club for employees who are required to join.",
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-pf-stock-mc-001",
+      "subject": "bafs",
+      "topicId": "bafs-pf-stock",
+      "topicLabel": "Stock Trading as an Investment",
+      "type": "mc",
+      "difficulty": "easy",
+      "stem": "Why is the Hang Seng Index important to an investor in Hong Kong shares?",
+      "options": {
+        "A": "It is a widely used indicator of how major shares listed in Hong Kong have moved.",
+        "B": "It sets the buying price of every share traded on GEM.",
+        "C": "It is the only platform on which shares may be traded.",
+        "D": "A rise in the index means that every listed company made a profit in that period."
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "The Hang Seng Index summarises the movement of major listed shares. Investors use it as a market barometer.",
+        "Trading platforms are the Main Board and GEM. The index is not a platform and it does not fix each GEM price.",
+        "An index can rise while some companies in the market, and even some companies in the index, report poor results."
+      ],
+      "explanation": "Company performance is one factor that can move a share price. The index itself is not proof that every firm was profitable.",
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-im-func-sq-001",
+      "subject": "bafs",
+      "topicId": "bafs-im-func",
+      "topicLabel": "Management Functions",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "At Handset Lane, a chain of phone-repair kiosks, a supervisor receives daily instructions from both the shop manager and the regional marketing manager. The instructions often conflict. Which principle of effective management is not being observed, and what should the firm change?",
+      "solutionSteps": [
+        "Unity of command says that a person should receive orders from one superior. Two daily bosses produce conflicting instructions.",
+        "Unity of direction is a different principle. It says that activities sharing one objective should follow one plan. It is not the name for 'one boss'.",
+        "The firm should decide who directs this supervisor's day-to-day work, and the other manager should pass requests through that line."
+      ],
+      "finalAnswer": "Unity of command is not being observed. The firm should give the supervisor one direct superior, so that day-to-day instructions come from one person.",
+      "explanation": "Division of work would be the relevant principle if the problem were that one person was doing every job. Here the problem is two sources of orders.",
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-im-key-lq-001",
+      "subject": "bafs",
+      "topicId": "bafs-im-key",
+      "topicLabel": "Key Business Functions",
+      "type": "long",
+      "difficulty": "medium",
+      "stem": "Kowloon Oven plans to sell frozen pineapple buns through supermarkets from next summer. So far the owner has spoken only to a packaging designer.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Describe the role of operations management and the role of financial management in this plan.",
+          "marks": 4,
+          "solutionSteps": [
+            "Operations has to be able to bake, freeze, store and deliver a product of stable quality in the quantity a supermarket will order.",
+            "Finance has to fund the freezer, the packaging and the extra stock, and to check that the margin covers those costs."
+          ],
+          "answer": "Operations management has to design a process that can produce and freeze the buns in supermarket quantities and keep the quality stable. Financial management has to fund the extra equipment and stock and to judge whether the selling price covers the new costs.",
+          "markingPoints": [
+            "Operations role linked to producing or delivering the frozen buns (2 marks)",
+            "Finance role linked to funding the plan or checking that it pays (2 marks)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "Explain two problems that can appear if the plan ignores other business functions.",
+          "marks": 4,
+          "solutionSteps": [
+            "Without marketing, the pack and the price may be wrong for supermarket shoppers, or no supermarket may be willing to list the product.",
+            "Without human resources, the extra production may have no trained bakers or no shift plan, so quality falls or overtime costs jump."
+          ],
+          "answer": "If marketing is ignored, the firm may design a pack or a price that supermarkets and shoppers will not accept. If human resources is ignored, there may be no trained staff for the extra volume, so quality suffers or labour cost rises. Information management or risk management is an acceptable alternative if the problem is tied to this plan, for example no sales records to judge the launch, or no plan if a freezer fails.",
+          "markingPoints": [
+            "First missing function, with a problem that follows in this plan (2 marks)",
+            "Second missing function, with a different problem (2 marks)"
+          ]
+        }
+      ],
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-im-sme-mc-001",
+      "subject": "bafs",
+      "topicId": "bafs-im-sme",
+      "topicLabel": "Small and Medium Enterprises",
+      "type": "mc",
+      "difficulty": "easy",
+      "stem": "Which statement best fits a typical small and medium enterprise?",
+      "options": {
+        "A": "It is often owned and managed by the same person or a small group, and it has more limited capital than a large corporation.",
+        "B": "It has to be listed on the Main Board before it can sell anything.",
+        "C": "It employs nobody and is not allowed to trade with the Mainland.",
+        "D": "Entrepreneurship matters to multinational corporations and not to small firms."
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "Owner-management and limited resources are the usual characteristics. Flexibility often follows from the same small scale.",
+        "Listing is not a condition of being an SME. Many SMEs employ people and trade across the border.",
+        "Entrepreneurship, seeing an opportunity and organising resources to pursue it, is especially important to the birth and growth of small firms."
+      ],
+      "explanation": "SMEs matter to Hong Kong because there are many of them and they provide jobs and supplies. That importance does not turn every SME into a listed company.",
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-fm-ratio-sq-001",
+      "subject": "bafs",
+      "topicId": "bafs-fm-ratio",
+      "topicLabel": "Financial Analysis",
+      "type": "short",
+      "difficulty": "hard",
+      "stem": "Morrow Retail Limited's figures for the year ended 31 December 2025 include: sales HKD 400,000; gross profit HKD 160,000; cost of goods sold HKD 240,000; average inventory HKD 40,000; current assets HKD 100,000; current liabilities HKD 50,000; non-current liabilities HKD 40,000; shareholders' funds HKD 160,000. There is no preference share capital. Calculate (i) the gross profit ratio, (ii) the current ratio, (iii) the inventory turnover and (iv) the gearing ratio. Then state one limitation of using these ratios.",
+      "solutionSteps": [
+        "Gross profit ratio = 160,000 / 400,000 × 100% = 40%.",
+        "Current ratio = 100,000 : 50,000 = 2 : 1.",
+        "Inventory turnover = 240,000 / 40,000 = 6 times.",
+        "Gearing = 40,000 / (40,000 + 160,000) × 100% = 20%. Preference share capital is nil, so it does not change the numerator.",
+        "A limitation: the ratios use past accounting figures and leave out non-financial information, so they do not by themselves show next year's result."
+      ],
+      "finalAnswer": "(i) Gross profit ratio 40%. (ii) Current ratio 2 : 1. (iii) Inventory turnover 6 times. (iv) Gearing ratio 20%. One limitation: the ratios are based on past figures and omit non-financial strengths and weaknesses, so they are not a forecast.",
+      "explanation": "The current ratio is a ratio, not a percentage. Inventory turnover here is in times, using cost of goods sold and average inventory. Gearing uses non-current liabilities, not current liabilities, in the numerator.",
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-fm-budget-sq-001",
+      "subject": "bafs",
+      "topicId": "bafs-fm-budget",
+      "topicLabel": "Budgeting",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "Amber Lane, a cafe, budgeted sales of HKD 40,000 for March. Actual sales were HKD 32,000. A nearby office building was closed for renovation, and the usual lunch crowd did not come. Prices and opening hours were unchanged. State one purpose of the sales budget, the cause of this difference, and one remedial action. A variance calculation is not required.",
+      "solutionSteps": [
+        "A sales budget gives a figure for planning purchases and staffing, and a benchmark for later control. Either purpose is enough.",
+        "The cause is a fall in the number of customers because the offices were closed. It is not a price cut and it is not a change in opening hours.",
+        "A remedy should fit that cause: a revised forecast for the months the building stays closed, a temporary offer aimed at nearby residents, or a short delivery round to other offices. 'Work harder' is too vague."
+      ],
+      "finalAnswer": "One purpose is to plan food purchases and staffing, or to provide a benchmark for control. The difference was caused by fewer lunch customers while the office building was closed, not by a change in price. One remedy is to revise the sales budget for the rest of the closure and to offer a weekday lunch deal to nearby residents.",
+      "explanation": "Budgetary control compares the budget with the actual result. The comparison is only as good as the assumptions. An unforeseen closure is also a limitation of the original budget, but the question asks for the cause and a response.",
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-fm-source-mc-001",
+      "subject": "bafs",
+      "topicId": "bafs-fm-source",
+      "topicLabel": "Sources of Financing",
+      "type": "mc",
+      "difficulty": "medium",
+      "stem": "A bakery will buy an oven that it expects to use for six years. Which choice best applies the matching principle?",
+      "options": {
+        "A": "Use long-term finance, because the oven should help the business earn returns over several years.",
+        "B": "Use only a seven-day trade credit, because every asset should be financed for the shortest possible time.",
+        "C": "Prefer new equity because equity has no cost of any kind.",
+        "D": "Prefer debt because debt never has to be repaid."
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "Matching links the life of the finance to the life of the asset. A six-year oven is a long-term need.",
+        "Seven-day trade credit would have to be replaced again and again, and the lender of that credit may refuse to fund a fixed asset.",
+        "Equity has a cost: owners expect a return, and new owners can dilute control. Debt has to be repaid, and interest is an obligation."
+      ],
+      "explanation": "Short-term finance can suit inventory or a brief cash gap. It is a weak match for equipment that earns its keep over six years.",
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-fm-cia-sq-001",
+      "subject": "bafs",
+      "topicId": "bafs-fm-cia",
+      "topicLabel": "Capital Investment Appraisal",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "Reed & Co. may buy a delivery van for HKD 6,000 today. Net cash inflows are expected to be HKD 2,500 at the end of each of the next three years, spread evenly through each year. The cost of capital is 10% a year. Calculate the payback period and the net present value to the nearest dollar. State one limitation of the payback period. Ignore tax. Do not calculate the internal rate of return.",
+      "solutionSteps": [
+        "Cash recovered after one year is 2,500. After two years it is 5,000. The remaining 1,000 of the 6,000 cost is recovered during year 3.",
+        "Assuming an even inflow, the fraction of year 3 required is 1,000 / 2,500 = 0.4. Payback = 2.4 years.",
+        "Present values at 10%: 2,500 / 1.1 = 2,272.73; 2,500 / 1.21 = 2,066.12; 2,500 / 1.331 = 1,878.29. The sum is 6,217.14.",
+        "Net present value = 6,217.14 − 6,000 = 217.14, which is HKD 217 to the nearest dollar.",
+        "Payback ignores the time value of money. It also ignores the earning power of cash flows only in the sense that the third year is used merely to finish the recovery, while net present value values the whole of every year."
+      ],
+      "finalAnswer": "Payback period: 2.4 years. Net present value: HKD 217. The payback period ignores the time value of money.",
+      "explanation": "A positive net present value supports buying the van on financial grounds. A non-financial point, such as more reliable delivery for customers, still sits outside both numbers. The internal rate of return is the discount rate that would make this net present value zero. It is not calculated here.",
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-fm-wc-sq-001",
+      "subject": "bafs",
+      "topicId": "bafs-fm-wc",
+      "topicLabel": "Working Capital Management",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "A wholesaler uses 2,400 units of a packing box evenly through the year. Placing an order costs HKD 48. Holding one box for a year costs HKD 4. The supplier's lead time is one month. No buffer stock is kept. Calculate the economic order quantity and the reorder level.",
+      "solutionSteps": [
+        "EOQ = square root of (2 × D × S / H) = square root of (2 × 2,400 × 48 / 4).",
+        "2 × 2,400 × 48 = 230,400. Dividing by 4 gives 57,600. The square root of 57,600 is 240.",
+        "Monthly usage = 2,400 / 12 = 200. With a lead time of one month and no buffer, the reorder level is 200 units."
+      ],
+      "finalAnswer": "Economic order quantity: 240 units. Reorder level: 200 units.",
+      "explanation": "The economic order quantity balances ordering cost and holding cost. The reorder level is the usage during the lead time. The two answers are not required to be equal. The five Cs, capital, capacity, collateral, condition and character, belong to a credit decision, not to this stock calculation.",
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-fm-risk-mc-001",
+      "subject": "bafs",
+      "topicId": "bafs-fm-risk",
+      "topicLabel": "Risk Management",
+      "type": "mc",
+      "difficulty": "easy",
+      "stem": "A warehouse fits stronger locks and trains staff to check deliveries, in order to make theft less likely. Which risk-management strategy is this?",
+      "options": {
+        "A": "Risk reduction",
+        "B": "Risk transfer",
+        "C": "Risk avoidance",
+        "D": "Risk assumption"
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "The warehouse still stores the goods, so the activity has not been avoided.",
+        "Locks and training lower the chance of theft. That is reduction.",
+        "Transfer would pass the financial loss to an insurer. Assumption would mean bearing the thefts without a new control."
+      ],
+      "explanation": "Employees' compensation insurance, fidelity insurance and public liability insurance are ways of transferring particular risks. They are not what this warehouse has done.",
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-hr-plan-sq-001",
+      "subject": "bafs",
+      "topicId": "bafs-hr-plan",
+      "topicLabel": "Manpower Planning",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "Elm Court Hotel expects more wedding bookings next year. Three experienced cooks also plan to retire. Explain why the hotel should plan its manpower, and describe two steps in that planning.",
+      "solutionSteps": [
+        "The plan links the rise in bookings and the retirements to the number of skilled cooks the hotel will actually have. Without it, the shortage appears in the week of a wedding.",
+        "Steps, any two: forecast how many cooks the bookings need; forecast how many cooks remain after the retirements; compare the two to find the gap; decide whether to recruit or train; review whether the gap closed.",
+        "Job-analysis techniques are not required."
+      ],
+      "finalAnswer": "The hotel should plan so that skilled cooks are in post when the extra weddings arrive, rather than discovering the shortage too late. Two steps: forecast the number of cooks the bookings will need, and forecast how many cooks will remain after the three retirements. Comparing those forecasts shows the gap that recruitment or training has to close.",
+      "explanation": "A full answer names the demand forecast and the supply forecast. 'Hire more people' is an action after the gap is known, not a substitute for both forecasts.",
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-hr-staff-mc-001",
+      "subject": "bafs",
+      "topicId": "bafs-hr-staff",
+      "topicLabel": "Staffing",
+      "type": "mc",
+      "difficulty": "easy",
+      "stem": "Which statement about internal recruitment is correct?",
+      "options": {
+        "A": "The firm fills the post with someone who already works for it, for example by promotion or transfer.",
+        "B": "Internal recruitment always brings in a skill that nobody in the firm has.",
+        "C": "A newspaper advertisement aimed at the public is an internal method.",
+        "D": "Internal recruitment means the post is filled by a customer."
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "Internal candidates are current employees. Promotion and transfer are the usual methods.",
+        "A public advertisement and an employment agency are external. They can reach skills the firm does not already have.",
+        "Internal recruitment does not mean hiring a customer."
+      ],
+      "explanation": "The advantage of an internal candidate is that the firm already knows the person's work. The disadvantage is the smaller pool, and the vacancy the promotion itself creates.",
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-hr-appraise-sq-001",
+      "subject": "bafs",
+      "topicId": "bafs-hr-appraise",
+      "topicLabel": "Performance Appraisal",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "State two objectives of performance appraisal. Then describe two steps a supervisor should take when appraising a shop assistant.",
+      "solutionSteps": [
+        "Objectives include feedback, finding training needs, giving pay or promotion a fairer basis, and agreeing the next period's goals. Any two.",
+        "Steps include confirming the standard, such as till accuracy and how customers are greeted; collecting evidence; comparing the evidence with the standard; discussing it with the assistant; recording the follow-up. Any two, in a sensible order.",
+        "A step that is only 'tell the assistant they failed', with no standard and no evidence, is not a basic step of appraisal."
+      ],
+      "finalAnswer": "Two objectives are to give the assistant feedback and to identify training needs. Two steps are to confirm the standard in advance, for example till accuracy, and then to discuss the evidence for the period with the assistant and agree what happens next.",
+      "explanation": "Appraisal is a process, not a surprise mark. The discussion matters because the assistant should know the standard and the evidence.",
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-hr-reward-mc-001",
+      "subject": "bafs",
+      "topicId": "bafs-hr-reward",
+      "topicLabel": "Reward Management",
+      "type": "mc",
+      "difficulty": "easy",
+      "stem": "Which statement about staff rewards is correct?",
+      "options": {
+        "A": "A monthly salary is time-based pay, and the employee can predict the basic amount earned for the time worked.",
+        "B": "A monthly salary is a non-monetary reward.",
+        "C": "Time-based pay always produces higher output than performance-based pay.",
+        "D": "A sales commission is time-based pay because it is paid once a month."
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "Hourly, daily and monthly pay are time-based. The amount is tied to time, so the basic pay is predictable.",
+        "Salary is money. Recognition and extra responsibility are non-monetary.",
+        "Commission depends on results, even if the firm pays it monthly. It is performance-based. Neither method always produces higher output."
+      ],
+      "explanation": "Predictable pay is the advantage of a time-based wage. The matching disadvantage is a weak link to extra output. A benefit such as medical cover has a different purpose again: it helps to attract and keep staff.",
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-hr-train-sq-001",
+      "subject": "bafs",
+      "topicId": "bafs-hr-train",
+      "topicLabel": "Training and Development",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "Green Basket Supermarket is training new cashiers. Give one objective of the training. Compare on-the-job training with off-the-job training for this work.",
+      "solutionSteps": [
+        "An objective should be tied to the job: fewer till errors, correct handling of cash, or a proper greeting. 'To train them' is not an objective.",
+        "On the job, a skilled cashier demonstrates at a real till. The learner sees a real queue and the real system. The queue slows, and poor habits can be copied.",
+        "Off the job, a classroom or a training till lets the learner make mistakes away from customers and take the steps in order. It costs time away from the shop, and a quiet practice till is unlike a Saturday queue."
+      ],
+      "finalAnswer": "One objective is to cut till errors and to make sure cashiers handle cash and customers correctly. On-the-job training uses a real till, so the learning matches the work, but the queue is slower and bad habits can be copied. Off-the-job training, for example a training till away from the shop floor, is safer for practice, but the learner is away from customers and the quiet practice may not feel like a busy shift.",
+      "explanation": "Judge the method by whether the cashier works better afterwards, not only by whether the session was pleasant.",
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-hr-motivate-lq-001",
+      "subject": "bafs",
+      "topicId": "bafs-hr-motivate",
+      "topicLabel": "Development of a Quality Workforce",
+      "type": "long",
+      "difficulty": "hard",
+      "stem": "Cedar & Nail is a small furniture workshop. The supervisor believes the staff will not take care unless they are watched, and pays only a piece-rate. Jo, a craftsperson, has asked for feedback on a new joint and for a short weekly meeting. The supervisor has refused both.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Which of McGregor's theories is the supervisor applying? Explain one possible effect on Jo.",
+          "marks": 4,
+          "solutionSteps": [
+            "Theory X assumes that people dislike responsibility and need close control. Watching people because they otherwise will not take care is Theory X. Theory Y would expect Jo to seek responsibility.",
+            "An effect should follow from that treatment: Jo may stop offering ideas, or may do only the counted pieces and nothing more."
+          ],
+          "answer": "The supervisor is applying Theory X. Jo may stop suggesting improvements, because the refusal signals that ideas and responsibility are not wanted.",
+          "markingPoints": [
+            "Names Theory X, with a reason from the case (2 marks)",
+            "Gives a plausible effect on Jo's effort or ideas (2 marks)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "Using Herzberg's dual-factor theory, explain one limitation of relying on the piece-rate alone.",
+          "marks": 4,
+          "solutionSteps": [
+            "Herzberg classifies pay as a hygiene factor. A piece-rate may reduce complaints about pay if Jo sees it as fair. It does not itself provide recognition or responsibility.",
+            "Refusing feedback withholds a motivator. Output may continue while satisfaction with the work does not grow, and quality may suffer if only the number of pieces is rewarded."
+          ],
+          "answer": "Herzberg treats pay as a hygiene factor. The piece-rate may prevent dissatisfaction about money, but it is not a motivator. Refusing feedback also withholds recognition, so the pay system alone will not build responsibility or care for the quality of the joint.",
+          "markingPoints": [
+            "Classifies the piece-rate as hygiene, or as pay that prevents dissatisfaction rather than motivating (2 marks)",
+            "Explains the missing motivator, such as recognition or responsibility, in this case (2 marks)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "Suggest one method of internal communication that could improve relations in the workshop.",
+          "marks": 2,
+          "solutionSteps": [
+            "The method has to be inside the firm. A weekly meeting, a one-to-one conversation, or a board that records decisions and invites comments would do.",
+            "An advertisement to customers is external and does not answer the question."
+          ],
+          "answer": "Hold the short weekly meeting Jo asked for, and use it so that craftspeople can raise a problem and hear what was decided. A one-to-one discussion of the new joint would also be internal communication.",
+          "markingPoints": [
+            "Names a method that stays inside the workshop (1 mark)",
+            "Shows how it would let staff and the supervisor exchange information (1 mark)"
+          ]
+        }
+      ],
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-mk-role-mc-001",
+      "subject": "bafs",
+      "topicId": "bafs-mk-role",
+      "topicLabel": "Role of Marketing",
+      "type": "mc",
+      "difficulty": "easy",
+      "stem": "Which statement best describes the marketing concept?",
+      "options": {
+        "A": "The firm finds out what a chosen customer needs, offers something that meets that need, and aims to do so at a profit.",
+        "B": "The firm makes as many units as the factory can produce, and then looks for buyers.",
+        "C": "Marketing is only the advertising done after a product has failed to sell.",
+        "D": "A firm that follows the marketing concept ignores profit so that every request is met."
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "The marketing concept starts with customer needs and meets them in a way that also meets the firm's objectives, including profit.",
+        "Making first and hunting for buyers afterwards is a production or selling orientation.",
+        "Advertising is one later tool. It is not the whole of marketing, and marketing is not only a rescue after failure."
+      ],
+      "explanation": "Profit stays in the concept. Meeting every request at a loss is not the marketing concept, and neither is ignoring the customer.",
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-mk-research-sq-001",
+      "subject": "bafs",
+      "topicId": "bafs-mk-research",
+      "topicLabel": "Marketing Research",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "Peak Hour Fitness wants to know why members aged 18 to 25 often leave within three months. Suggest one suitable way to collect the data. Explain why stratified random sampling fits this study better than convenience sampling.",
+      "solutionSteps": [
+        "A short survey or an interview of recent leavers and of members who stayed can collect reasons. An exit interview is a valid method. Say why it reaches the people who know the answer.",
+        "Stratified random sampling splits the members, for example into those who left and those who stayed, or into age bands, and then draws at random inside each band.",
+        "Convenience sampling, such as asking whoever is at the door tonight, misses the leavers, because they are no longer in the gym. It is quick and biased."
+      ],
+      "finalAnswer": "Interview recent leavers and a sample of members who stayed, using a short set of questions about why people leave. Stratified random sampling can split members into leavers and stayers and then draw at random inside each group, so both groups are heard. Convenience sampling only reaches people who happen to be at the gym, and the leavers are exactly the people who are absent.",
+      "explanation": "Random sampling gives each person in the chosen group a known chance of selection. Stratified sampling adds the subgroups first, so a small group is not left to chance. Convenience is neither of those.",
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-mk-buyer-sq-001",
+      "subject": "bafs",
+      "topicId": "bafs-mk-buyer",
+      "topicLabel": "Customer Behaviour",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "Name two stages in a consumer's decision to buy a laptop for personal use. Then give one difference between that purchase and a school buying thirty of the same laptop.",
+      "solutionSteps": [
+        "Stages: need recognition, information search, evaluation of alternatives, purchase, and post-purchase evaluation. Any two, in the consumer's own words, are acceptable.",
+        "The school is an institutional buyer. The order is larger, more than one person may have to approve it, and the demand is derived from teaching rather than from personal use.",
+        "Producers, resellers, governments and institutions are the business-customer types. A school sits with institutions."
+      ],
+      "finalAnswer": "Two stages are recognising the need, for example because the old laptop has failed, and comparing alternatives before buying. One difference is that the school order is larger and usually has to be approved by more than one person, because the school is buying for its work rather than for one consumer's own use.",
+      "explanation": "A consumer market has many buyers and smaller, more personal purchases. A business or institutional market has fewer buyers, larger orders and a more formal process. Either contrast is valid if it is applied to the thirty laptops.",
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-mk-target-mc-001",
+      "subject": "bafs",
+      "topicId": "bafs-mk-target",
+      "topicLabel": "Target Markets",
+      "type": "mc",
+      "difficulty": "easy",
+      "stem": "A sportswear firm groups customers by age and by income before it chooses one group to serve. Grouping customers by age and income is an example of",
+      "options": {
+        "A": "demographic segmentation.",
+        "B": "convenience sampling.",
+        "C": "a pure risk.",
+        "D": "the historical cost concept."
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "Age and income are demographic variables. Geographic segmentation would use region. Psychographic segmentation would use lifestyle. Behavioural segmentation would use, for example, how often the person trains.",
+        "Choosing which group to serve is targeting, and the question asks about the grouping step.",
+        "Convenience sampling is a research method. Pure risk and historical cost belong to other parts of the course."
+      ],
+      "explanation": "After segmentation, the firm targets a group. A niche is a narrow target served closely. Positioning is then the place the sportswear holds in that customer's mind.",
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-mk-mix-lq-001",
+      "subject": "bafs",
+      "topicId": "bafs-mk-mix",
+      "topicLabel": "Marketing Mix",
+      "type": "long",
+      "difficulty": "medium",
+      "stem": "Paper Kite sells a reusable bottle. In Hong Kong the bottle is in the growth stage of the product life cycle. Two rival bottles have just appeared in chain stores. During introduction, Paper Kite used a skimming price.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Suggest one product decision and one place decision that fit the growth stage. Explain each briefly.",
+          "marks": 4,
+          "solutionSteps": [
+            "In growth, the product is selling and rivals are arriving. A product decision can add a size, improve the lid, or introduce a feature customers have asked for, so that the bottle stays distinct.",
+            "Place should widen. Growth needs the bottle in more stores than the few shops that stocked it at introduction, because rivals are already in chain stores."
+          ],
+          "answer": "Product: improve the lid or add a second size so that the bottle stays distinct from the two new rivals. Place: move from a few specialist shops into more retailers, because growth depends on wider availability and the rivals are already in chain stores.",
+          "markingPoints": [
+            "A product decision suited to growth, with a reason (2 marks)",
+            "A place decision suited to growth, with a reason (2 marks)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "Explain why a skimming price may have fitted the introduction stage, and why Paper Kite may need a different price now.",
+          "marks": 4,
+          "solutionSteps": [
+            "At introduction the bottle was new and rivalry was limited. A high price can recover design costs and signal quality while keen buyers are willing to pay.",
+            "Rivals are now on the same shelves. A price that ignores them can lose sales. The firm may move to a competitive price, or a lower price, to hold or gain share. It should not be told that one named strategy is the only legal choice."
+          ],
+          "answer": "Skimming fitted introduction because the bottle was new, direct rivals were few, and a higher price could recover design costs while signalling quality. In growth, two rivals are in chain stores, so buyers can compare. Paper Kite may have to leave the skimming price and set a price closer to those rivals if it wants to keep sales.",
+          "markingPoints": [
+            "Links skimming to the introduction stage, with a reason such as limited rivalry or recovery of costs (2 marks)",
+            "Links the new stage or the new rivals to a need to change the price (2 marks)"
+          ]
+        }
+      ],
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-mk-service-sq-001",
+      "subject": "bafs",
+      "topicId": "bafs-mk-service",
+      "topicLabel": "Services Marketing and E-marketing",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "Room Four Dental cannot store an appointment that a patient misses. Using one characteristic of a service, explain how this should affect the clinic's marketing mix. Then give one difference between promoting the clinic on social media and promoting it only by a leaflet in the waiting room.",
+      "solutionSteps": [
+        "The missed appointment is perishability. The time cannot be put in a cupboard and sold tomorrow.",
+        "The mix can respond with bookings, reminders, or a lower price at quiet times, so that demand fills the hours that would otherwise perish.",
+        "Social media can reach people who are not already in the waiting room, and the clinic can see replies and bookings. A leaflet reaches patients who are already there. It is tangible, and it does not recruit the next new patient once they have gone home.",
+        "Intangibility, inseparability or heterogeneity would be the wrong characteristic for an unused appointment, although each matters to a clinic in another way."
+      ],
+      "finalAnswer": "The unused appointment shows perishability: the time cannot be stored. The clinic should use bookings and reminders, and it may offer quiet hours at a lower price, so that demand uses time that would otherwise be lost. Social media can reach people who have never visited and can be measured by replies and bookings. A leaflet in the waiting room reaches only people who are already patients.",
+      "explanation": "Inseparability would matter if the question were about the dentist being part of the service. Heterogeneity would matter if two dentists gave different experiences. The lost appointment is perishability.",
+      "source": "Original practice"
+    },
+    {
+      "id": "bafs-mk-crm-sq-001",
+      "subject": "bafs",
+      "topicId": "bafs-mk-crm",
+      "topicLabel": "Customer Relationship Management",
+      "type": "short",
+      "difficulty": "medium",
+      "stem": "Explain why The Margin Bookshop should care about the loyalty of its regular customers. Suggest one factor that can weaken that loyalty and one practical step that can strengthen it.",
+      "solutionSteps": [
+        "A regular customer who returns, and who sometimes recommends a title, is usually cheaper to keep than a constant search for strangers.",
+        "Loyalty weakens if a complaint is ignored, if a rival next door offers the same range with less fuss, or if a points scheme is too hard to use.",
+        "A practical step has to be something the shop can do: tell a customer when a book in their usual subject arrives, put a complaint right before they ask twice, or offer a simple stamp card with a real discount after a fair number of purchases."
+      ],
+      "finalAnswer": "Regular customers are worth keeping because repeat sales, and their recommendations, usually cost less than winning a new customer for every purchase. Loyalty can weaken if the shop is slow or rude when a customer complains. One step is to note the subjects a regular customer buys and send a short message when a related title arrives, or to resolve a complaint at the first visit.",
+      "explanation": "A loyalty scheme works when the reward is worth the effort and the shop still treats the customer well. Collecting purchase data is useful only if the customer would expect that use. It is not a substitute for solving a complaint.",
+      "source": "Original practice"
+    }
+  ]
+}
