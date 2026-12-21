@@ -1,0 +1,4358 @@
+{
+  "title": "Daily original practice 2026-12-21",
+  "addedBy": "scripts/add_batch.mjs",
+  "questions": [
+    {
+      "id": "chi-ren-tr-1005",
+      "subject": "chinese",
+      "topicId": "chi-ren",
+      "topicLabel": "論仁、論孝、論君子",
+      "type": "translation",
+      "difficulty": "medium",
+      "stem": "語譯以下文句。",
+      "sourceText": "不仁者，不可以久處約，不可以長處樂。仁者安仁，知者利仁。",
+      "standardTranslation": "沒有仁德的人，不能長久處在窮困之中，也不能長久處在安樂之中。有仁德的人安於實行仁，有智慧的人知道行仁對自己有利，因而去實行仁。",
+      "scoringPoints": [
+        {
+          "point": "約：窮困",
+          "keywords": [
+            "窮困",
+            "貧困",
+            "困苦"
+          ]
+        },
+        {
+          "point": "安仁：安於實行仁",
+          "keywords": [
+            "安於實行仁",
+            "安於仁",
+            "安然行仁"
+          ]
+        },
+        {
+          "point": "知：通「智」，有智慧的人",
+          "keywords": [
+            "有智慧",
+            "智慧的人",
+            "智者"
+          ]
+        },
+        {
+          "point": "利仁：知道行仁有利而實行仁",
+          "keywords": [
+            "有利",
+            "對自己有利",
+            "利於自己"
+          ]
+        }
+      ],
+      "source": "原創練習"
+    },
+    {
+      "id": "chi-ren-lq-1005",
+      "subject": "chinese",
+      "topicId": "chi-ren",
+      "topicLabel": "論仁、論孝、論君子",
+      "type": "long",
+      "difficulty": "medium",
+      "stem": "《論語》論仁、論孝、論君子各則，或以對比說理，或以問答推進，反覆闡明修身的要求。",
+      "parts": [
+        {
+          "label": "1",
+          "stem": "孔子說：「不仁者，不可以久處約，不可以長處樂。仁者安仁，知者利仁。」試說明「不仁者」為甚麼既不能久處窮困，也不能長處安樂，並比較「仁者」與「知者」對待仁的不同態度。",
+          "marks": 4,
+          "solutionSteps": [
+            "先指出不仁者缺乏內在操守，窮困時容易胡作非為，安樂時容易放縱。",
+            "再說明仁者把行仁看作自然而然的事，所以安於仁。",
+            "最後說明知者明白行仁有長遠好處，因而選擇行仁。"
+          ],
+          "answer": "不仁者沒有仁德作為內心依歸，長久處在窮困時容易為求生存而不擇手段，長久處在安樂時又容易驕奢放縱，所以既不能久處約，也不能長處樂。仁者以實行仁德為安，行仁是出於本心；知者則明白行仁對自己有長遠利益，因而選擇實行仁。兩者都能行仁，但仁者是安而行之，知者是利而行之。",
+          "markingPoints": [
+            "指出不仁者窮困時易胡作非為（1分）",
+            "指出不仁者安樂時易放縱（1分）",
+            "指出仁者安於行仁、出於本心（1分）",
+            "指出知者因明白行仁有利而行仁（1分）"
+          ]
+        },
+        {
+          "label": "2",
+          "stem": "子游問孝，孔子答：「今之孝者，是謂能養。至於犬馬，皆能有養；不敬，何以別乎？」這段話批評了當時怎樣的孝道觀念？孔子認為真正的孝應包含甚麼？",
+          "marks": 3,
+          "solutionSteps": [
+            "先指出當時人以為只要能供養父母便是孝。",
+            "再說明孔子以犬馬也能得到飼養作比，指出單靠供養不足以稱為孝。",
+            "最後指出真正的孝必須有敬愛之心。"
+          ],
+          "answer": "當時人以為能夠供養父母便算是孝。孔子指出，犬馬也能得到飼養，如果對父母沒有敬意，供養父母與飼養犬馬便沒有分別。真正的孝不僅在於物質上的供養，更必須懷有敬愛之心，以禮對待父母。",
+          "markingPoints": [
+            "指出當時人以為能養即是孝（1分）",
+            "指出孔子以犬馬為喻，說明單靠供養不足（1分）",
+            "指出真正的孝必須有敬愛之心（1分）"
+          ]
+        }
+      ],
+      "source": "原創練習"
+    },
+    {
+      "id": "chi-yu-tr-1005",
+      "subject": "chinese",
+      "topicId": "chi-yu",
+      "topicLabel": "魚我所欲也",
+      "type": "translation",
+      "difficulty": "medium",
+      "stem": "語譯以下文句。",
+      "sourceText": "嘑爾而與之，行道之人弗受；蹴爾而與之，乞人不屑也。",
+      "standardTranslation": "呼喝着施捨給別人，過路的飢餓的人也不肯接受；用腳踢着施捨給別人，乞丐也不屑接受。",
+      "scoringPoints": [
+        {
+          "point": "嘑爾：呼喝着",
+          "keywords": [
+            "呼喝",
+            "吆喝",
+            "呼喝着"
+          ]
+        },
+        {
+          "point": "行道之人：過路的人",
+          "keywords": [
+            "過路",
+            "路上的人",
+            "行人"
+          ]
+        },
+        {
+          "point": "蹴爾：用腳踢着",
+          "keywords": [
+            "用腳踢",
+            "踢着",
+            "踐踏"
+          ]
+        },
+        {
+          "point": "不屑：不屑接受",
+          "keywords": [
+            "不屑",
+            "不願接受",
+            "看不起"
+          ]
+        }
+      ],
+      "source": "原創練習"
+    },
+    {
+      "id": "chi-yu-lq-1005",
+      "subject": "chinese",
+      "topicId": "chi-yu",
+      "topicLabel": "魚我所欲也",
+      "type": "long",
+      "difficulty": "medium",
+      "stem": "孟子在《魚我所欲也》中先以魚與熊掌設喻，再以「一簞食，一豆羹」的事例，說明人皆有羞惡之心，並批評世人為利而失本心。",
+      "parts": [
+        {
+          "label": "1",
+          "stem": "孟子說：「一簞食，一豆羹，得之則生，弗得則死。嘑爾而與之，行道之人弗受；蹴爾而與之，乞人不屑也。」這段文字運用了甚麼論證方法？說明了甚麼道理？",
+          "marks": 3,
+          "solutionSteps": [
+            "先指出孟子舉出飢餓者面對無禮施捨的事例。",
+            "再說明這是舉例論證，以具體事例證明抽象道理。",
+            "最後指出事例說明人皆有羞惡之心，即使面臨生死也不肯接受無禮的食物。"
+          ],
+          "answer": "孟子舉出行道之人和乞丐面對呼喝、腳踢的施捨仍不肯接受的事例，運用了舉例論證。這說明人人都有羞惡之心：即使一簞食、一豆羹關係生死，人們也不願在失去尊嚴的情況下接受。由此可見，人所珍視的並不只是生命，還有禮義和本心。",
+          "markingPoints": [
+            "指出運用舉例論證（1分）",
+            "指出行道之人與乞丐不肯接受無禮施捨（1分）",
+            "指出說明人皆有羞惡之心，所重者不止生命（1分）"
+          ]
+        },
+        {
+          "label": "2",
+          "stem": "孟子又說：「萬鍾則不辯禮義而受之，萬鍾於我何加焉？」這句話與上文「一簞食，一豆羹」的事例形成怎樣的對比？孟子藉此批評甚麼？",
+          "marks": 3,
+          "solutionSteps": [
+            "先比較：生死關頭尚且不接受無禮的少量食物。",
+            "再指出有人面對優厚俸祿卻不辨禮義而接受。",
+            "最後說明孟子批評世人重利輕義、喪失本心。"
+          ],
+          "answer": "上文寫人在生死關頭，仍不肯接受呼喝或腳踢而來的少量食物；這裏卻寫有人面對萬鍾厚祿，竟不辨別是否合乎禮義便接受。兩者形成強烈對比：小利尚能守義，厚祿反而失義。孟子藉此批評世人被富貴迷惑，為了宮室、妻妾和別人的感激而喪失本心。",
+          "markingPoints": [
+            "指出生死關頭仍拒受無禮的少量食物（1分）",
+            "指出面對萬鍾厚祿卻不辨禮義而接受（1分）",
+            "指出批評世人重利輕義、喪失本心（1分）"
+          ]
+        }
+      ],
+      "source": "原創練習"
+    },
+    {
+      "id": "chi-xiaoyao-tr-1005",
+      "subject": "chinese",
+      "topicId": "chi-xiaoyao",
+      "topicLabel": "逍遙遊（節錄）",
+      "type": "translation",
+      "difficulty": "medium",
+      "stem": "語譯以下文句。",
+      "sourceText": "剖之以為瓢，則瓠落無所容。非不呺然大也，吾為其無用而掊之。",
+      "standardTranslation": "把它剖開做成瓢，卻又大得平淺，沒有甚麼可裝。它並不是不大，我因為它沒有用處而把它砸碎了。",
+      "scoringPoints": [
+        {
+          "point": "瓠落：大而平淺",
+          "keywords": [
+            "平淺",
+            "大而平淺",
+            "空廓"
+          ]
+        },
+        {
+          "point": "無所容：沒有甚麼可裝",
+          "keywords": [
+            "沒有甚麼可裝",
+            "不能裝",
+            "無所容納"
+          ]
+        },
+        {
+          "point": "呺然：大的樣子",
+          "keywords": [
+            "大",
+            "巨大"
+          ]
+        },
+        {
+          "point": "掊之：把它砸碎",
+          "keywords": [
+            "砸碎",
+            "打破",
+            "擊破"
+          ]
+        }
+      ],
+      "source": "原創練習"
+    },
+    {
+      "id": "chi-xiaoyao-lq-1005",
+      "subject": "chinese",
+      "topicId": "chi-xiaoyao",
+      "topicLabel": "逍遙遊（節錄）",
+      "type": "long",
+      "difficulty": "medium",
+      "stem": "《逍遙遊》節錄以大瓠、不龜手之藥和大樗等寓言，說明「用大」與「無用之用」。",
+      "parts": [
+        {
+          "label": "1",
+          "stem": "惠子認為五石大瓠「以盛水漿，其堅不能自舉」，剖開做瓢又「瓠落無所容」，因而把它砸碎。莊子卻說他「拙於用大」。試說明惠子和莊子對大瓠的看法有何不同。",
+          "marks": 3,
+          "solutionSteps": [
+            "先指出惠子只從日常容器的用途衡量大瓠。",
+            "再指出莊子建議把大瓠繫在身上作腰舟，浮游江湖。",
+            "最後說明分別在於是否懂得因物之性而用其大。"
+          ],
+          "answer": "惠子以日常用途衡量大瓠：盛水則不夠堅固，做瓢又太空淺，於是斷定它無用而砸碎。莊子則認為大瓠可以繫在身上作為腰舟，浮游於江湖，這正是大瓠獨特的用處。兩人的分別在於：惠子拘泥於慣常的用途，莊子則能跳出成見，因物之性而用其大。",
+          "markingPoints": [
+            "指出惠子以日常容器用途衡量大瓠而認為無用（1分）",
+            "指出莊子建議以大瓠作腰舟浮游江湖（1分）",
+            "指出分別在於能否跳出成見、因物而用（1分）"
+          ]
+        },
+        {
+          "label": "2",
+          "stem": "莊子以狸狌「中於機辟，死於罔罟」和斄牛「不能執鼠」作對比，再勸惠子把大樗樹在「無何有之鄉」。這兩組比喻分別說明甚麼道理？",
+          "marks": 3,
+          "solutionSteps": [
+            "先說明狸狌雖靈巧，卻因有用而被捕殺。",
+            "再說明斄牛雖大而不能捉鼠，各有所能，不必以同一標準衡量。",
+            "最後指出大樗因「無用」而能保全天年，這是無用之用。"
+          ],
+          "answer": "狸狌身手靈巧，卻因對人有用而落入機關羅網，說明有才有用之物往往招來禍患。斄牛大如垂天之雲，卻不能捉老鼠，說明事物各有所能，不能以單一標準斷定有用或無用。莊子勸惠子把大樗種在無何有之鄉，讓人逍遙寢臥其下，是要說明大樗正因不被看作有用之材，才能免於斧斤，保全天年，這就是「無用之用」。",
+          "markingPoints": [
+            "指出狸狌因有用而招禍（1分）",
+            "指出斄牛雖大而不能執鼠，事物各有所能（1分）",
+            "指出大樗因無用而能保全，即無用之用（1分）"
+          ]
+        }
+      ],
+      "source": "原創練習"
+    },
+    {
+      "id": "chi-quanxue-tr-1005",
+      "subject": "chinese",
+      "topicId": "chi-quanxue",
+      "topicLabel": "勸學（節錄）",
+      "type": "translation",
+      "difficulty": "easy",
+      "stem": "語譯以下文句。",
+      "sourceText": "君子生非異也，善假於物也。",
+      "standardTranslation": "君子的本性跟一般人並沒有不同，只是善於借助外物罷了。",
+      "scoringPoints": [
+        {
+          "point": "生：通「性」，本性",
+          "keywords": [
+            "本性",
+            "天性",
+            "資質"
+          ]
+        },
+        {
+          "point": "非異：沒有不同",
+          "keywords": [
+            "沒有不同",
+            "並無不同",
+            "沒有差別"
+          ]
+        },
+        {
+          "point": "假於物：借助外物",
+          "keywords": [
+            "借助外物",
+            "利用外物",
+            "憑藉外物"
+          ]
+        }
+      ],
+      "source": "原創練習"
+    },
+    {
+      "id": "chi-quanxue-lq-1005",
+      "subject": "chinese",
+      "topicId": "chi-quanxue",
+      "topicLabel": "勸學（節錄）",
+      "type": "long",
+      "difficulty": "medium",
+      "stem": "荀子在《勸學》中以大量比喻說明學習可以改變人，並且必須積累、專心。",
+      "parts": [
+        {
+          "label": "1",
+          "stem": "文章說：「登高而招，臂非加長也，而見者遠；順風而呼，聲非加疾也，而聞者彰。」這兩句比喻說明學習上甚麼道理？與下文「君子生非異也，善假於物也」有何關係？",
+          "marks": 3,
+          "solutionSteps": [
+            "先指出登高、順風並沒有改變手臂和聲音本身。",
+            "再說明人可以借助外在條件使效果更顯著。",
+            "最後指出這是為「善假於物」作鋪墊，說明君子善於借助學習和外物。"
+          ],
+          "answer": "登高招手，手臂並沒有加長，但遠處的人更容易看見；順風呼喊，聲音並沒有加大，但聽的人聽得更清楚。這說明人可以借助外在條件，使效果遠遠超過本身的限制。下文說君子本性與常人無異，只是善於借助外物，正是承接這兩個比喻，指出學習就是君子所借助的「物」。",
+          "markingPoints": [
+            "指出手臂、聲音本身沒有改變（1分）",
+            "指出借助外在條件可使效果更顯著（1分）",
+            "指出比喻為「善假於物」作鋪墊，學習即所借助之物（1分）"
+          ]
+        },
+        {
+          "label": "2",
+          "stem": "作者以蚯蚓「用心一也」和螃蟹「用心躁也」作對比。這組對比在文中有甚麼作用？對學習有何啟示？",
+          "marks": 3,
+          "solutionSteps": [
+            "先指出蚯蚓沒有爪牙筋骨之利，卻能上食埃土、下飲黃泉。",
+            "再指出螃蟹雖有六跪二螯，卻沒有蛇鱔的洞穴便無處寄身。",
+            "最後說明對比突出專心的重要，啟示學習必須專一不躁。"
+          ],
+          "answer": "蚯蚓沒有鋒利的爪牙和強健的筋骨，卻能吃泥土、飲地下水，因為它用心專一；螃蟹有六條腿和兩隻螯，卻要依靠蛇鱔的洞穴才能安身，因為它用心浮躁。這組對比突出「用心一」與「用心躁」的不同結果，啟示學習不能三心兩意，必須專心致志，才能有所成就。",
+          "markingPoints": [
+            "指出蚯蚓條件不足卻能生存，因用心專一（1分）",
+            "指出螃蟹條件較好卻需寄身他穴，因用心浮躁（1分）",
+            "指出啟示學習必須專心致志（1分）"
+          ]
+        }
+      ],
+      "source": "原創練習"
+    },
+    {
+      "id": "chi-lianpo-tr-1005",
+      "subject": "chinese",
+      "topicId": "chi-lianpo",
+      "topicLabel": "廉頗藺相如列傳（節錄）",
+      "type": "translation",
+      "difficulty": "hard",
+      "stem": "語譯以下文句。",
+      "sourceText": "相如視秦王無意償趙城，乃前曰：「璧有瑕，請指示王。」",
+      "standardTranslation": "藺相如看出秦王沒有誠意把城池償付給趙國，就走上前說：「璧玉有斑點，請讓我指給大王看。」",
+      "scoringPoints": [
+        {
+          "point": "視：看出",
+          "keywords": [
+            "看出",
+            "看到",
+            "察覺"
+          ]
+        },
+        {
+          "point": "無意償趙城：沒有誠意把城池償付給趙國",
+          "keywords": [
+            "沒有誠意",
+            "無意",
+            "不打算"
+          ]
+        },
+        {
+          "point": "瑕：斑點、疵病",
+          "keywords": [
+            "斑點",
+            "疵病",
+            "毛病"
+          ]
+        },
+        {
+          "point": "指示王：指給大王看",
+          "keywords": [
+            "指給大王看",
+            "指給您看",
+            "指出來給"
+          ]
+        }
+      ],
+      "source": "原創練習"
+    },
+    {
+      "id": "chi-lianpo-lq-1005",
+      "subject": "chinese",
+      "topicId": "chi-lianpo",
+      "topicLabel": "廉頗藺相如列傳（節錄）",
+      "type": "long",
+      "difficulty": "medium",
+      "stem": "《廉頗藺相如列傳》節錄寫完璧歸趙、澠池之會和負荊請罪，刻畫藺相如的智勇和廉頗勇於改過。",
+      "parts": [
+        {
+          "label": "1",
+          "stem": "章臺之上，藺相如先說「璧有瑕，請指示王」，取回璧後又持璧睨柱，聲言要與璧俱碎。試分析他這兩步行動分別達到了甚麼目的。",
+          "marks": 3,
+          "solutionSteps": [
+            "先說明「璧有瑕」是藉口，目的是把璧從秦王手中取回。",
+            "再說明持璧睨柱是以死相脅，使秦王不敢強奪。",
+            "最後指出兩步行動互相配合，既保住璧，也維護趙國尊嚴。"
+          ],
+          "answer": "藺相如說璧有斑點，是借故把璧從秦王手中取回，因為當時璧已交出，若不先取回便無法再作抗爭。取回璧後，他持璧斜視庭柱，聲言若被逼迫便與璧同碎，是以死相脅，使秦王因愛惜寶璧而不敢強奪。兩步行動先取回主動，再以死守璧，既保住和氏璧，也挫敗了秦王的欺詐。",
+          "markingPoints": [
+            "指出「璧有瑕」是藉口，目的在取回璧（1分）",
+            "指出持璧睨柱是以死相脅，使秦王不敢強奪（1分）",
+            "指出兩步配合，保住璧並挫敗秦王欺詐（1分）"
+          ]
+        },
+        {
+          "label": "2",
+          "stem": "廉頗說：「我見相如，必辱之。」後來卻肉袒負荊，登門謝罪。試說明廉頗態度轉變的原因，並指出這一轉變反映他怎樣的性格。",
+          "marks": 3,
+          "solutionSteps": [
+            "先指出廉頗起初因相如位居其上而不服。",
+            "再說明他聽到相如「先國家之急而後私讎」的話後醒悟。",
+            "最後指出他勇於認錯、知錯能改。"
+          ],
+          "answer": "廉頗起初認為自己有攻城野戰的大功，而藺相如只憑口舌之勞便位居其上，因而羞怒，揚言要羞辱相如。後來他聽到相如說之所以避讓，是因為強秦不敢攻趙只因兩人在朝，自己不願與廉頗相鬥而損害國家，於是明白相如以國事為重。廉頗能夠放下成見、肉袒負荊登門謝罪，反映他雖然性格剛直好勝，卻勇於認錯、知錯能改。",
+          "markingPoints": [
+            "指出廉頗起初因功高位低而不服（1分）",
+            "指出他聽了相如以國家為重的話後醒悟（1分）",
+            "指出反映他勇於認錯、知錯能改（1分）"
+          ]
+        }
+      ],
+      "source": "原創練習"
+    },
+    {
+      "id": "chi-chushi-tr-1005",
+      "subject": "chinese",
+      "topicId": "chi-chushi",
+      "topicLabel": "出師表",
+      "type": "translation",
+      "difficulty": "medium",
+      "stem": "語譯以下文句。",
+      "sourceText": "故五月渡瀘，深入不毛。",
+      "standardTranslation": "所以我在五月渡過瀘水，深入草木不生的荒涼地方。",
+      "scoringPoints": [
+        {
+          "point": "故：所以",
+          "keywords": [
+            "所以",
+            "因此"
+          ]
+        },
+        {
+          "point": "渡瀘：渡過瀘水",
+          "keywords": [
+            "渡過瀘水",
+            "渡過瀘",
+            "過瀘水"
+          ]
+        },
+        {
+          "point": "不毛：草木不生的荒涼地方",
+          "keywords": [
+            "草木不生",
+            "荒涼",
+            "不毛之地"
+          ]
+        }
+      ],
+      "source": "原創練習"
+    },
+    {
+      "id": "chi-chushi-lq-1005",
+      "subject": "chinese",
+      "topicId": "chi-chushi",
+      "topicLabel": "出師表",
+      "type": "long",
+      "difficulty": "medium",
+      "stem": "諸葛亮在《出師表》中分析形勢、勸勉後主，並自述身世與出師之志，情辭懇切。",
+      "parts": [
+        {
+          "label": "1",
+          "stem": "文章開篇說：「先帝創業未半，而中道崩殂，今天下三分，益州疲弊，此誠危急存亡之秋也。」諸葛亮為甚麼一開始便強調形勢危急？這樣寫對下文的勸諫有甚麼作用？",
+          "marks": 3,
+          "solutionSteps": [
+            "先指出蜀漢面對先帝早逝、天下三分、益州疲弊的局面。",
+            "再說明強調危急，是要喚起後主的憂患意識。",
+            "最後指出這為下文開張聖聽、親賢遠佞的勸諫提供理據。"
+          ],
+          "answer": "諸葛亮指出先帝創業未成便去世，天下三分，蜀漢所據的益州又人力物力疲乏，藉此說明國家正處於危急存亡的時刻。他一開始強調形勢危急，是要喚起後主的憂患意識，使後主明白不能安於現狀。這也為下文勸後主開張聖聽、賞罰公平、親賢臣遠小人提供了現實理據，說明這些勸諫關係國家存亡。",
+          "markingPoints": [
+            "指出蜀漢面對先帝早逝、天下三分、益州疲弊（1分）",
+            "指出強調危急是要喚起後主的憂患意識（1分）",
+            "指出為下文勸諫提供理據（1分）"
+          ]
+        },
+        {
+          "label": "2",
+          "stem": "諸葛亮說：「願陛下託臣以討賊興復之效；不效，則治臣之罪，以告先帝之靈。若無興德之言，則責攸之、禕、允等之慢，以彰其咎。」這段話反映他怎樣的態度？對後主又提出了甚麼要求？",
+          "marks": 3,
+          "solutionSteps": [
+            "先指出諸葛亮願以成敗承擔責任。",
+            "再指出他要求後主也督責郭攸之等人盡進言之責。",
+            "最後說明這反映他忠於職守，並希望君臣各盡其責。"
+          ],
+          "answer": "諸葛亮表示願意承擔北伐興復的責任：若不能成功，便請後主治他的罪，以告慰先帝。同時他要求後主：如果沒有興德的忠言，便應責備郭攸之、費禕、董允等人的怠慢。這反映他忠於職守、敢於負責，也希望後主賞罰分明，使出師在外的將帥與留守朝中的臣子各盡其責。",
+          "markingPoints": [
+            "指出諸葛亮願以北伐成敗承擔責任（1分）",
+            "指出他要求後主督責攸之、禕、允盡進言之責（1分）",
+            "指出反映他忠於職守，並希望君臣各盡其責（1分）"
+          ]
+        }
+      ],
+      "source": "原創練習"
+    },
+    {
+      "id": "chi-shishuo-tr-1005",
+      "subject": "chinese",
+      "topicId": "chi-shishuo",
+      "topicLabel": "師說",
+      "type": "translation",
+      "difficulty": "easy",
+      "stem": "語譯以下文句。",
+      "sourceText": "孔子曰：「三人行，則必有我師。」",
+      "standardTranslation": "孔子說：「幾個人一起行走，其中必定有可以做我老師的人。」",
+      "scoringPoints": [
+        {
+          "point": "三人行：幾個人一起行走",
+          "keywords": [
+            "幾個人",
+            "三人",
+            "一起行走"
+          ]
+        },
+        {
+          "point": "必有我師：必定有可以做我老師的人",
+          "keywords": [
+            "必定有",
+            "一定有",
+            "必有"
+          ]
+        },
+        {
+          "point": "師：老師",
+          "keywords": [
+            "老師",
+            "師法的人",
+            "學習的對象"
+          ]
+        }
+      ],
+      "source": "原創練習"
+    },
+    {
+      "id": "chi-shishuo-lq-1005",
+      "subject": "chinese",
+      "topicId": "chi-shishuo",
+      "topicLabel": "師說",
+      "type": "long",
+      "difficulty": "medium",
+      "stem": "韓愈在《師說》中批評當時士大夫恥於從師的風氣，並提出「道之所存，師之所存」的擇師標準。",
+      "parts": [
+        {
+          "label": "1",
+          "stem": "韓愈說：「古之聖人，其出人也遠矣，猶且從師而問焉；今之眾人，其下聖人也亦遠矣，而恥學於師。」這組對比說明了甚麼？作者為甚麼要這樣寫？",
+          "marks": 3,
+          "solutionSteps": [
+            "先指出聖人遠超常人，仍然從師而問。",
+            "再指出今人遠不及聖人，卻以從師為恥。",
+            "最後說明對比突出今人的愚昧，批評恥學於師的風氣。"
+          ],
+          "answer": "古代聖人的才智遠遠超出常人，尚且跟隨老師請教；當今一般人的才智遠遠不及聖人，卻以向老師學習為恥。這組對比突出今人既愚昧又傲慢，說明他們不從師問學，只會使愚者更加愚昧。韓愈這樣寫，是要批評當時恥學於師的風氣，並強調從師的必要。",
+          "markingPoints": [
+            "指出聖人遠超常人仍從師而問（1分）",
+            "指出今人遠不及聖人卻恥於從師（1分）",
+            "指出對比是為了批評恥學於師的風氣（1分）"
+          ]
+        },
+        {
+          "label": "2",
+          "stem": "士大夫拒絕從師的理由是：「位卑則足羞，官盛則近諛。」韓愈怎樣反駁這種看法？他提出的擇師標準是甚麼？",
+          "marks": 3,
+          "solutionSteps": [
+            "先指出士大夫以地位高低決定是否從師。",
+            "再指出韓愈認為巫醫樂師百工不恥相師，士大夫的見識反而不及他們。",
+            "最後指出擇師標準是「道之所存，師之所存」，不論貴賤長少。"
+          ],
+          "answer": "士大夫認為向地位低的人學習是羞恥，向官職高的人學習又近似諂媚，因此拒絕以師弟子相稱。韓愈指出，巫醫、樂師和各種工匠並不以互相學習為恥，士大夫自視甚高，見識反而比不上這些人，這是可怪的。他提出的擇師標準是：不論地位高低、年紀長幼，誰掌握了道，誰就是老師。",
+          "markingPoints": [
+            "指出士大夫以地位高低作為從師與否的理由（1分）",
+            "指出韓愈以巫醫樂師百工不恥相師作反駁（1分）",
+            "指出擇師標準是道之所存即師之所存（1分）"
+          ]
+        }
+      ],
+      "source": "原創練習"
+    },
+    {
+      "id": "chi-xishan-tr-1005",
+      "subject": "chinese",
+      "topicId": "chi-xishan",
+      "topicLabel": "始得西山宴遊記",
+      "type": "translation",
+      "difficulty": "medium",
+      "stem": "語譯以下文句。",
+      "sourceText": "意有所極，夢亦同趣。",
+      "standardTranslation": "心裏想到哪裏，夢也會到達同樣的地方。",
+      "scoringPoints": [
+        {
+          "point": "意：心意、思緒",
+          "keywords": [
+            "心裏",
+            "心意",
+            "思緒"
+          ]
+        },
+        {
+          "point": "極：至、到達",
+          "keywords": [
+            "到達",
+            "到哪裏",
+            "至"
+          ]
+        },
+        {
+          "point": "同趣：往同一個方向，到達同樣的地方",
+          "keywords": [
+            "同樣的地方",
+            "同一個方向",
+            "相同"
+          ]
+        }
+      ],
+      "source": "原創練習"
+    },
+    {
+      "id": "chi-xishan-lq-1005",
+      "subject": "chinese",
+      "topicId": "chi-xishan",
+      "topicLabel": "始得西山宴遊記",
+      "type": "long",
+      "difficulty": "medium",
+      "stem": "柳宗元在《始得西山宴遊記》中先寫被貶後四處遊覽，再寫發現西山後的所見所感，前後形成對照。",
+      "parts": [
+        {
+          "label": "1",
+          "stem": "作者寫未發現西山之前：「到則披草而坐，傾壺而醉。醉則更相枕以臥。」這些描寫反映他當時怎樣的生活狀態？與後文登上西山的宴遊有何不同？",
+          "marks": 3,
+          "solutionSteps": [
+            "先指出披草而坐、傾壺而醉，寫出隨處醉臥的放浪生活。",
+            "再說明這是借遊覽和醉酒排遣被貶的苦悶。",
+            "最後比較登上西山後心凝形釋、與萬化冥合的精神境界。"
+          ],
+          "answer": "作者被貶永州後，與同伴到處遊山玩水，到了便撥開野草坐下，倒盡壺中的酒喝醉，醉了便互相枕着睡覺。這寫出他生活放浪、漫無目的，只是借遊覽和醉酒排遣貶謫的苦悶。後來登上西山，他感到天地開闊，精神與大自然冥合，宴遊不再只是麻醉自己，而是得到真正的精神解脱。前後對照，突出「始得」西山的意義。",
+          "markingPoints": [
+            "指出隨處醉臥，生活放浪漫無目的（1分）",
+            "指出這是借遊覽醉酒排遣貶謫苦悶（1分）",
+            "指出登上西山後得到精神解脱，前後形成對照（1分）"
+          ]
+        },
+        {
+          "label": "2",
+          "stem": "作者描寫西山：「其高下之勢，岈然窪然，若垤若穴，尺寸千里，攢蹙累積，莫得遯隱。」這幾句運用了甚麼寫法？突出了西山怎樣的特點？",
+          "marks": 3,
+          "solutionSteps": [
+            "先指出作者從高處俯瞰四周山川。",
+            "再說明以小見大：千里景物如在尺寸之間。",
+            "最後指出突出西山高峻特出，視野開闊。"
+          ],
+          "answer": "作者登上西山後俯瞰四周，只見高低起伏的山陵，深的像山谷，小的像土堆和洞穴，千里之遠的景物都聚集在尺寸之間，無法隱藏。這是立足高處、以小見大的寫法，把廣闊的山川收進眼前。這樣寫突出西山高峻特出，視野極為開闊，也為下文「不與培塿為類」作了具體描繪。",
+          "markingPoints": [
+            "指出從高處俯瞰四周山川（1分）",
+            "指出以小見大，千里景物如在尺寸之間（1分）",
+            "指出突出西山高峻特出、視野開闊（1分）"
+          ]
+        }
+      ],
+      "source": "原創練習"
+    },
+    {
+      "id": "chi-liuguo-tr-1005",
+      "subject": "chinese",
+      "topicId": "chi-liuguo",
+      "topicLabel": "六國論",
+      "type": "translation",
+      "difficulty": "medium",
+      "stem": "語譯以下文句。",
+      "sourceText": "為國者無使為積威之所劫哉！",
+      "standardTranslation": "治理國家的人不要讓自己被積久而成的威勢所脅迫啊！",
+      "scoringPoints": [
+        {
+          "point": "為國者：治理國家的人",
+          "keywords": [
+            "治理國家",
+            "治國的人",
+            "為政者"
+          ]
+        },
+        {
+          "point": "積威：積久而成的威勢",
+          "keywords": [
+            "積久",
+            "積累",
+            "長久形成"
+          ]
+        },
+        {
+          "point": "劫：脅迫",
+          "keywords": [
+            "脅迫",
+            "威逼",
+            "挾制"
+          ]
+        }
+      ],
+      "source": "原創練習"
+    },
+    {
+      "id": "chi-liuguo-lq-1005",
+      "subject": "chinese",
+      "topicId": "chi-liuguo",
+      "topicLabel": "六國論",
+      "type": "long",
+      "difficulty": "medium",
+      "stem": "蘇洵在《六國論》中提出六國破滅「弊在賂秦」，並借古諷今，警惕為國者不要重蹈覆轍。",
+      "parts": [
+        {
+          "label": "1",
+          "stem": "有人問：「六國互喪，率賂秦耶？」蘇洵答：「不賂者以賂者喪。蓋失強援，不能獨完。」試說明「不賂者」指哪些國家，以及他們為甚麼仍然滅亡。",
+          "marks": 3,
+          "solutionSteps": [
+            "先指出不賂者主要指齊、燕、趙。",
+            "再說明齊國因依附秦國而不援助五國，五國滅亡後齊也不能獨存。",
+            "最後說明燕趙雖不賂秦，但失去強援，加上自身失策，最終也滅亡。"
+          ],
+          "answer": "「不賂者」主要指齊、燕、趙三國。齊國雖然沒有割地賂秦，卻依附秦國而不援助其他五國，五國滅亡後，齊國失去強援，也不能獨存。燕趙起初不賂秦，但後來燕國派荊軻刺秦而加速禍患，趙國名將李牧被讒言所殺，加上五國因賂秦而削弱，燕趙失去援助，終於戰敗滅亡。所以蘇洵說不賂秦的國家也因賂秦者的滅亡而相繼喪亡。",
+          "markingPoints": [
+            "指出不賂者主要指齊、燕、趙（1分）",
+            "指出齊國附秦不助五國，最終不能獨存（1分）",
+            "指出燕趙失去強援，加上自身失策而亡（1分）"
+          ]
+        },
+        {
+          "label": "2",
+          "stem": "文章結尾說：「苟以天下之大，而從六國破亡之故事，是又在六國下矣！」蘇洵這句話的用意是甚麼？這與文章「借古諷今」的寫作目的有何關係？",
+          "marks": 3,
+          "solutionSteps": [
+            "先指出六國本是諸侯，力量本不如秦，尚且不應賂秦。",
+            "再說明若以天下之大卻效法六國賂敵，就比六國更不如。",
+            "最後指出這是借六國之事諷刺北宋賂敵求和的政策。"
+          ],
+          "answer": "六國本是諸侯，力量本來就比秦國弱，尚且有可以不靠賂秦而取勝的形勢。如果以天下一統的大國，卻效法六國割地求和的舊事，那就比六國更加不如。蘇洵寫六國破滅，並非只為評論古人，而是借古諷今，警告北宋不要以賂敵換取苟安，以免重蹈六國滅亡的覆轍。",
+          "markingPoints": [
+            "指出六國力量本弱於秦，尚且不應賂秦（1分）",
+            "指出以天下之大而效法六國，就比六國更不如（1分）",
+            "指出借古諷今，警告北宋不要賂敵苟安（1分）"
+          ]
+        }
+      ],
+      "source": "原創練習"
+    },
+    {
+      "id": "chi-tangshi-tr-1005",
+      "subject": "chinese",
+      "topicId": "chi-tangshi",
+      "topicLabel": "唐詩三首",
+      "type": "translation",
+      "difficulty": "medium",
+      "stem": "語譯以下文句。",
+      "sourceText": "暫伴月將影，行樂須及春。",
+      "standardTranslation": "暫且以明月和影子作伴，尋歡作樂必須把握春天。",
+      "scoringPoints": [
+        {
+          "point": "暫伴：暫且作伴",
+          "keywords": [
+            "暫且",
+            "暫時",
+            "暫且以"
+          ]
+        },
+        {
+          "point": "月將影：明月和影子",
+          "keywords": [
+            "明月和影子",
+            "月亮和影子",
+            "月與影"
+          ]
+        },
+        {
+          "point": "行樂須及春：尋歡作樂必須把握春天",
+          "keywords": [
+            "把握春天",
+            "及時行樂",
+            "趁着春天"
+          ]
+        }
+      ],
+      "source": "原創練習"
+    },
+    {
+      "id": "chi-tangshi-lq-1005",
+      "subject": "chinese",
+      "topicId": "chi-tangshi",
+      "topicLabel": "唐詩三首",
+      "type": "long",
+      "difficulty": "medium",
+      "stem": "王維《山居秋暝》、李白《月下獨酌》和杜甫《登樓》三首詩，分別寫山居、獨酌和登樓，情感各不相同。",
+      "parts": [
+        {
+          "label": "1",
+          "stem": "《山居秋暝》寫：「竹喧歸浣女，蓮動下漁舟。」這兩句怎樣把聽覺和視覺結合起來？營造了怎樣的意境？",
+          "marks": 3,
+          "solutionSteps": [
+            "先指出竹林中傳來喧聲，才知道洗衣女子歸來。",
+            "再指出蓮葉搖動，才知道漁舟沿流而下。",
+            "最後說明未見其人先聞其聲、先見其動，營造清幽而有生活氣息的意境。"
+          ],
+          "answer": "詩人先寫竹林中傳來喧鬧聲，才知道洗衣的女子結伴歸來；再寫蓮葉搖動，才知道漁舟順流而下。兩句都是先寫聽到或看到的動靜，再推知人物活動，把聽覺和視覺結合起來。這樣寫既有山村的生活氣息，又不破壞秋晚山居的清幽寧靜，營造出和諧恬淡的意境。",
+          "markingPoints": [
+            "指出由竹喧推知浣女歸來，屬聽覺描寫（1分）",
+            "指出由蓮動推知漁舟下行，屬視覺描寫（1分）",
+            "指出營造清幽而有生活氣息的意境（1分）"
+          ]
+        },
+        {
+          "label": "2",
+          "stem": "杜甫《登樓》結句說：「可憐後主還祠廟，日暮聊為梁甫吟。」「後主」在這裏有甚麼含義？詩人「聊為梁甫吟」表達了怎樣的心情？",
+          "marks": 3,
+          "solutionSteps": [
+            "先指出後主指蜀漢劉禪，也可聯想到當時君主。",
+            "再說明後主寵信宦官而亡國，詩人借此諷刺時政。",
+            "最後指出梁甫吟是諸葛亮出仕前所作，詩人自比諸葛亮，抒發懷才不遇、憂國傷時之情。"
+          ],
+          "answer": "「後主」指蜀漢後主劉禪，他寵信宦官，最終亡國；詩人登樓遠望，見後主仍有祠廟，是借古諷今，暗諷唐代宗信任宦官、朝政昏暗。「梁甫吟」相傳是諸葛亮隱居時所好的歌。杜甫在日暮時分姑且吟誦此曲，是以諸葛亮自比，表達自己雖有匡時之志，卻未能見用，只能憂國傷時的心情。",
+          "markingPoints": [
+            "指出後主指劉禪，並可借古諷今（1分）",
+            "指出諷刺君主寵信宦官、朝政昏暗（1分）",
+            "指出詩人自比諸葛亮，抒發懷才不遇或憂國之情（1分）"
+          ]
+        }
+      ],
+      "source": "原創練習"
+    },
+    {
+      "id": "chi-ci-tr-1005",
+      "subject": "chinese",
+      "topicId": "chi-ci",
+      "topicLabel": "詞三首",
+      "type": "translation",
+      "difficulty": "medium",
+      "stem": "語譯以下文句。",
+      "sourceText": "守着窗兒，獨自怎生得黑！",
+      "standardTranslation": "守着窗邊，獨自一人怎樣才能挨到天黑啊！",
+      "scoringPoints": [
+        {
+          "point": "守着窗兒：守在窗邊",
+          "keywords": [
+            "窗邊",
+            "窗前",
+            "守着窗"
+          ]
+        },
+        {
+          "point": "獨自：獨自一人",
+          "keywords": [
+            "獨自",
+            "一個人",
+            "孤身"
+          ]
+        },
+        {
+          "point": "怎生得黑：怎樣才能挨到天黑",
+          "keywords": [
+            "挨到天黑",
+            "等到天黑",
+            "怎樣才能"
+          ]
+        }
+      ],
+      "source": "原創練習"
+    },
+    {
+      "id": "chi-ci-lq-1005",
+      "subject": "chinese",
+      "topicId": "chi-ci",
+      "topicLabel": "詞三首",
+      "type": "long",
+      "difficulty": "medium",
+      "stem": "蘇軾《念奴嬌·赤壁懷古》、李清照《聲聲慢》和辛棄疾《青玉案·元夕》三首詞，分別懷古、寫愁和寫元宵尋覓。",
+      "parts": [
+        {
+          "label": "1",
+          "stem": "蘇軾在《念奴嬌·赤壁懷古》下片寫：「遙想公瑾當年，小喬初嫁了，雄姿英發。」作者為甚麼在追懷周瑜戰功之前，先寫「小喬初嫁了」？這對塑造周瑜形象有何作用？",
+          "marks": 3,
+          "solutionSteps": [
+            "先指出小喬初嫁點出周瑜年輕得志。",
+            "再說明這使周瑜的形象更具體、更有生活氣息。",
+            "最後指出下文「雄姿英發」「談笑間檣櫓灰飛煙滅」因此更顯英武從容。"
+          ],
+          "answer": "「小喬初嫁了」點出周瑜當時年輕，而且婚姻美滿、春風得意。作者在寫戰功之前先寫這一件事，使周瑜不只是抽象的英雄，而是有血有肉、風流儒雅的人物。這樣鋪墊之後，再寫他「雄姿英發」，在談笑之間使曹軍戰船灰飛煙滅，便更突出他年輕有為、指揮若定的形象。",
+          "markingPoints": [
+            "指出小喬初嫁點出周瑜年輕得志（1分）",
+            "指出使周瑜形象更具體、有生活氣息（1分）",
+            "指出為下文突出其英武從容作鋪墊（1分）"
+          ]
+        },
+        {
+          "label": "2",
+          "stem": "李清照《聲聲慢》結尾說：「這次第，怎一個愁字了得！」這句話在表情達意上有甚麼作用？為甚麼作者認為一個「愁」字不足以概括當時的心情？",
+          "marks": 3,
+          "solutionSteps": [
+            "先指出全詞已從多個方面寫愁。",
+            "再說明結尾以反問收束，把愁推向極致。",
+            "最後指出作者經歷國破家亡、流離孤獨，愁緒複雜深沉，一字難以盡述。"
+          ],
+          "answer": "全詞從尋覓無着、淡酒難敵急風、舊雁引起傷心、黃花無人可摘、獨坐難熬、細雨梧桐等層層寫來，愁緒已十分深重。結尾以「怎一個愁字了得」作反問，把情感推向極致，也收束全詞。作者經歷國破家亡、丈夫去世、晚年流落，孤獨、淒涼、絕望交織在一起，一個「愁」字難以概括這複雜而深沉的心情。",
+          "markingPoints": [
+            "指出全詞已層層寫愁（1分）",
+            "指出結尾反問把愁推向極致並收束全詞（1分）",
+            "指出愁緒因身世遭遇而複雜深沉，一字難以盡述（1分）"
+          ]
+        }
+      ],
+      "source": "原創練習"
+    },
+    {
+      "id": "chi-yueyang-tr-1005",
+      "subject": "chinese",
+      "topicId": "chi-yueyang",
+      "topicLabel": "岳陽樓記",
+      "type": "translation",
+      "difficulty": "medium",
+      "stem": "語譯以下文句。",
+      "sourceText": "予嘗求古仁人之心，或異二者之為，何哉？",
+      "standardTranslation": "我曾經探求古代品德高尚的人的心思，或許不同於上述兩種人的表現，為甚麼呢？",
+      "scoringPoints": [
+        {
+          "point": "嘗：曾經",
+          "keywords": [
+            "曾經",
+            "曾"
+          ]
+        },
+        {
+          "point": "求：探求",
+          "keywords": [
+            "探求",
+            "探究",
+            "尋求"
+          ]
+        },
+        {
+          "point": "古仁人：古代品德高尚的人",
+          "keywords": [
+            "品德高尚",
+            "仁人",
+            "古時的仁人"
+          ]
+        },
+        {
+          "point": "或異二者之為：或許不同於上述兩種人的表現",
+          "keywords": [
+            "不同於",
+            "不同",
+            "兩種人"
+          ]
+        }
+      ],
+      "source": "原創練習"
+    },
+    {
+      "id": "chi-yueyang-lq-1005",
+      "subject": "chinese",
+      "topicId": "chi-yueyang",
+      "topicLabel": "岳陽樓記",
+      "type": "long",
+      "difficulty": "medium",
+      "stem": "范仲淹在《岳陽樓記》中先寫洞庭景色，再寫遷客騷人覽物而悲喜不同，最後提出古仁人「先憂後樂」的胸襟。",
+      "parts": [
+        {
+          "label": "1",
+          "stem": "作者寫雨景時說：「登斯樓也，則有去國懷鄉，憂讒畏譏，滿目蕭然，感極而悲者矣。」寫晴景時又說：「登斯樓也，則有心曠神怡，寵辱偕忘，把酒臨風，其喜洋洋者矣。」這兩段描寫在文章結構上有甚麼作用？",
+          "marks": 3,
+          "solutionSteps": [
+            "先指出兩段分別寫遷客騷人因景物不同而或悲或喜。",
+            "再說明這是為下文引出古仁人「不以物喜，不以己悲」作鋪墊。",
+            "最後指出悲喜對照，突出古仁人超越個人得失的胸襟。"
+          ],
+          "answer": "兩段分別寫遷客騷人在陰雨時觸景生悲、在晴明時覽物而喜，說明一般人的情感往往隨外物和個人際遇而改變。作者這樣寫，是為下文提出古仁人「不以物喜，不以己悲」作鋪墊。悲喜對照之後，再寫古仁人無論進退都以天下為念，便更突出他們超越個人得失的胸襟。",
+          "markingPoints": [
+            "指出兩段寫遷客騷人或悲或喜（1分）",
+            "指出為下文古仁人不以物喜、不以己悲作鋪墊（1分）",
+            "指出對照突出古仁人超越個人得失的胸襟（1分）"
+          ]
+        },
+        {
+          "label": "2",
+          "stem": "范仲淹說古仁人「居廟堂之高，則憂其民；處江湖之遠，則憂其君。是進亦憂，退亦憂。」這與「先天下之憂而憂，後天下之樂而樂」有何關係？這兩句話反映了怎樣的士大夫精神？",
+          "marks": 3,
+          "solutionSteps": [
+            "先說明進退皆憂，是因為古仁人不以個人得失為念。",
+            "再指出先憂後樂是進退皆憂的進一步發揮。",
+            "最後指出這反映以天下為己任、吃苦在前、享樂在後的精神。"
+          ],
+          "answer": "古仁人身居朝廷高位時擔憂百姓，退處江湖時擔憂君主，所以無論進退都有所憂。正因為他們把天下放在個人之前，才會「先天下之憂而憂，後天下之樂而樂」：在天下人尚未解除憂患時先憂，在天下人都安樂之後才樂。這反映士大夫以天下為己任、吃苦在前、享樂在後的精神，也是范仲淹對滕子京和自己的勉勵。",
+          "markingPoints": [
+            "指出古仁人進退皆憂，不以個人得失為念（1分）",
+            "指出先憂後樂是進退皆憂的進一步發揮（1分）",
+            "指出反映以天下為己任、先憂後樂的精神（1分）"
+          ]
+        }
+      ],
+      "source": "原創練習"
+    },
+    {
+      "id": "math-na-indices-mc-1005",
+      "subject": "math",
+      "topicId": "math-na-indices",
+      "topicLabel": "Laws of indices",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "Simplify $\\dfrac{8x^{-3}y^{4}}{2x^{2}y^{-1}}$.",
+      "options": {
+        "A": "$4x^{-5}y^{5}$",
+        "B": "$4x^{-1}y^{3}$",
+        "C": "$6x^{-5}y^{5}$",
+        "D": "$4x^{-5}y^{3}$"
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "$\\dfrac{8}{2}=4$.",
+        "$\\dfrac{x^{-3}}{x^{2}}=x^{-3-2}=x^{-5}$.",
+        "$\\dfrac{y^{4}}{y^{-1}}=y^{4-(-1)}=y^{5}$.",
+        "The simplified expression is $4x^{-5}y^{5}$."
+      ],
+      "explanation": "Divide the coefficients and subtract the indices of like bases. The result is $4x^{-5}y^{5}$."
+    },
+    {
+      "id": "math-na-indices-sq-1005",
+      "subject": "math",
+      "topicId": "math-na-indices",
+      "topicLabel": "Laws of indices",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "Simplify $\\dfrac{27^{n}\\times 9^{n+1}}{3^{4n}}$ and express your answer as a power of $3$.",
+      "solutionSteps": [
+        "$27^{n}=(3^{3})^{n}=3^{3n}$.",
+        "$9^{n+1}=(3^{2})^{n+1}=3^{2n+2}$.",
+        "The numerator is $3^{3n}\\times 3^{2n+2}=3^{5n+2}$.",
+        "$\\dfrac{3^{5n+2}}{3^{4n}}=3^{(5n+2)-4n}=3^{n+2}$."
+      ],
+      "finalAnswer": "$3^{n+2}$",
+      "explanation": "Writing every factor as a power of $3$ gives $\\dfrac{3^{5n+2}}{3^{4n}}=3^{n+2}$."
+    },
+    {
+      "id": "math-na-poly-mc-1005",
+      "subject": "math",
+      "topicId": "math-na-poly",
+      "topicLabel": "More about polynomials",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "Find the remainder when $2x^{3}-3x^{2}+x-4$ is divided by $x-2$.",
+      "options": {
+        "A": "$-2$",
+        "B": "$2$",
+        "C": "$4$",
+        "D": "$10$"
+      },
+      "correct": "B",
+      "solutionSteps": [
+        "By the remainder theorem, the remainder is $f(2)$.",
+        "$f(2)=2(8)-3(4)+2-4=16-12+2-4=2$."
+      ],
+      "explanation": "The remainder on division by $x-2$ is $f(2)=2$."
+    },
+    {
+      "id": "math-na-poly-sq-1005",
+      "subject": "math",
+      "topicId": "math-na-poly",
+      "topicLabel": "More about polynomials",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "When $x^{2}+px+6$ is divided by $x-1$, the remainder is $4$. Find the value of $p$.",
+      "solutionSteps": [
+        "By the remainder theorem, $f(1)=4$.",
+        "$1+p+6=4$.",
+        "$p+7=4$, so $p=-3$."
+      ],
+      "finalAnswer": "$p=-3$",
+      "explanation": "Substituting $x=1$ into the polynomial and setting the value equal to $4$ gives $p=-3$."
+    },
+    {
+      "id": "math-na-quad-mc-1005",
+      "subject": "math",
+      "topicId": "math-na-quad",
+      "topicLabel": "Quadratic equations in one unknown",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "Find the sum of the roots of $2x^{2}-7x+3=0$.",
+      "options": {
+        "A": "$-\\dfrac{7}{2}$",
+        "B": "$\\dfrac{3}{2}$",
+        "C": "$\\dfrac{7}{2}$",
+        "D": "$7$"
+      },
+      "correct": "C",
+      "solutionSteps": [
+        "For $ax^{2}+bx+c=0$, the sum of roots is $-\\dfrac{b}{a}$.",
+        "Here $a=2$ and $b=-7$, so the sum is $-\\dfrac{-7}{2}=\\dfrac{7}{2}$."
+      ],
+      "explanation": "The sum of the roots of $2x^{2}-7x+3=0$ is $\\dfrac{7}{2}$."
+    },
+    {
+      "id": "math-na-quad-sq-1005",
+      "subject": "math",
+      "topicId": "math-na-quad",
+      "topicLabel": "Quadratic equations in one unknown",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "Solve $3x^{2}-11x-4=0$.",
+      "solutionSteps": [
+        "The discriminant is $(-11)^{2}-4(3)(-4)=121+48=169=13^{2}$.",
+        "$x=\\dfrac{11\\pm 13}{6}$.",
+        "$x=\\dfrac{24}{6}=4$ or $x=\\dfrac{-2}{6}=-\\dfrac{1}{3}$."
+      ],
+      "finalAnswer": "$x=4$ or $x=-\\dfrac{1}{3}$",
+      "explanation": "The quadratic formula gives the roots $4$ and $-\\dfrac{1}{3}$."
+    },
+    {
+      "id": "math-na-ineq-mc-1005",
+      "subject": "math",
+      "topicId": "math-na-ineq",
+      "topicLabel": "Inequalities",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "Solve $2x-5>3$.",
+      "options": {
+        "A": "$x>4$",
+        "B": "$x<4$",
+        "C": "$x>1$",
+        "D": "$x<-4$"
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "$2x-5>3$.",
+        "$2x>8$.",
+        "$x>4$."
+      ],
+      "explanation": "Adding $5$ and then dividing by $2$ gives $x>4$."
+    },
+    {
+      "id": "math-na-ineq-sq-1005",
+      "subject": "math",
+      "topicId": "math-na-ineq",
+      "topicLabel": "Inequalities",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "Solve $(x-2)(x+3)\\le 0$.",
+      "solutionSteps": [
+        "The critical values are $x=2$ and $x=-3$.",
+        "The product is negative or zero between the roots, including the endpoints.",
+        "So $-3\\le x\\le 2$."
+      ],
+      "finalAnswer": "$-3\\le x\\le 2$",
+      "explanation": "A quadratic that opens upwards is non-positive between its roots, so the solution is $-3\\le x\\le 2$."
+    },
+    {
+      "id": "math-na-ineq-lq-1005",
+      "subject": "math",
+      "topicId": "math-na-ineq",
+      "topicLabel": "Inequalities",
+      "type": "long",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "Consider the inequalities $3x-4\\ge 2x+1$ and $\\dfrac{x}{2}<3$.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Solve $3x-4\\ge 2x+1$.",
+          "marks": 2,
+          "solutionSteps": [
+            "$3x-2x\\ge 1+4$.",
+            "$x\\ge 5$."
+          ],
+          "answer": "$x\\ge 5$",
+          "markingPoints": [
+            "Collects like terms correctly (1 mark)",
+            "Obtains $x\\ge 5$ (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "Solve $\\dfrac{x}{2}<3$.",
+          "marks": 1,
+          "solutionSteps": [
+            "Multiplying both sides by $2$ gives $x<6$."
+          ],
+          "answer": "$x<6$",
+          "markingPoints": [
+            "Obtains $x<6$ (1 mark)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "Hence write down the values of $x$ that satisfy both inequalities.",
+          "marks": 2,
+          "solutionSteps": [
+            "The common solution of $x\\ge 5$ and $x<6$ is $5\\le x<6$."
+          ],
+          "answer": "$5\\le x<6$",
+          "markingPoints": [
+            "Takes the intersection of the two solution sets (1 mark)",
+            "Obtains $5\\le x<6$ (1 mark)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-na-var-mc-1005",
+      "subject": "math",
+      "topicId": "math-na-var",
+      "topicLabel": "Variations",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "$y$ varies directly as $x$. When $x=4$, $y=12$. Find the value of $y$ when $x=7$.",
+      "options": {
+        "A": "$15$",
+        "B": "$21$",
+        "C": "$28$",
+        "D": "$48$"
+      },
+      "correct": "B",
+      "solutionSteps": [
+        "$y=kx$, so $12=4k$ and $k=3$.",
+        "When $x=7$, $y=3\\times 7=21$."
+      ],
+      "explanation": "The constant of variation is $3$, so $y=21$ when $x=7$."
+    },
+    {
+      "id": "math-na-var-sq-1005",
+      "subject": "math",
+      "topicId": "math-na-var",
+      "topicLabel": "Variations",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "$z$ varies directly as $x$ and inversely as $y$. When $x=8$ and $y=2$, $z=12$. Find $z$ when $x=10$ and $y=5$.",
+      "solutionSteps": [
+        "$z=\\dfrac{kx}{y}$.",
+        "$12=\\dfrac{k\\times 8}{2}$, so $12=4k$ and $k=3$.",
+        "When $x=10$ and $y=5$, $z=\\dfrac{3\\times 10}{5}=6$."
+      ],
+      "finalAnswer": "$z=6$",
+      "explanation": "The relation is $z=\\dfrac{3x}{y}$, so the required value is $6$."
+    },
+    {
+      "id": "math-na-seq-mc-1005",
+      "subject": "math",
+      "topicId": "math-na-seq",
+      "topicLabel": "Arithmetic and geometric sequences",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "Find the $5$th term of the arithmetic sequence $3,7,11,\\ldots$.",
+      "options": {
+        "A": "$15$",
+        "B": "$19$",
+        "C": "$23$",
+        "D": "$27$"
+      },
+      "correct": "B",
+      "solutionSteps": [
+        "The first term is $3$ and the common difference is $4$.",
+        "$T_{5}=3+(5-1)\\times 4=3+16=19$."
+      ],
+      "explanation": "The fifth term is $19$."
+    },
+    {
+      "id": "math-na-seq-sq-1005",
+      "subject": "math",
+      "topicId": "math-na-seq",
+      "topicLabel": "Arithmetic and geometric sequences",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "The first term of a geometric sequence is $4$ and the common ratio is $3$. Find the sum of the first $5$ terms.",
+      "solutionSteps": [
+        "$S_{5}=\\dfrac{4(3^{5}-1)}{3-1}$.",
+        "$3^{5}=243$, so $S_{5}=\\dfrac{4\\times 242}{2}=484$."
+      ],
+      "finalAnswer": "$484$",
+      "explanation": "Using the geometric sum formula gives $S_{5}=484$."
+    },
+    {
+      "id": "math-fn-func-mc-1005",
+      "subject": "math",
+      "topicId": "math-fn-func",
+      "topicLabel": "Functions and graphs",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "Let $f(x)=2x-5$. Find the value of $f(4)$.",
+      "options": {
+        "A": "$3$",
+        "B": "$8$",
+        "C": "$-3$",
+        "D": "$13$"
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "$f(4)=2\\times 4-5=8-5=3$."
+      ],
+      "explanation": "Substituting $x=4$ gives $f(4)=3$."
+    },
+    {
+      "id": "math-fn-func-sq-1005",
+      "subject": "math",
+      "topicId": "math-fn-func",
+      "topicLabel": "Functions and graphs",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "Find the domain of $f(x)=\\sqrt{x-3}$, where $x$ is real.",
+      "solutionSteps": [
+        "The expression under the square root must be non-negative.",
+        "$x-3\\ge 0$, so $x\\ge 3$."
+      ],
+      "finalAnswer": "$x\\ge 3$",
+      "explanation": "The square root is defined for real $x$ only when $x-3\\ge 0$."
+    },
+    {
+      "id": "math-fn-func-lq-1005",
+      "subject": "math",
+      "topicId": "math-fn-func",
+      "topicLabel": "Functions and graphs",
+      "type": "long",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "Let $f(x)=x+2$ and $g(x)=3x-1$.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Find the value of $f(g(2))$.",
+          "marks": 2,
+          "solutionSteps": [
+            "$g(2)=3\\times 2-1=5$.",
+            "$f(5)=5+2=7$."
+          ],
+          "answer": "$7$",
+          "markingPoints": [
+            "Finds $g(2)=5$ (1 mark)",
+            "Obtains $f(g(2))=7$ (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "Express $g(f(x))$ in terms of $x$.",
+          "marks": 2,
+          "solutionSteps": [
+            "$f(x)=x+2$.",
+            "$g(f(x))=3(x+2)-1=3x+6-1=3x+5$."
+          ],
+          "answer": "$3x+5$",
+          "markingPoints": [
+            "Substitutes $f(x)$ into $g$ (1 mark)",
+            "Obtains $3x+5$ (1 mark)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "Solve $f(g(x))=10$.",
+          "marks": 2,
+          "solutionSteps": [
+            "$g(x)+2=10$, so $g(x)=8$.",
+            "$3x-1=8$, so $3x=9$ and $x=3$."
+          ],
+          "answer": "$x=3$",
+          "markingPoints": [
+            "Obtains $g(x)=8$ (1 mark)",
+            "Obtains $x=3$ (1 mark)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-fn-quad-mc-1005",
+      "subject": "math",
+      "topicId": "math-fn-quad",
+      "topicLabel": "Quadratic functions",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "Find the vertex of the graph of $y=(x-2)^{2}+3$.",
+      "options": {
+        "A": "$(-2,3)$",
+        "B": "$(2,-3)$",
+        "C": "$(2,3)$",
+        "D": "$(3,2)$"
+      },
+      "correct": "C",
+      "solutionSteps": [
+        "The graph of $y=(x-h)^{2}+k$ has vertex $(h,k)$.",
+        "Here $h=2$ and $k=3$, so the vertex is $(2,3)$."
+      ],
+      "explanation": "The vertex form shows that the vertex is $(2,3)$."
+    },
+    {
+      "id": "math-fn-quad-sq-1005",
+      "subject": "math",
+      "topicId": "math-fn-quad",
+      "topicLabel": "Quadratic functions",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "Express $y=x^{2}-6x+5$ in the form $y=(x-h)^{2}+k$, and hence find the minimum value of $y$.",
+      "solutionSteps": [
+        "$x^{2}-6x+5=(x-3)^{2}-9+5=(x-3)^{2}-4$.",
+        "The minimum value is $-4$, attained when $x=3$."
+      ],
+      "finalAnswer": "$y=(x-3)^{2}-4$; minimum value $-4$",
+      "explanation": "Completing the square gives $y=(x-3)^{2}-4$, so the minimum value is $-4$."
+    },
+    {
+      "id": "math-fn-quad-lq-1005",
+      "subject": "math",
+      "topicId": "math-fn-quad",
+      "topicLabel": "Quadratic functions",
+      "type": "long",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "A rectangular garden has perimeter $40$ m. Let the width be $x$ m.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Express the length of the garden in terms of $x$.",
+          "marks": 1,
+          "solutionSteps": [
+            "Half the perimeter is $20$ m, so the length is $20-x$ m."
+          ],
+          "answer": "$(20-x)$ m",
+          "markingPoints": [
+            "Obtains $20-x$ (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "Express the area $A$ m$^{2}$ of the garden in terms of $x$.",
+          "marks": 2,
+          "solutionSteps": [
+            "$A=x(20-x)=20x-x^{2}$."
+          ],
+          "answer": "$A=20x-x^{2}$",
+          "markingPoints": [
+            "Writes area as width times length (1 mark)",
+            "Obtains $20x-x^{2}$ (1 mark)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "Find the maximum possible area of the garden.",
+          "marks": 3,
+          "solutionSteps": [
+            "$A=20x-x^{2}=-(x^{2}-20x)=-(x-10)^{2}+100$.",
+            "The maximum value of $A$ is $100$ when $x=10$."
+          ],
+          "answer": "$100$ m$^{2}$",
+          "markingPoints": [
+            "Completes the square or uses the vertex formula (1 mark)",
+            "Finds the maximizing width $x=10$ (1 mark)",
+            "Obtains maximum area $100$ m$^{2}$ (1 mark)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-fn-exp-mc-1005",
+      "subject": "math",
+      "topicId": "math-fn-exp",
+      "topicLabel": "Exponential and logarithmic functions",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "Find the value of $\\log_{2} 32$.",
+      "options": {
+        "A": "$4$",
+        "B": "$5$",
+        "C": "$6$",
+        "D": "$16$"
+      },
+      "correct": "B",
+      "solutionSteps": [
+        "$32=2^{5}$.",
+        "So $\\log_{2} 32=5$."
+      ],
+      "explanation": "Since $2^{5}=32$, the logarithm is $5$."
+    },
+    {
+      "id": "math-fn-exp-sq-1005",
+      "subject": "math",
+      "topicId": "math-fn-exp",
+      "topicLabel": "Exponential and logarithmic functions",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "Solve $2^{x+1}=32$.",
+      "solutionSteps": [
+        "$32=2^{5}$.",
+        "$2^{x+1}=2^{5}$, so $x+1=5$.",
+        "$x=4$."
+      ],
+      "finalAnswer": "$x=4$",
+      "explanation": "Equating indices after writing both sides as powers of $2$ gives $x=4$."
+    },
+    {
+      "id": "math-geo-mens-mc-1005",
+      "subject": "math",
+      "topicId": "math-geo-mens",
+      "topicLabel": "Mensuration",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "Find the volume of a cylinder of radius $3$ cm and height $5$ cm.",
+      "options": {
+        "A": "$15\\pi$ cm$^{3}$",
+        "B": "$30\\pi$ cm$^{3}$",
+        "C": "$45\\pi$ cm$^{3}$",
+        "D": "$75\\pi$ cm$^{3}$"
+      },
+      "correct": "C",
+      "solutionSteps": [
+        "Volume $=\\pi r^{2}h=\\pi\\times 3^{2}\\times 5=45\\pi$ cm$^{3}$."
+      ],
+      "explanation": "The volume is $\\pi r^{2}h=45\\pi$ cm$^{3}$."
+    },
+    {
+      "id": "math-geo-mens-sq-1005",
+      "subject": "math",
+      "topicId": "math-geo-mens",
+      "topicLabel": "Mensuration",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "A cone has base radius $5$ cm and height $12$ cm. Find its slant height and its volume. Leave the volume in terms of $\\pi$.",
+      "solutionSteps": [
+        "Slant height $=\\sqrt{5^{2}+12^{2}}=\\sqrt{25+144}=\\sqrt{169}=13$ cm.",
+        "Volume $=\\dfrac{1}{3}\\pi r^{2}h=\\dfrac{1}{3}\\pi\\times 25\\times 12=100\\pi$ cm$^{3}$."
+      ],
+      "finalAnswer": "Slant height $13$ cm; volume $100\\pi$ cm$^{3}$",
+      "explanation": "The slant height is the hypotenuse of a $5$-$12$-$13$ triangle, and the volume is $100\\pi$ cm$^{3}$."
+    },
+    {
+      "id": "math-geo-plane-mc-1005",
+      "subject": "math",
+      "topicId": "math-geo-plane",
+      "topicLabel": "Plane geometry",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "In $\\triangle ABC$, $\\angle A=50^{\\circ}$ and $\\angle B=60^{\\circ}$. Find $\\angle C$.",
+      "options": {
+        "A": "$60^{\\circ}$",
+        "B": "$70^{\\circ}$",
+        "C": "$80^{\\circ}$",
+        "D": "$110^{\\circ}$"
+      },
+      "correct": "B",
+      "solutionSteps": [
+        "The angles of a triangle sum to $180^{\\circ}$.",
+        "$\\angle C=180^{\\circ}-50^{\\circ}-60^{\\circ}=70^{\\circ}$."
+      ],
+      "explanation": "The third angle is $70^{\\circ}$."
+    },
+    {
+      "id": "math-geo-plane-sq-1005",
+      "subject": "math",
+      "topicId": "math-geo-plane",
+      "topicLabel": "Plane geometry",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "In $\\triangle PQR$, side $QR$ is produced to $S$. If $\\angle PQR=40^{\\circ}$ and $\\angle QPR=65^{\\circ}$, find the exterior angle $\\angle PRS$.",
+      "solutionSteps": [
+        "An exterior angle of a triangle equals the sum of the two remote interior angles.",
+        "$\\angle PRS=40^{\\circ}+65^{\\circ}=105^{\\circ}$."
+      ],
+      "finalAnswer": "$105^{\\circ}$",
+      "explanation": "The exterior angle equals the sum of the remote interior angles, so it is $105^{\\circ}$."
+    },
+    {
+      "id": "math-geo-plane-lq-1005",
+      "subject": "math",
+      "topicId": "math-geo-plane",
+      "topicLabel": "Plane geometry",
+      "type": "long",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "In $\\triangle ABC$, $AB=AC$ and $\\angle BAC=40^{\\circ}$.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Find $\\angle ABC$ and $\\angle ACB$.",
+          "marks": 2,
+          "solutionSteps": [
+            "The base angles of an isosceles triangle are equal.",
+            "$\\angle ABC=\\angle ACB=\\dfrac{180^{\\circ}-40^{\\circ}}{2}=70^{\\circ}$."
+          ],
+          "answer": "$\\angle ABC=\\angle ACB=70^{\\circ}$",
+          "markingPoints": [
+            "Uses equal base angles (1 mark)",
+            "Obtains $70^{\\circ}$ (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "The bisector of $\\angle ABC$ meets $AC$ at $D$. Find $\\angle ABD$.",
+          "marks": 1,
+          "solutionSteps": [
+            "$\\angle ABD=\\dfrac{1}{2}\\times 70^{\\circ}=35^{\\circ}$."
+          ],
+          "answer": "$35^{\\circ}$",
+          "markingPoints": [
+            "Obtains $35^{\\circ}$ (1 mark)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "Find $\\angle ADB$.",
+          "marks": 2,
+          "solutionSteps": [
+            "In $\\triangle ABD$, $\\angle BAD=40^{\\circ}$ and $\\angle ABD=35^{\\circ}$.",
+            "$\\angle ADB=180^{\\circ}-40^{\\circ}-35^{\\circ}=105^{\\circ}$."
+          ],
+          "answer": "$105^{\\circ}$",
+          "markingPoints": [
+            "Uses the angle sum of $\\triangle ABD$ (1 mark)",
+            "Obtains $105^{\\circ}$ (1 mark)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-geo-sim-mc-1005",
+      "subject": "math",
+      "topicId": "math-geo-sim",
+      "topicLabel": "Congruent and similar triangles",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "Two similar triangles have corresponding sides $4$ cm and $6$ cm. Find the ratio of their areas.",
+      "options": {
+        "A": "$2:3$",
+        "B": "$4:6$",
+        "C": "$4:9$",
+        "D": "$16:36$"
+      },
+      "correct": "C",
+      "solutionSteps": [
+        "The ratio of corresponding sides is $4:6=2:3$.",
+        "The ratio of areas is the square of the side ratio, so $4:9$."
+      ],
+      "explanation": "Areas of similar figures are in the square of the corresponding-side ratio, which is $4:9$."
+    },
+    {
+      "id": "math-geo-sim-sq-1005",
+      "subject": "math",
+      "topicId": "math-geo-sim",
+      "topicLabel": "Congruent and similar triangles",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "In $\\triangle ABC$, $DE\\parallel BC$ with $D$ on $AB$ and $E$ on $AC$. If $AD=4$ cm, $DB=6$ cm and $DE=8$ cm, find $BC$.",
+      "solutionSteps": [
+        "$AB=AD+DB=10$ cm.",
+        "$\\triangle ADE\\sim\\triangle ABC$, so $\\dfrac{AD}{AB}=\\dfrac{DE}{BC}$.",
+        "$\\dfrac{4}{10}=\\dfrac{8}{BC}$, so $BC=20$ cm."
+      ],
+      "finalAnswer": "$20$ cm",
+      "explanation": "The similar triangles give the scale factor $\\dfrac{4}{10}$, so $BC=20$ cm."
+    },
+    {
+      "id": "math-geo-sim-lq-1005",
+      "subject": "math",
+      "topicId": "math-geo-sim",
+      "topicLabel": "Congruent and similar triangles",
+      "type": "long",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "Two similar triangles have corresponding sides $5$ cm and $8$ cm. The area of the smaller triangle is $50$ cm$^{2}$.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Find the ratio of the corresponding sides of the smaller triangle to the larger triangle.",
+          "marks": 1,
+          "solutionSteps": [
+            "The ratio is $5:8$."
+          ],
+          "answer": "$5:8$",
+          "markingPoints": [
+            "Obtains $5:8$ (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "Find the ratio of the area of the smaller triangle to the area of the larger triangle.",
+          "marks": 2,
+          "solutionSteps": [
+            "The area ratio is the square of the side ratio.",
+            "$5^{2}:8^{2}=25:64$."
+          ],
+          "answer": "$25:64$",
+          "markingPoints": [
+            "Squares the side ratio (1 mark)",
+            "Obtains $25:64$ (1 mark)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "Hence find the area of the larger triangle.",
+          "marks": 2,
+          "solutionSteps": [
+            "$\\dfrac{50}{A}=\\dfrac{25}{64}$.",
+            "$A=50\\times\\dfrac{64}{25}=128$."
+          ],
+          "answer": "$128$ cm$^{2}$",
+          "markingPoints": [
+            "Sets up the proportion with areas (1 mark)",
+            "Obtains $128$ cm$^{2}$ (1 mark)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-geo-circ-mc-1005",
+      "subject": "math",
+      "topicId": "math-geo-circ",
+      "topicLabel": "Basic properties of circles",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "The angle subtended by an arc at the centre of a circle is $80^{\\circ}$. Find the angle subtended by the same arc at the circumference.",
+      "options": {
+        "A": "$20^{\\circ}$",
+        "B": "$40^{\\circ}$",
+        "C": "$80^{\\circ}$",
+        "D": "$160^{\\circ}$"
+      },
+      "correct": "B",
+      "solutionSteps": [
+        "The angle at the centre is twice the angle at the circumference subtended by the same arc.",
+        "The required angle is $40^{\\circ}$."
+      ],
+      "explanation": "The angle at the circumference is half the angle at the centre, so it is $40^{\\circ}$."
+    },
+    {
+      "id": "math-geo-circ-sq-1005",
+      "subject": "math",
+      "topicId": "math-geo-circ",
+      "topicLabel": "Basic properties of circles",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "$ABCD$ is a cyclic quadrilateral. If $\\angle DAB=78^{\\circ}$, find $\\angle BCD$.",
+      "solutionSteps": [
+        "Opposite angles of a cyclic quadrilateral sum to $180^{\\circ}$.",
+        "$\\angle BCD=180^{\\circ}-78^{\\circ}=102^{\\circ}$."
+      ],
+      "finalAnswer": "$102^{\\circ}$",
+      "explanation": "Opposite angles of a cyclic quadrilateral are supplementary, so $\\angle BCD=102^{\\circ}$."
+    },
+    {
+      "id": "math-geo-circ-lq-1005",
+      "subject": "math",
+      "topicId": "math-geo-circ",
+      "topicLabel": "Basic properties of circles",
+      "type": "long",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "$O$ is the centre of a circle. $TA$ is a tangent touching the circle at $A$, and $OA$ is a radius.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "State the size of $\\angle OAT$.",
+          "marks": 1,
+          "solutionSteps": [
+            "A tangent is perpendicular to the radius at the point of contact, so $\\angle OAT=90^{\\circ}$."
+          ],
+          "answer": "$90^{\\circ}$",
+          "markingPoints": [
+            "States $90^{\\circ}$ with the tangent-radius property (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "If $\\angle AOT=32^{\\circ}$, find $\\angle OTA$.",
+          "marks": 2,
+          "solutionSteps": [
+            "In $\\triangle OAT$, $\\angle OAT=90^{\\circ}$ and $\\angle AOT=32^{\\circ}$.",
+            "$\\angle OTA=180^{\\circ}-90^{\\circ}-32^{\\circ}=58^{\\circ}$."
+          ],
+          "answer": "$58^{\\circ}$",
+          "markingPoints": [
+            "Uses the angle sum of $\\triangle OAT$ (1 mark)",
+            "Obtains $58^{\\circ}$ (1 mark)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "If $OA=5$ cm and $OT=13$ cm, find the length of the tangent $TA$.",
+          "marks": 2,
+          "solutionSteps": [
+            "$\\triangle OAT$ is right-angled at $A$.",
+            "$TA=\\sqrt{OT^{2}-OA^{2}}=\\sqrt{169-25}=\\sqrt{144}=12$ cm."
+          ],
+          "answer": "$12$ cm",
+          "markingPoints": [
+            "Applies Pythagoras' theorem (1 mark)",
+            "Obtains $12$ cm (1 mark)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-trig-ratio-mc-1005",
+      "subject": "math",
+      "topicId": "math-trig-ratio",
+      "topicLabel": "Trigonometric ratios and identities",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "Find the exact value of $\\sin 30^{\\circ}$.",
+      "options": {
+        "A": "$\\dfrac{1}{2}$",
+        "B": "$\\dfrac{\\sqrt{2}}{2}$",
+        "C": "$\\dfrac{\\sqrt{3}}{2}$",
+        "D": "$1$"
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "$\\sin 30^{\\circ}=\\dfrac{1}{2}$."
+      ],
+      "explanation": "The standard value of $\\sin 30^{\\circ}$ is $\\dfrac{1}{2}$."
+    },
+    {
+      "id": "math-trig-ratio-sq-1005",
+      "subject": "math",
+      "topicId": "math-trig-ratio",
+      "topicLabel": "Trigonometric ratios and identities",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "If $\\tan\\theta=\\dfrac{3}{4}$ and $\\theta$ is acute, find the exact values of $\\sin\\theta$ and $\\cos\\theta$.",
+      "solutionSteps": [
+        "A right triangle with opposite $3$ and adjacent $4$ has hypotenuse $5$.",
+        "$\\sin\\theta=\\dfrac{3}{5}$ and $\\cos\\theta=\\dfrac{4}{5}$."
+      ],
+      "finalAnswer": "$\\sin\\theta=\\dfrac{3}{5}$, $\\cos\\theta=\\dfrac{4}{5}$",
+      "explanation": "The $3$-$4$-$5$ triangle gives $\\sin\\theta=\\dfrac{3}{5}$ and $\\cos\\theta=\\dfrac{4}{5}$."
+    },
+    {
+      "id": "math-trig-ratio-lq-1005",
+      "subject": "math",
+      "topicId": "math-trig-ratio",
+      "topicLabel": "Trigonometric ratios and identities",
+      "type": "long",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "Consider the equation $2\\sin x=1$, where $0^{\\circ}\\le x\\le 180^{\\circ}$.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Show that $\\sin x=\\dfrac{1}{2}$.",
+          "marks": 1,
+          "solutionSteps": [
+            "Dividing both sides of $2\\sin x=1$ by $2$ gives $\\sin x=\\dfrac{1}{2}$."
+          ],
+          "answer": "$\\sin x=\\dfrac{1}{2}$",
+          "markingPoints": [
+            "Divides by $2$ to obtain $\\sin x=\\dfrac{1}{2}$ (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "Solve the equation for $0^{\\circ}\\le x\\le 180^{\\circ}$.",
+          "marks": 2,
+          "solutionSteps": [
+            "The reference angle is $30^{\\circ}$.",
+            "In the given interval, $x=30^{\\circ}$ or $x=180^{\\circ}-30^{\\circ}=150^{\\circ}$."
+          ],
+          "answer": "$x=30^{\\circ}$ or $x=150^{\\circ}$",
+          "markingPoints": [
+            "Finds the acute solution $30^{\\circ}$ (1 mark)",
+            "Finds the second solution $150^{\\circ}$ (1 mark)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "Hence, or otherwise, find the exact value of $\\cos 150^{\\circ}$.",
+          "marks": 2,
+          "solutionSteps": [
+            "$\\cos 150^{\\circ}=\\cos(180^{\\circ}-30^{\\circ})=-\\cos 30^{\\circ}$.",
+            "$\\cos 30^{\\circ}=\\dfrac{\\sqrt{3}}{2}$, so $\\cos 150^{\\circ}=-\\dfrac{\\sqrt{3}}{2}$."
+          ],
+          "answer": "$-\\dfrac{\\sqrt{3}}{2}$",
+          "markingPoints": [
+            "Uses $\\cos(180^{\\circ}-\\theta)=-\\cos\\theta$ (1 mark)",
+            "Obtains $-\\dfrac{\\sqrt{3}}{2}$ (1 mark)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-trig-sc-mc-1005",
+      "subject": "math",
+      "topicId": "math-trig-sc",
+      "topicLabel": "Sine and cosine formulae",
+      "type": "mc",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "In $\\triangle ABC$, $AB=5$, $AC=7$ and $\\angle BAC=60^{\\circ}$. Find $BC^{2}$.",
+      "options": {
+        "A": "$39$",
+        "B": "$49$",
+        "C": "$74$",
+        "D": "$109$"
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "By the cosine formula, $BC^{2}=5^{2}+7^{2}-2\\times 5\\times 7\\times\\cos 60^{\\circ}$.",
+        "$BC^{2}=25+49-70\\times\\dfrac{1}{2}=74-35=39$."
+      ],
+      "explanation": "The cosine formula gives $BC^{2}=39$."
+    },
+    {
+      "id": "math-trig-sc-sq-1005",
+      "subject": "math",
+      "topicId": "math-trig-sc",
+      "topicLabel": "Sine and cosine formulae",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "Find the area of a triangle with two sides $8$ cm and $10$ cm and included angle $30^{\\circ}$.",
+      "solutionSteps": [
+        "Area $=\\dfrac{1}{2}ab\\sin C=\\dfrac{1}{2}\\times 8\\times 10\\times\\sin 30^{\\circ}$.",
+        "$\\sin 30^{\\circ}=\\dfrac{1}{2}$, so the area is $40\\times\\dfrac{1}{2}=20$ cm$^{2}$."
+      ],
+      "finalAnswer": "$20$ cm$^{2}$",
+      "explanation": "The area formula $\\dfrac{1}{2}ab\\sin C$ gives $20$ cm$^{2}$."
+    },
+    {
+      "id": "math-trig-app-mc-1005",
+      "subject": "math",
+      "topicId": "math-trig-app",
+      "topicLabel": "Trigonometry in two and three dimensions",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "The angle of elevation of the top of a vertical tower from a point $20$ m from its base is $45^{\\circ}$. Find the height of the tower.",
+      "options": {
+        "A": "$10$ m",
+        "B": "$20$ m",
+        "C": "$20\\sqrt{2}$ m",
+        "D": "$40$ m"
+      },
+      "correct": "B",
+      "solutionSteps": [
+        "$\\tan 45^{\\circ}=\\dfrac{\\text{height}}{20}$.",
+        "$\\tan 45^{\\circ}=1$, so the height is $20$ m."
+      ],
+      "explanation": "Since $\\tan 45^{\\circ}=1$, the height equals the horizontal distance, which is $20$ m."
+    },
+    {
+      "id": "math-trig-app-sq-1005",
+      "subject": "math",
+      "topicId": "math-trig-app",
+      "topicLabel": "Trigonometry in two and three dimensions",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "From a point $50$ m from the base of a vertical mast, the angle of elevation of the top is $32^{\\circ}$. Find the height of the mast. Correct your answer to $3$ significant figures.",
+      "solutionSteps": [
+        "Height $=50\\tan 32^{\\circ}$.",
+        "$\\tan 32^{\\circ}\\approx 0.624869$, so the height $\\approx 31.243$ m.",
+        "Correct to $3$ significant figures, the height is $31.2$ m."
+      ],
+      "finalAnswer": "$31.2$ m",
+      "explanation": "The height is $50\\tan 32^{\\circ}\\approx 31.2$ m."
+    },
+    {
+      "id": "math-trig-app-lq-1005",
+      "subject": "math",
+      "topicId": "math-trig-app",
+      "topicLabel": "Trigonometry in two and three dimensions",
+      "type": "long",
+      "difficulty": "hard",
+      "source": "Original practice",
+      "stem": "A vertical tower $BT$ stands on horizontal ground. Point $A$ is $40$ m from the base $B$, and the angle of elevation of the top $T$ from $A$ is $28^{\\circ}$.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Find the height of the tower. Correct your answer to $3$ significant figures.",
+          "marks": 2,
+          "solutionSteps": [
+            "$BT=40\\tan 28^{\\circ}\\approx 21.268$ m.",
+            "Correct to $3$ significant figures, $BT=21.3$ m."
+          ],
+          "answer": "$21.3$ m",
+          "markingPoints": [
+            "Uses $40\\tan 28^{\\circ}$ (1 mark)",
+            "Obtains $21.3$ m (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "Point $C$ is on the ground such that $BC=30$ m and $\\angle ABC=90^{\\circ}$. Find $AC$.",
+          "marks": 2,
+          "solutionSteps": [
+            "$AC=\\sqrt{AB^{2}+BC^{2}}=\\sqrt{40^{2}+30^{2}}=\\sqrt{1600+900}=\\sqrt{2500}=50$ m."
+          ],
+          "answer": "$50$ m",
+          "markingPoints": [
+            "Applies Pythagoras' theorem (1 mark)",
+            "Obtains $50$ m (1 mark)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "Find the angle of elevation of $T$ from $C$. Correct your answer to $3$ significant figures.",
+          "marks": 3,
+          "solutionSteps": [
+            "$\\tan\\angle TCB=\\dfrac{BT}{BC}\\approx\\dfrac{21.268}{30}\\approx 0.7089$.",
+            "$\\angle TCB\\approx 35.337^{\\circ}$.",
+            "Correct to $3$ significant figures, the angle is $35.3^{\\circ}$."
+          ],
+          "answer": "$35.3^{\\circ}$",
+          "markingPoints": [
+            "Uses $\\tan\\theta=\\dfrac{BT}{BC}$ (1 mark)",
+            "Obtains a correct unrounded angle (1 mark)",
+            "Corrects to $35.3^{\\circ}$ (1 mark)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-coord-dms-mc-1005",
+      "subject": "math",
+      "topicId": "math-coord-dms",
+      "topicLabel": "Distance, midpoint and slope",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "Find the distance between the points $(1,2)$ and $(4,6)$.",
+      "options": {
+        "A": "$3$",
+        "B": "$4$",
+        "C": "$5$",
+        "D": "$7$"
+      },
+      "correct": "C",
+      "solutionSteps": [
+        "Distance $=\\sqrt{(4-1)^{2}+(6-2)^{2}}=\\sqrt{9+16}=\\sqrt{25}=5$."
+      ],
+      "explanation": "The distance formula gives $5$."
+    },
+    {
+      "id": "math-coord-dms-sq-1005",
+      "subject": "math",
+      "topicId": "math-coord-dms",
+      "topicLabel": "Distance, midpoint and slope",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "Find the midpoint of the line segment joining $(2,4)$ and $(8,10)$, and find the slope of the segment.",
+      "solutionSteps": [
+        "Midpoint $=\\left(\\dfrac{2+8}{2},\\dfrac{4+10}{2}\\right)=(5,7)$.",
+        "Slope $=\\dfrac{10-4}{8-2}=\\dfrac{6}{6}=1$."
+      ],
+      "finalAnswer": "Midpoint $(5,7)$; slope $1$",
+      "explanation": "The midpoint is $(5,7)$ and the slope is $1$."
+    },
+    {
+      "id": "math-coord-dms-lq-1005",
+      "subject": "math",
+      "topicId": "math-coord-dms",
+      "topicLabel": "Distance, midpoint and slope",
+      "type": "long",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "The points $A(1,1)$, $B(5,3)$ and $C(3,7)$ are given.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Find the exact length of $AB$.",
+          "marks": 2,
+          "solutionSteps": [
+            "$AB=\\sqrt{(5-1)^{2}+(3-1)^{2}}=\\sqrt{16+4}=\\sqrt{20}=2\\sqrt{5}$."
+          ],
+          "answer": "$2\\sqrt{5}$",
+          "markingPoints": [
+            "Applies the distance formula (1 mark)",
+            "Obtains $2\\sqrt{5}$ (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "Find the midpoint of $AB$.",
+          "marks": 1,
+          "solutionSteps": [
+            "Midpoint $=\\left(\\dfrac{1+5}{2},\\dfrac{1+3}{2}\\right)=(3,2)$."
+          ],
+          "answer": "$(3,2)$",
+          "markingPoints": [
+            "Obtains $(3,2)$ (1 mark)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "Find the slope of $AB$, and hence find the slope of a line perpendicular to $AB$.",
+          "marks": 2,
+          "solutionSteps": [
+            "Slope of $AB=\\dfrac{3-1}{5-1}=\\dfrac{2}{4}=\\dfrac{1}{2}$.",
+            "The slope of a perpendicular line is $-2$."
+          ],
+          "answer": "Slope of $AB$ is $\\dfrac{1}{2}$; perpendicular slope is $-2$",
+          "markingPoints": [
+            "Obtains slope $\\dfrac{1}{2}$ (1 mark)",
+            "Obtains perpendicular slope $-2$ (1 mark)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-coord-line-mc-1005",
+      "subject": "math",
+      "topicId": "math-coord-line",
+      "topicLabel": "Equations of straight lines",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "Find the equation of the straight line with slope $3$ that passes through $(0,2)$.",
+      "options": {
+        "A": "$y=3x+2$",
+        "B": "$y=2x+3$",
+        "C": "$y=3x-2$",
+        "D": "$y=-3x+2$"
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "The slope-intercept form is $y=mx+c$.",
+        "Here $m=3$ and the $y$-intercept is $2$, so $y=3x+2$."
+      ],
+      "explanation": "The line has slope $3$ and $y$-intercept $2$, so its equation is $y=3x+2$."
+    },
+    {
+      "id": "math-coord-line-sq-1005",
+      "subject": "math",
+      "topicId": "math-coord-line",
+      "topicLabel": "Equations of straight lines",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "Find the equation of the straight line passing through $(1,4)$ and $(3,8)$.",
+      "solutionSteps": [
+        "Slope $=\\dfrac{8-4}{3-1}=2$.",
+        "$y-4=2(x-1)$.",
+        "$y=2x+2$."
+      ],
+      "finalAnswer": "$y=2x+2$",
+      "explanation": "The slope is $2$, and the point-slope form simplifies to $y=2x+2$."
+    },
+    {
+      "id": "math-coord-line-lq-1005",
+      "subject": "math",
+      "topicId": "math-coord-line",
+      "topicLabel": "Equations of straight lines",
+      "type": "long",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "The lines $L_{1}: y=2x+1$ and $L_{2}: y=-x+7$ intersect at the point $P$.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Find the coordinates of $P$.",
+          "marks": 2,
+          "solutionSteps": [
+            "$2x+1=-x+7$.",
+            "$3x=6$, so $x=2$ and $y=2\\times 2+1=5$.",
+            "$P=(2,5)$."
+          ],
+          "answer": "$(2,5)$",
+          "markingPoints": [
+            "Equates the two expressions for $y$ (1 mark)",
+            "Obtains $(2,5)$ (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "Determine whether $L_{1}$ and $L_{2}$ are perpendicular. Explain your answer.",
+          "marks": 2,
+          "solutionSteps": [
+            "The slopes are $2$ and $-1$.",
+            "The product of the slopes is $-2$, which is not $-1$, so the lines are not perpendicular."
+          ],
+          "answer": "No; the product of the slopes is $-2\\neq -1$.",
+          "markingPoints": [
+            "Finds the product of the slopes (1 mark)",
+            "Concludes that the lines are not perpendicular (1 mark)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "Find the equation of the line that passes through $P$ and has slope $1$.",
+          "marks": 2,
+          "solutionSteps": [
+            "$y-5=1\\times(x-2)$.",
+            "$y=x+3$."
+          ],
+          "answer": "$y=x+3$",
+          "markingPoints": [
+            "Uses point-slope form with $(2,5)$ and slope $1$ (1 mark)",
+            "Obtains $y=x+3$ (1 mark)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-coord-circ-mc-1005",
+      "subject": "math",
+      "topicId": "math-coord-circ",
+      "topicLabel": "Equations of circles",
+      "type": "mc",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "Find the centre and radius of the circle $x^{2}+y^{2}-6x+4y-12=0$.",
+      "options": {
+        "A": "Centre $(3,-2)$, radius $5$",
+        "B": "Centre $(-3,2)$, radius $5$",
+        "C": "Centre $(3,-2)$, radius $25$",
+        "D": "Centre $(6,-4)$, radius $12$"
+      },
+      "correct": "A",
+      "solutionSteps": [
+        "Completing the square: $(x-3)^{2}-9+(y+2)^{2}-4-12=0$.",
+        "$(x-3)^{2}+(y+2)^{2}=25$.",
+        "The centre is $(3,-2)$ and the radius is $5$."
+      ],
+      "explanation": "Completing the square gives centre $(3,-2)$ and radius $5$."
+    },
+    {
+      "id": "math-coord-circ-sq-1005",
+      "subject": "math",
+      "topicId": "math-coord-circ",
+      "topicLabel": "Equations of circles",
+      "type": "short",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "Write down the equation of the circle with centre $(2,-1)$ and radius $4$.",
+      "solutionSteps": [
+        "The standard form is $(x-h)^{2}+(y-k)^{2}=r^{2}$.",
+        "$(x-2)^{2}+(y+1)^{2}=16$."
+      ],
+      "finalAnswer": "$(x-2)^{2}+(y+1)^{2}=16$",
+      "explanation": "Substituting the centre and radius into the standard form gives $(x-2)^{2}+(y+1)^{2}=16$."
+    },
+    {
+      "id": "math-coord-circ-lq-1005",
+      "subject": "math",
+      "topicId": "math-coord-circ",
+      "topicLabel": "Equations of circles",
+      "type": "long",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "The circle $x^{2}+y^{2}=25$ has centre $O$. The point $A(3,4)$ lies on the circle.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Find the slope of the radius $OA$.",
+          "marks": 1,
+          "solutionSteps": [
+            "Slope of $OA=\\dfrac{4-0}{3-0}=\\dfrac{4}{3}$."
+          ],
+          "answer": "$\\dfrac{4}{3}$",
+          "markingPoints": [
+            "Obtains $\\dfrac{4}{3}$ (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "Find the slope of the tangent to the circle at $A$.",
+          "marks": 2,
+          "solutionSteps": [
+            "The tangent is perpendicular to the radius $OA$.",
+            "The tangent slope is $-\\dfrac{3}{4}$."
+          ],
+          "answer": "$-\\dfrac{3}{4}$",
+          "markingPoints": [
+            "Uses the perpendicular relation (1 mark)",
+            "Obtains $-\\dfrac{3}{4}$ (1 mark)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "Find the equation of the tangent at $A$.",
+          "marks": 2,
+          "solutionSteps": [
+            "$y-4=-\\dfrac{3}{4}(x-3)$.",
+            "$4y-16=-3x+9$, so $3x+4y=25$."
+          ],
+          "answer": "$3x+4y=25$",
+          "markingPoints": [
+            "Uses point-slope form with slope $-\\dfrac{3}{4}$ (1 mark)",
+            "Obtains $3x+4y=25$ (1 mark)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-stat-cent-mc-1005",
+      "subject": "math",
+      "topicId": "math-stat-cent",
+      "topicLabel": "Measures of central tendency",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "Find the mean of $4,6,8,10,12$.",
+      "options": {
+        "A": "$6$",
+        "B": "$8$",
+        "C": "$10$",
+        "D": "$40$"
+      },
+      "correct": "B",
+      "solutionSteps": [
+        "Mean $=\\dfrac{4+6+8+10+12}{5}=\\dfrac{40}{5}=8$."
+      ],
+      "explanation": "The sum is $40$ and there are $5$ numbers, so the mean is $8$."
+    },
+    {
+      "id": "math-stat-cent-sq-1005",
+      "subject": "math",
+      "topicId": "math-stat-cent",
+      "topicLabel": "Measures of central tendency",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "Three students score $70$ marks each and two students score $80$ marks each. Find the mean score of the five students.",
+      "solutionSteps": [
+        "Total marks $=3\\times 70+2\\times 80=210+160=370$.",
+        "Mean $=\\dfrac{370}{5}=74$."
+      ],
+      "finalAnswer": "$74$",
+      "explanation": "The weighted total is $370$, so the mean is $74$."
+    },
+    {
+      "id": "math-stat-cent-lq-1005",
+      "subject": "math",
+      "topicId": "math-stat-cent",
+      "topicLabel": "Measures of central tendency",
+      "type": "long",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "The five numbers $5,7,8,10,15$ are given.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Find the mean of the five numbers.",
+          "marks": 1,
+          "solutionSteps": [
+            "Mean $=\\dfrac{5+7+8+10+15}{5}=\\dfrac{45}{5}=9$."
+          ],
+          "answer": "$9$",
+          "markingPoints": [
+            "Obtains mean $9$ (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "Find the median of the five numbers.",
+          "marks": 1,
+          "solutionSteps": [
+            "The numbers are already in ascending order, so the median is the third number, $8$."
+          ],
+          "answer": "$8$",
+          "markingPoints": [
+            "Obtains median $8$ (1 mark)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "Each number is increased by $3$. Find the new mean and the new median.",
+          "marks": 2,
+          "solutionSteps": [
+            "Adding $3$ to every value increases both the mean and the median by $3$.",
+            "New mean $=12$; new median $=11$."
+          ],
+          "answer": "New mean $12$; new median $11$",
+          "markingPoints": [
+            "Obtains new mean $12$ (1 mark)",
+            "Obtains new median $11$ (1 mark)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-stat-disp-mc-1005",
+      "subject": "math",
+      "topicId": "math-stat-disp",
+      "topicLabel": "Measures of dispersion",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "Find the range of $3,9,4,12,7$.",
+      "options": {
+        "A": "$5$",
+        "B": "$8$",
+        "C": "$9$",
+        "D": "$12$"
+      },
+      "correct": "C",
+      "solutionSteps": [
+        "The largest value is $12$ and the smallest value is $3$.",
+        "Range $=12-3=9$."
+      ],
+      "explanation": "The range is the difference between the largest and smallest values, which is $9$."
+    },
+    {
+      "id": "math-stat-disp-sq-1005",
+      "subject": "math",
+      "topicId": "math-stat-disp",
+      "topicLabel": "Measures of dispersion",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "Find the standard deviation of $2,4,6,8,10$. Use the formula that divides by the number of data, and leave your answer in surd form.",
+      "solutionSteps": [
+        "Mean $=6$.",
+        "Variance $=\\dfrac{(2-6)^{2}+(4-6)^{2}+(6-6)^{2}+(8-6)^{2}+(10-6)^{2}}{5}=\\dfrac{16+4+0+4+16}{5}=8$.",
+        "Standard deviation $=\\sqrt{8}=2\\sqrt{2}$."
+      ],
+      "finalAnswer": "$2\\sqrt{2}$",
+      "explanation": "The variance is $8$, so the standard deviation is $2\\sqrt{2}$."
+    },
+    {
+      "id": "math-stat-disp-lq-1005",
+      "subject": "math",
+      "topicId": "math-stat-disp",
+      "topicLabel": "Measures of dispersion",
+      "type": "long",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "Set $P$ consists of the numbers $4,6,8,10$.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Find the mean of set $P$.",
+          "marks": 1,
+          "solutionSteps": [
+            "Mean $=\\dfrac{4+6+8+10}{4}=7$."
+          ],
+          "answer": "$7$",
+          "markingPoints": [
+            "Obtains mean $7$ (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "Find the standard deviation of set $P$. Use the formula that divides by the number of data, and leave your answer in surd form.",
+          "marks": 3,
+          "solutionSteps": [
+            "Variance $=\\dfrac{(4-7)^{2}+(6-7)^{2}+(8-7)^{2}+(10-7)^{2}}{4}=\\dfrac{9+1+1+9}{4}=5$.",
+            "Standard deviation $=\\sqrt{5}$."
+          ],
+          "answer": "$\\sqrt{5}$",
+          "markingPoints": [
+            "Finds the squared deviations (1 mark)",
+            "Obtains variance $5$ (1 mark)",
+            "Obtains standard deviation $\\sqrt{5}$ (1 mark)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "Each number in set $P$ is multiplied by $2$ to form set $Q$. Find the standard deviation of set $Q$.",
+          "marks": 2,
+          "solutionSteps": [
+            "Multiplying every value by $2$ multiplies the standard deviation by $2$.",
+            "The standard deviation of $Q$ is $2\\sqrt{5}$."
+          ],
+          "answer": "$2\\sqrt{5}$",
+          "markingPoints": [
+            "Uses the scaling property of standard deviation (1 mark)",
+            "Obtains $2\\sqrt{5}$ (1 mark)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-stat-chart-mc-1005",
+      "subject": "math",
+      "topicId": "math-stat-chart",
+      "topicLabel": "Statistical charts",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "In a histogram, a bar representing the class $10$–$20$ has height $6$ when the class width is $10$. If frequency is represented by area, what is the frequency of this class?",
+      "options": {
+        "A": "$6$",
+        "B": "$10$",
+        "C": "$16$",
+        "D": "$60$"
+      },
+      "correct": "D",
+      "solutionSteps": [
+        "Frequency $=$ class width $\\times$ height $=10\\times 6=60$."
+      ],
+      "explanation": "When area represents frequency, the frequency is width times height, which is $60$."
+    },
+    {
+      "id": "math-stat-chart-sq-1005",
+      "subject": "math",
+      "topicId": "math-stat-chart",
+      "topicLabel": "Statistical charts",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "A frequency table shows the classes $0$–$10$, $10$–$20$ and $20$–$30$ with frequencies $8$, $15$ and $7$ respectively. Find the total number of data and the relative frequency of the class $10$–$20$.",
+      "solutionSteps": [
+        "Total number of data $=8+15+7=30$.",
+        "Relative frequency of $10$–$20$ $=\\dfrac{15}{30}=0.5$."
+      ],
+      "finalAnswer": "Total $30$; relative frequency $0.5$",
+      "explanation": "There are $30$ data in total, and the middle class accounts for half of them."
+    },
+    {
+      "id": "math-stat-chart-lq-1005",
+      "subject": "math",
+      "topicId": "math-stat-chart",
+      "topicLabel": "Statistical charts",
+      "type": "long",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "A box-and-whisker diagram for a set of test scores has minimum $12$, lower quartile $18$, median $24$, upper quartile $30$ and maximum $41$.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Find the interquartile range of the scores.",
+          "marks": 1,
+          "solutionSteps": [
+            "IQR $=Q_{3}-Q_{1}=30-18=12$."
+          ],
+          "answer": "$12$",
+          "markingPoints": [
+            "Obtains IQR $12$ (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "Find the range of the scores.",
+          "marks": 1,
+          "solutionSteps": [
+            "Range $=41-12=29$."
+          ],
+          "answer": "$29$",
+          "markingPoints": [
+            "Obtains range $29$ (1 mark)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "A student claims that at least half of the scores are greater than or equal to $24$. Explain whether the claim is correct.",
+          "marks": 2,
+          "solutionSteps": [
+            "The median is $24$, so at least half of the scores are greater than or equal to $24$.",
+            "The claim is correct."
+          ],
+          "answer": "The claim is correct, because the median is $24$.",
+          "markingPoints": [
+            "Uses the meaning of the median (1 mark)",
+            "Concludes that the claim is correct (1 mark)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-stat-prob-mc-1005",
+      "subject": "math",
+      "topicId": "math-stat-prob",
+      "topicLabel": "Probability",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "A fair six-sided die is thrown once. Find the probability of getting an even number.",
+      "options": {
+        "A": "$\\dfrac{1}{6}$",
+        "B": "$\\dfrac{1}{3}$",
+        "C": "$\\dfrac{1}{2}$",
+        "D": "$\\dfrac{2}{3}$"
+      },
+      "correct": "C",
+      "solutionSteps": [
+        "The even outcomes are $2,4,6$, so there are $3$ favourable outcomes out of $6$.",
+        "The probability is $\\dfrac{3}{6}=\\dfrac{1}{2}$."
+      ],
+      "explanation": "Three of the six equally likely faces are even, so the probability is $\\dfrac{1}{2}$."
+    },
+    {
+      "id": "math-stat-prob-sq-1005",
+      "subject": "math",
+      "topicId": "math-stat-prob",
+      "topicLabel": "Probability",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "Two fair coins are tossed. Find the probability of getting at least one head.",
+      "solutionSteps": [
+        "The sample space is $\\{HH, HT, TH, TT\\}$.",
+        "The outcomes with at least one head are $HH$, $HT$ and $TH$.",
+        "The probability is $\\dfrac{3}{4}$."
+      ],
+      "finalAnswer": "$\\dfrac{3}{4}$",
+      "explanation": "Three of the four equally likely outcomes contain at least one head."
+    },
+    {
+      "id": "ict-ip-intro-mc-1005",
+      "subject": "ict",
+      "topicId": "ict-ip-intro",
+      "topicLabel": "Introduction to Information Processing",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "A school office stores raw daily attendance marks such as 1, 0, 1, 1. After the marks are totalled and compared with the class list, a teacher receives a report of students with low attendance. Which statement is correct?",
+      "options": {
+        "A": "The raw marks are information, and the report is data.",
+        "B": "The raw marks are data, and the report is information.",
+        "C": "Both the raw marks and the report are data only.",
+        "D": "Both the raw marks and the report are information only."
+      },
+      "correct": "B",
+      "explanation": "Data are raw facts. Information is data that have been processed so that they are meaningful for a purpose, such as identifying students with low attendance."
+    },
+    {
+      "id": "ict-ip-intro-sq-1005",
+      "subject": "ict",
+      "topicId": "ict-ip-intro",
+      "topicLabel": "Introduction to Information Processing",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "A clinic information system records patient temperatures.\n\n(a) Give one example of data in this system.\n(b) Give one example of information produced by the system.\n(c) Name one process that turns the data into that information.",
+      "solutionSteps": [
+        "(a) A recorded temperature such as 37.8°C is data.",
+        "(b) A warning that a patient has a fever is information.",
+        "(c) Comparing each temperature with a threshold, or analysing the readings, turns the data into information."
+      ],
+      "finalAnswer": "(a) A recorded temperature reading. (b) A fever warning or summary report. (c) Analysis or comparison against a threshold."
+    },
+    {
+      "id": "ict-ip-org-mc-1005",
+      "subject": "ict",
+      "topicId": "ict-ip-org",
+      "topicLabel": "Data Organisation and Data Control",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "Which of the following is the usual order of the data hierarchy, from smallest to largest?",
+      "options": {
+        "A": "File, record, field, database",
+        "B": "Field, record, file, database",
+        "C": "Record, field, database, file",
+        "D": "Database, file, record, field"
+      },
+      "correct": "B",
+      "explanation": "A field is part of a record, records are stored in a file, and related files form a database."
+    },
+    {
+      "id": "ict-ip-org-sq-1005",
+      "subject": "ict",
+      "topicId": "ict-ip-org",
+      "topicLabel": "Data Organisation and Data Control",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "A student record stores Age as an integer.\n\n(a) A range check rejects Age = 250. Is this validation or verification? Explain.\n(b) The clerk types Age twice and the two entries are compared. Is this validation or verification? Explain.",
+      "solutionSteps": [
+        "(a) This is validation, because the value is checked against a rule about acceptable ages.",
+        "(b) This is verification, because the system checks that the value was copied or typed consistently."
+      ],
+      "finalAnswer": "(a) Validation: the value is checked against a rule. (b) Verification: the system checks that the entry was copied correctly."
+    },
+    {
+      "id": "ict-ip-org-lq-1005",
+      "subject": "ict",
+      "topicId": "ict-ip-org",
+      "topicLabel": "Data Organisation and Data Control",
+      "type": "long",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "A warehouse stores product records on magnetic tape and also keeps a separate index file on disk. Each product record includes ProductID, Name and Quantity.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "State one reason why sequential access is suitable for producing a full stock list from the tape.",
+          "marks": 1,
+          "solutionSteps": [
+            "A full stock list needs every record, so reading the tape from start to end is efficient."
+          ],
+          "answer": "Every record is needed, so sequential reading is efficient.",
+          "markingPoints": [
+            "States that all records are required or that sequential reading suits a full scan (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "Explain why direct access is more suitable when a clerk needs the record of one ProductID.",
+          "marks": 2,
+          "solutionSteps": [
+            "Direct access can locate a record without reading every preceding record.",
+            "This is faster for a single enquiry than scanning the whole tape."
+          ],
+          "answer": "Direct access can retrieve one record without scanning all earlier records.",
+          "markingPoints": [
+            "States that the required record can be located without a full scan (1 mark)",
+            "States that this is faster for a single enquiry (1 mark)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "The 7-bit data 1101011 is sent with an even parity bit. Find the parity bit and state one error that even parity may fail to detect.",
+          "marks": 2,
+          "solutionSteps": [
+            "1101011 contains five 1s, which is odd, so the even parity bit is 1.",
+            "Even parity may fail to detect an even number of bit errors, such as two bits being flipped."
+          ],
+          "answer": "Parity bit 1; even parity may miss two-bit errors.",
+          "markingPoints": [
+            "Obtains parity bit 1 (1 mark)",
+            "States that an even number of bit errors may be undetected (1 mark)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ict-ip-repr-mc-1005",
+      "subject": "ict",
+      "topicId": "ict-ip-repr",
+      "topicLabel": "Data Representation",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "Convert the denary number 173 to hexadecimal.",
+      "options": {
+        "A": "AD",
+        "B": "BD",
+        "C": "A13",
+        "D": "DA"
+      },
+      "correct": "A",
+      "explanation": "173 = 10×16 + 13, and 10 is A while 13 is D, so the hexadecimal value is AD."
+    },
+    {
+      "id": "ict-ip-repr-sq-1005",
+      "subject": "ict",
+      "topicId": "ict-ip-repr",
+      "topicLabel": "Data Representation",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "(a) Convert the binary number 11010110 to denary.\n(b) Represent −45 in 8-bit two's complement.",
+      "solutionSteps": [
+        "(a) 11010110 = 128+64+16+4+2 = 214.",
+        "(b) 45 in 8-bit binary is 00101101. Invert the bits to get 11010010, then add 1 to get 11010011."
+      ],
+      "finalAnswer": "(a) 214 (b) 11010011"
+    },
+    {
+      "id": "ict-ip-manip-mc-1005",
+      "subject": "ict",
+      "topicId": "ict-ip-manip",
+      "topicLabel": "Data Manipulation and Analysis",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "A spreadsheet cell contains the formula =B2+C2. If B2 stores 18 and C2 stores 7, what value is displayed?",
+      "options": {
+        "A": "11",
+        "B": "18",
+        "C": "25",
+        "D": "B2+C2"
+      },
+      "correct": "C",
+      "explanation": "The formula adds the values in B2 and C2, so 18 + 7 = 25."
+    },
+    {
+      "id": "ict-ip-manip-sq-1005",
+      "subject": "ict",
+      "topicId": "ict-ip-manip",
+      "topicLabel": "Data Manipulation and Analysis",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "Four quiz scores are 45, 63, 72 and 80.\n\n(a) Find the mean score.\n(b) A teacher wants to list only the scores that are at least 70. Name the spreadsheet operation that should be used.",
+      "solutionSteps": [
+        "(a) Mean = (45+63+72+80)/4 = 260/4 = 65.",
+        "(b) Filtering should be used to display only the scores that meet the condition."
+      ],
+      "finalAnswer": "(a) 65 (b) Filtering"
+    },
+    {
+      "id": "ict-ip-manip-lq-1005",
+      "subject": "ict",
+      "topicId": "ict-ip-manip",
+      "topicLabel": "Data Manipulation and Analysis",
+      "type": "long",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "A worksheet stores monthly sales in column B, from B2 to B13. Cell B14 is empty.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Write a formula for B14 that finds the total sales.",
+          "marks": 1,
+          "solutionSteps": [
+            "The total can be found with =SUM(B2:B13)."
+          ],
+          "answer": "=SUM(B2:B13)",
+          "markingPoints": [
+            "Writes a correct SUM formula for B2:B13 (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "Write a formula that finds the average sales.",
+          "marks": 1,
+          "solutionSteps": [
+            "The average can be found with =AVERAGE(B2:B13)."
+          ],
+          "answer": "=AVERAGE(B2:B13)",
+          "markingPoints": [
+            "Writes a correct AVERAGE formula for B2:B13 (1 mark)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "The sales in B2:B13 are 12, 15, 9, 18, 20, 14, 11, 16, 13, 17, 19 and 10. Find the total and the average.",
+          "marks": 3,
+          "solutionSteps": [
+            "Total = 12+15+9+18+20+14+11+16+13+17+19+10 = 174.",
+            "Average = 174/12 = 14.5."
+          ],
+          "answer": "Total 174; average 14.5",
+          "markingPoints": [
+            "Adds the twelve values correctly (1 mark)",
+            "Obtains total 174 (1 mark)",
+            "Obtains average 14.5 (1 mark)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ict-cs-machine-mc-1005",
+      "subject": "ict",
+      "topicId": "ict-cs-machine",
+      "topicLabel": "Basic Machine Organisation",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "Which unit of the CPU performs arithmetic and logical operations?",
+      "options": {
+        "A": "Control unit",
+        "B": "Arithmetic and logic unit",
+        "C": "Hard disk",
+        "D": "Power supply"
+      },
+      "correct": "B",
+      "explanation": "The arithmetic and logic unit carries out arithmetic calculations and logical comparisons."
+    },
+    {
+      "id": "ict-cs-machine-sq-1005",
+      "subject": "ict",
+      "topicId": "ict-cs-machine",
+      "topicLabel": "Basic Machine Organisation",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "(a) State the role of RAM while a program is running.\n(b) Explain why data in RAM are lost when the computer is switched off.",
+      "solutionSteps": [
+        "(a) RAM holds the program instructions and data currently in use so that the CPU can access them quickly.",
+        "(b) RAM is volatile memory, so its contents are not retained without power."
+      ],
+      "finalAnswer": "(a) RAM stores the current program and data for fast CPU access. (b) RAM is volatile, so its contents are lost without power."
+    },
+    {
+      "id": "ict-cs-machine-lq-1005",
+      "subject": "ict",
+      "topicId": "ict-cs-machine",
+      "topicLabel": "Basic Machine Organisation",
+      "type": "long",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "A student compares a desktop computer with a tablet for completing a long programming assignment.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Name the fetch-decode-execute cycle unit that interprets an instruction.",
+          "marks": 1,
+          "solutionSteps": [
+            "The control unit decodes the instruction."
+          ],
+          "answer": "Control unit",
+          "markingPoints": [
+            "Names the control unit (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "Give one reason why a larger cache may improve the performance of the desktop computer.",
+          "marks": 2,
+          "solutionSteps": [
+            "Cache stores frequently used instructions and data.",
+            "A larger cache can reduce the number of slower accesses to RAM."
+          ],
+          "answer": "A larger cache can hold more frequently used data, reducing slower RAM accesses.",
+          "markingPoints": [
+            "States that cache holds frequently used data or instructions (1 mark)",
+            "States that this reduces slower memory access (1 mark)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "State one input device and one output device that the student is likely to use while writing the program.",
+          "marks": 2,
+          "solutionSteps": [
+            "A keyboard is a typical input device.",
+            "A monitor is a typical output device."
+          ],
+          "answer": "Input: keyboard; output: monitor.",
+          "markingPoints": [
+            "Names a valid input device (1 mark)",
+            "Names a valid output device (1 mark)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ict-cs-os-mc-1005",
+      "subject": "ict",
+      "topicId": "ict-cs-os",
+      "topicLabel": "System Software",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "A school computer runs a browser and a spreadsheet at the same time. Which operating-system task makes this possible?",
+      "options": {
+        "A": "Allocating memory and CPU time to the running programs",
+        "B": "Drawing the school logo for a poster",
+        "C": "Composing the melody of the school song",
+        "D": "Choosing the paper size of a printed photograph only"
+      },
+      "correct": "A",
+      "explanation": "The operating system manages resources such as memory and processor time so that more than one program can run."
+    },
+    {
+      "id": "ict-cs-os-sq-1005",
+      "subject": "ict",
+      "topicId": "ict-cs-os",
+      "topicLabel": "System Software",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "(a) Distinguish between system software and application software.\n(b) Give one example of a utility program.",
+      "solutionSteps": [
+        "(a) System software manages the computer and provides a platform for other programs. Application software helps the user complete a specific task.",
+        "(b) Examples include a virus scanner, a file compression tool or a disk defragmenter."
+      ],
+      "finalAnswer": "(a) System software manages the computer; application software performs user tasks. (b) For example, a virus scanner."
+    },
+    {
+      "id": "ict-cs-os-lq-1005",
+      "subject": "ict",
+      "topicId": "ict-cs-os",
+      "topicLabel": "System Software",
+      "type": "long",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "Several students share one school computer. Each student logs in with a separate account and runs a browser and a word processor at the same time.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Explain why the operating system needs to support multiprogramming in this situation.",
+          "marks": 2,
+          "solutionSteps": [
+            "Each student runs more than one program at the same time.",
+            "Multiprogramming allows several programs to reside in memory and share the CPU."
+          ],
+          "answer": "Multiprogramming lets several programs share memory and the CPU at the same time.",
+          "markingPoints": [
+            "States that more than one program is running (1 mark)",
+            "States that the OS shares CPU or memory among programs (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "Give one reason for using separate user accounts.",
+          "marks": 1,
+          "solutionSteps": [
+            "Separate accounts keep each student's files and settings private."
+          ],
+          "answer": "Separate accounts protect each user's files and settings.",
+          "markingPoints": [
+            "Gives a valid reason such as privacy or access control (1 mark)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "State one task performed by a device driver.",
+          "marks": 1,
+          "solutionSteps": [
+            "A device driver allows the operating system to communicate with a hardware device."
+          ],
+          "answer": "It enables the operating system to control a hardware device.",
+          "markingPoints": [
+            "States that a driver enables communication with or control of hardware (1 mark)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ict-net-basics-mc-1005",
+      "subject": "ict",
+      "topicId": "ict-net-basics",
+      "topicLabel": "Networking and Internet Basics",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "How many usable host addresses are available in an IPv4 subnet with prefix length /27?",
+      "options": {
+        "A": "14",
+        "B": "30",
+        "C": "32",
+        "D": "62"
+      },
+      "correct": "B",
+      "explanation": "A /27 subnet has 32−27 = 5 host bits, so there are 2^5 = 32 addresses. Two addresses are reserved, leaving 30 usable hosts."
+    },
+    {
+      "id": "ict-net-basics-sq-1005",
+      "subject": "ict",
+      "topicId": "ict-net-basics",
+      "topicLabel": "Networking and Internet Basics",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "A 15 MB file is downloaded over a link with a constant data transfer rate of 12 Mbps. Assume 1 MB = 8 Mb.\n\n(a) Find the download time in seconds.\n(b) Give one reason why the actual download may take longer.",
+      "solutionSteps": [
+        "(a) 15 MB = 120 Mb. Time = 120 / 12 = 10 seconds.",
+        "(b) Protocol overhead, network congestion or a lower actual transfer rate may increase the time."
+      ],
+      "finalAnswer": "(a) 10 seconds (b) Overhead, congestion or a lower actual rate."
+    },
+    {
+      "id": "ict-net-services-mc-1005",
+      "subject": "ict",
+      "topicId": "ict-net-services",
+      "topicLabel": "Internet Services and Applications",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "Which protocol is mainly used to transfer web pages from a web server to a browser?",
+      "options": {
+        "A": "HTTP",
+        "B": "SMTP",
+        "C": "FTP only, and never HTTP",
+        "D": "A printer driver"
+      },
+      "correct": "A",
+      "explanation": "HTTP is the protocol used to request and transfer web pages between a browser and a web server."
+    },
+    {
+      "id": "ict-net-services-sq-1005",
+      "subject": "ict",
+      "topicId": "ict-net-services",
+      "topicLabel": "Internet Services and Applications",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "(a) State the main purpose of DNS.\n(b) Explain why a user can type a domain name instead of an IP address to open a website.",
+      "solutionSteps": [
+        "(a) DNS translates domain names into IP addresses.",
+        "(b) The browser asks a DNS server for the IP address that corresponds to the domain name, then connects to that address."
+      ],
+      "finalAnswer": "(a) DNS maps domain names to IP addresses. (b) The browser obtains the IP address from DNS and then connects to the website."
+    },
+    {
+      "id": "ict-net-services-lq-1005",
+      "subject": "ict",
+      "topicId": "ict-net-services",
+      "topicLabel": "Internet Services and Applications",
+      "type": "long",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "A student uses email and a cloud drive to submit a project file to a teacher.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Name the protocol commonly used to send an email from the student's mail client to a mail server.",
+          "marks": 1,
+          "solutionSteps": [
+            "SMTP is used to send email."
+          ],
+          "answer": "SMTP",
+          "markingPoints": [
+            "Names SMTP (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "Give one advantage of sharing the project through a cloud link rather than attaching a large file to the email.",
+          "marks": 2,
+          "solutionSteps": [
+            "A cloud link avoids mailbox size limits.",
+            "The teacher can open the latest version of the file from the shared location."
+          ],
+          "answer": "A cloud link avoids attachment size limits and can provide access to the latest file.",
+          "markingPoints": [
+            "States one valid advantage (1 mark)",
+            "Explains the advantage clearly (1 mark)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "State one risk of setting the cloud link to 'anyone with the link can edit'.",
+          "marks": 1,
+          "solutionSteps": [
+            "An unauthorised person who obtains the link could change or delete the project."
+          ],
+          "answer": "An unauthorised person with the link could alter or delete the file.",
+          "markingPoints": [
+            "States a valid risk such as unauthorised editing (1 mark)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ict-net-web-mc-1005",
+      "subject": "ict",
+      "topicId": "ict-net-web",
+      "topicLabel": "Elementary Web Authoring",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "A club page needs a clickable link to the meeting timetable. Which HTML element should be used for that link?",
+      "options": {
+        "A": "<a>",
+        "B": "<p>",
+        "C": "<br>",
+        "D": "<hr>"
+      },
+      "correct": "A",
+      "explanation": "The <a> element, together with an href attribute, creates a clickable hyperlink."
+    },
+    {
+      "id": "ict-net-web-sq-1005",
+      "subject": "ict",
+      "topicId": "ict-net-web",
+      "topicLabel": "Elementary Web Authoring",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "(a) Write an HTML image tag that displays photo.jpg with alternative text \"Club photo\".\n(b) Explain why alternative text is useful.",
+      "solutionSteps": [
+        "(a) <img src=\"photo.jpg\" alt=\"Club photo\">",
+        "(b) Alternative text is shown if the image cannot be displayed, and it can be read by screen readers."
+      ],
+      "finalAnswer": "(a) <img src=\"photo.jpg\" alt=\"Club photo\"> (b) It describes the image if it cannot be seen or loaded."
+    },
+    {
+      "id": "ict-net-web-lq-1005",
+      "subject": "ict",
+      "topicId": "ict-net-web",
+      "topicLabel": "Elementary Web Authoring",
+      "type": "long",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "A student is creating a simple school club web page with a heading, a paragraph and a table of meeting times.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Name the HTML element used for the most important heading on the page.",
+          "marks": 1,
+          "solutionSteps": [
+            "The main heading is usually marked up with <h1>."
+          ],
+          "answer": "<h1>",
+          "markingPoints": [
+            "Names h1 (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "Write HTML for a table row containing the cells Tuesday and 16:00.",
+          "marks": 2,
+          "solutionSteps": [
+            "A row uses <tr> and each cell uses <td>.",
+            "<tr><td>Tuesday</td><td>16:00</td></tr>"
+          ],
+          "answer": "<tr><td>Tuesday</td><td>16:00</td></tr>",
+          "markingPoints": [
+            "Uses a table row element (1 mark)",
+            "Places both values in table cells (1 mark)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "Give one reason for using CSS instead of formatting every paragraph with inline attributes.",
+          "marks": 1,
+          "solutionSteps": [
+            "CSS can apply the same style to many elements and makes later changes easier."
+          ],
+          "answer": "CSS separates style from content and makes consistent formatting easier to maintain.",
+          "markingPoints": [
+            "Gives a valid reason such as consistency or easier maintenance (1 mark)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ict-net-security-mc-1005",
+      "subject": "ict",
+      "topicId": "ict-net-security",
+      "topicLabel": "Threats and Security on the Internet",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "A fake email asks a user to enter a password on a forged login page. What is this attack commonly called?",
+      "options": {
+        "A": "Phishing",
+        "B": "Defragmentation",
+        "C": "Lossless compression",
+        "D": "Packet switching"
+      },
+      "correct": "A",
+      "explanation": "Phishing uses a disguised message or website to trick a user into revealing confidential information such as a password."
+    },
+    {
+      "id": "ict-net-security-sq-1005",
+      "subject": "ict",
+      "topicId": "ict-net-security",
+      "topicLabel": "Threats and Security on the Internet",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "(a) Explain what HTTPS adds to ordinary HTTP.\n(b) Give one reason why a public Wi-Fi hotspot is riskier than a trusted private network for online banking.",
+      "solutionSteps": [
+        "(a) HTTPS encrypts the data exchanged between the browser and the server.",
+        "(b) Traffic on a public hotspot may be intercepted, and the hotspot itself may be untrustworthy."
+      ],
+      "finalAnswer": "(a) HTTPS encrypts communication. (b) Data on public Wi-Fi may be intercepted or the hotspot may be fake."
+    },
+    {
+      "id": "ict-ctp-problem-mc-1005",
+      "subject": "ict",
+      "topicId": "ict-ctp-problem",
+      "topicLabel": "Problem-Formulation and Analysis",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "When analysing a problem, which of the following is an output requirement?",
+      "options": {
+        "A": "The list of numbers typed by the user",
+        "B": "The average that the program must display",
+        "C": "The brand of keyboard used",
+        "D": "The colour of the classroom wall"
+      },
+      "correct": "B",
+      "explanation": "An output requirement describes the result the solution must produce, such as the average to be displayed."
+    },
+    {
+      "id": "ict-ctp-problem-sq-1005",
+      "subject": "ict",
+      "topicId": "ict-ctp-problem",
+      "topicLabel": "Problem-Formulation and Analysis",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "A program must read the marks of 30 students and print the highest mark.\n\n(a) Identify the input.\n(b) Identify the output.\n(c) State one processing step.",
+      "solutionSteps": [
+        "(a) The 30 marks entered or read by the program.",
+        "(b) The highest mark.",
+        "(c) Compare the marks and keep the largest value found so far."
+      ],
+      "finalAnswer": "(a) The 30 marks. (b) The highest mark. (c) Compare marks and retain the largest value."
+    },
+    {
+      "id": "ict-ctp-problem-lq-1005",
+      "subject": "ict",
+      "topicId": "ict-ctp-problem",
+      "topicLabel": "Problem-Formulation and Analysis",
+      "type": "long",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "A sports club wants a program that decides whether a member may join an advanced class. The member must be at least 16 years old and must have attended at least 8 beginner sessions.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Identify two inputs needed by the program.",
+          "marks": 2,
+          "solutionSteps": [
+            "The program needs the member's age.",
+            "The program also needs the number of beginner sessions attended."
+          ],
+          "answer": "Age and number of beginner sessions attended.",
+          "markingPoints": [
+            "Identifies age as an input (1 mark)",
+            "Identifies attendance count as an input (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "State the output of the program.",
+          "marks": 1,
+          "solutionSteps": [
+            "The output is a decision such as eligible or not eligible."
+          ],
+          "answer": "Whether the member is eligible to join the advanced class.",
+          "markingPoints": [
+            "States the eligibility decision as the output (1 mark)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "A member is 16 years old and has attended 7 beginner sessions. Determine the output and explain your answer.",
+          "marks": 2,
+          "solutionSteps": [
+            "The age condition is satisfied, but 7 is less than 8.",
+            "The member is not eligible."
+          ],
+          "answer": "Not eligible, because the attendance requirement is not met.",
+          "markingPoints": [
+            "Checks both conditions (1 mark)",
+            "Concludes that the member is not eligible (1 mark)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ict-ctp-algo-mc-1005",
+      "subject": "ict",
+      "topicId": "ict-ctp-algo",
+      "topicLabel": "Algorithm Design",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "Which control structure is most suitable when a set of statements must be repeated while a condition remains true?",
+      "options": {
+        "A": "A while loop",
+        "B": "A single assignment statement",
+        "C": "A comment",
+        "D": "A constant declaration only"
+      },
+      "correct": "A",
+      "explanation": "A while loop repeats statements for as long as its condition is true."
+    },
+    {
+      "id": "ict-ctp-algo-sq-1005",
+      "subject": "ict",
+      "topicId": "ict-ctp-algo",
+      "topicLabel": "Algorithm Design",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "Consider the following pseudocode.\n\nn ← 1\nwhile n ≤ 4\n    output n × n\n    n ← n + 1\n\nWrite down the four values that are output.",
+      "solutionSteps": [
+        "When n = 1, output 1.",
+        "When n = 2, output 4.",
+        "When n = 3, output 9.",
+        "When n = 4, output 16."
+      ],
+      "finalAnswer": "1, 4, 9, 16"
+    },
+    {
+      "id": "ict-ctp-algo-lq-1005",
+      "subject": "ict",
+      "topicId": "ict-ctp-algo",
+      "topicLabel": "Algorithm Design",
+      "type": "long",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "An algorithm searches a sorted list of 16 distinct numbers for a target value by binary search. The list positions are numbered from 0 to 15.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Find the first middle index examined by binary search.",
+          "marks": 1,
+          "solutionSteps": [
+            "The first middle index is (0+15)//2 = 7."
+          ],
+          "answer": "7",
+          "markingPoints": [
+            "Obtains index 7 (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "Explain why binary search cannot be used directly if the list is unsorted.",
+          "marks": 2,
+          "solutionSteps": [
+            "Binary search decides which half to discard by comparing the target with the middle value.",
+            "If the list is unsorted, the discarded half may still contain the target."
+          ],
+          "answer": "Binary search relies on order to discard half of the list; an unsorted list does not support that decision.",
+          "markingPoints": [
+            "States that binary search uses the sorted order (1 mark)",
+            "States that the wrong half might be discarded if unsorted (1 mark)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "State one advantage of binary search over linear search for a large sorted list.",
+          "marks": 1,
+          "solutionSteps": [
+            "Binary search usually examines far fewer items because it halves the search range each time."
+          ],
+          "answer": "It usually needs fewer comparisons on a large sorted list.",
+          "markingPoints": [
+            "States that fewer comparisons or faster search is expected (1 mark)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ict-ctp-dev-mc-1005",
+      "subject": "ict",
+      "topicId": "ict-ctp-dev",
+      "topicLabel": "Program Development",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "Which of the following is a high-level programming language construct rather than a machine instruction?",
+      "options": {
+        "A": "A for loop written in a programming language",
+        "B": "A binary opcode stored in memory",
+        "C": "A voltage level in a register",
+        "D": "A disk sector address"
+      },
+      "correct": "A",
+      "explanation": "A for loop is a high-level construct. It must be translated before the CPU can execute it."
+    },
+    {
+      "id": "ict-ctp-dev-sq-1005",
+      "subject": "ict",
+      "topicId": "ict-ctp-dev",
+      "topicLabel": "Program Development",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "(a) Distinguish between a compiler and an interpreter.\n(b) Give one advantage of compiling a program before it is distributed to users.",
+      "solutionSteps": [
+        "(a) A compiler translates the whole source program into object code before execution. An interpreter translates and executes the source program statement by statement.",
+        "(b) The distributed program can run without the compiler, and execution is usually faster than repeated interpretation."
+      ],
+      "finalAnswer": "(a) A compiler translates the whole program first; an interpreter translates as it runs. (b) Users can run the program without the compiler, usually faster."
+    },
+    {
+      "id": "ict-ctp-dev-lq-1005",
+      "subject": "ict",
+      "topicId": "ict-ctp-dev",
+      "topicLabel": "Program Development",
+      "type": "long",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "A student writes a program that calculates the area of a rectangle from a length and a width entered by the user.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Write a pseudocode statement that stores the product of length and width in area.",
+          "marks": 1,
+          "solutionSteps": [
+            "area ← length × width"
+          ],
+          "answer": "area ← length × width",
+          "markingPoints": [
+            "Writes a correct assignment for the area (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "The student uses the variable name 2width. Explain why this is a poor identifier.",
+          "marks": 2,
+          "solutionSteps": [
+            "Identifiers usually cannot begin with a digit.",
+            "A clearer name such as width should be used."
+          ],
+          "answer": "An identifier should not begin with a digit; a name such as width is clearer.",
+          "markingPoints": [
+            "States that the name is invalid or begins with a digit (1 mark)",
+            "Suggests a clearer valid identifier or explains the naming rule (1 mark)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "Give one reason for adding comments to the program.",
+          "marks": 1,
+          "solutionSteps": [
+            "Comments help the writer or another programmer understand the purpose of the code."
+          ],
+          "answer": "Comments make the program easier to understand and maintain.",
+          "markingPoints": [
+            "Gives a valid reason such as readability or maintenance (1 mark)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ict-ctp-debug-mc-1005",
+      "subject": "ict",
+      "topicId": "ict-ctp-debug",
+      "topicLabel": "Program Testing and Debugging",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "A program runs without crashing but prints an incorrect total. What type of error is this?",
+      "options": {
+        "A": "A logic error",
+        "B": "A syntax error that always prevents execution",
+        "C": "A missing power cable",
+        "D": "A monitor resolution setting"
+      },
+      "correct": "A",
+      "explanation": "A logic error allows the program to run but produces the wrong result."
+    },
+    {
+      "id": "ict-ctp-debug-sq-1005",
+      "subject": "ict",
+      "topicId": "ict-ctp-debug",
+      "topicLabel": "Program Testing and Debugging",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "A program accepts a percentage mark from 0 to 100 inclusive.\n\n(a) Give one boundary test value.\n(b) Give one invalid test value.\n(c) Explain why both kinds of test data are needed.",
+      "solutionSteps": [
+        "(a) Boundary values include 0 or 100.",
+        "(b) Invalid values include −1 or 101.",
+        "(c) Boundary tests check the edges of the valid range, while invalid tests check that the program rejects unacceptable input."
+      ],
+      "finalAnswer": "(a) 0 or 100. (b) −1 or 101. (c) Boundary tests check the edges of the valid range; invalid tests check rejection of bad input."
+    },
+    {
+      "id": "ict-ctp-debug-lq-1005",
+      "subject": "ict",
+      "topicId": "ict-ctp-debug",
+      "topicLabel": "Program Testing and Debugging",
+      "type": "long",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "The following pseudocode is intended to find the sum of the integers from 1 to 5.\n\nsum ← 0\nk ← 1\nwhile k < 5\n    sum ← sum + k\n    k ← k + 1\noutput sum",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Trace the algorithm and write down the output.",
+          "marks": 2,
+          "solutionSteps": [
+            "The loop runs for k = 1, 2, 3 and 4.",
+            "sum becomes 1, then 3, then 6, then 10, so the output is 10."
+          ],
+          "answer": "10",
+          "markingPoints": [
+            "Traces the loop correctly (1 mark)",
+            "Obtains output 10 (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "The intended sum is 15. Identify the error in the loop condition.",
+          "marks": 2,
+          "solutionSteps": [
+            "The condition k < 5 stops before k = 5 is added.",
+            "The condition should be k ≤ 5 or k < 6."
+          ],
+          "answer": "The condition k < 5 excludes 5; it should allow k = 5.",
+          "markingPoints": [
+            "Identifies that 5 is not included (1 mark)",
+            "States a correct replacement condition (1 mark)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "After the condition is corrected, what value should be output?",
+          "marks": 1,
+          "solutionSteps": [
+            "1+2+3+4+5 = 15."
+          ],
+          "answer": "15",
+          "markingPoints": [
+            "Obtains 15 (1 mark)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ict-soc-innov-mc-1005",
+      "subject": "ict",
+      "topicId": "ict-soc-innov",
+      "topicLabel": "Technological Innovations",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "Which of the following is an example of using the Internet of Things?",
+      "options": {
+        "A": "A sensor that sends classroom temperature readings to a monitoring system",
+        "B": "A printed textbook with no electronic parts",
+        "C": "A handwritten shopping list",
+        "D": "A wooden ruler"
+      },
+      "correct": "A",
+      "explanation": "The Internet of Things connects everyday devices and sensors so that they can collect and exchange data."
+    },
+    {
+      "id": "ict-soc-innov-sq-1005",
+      "subject": "ict",
+      "topicId": "ict-soc-innov",
+      "topicLabel": "Technological Innovations",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "(a) Give one benefit of using mobile payment in a school tuck shop.\n(b) Give one possible drawback of relying only on mobile payment.",
+      "solutionSteps": [
+        "(a) Payment can be faster and the shop keeps an electronic record of each sale.",
+        "(b) A customer without a charged phone or network connection may be unable to pay."
+      ],
+      "finalAnswer": "(a) Faster payment or automatic sales records. (b) Users without a working device or network cannot pay."
+    },
+    {
+      "id": "ict-soc-innov-lq-1005",
+      "subject": "ict",
+      "topicId": "ict-soc-innov",
+      "topicLabel": "Technological Innovations",
+      "type": "long",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "A library introduces self-service kiosks that let members borrow books by scanning a membership card and the book barcode.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Give one benefit of the kiosks for library members.",
+          "marks": 1,
+          "solutionSteps": [
+            "Members can borrow books without waiting for a staff member at the counter."
+          ],
+          "answer": "Members can borrow books more quickly or with less waiting.",
+          "markingPoints": [
+            "States a valid benefit such as shorter waiting time (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "Give one benefit of the kiosks for library staff.",
+          "marks": 1,
+          "solutionSteps": [
+            "Staff can spend more time on other duties such as helping users find information."
+          ],
+          "answer": "Staff are freed from routine checkout work.",
+          "markingPoints": [
+            "States a valid staff benefit (1 mark)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "Describe one problem that may occur if a barcode cannot be read, and suggest one way to handle it.",
+          "marks": 2,
+          "solutionSteps": [
+            "The kiosk may refuse the loan or record the wrong item.",
+            "The member can ask staff for help, or the book can be checked out manually."
+          ],
+          "answer": "The loan may fail; staff assistance or manual checkout can be used.",
+          "markingPoints": [
+            "Describes a valid problem (1 mark)",
+            "Suggests a workable solution (1 mark)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ict-soc-health-mc-1005",
+      "subject": "ict",
+      "topicId": "ict-soc-health",
+      "topicLabel": "Health and Ethical Issues",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "Which practice best reduces the risk of eye strain when using a computer for a long time?",
+      "options": {
+        "A": "Taking regular short breaks and looking at a distant object",
+        "B": "Sitting as close as possible to the screen",
+        "C": "Using the highest possible brightness in a dark room only",
+        "D": "Avoiding all blinking"
+      },
+      "correct": "A",
+      "explanation": "Regular breaks and looking into the distance help reduce eye strain during prolonged screen use."
+    },
+    {
+      "id": "ict-soc-health-sq-1005",
+      "subject": "ict",
+      "topicId": "ict-soc-health",
+      "topicLabel": "Health and Ethical Issues",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "(a) Give one ergonomic problem that may be caused by poor sitting posture at a computer.\n(b) Suggest one way to reduce that problem.",
+      "solutionSteps": [
+        "(a) Poor posture may cause back, neck or shoulder pain.",
+        "(b) The user can adjust the chair and screen height, keep feet supported, and take posture breaks."
+      ],
+      "finalAnswer": "(a) Back, neck or shoulder pain. (b) Adjust the chair and screen, and take regular breaks."
+    },
+    {
+      "id": "ict-soc-ip-mc-1005",
+      "subject": "ict",
+      "topicId": "ict-soc-ip",
+      "topicLabel": "Intellectual Property",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "A student copies a copyrighted song and uploads it to a public website without permission. Which right is mainly infringed?",
+      "options": {
+        "A": "Copyright",
+        "B": "The right to change the screen brightness",
+        "C": "A file compression setting",
+        "D": "The right to rename a local folder"
+      },
+      "correct": "A",
+      "explanation": "Copyright gives the owner exclusive rights over copying and distributing the song. Uploading it without permission infringes those rights."
+    },
+    {
+      "id": "ict-soc-ip-sq-1005",
+      "subject": "ict",
+      "topicId": "ict-soc-ip",
+      "topicLabel": "Intellectual Property",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "(a) Explain why buying a licensed copy of software does not usually allow the buyer to sell extra copies.\n(b) Give one legal way to obtain software for a school project if the commercial package is too expensive.",
+      "solutionSteps": [
+        "(a) The buyer usually receives a licence to use the software, not ownership of the copyright.",
+        "(b) The student may use free or open-source software, or a school-licensed copy."
+      ],
+      "finalAnswer": "(a) The buyer has a usage licence, not the copyright. (b) Use free, open-source or school-licensed software."
+    },
+    {
+      "id": "ict-soc-ip-lq-1005",
+      "subject": "ict",
+      "topicId": "ict-soc-ip",
+      "topicLabel": "Intellectual Property",
+      "type": "long",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "A student wants to include a photograph found on a blog in a printed school newsletter.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Explain why the student should not assume that the photograph is free to use.",
+          "marks": 2,
+          "solutionSteps": [
+            "A photograph on a blog is usually protected by copyright.",
+            "Being able to view it does not give permission to copy it into a newsletter."
+          ],
+          "answer": "The photograph is likely to be copyrighted, and viewing it is not permission to reuse it.",
+          "markingPoints": [
+            "States that the photograph may be copyrighted (1 mark)",
+            "States that viewing it does not grant reuse rights (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "Suggest two legitimate ways to obtain a photograph for the newsletter.",
+          "marks": 2,
+          "solutionSteps": [
+            "The student can take an original photograph.",
+            "The student can use a photograph whose licence allows the intended use, or obtain permission from the owner."
+          ],
+          "answer": "Take an original photograph, use a suitably licensed image, or obtain permission.",
+          "markingPoints": [
+            "Suggests one legitimate way (1 mark)",
+            "Suggests a second legitimate way (1 mark)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "State one reason why acknowledging the source is still useful even when a licence allows reuse.",
+          "marks": 1,
+          "solutionSteps": [
+            "Acknowledgement credits the creator and may be required by the licence."
+          ],
+          "answer": "It credits the creator and may be a licence condition.",
+          "markingPoints": [
+            "States a valid reason such as credit or licence requirement (1 mark)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ict-el-db-rel-mc-1005",
+      "subject": "ict",
+      "topicId": "ict-el-db-rel",
+      "topicLabel": "Relational Databases Concepts",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "In a relational database, what is a primary key?",
+      "options": {
+        "A": "A field that uniquely identifies each record in a table",
+        "B": "A password used to start the computer",
+        "C": "A field that must contain duplicate values",
+        "D": "A backup copy of the whole database"
+      },
+      "correct": "A",
+      "explanation": "A primary key uniquely identifies each record in its table."
+    },
+    {
+      "id": "ict-el-db-rel-sq-1005",
+      "subject": "ict",
+      "topicId": "ict-el-db-rel",
+      "topicLabel": "Relational Databases Concepts",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "A table Student has fields StudentID, Name and Class. StudentID is the primary key.\n\n(a) Explain why Name is a poor choice of primary key.\n(b) Give one reason for using StudentID instead.",
+      "solutionSteps": [
+        "(a) Two students may have the same name, so Name may not uniquely identify a record.",
+        "(b) StudentID can be assigned so that every student has a unique value."
+      ],
+      "finalAnswer": "(a) Names may be duplicated. (b) StudentID can uniquely identify each student."
+    },
+    {
+      "id": "ict-el-db-rel-lq-1005",
+      "subject": "ict",
+      "topicId": "ict-el-db-rel",
+      "topicLabel": "Relational Databases Concepts",
+      "type": "long",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "A school stores data in two tables.\n\nStudent(StudentID, Name, Class)\nLoan(LoanID, StudentID, BookID, LoanDate)\n\nStudentID is the primary key of Student. LoanID is the primary key of Loan.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Identify the foreign key in Loan that links a loan to a student.",
+          "marks": 1,
+          "solutionSteps": [
+            "StudentID in Loan refers to StudentID in Student."
+          ],
+          "answer": "StudentID",
+          "markingPoints": [
+            "Identifies StudentID as the foreign key (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "Explain why a loan record should not store a StudentID that does not exist in Student.",
+          "marks": 2,
+          "solutionSteps": [
+            "The foreign key must match an existing primary key.",
+            "Otherwise the loan cannot be linked to a valid student, and referential integrity is broken."
+          ],
+          "answer": "The foreign key must refer to an existing student so that referential integrity is maintained.",
+          "markingPoints": [
+            "States that the foreign key must match an existing student (1 mark)",
+            "Mentions referential integrity or a valid link (1 mark)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "Give one advantage of storing student names only in Student rather than repeating them in every loan record.",
+          "marks": 1,
+          "solutionSteps": [
+            "The name is stored once, which reduces redundancy and makes updates easier."
+          ],
+          "answer": "It reduces data redundancy and makes updates easier.",
+          "markingPoints": [
+            "States reduced redundancy or easier updating (1 mark)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ict-el-db-sql-mc-1005",
+      "subject": "ict",
+      "topicId": "ict-el-db-sql",
+      "topicLabel": "SQL",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "Which SQL clause is used to choose the records that satisfy a condition?",
+      "options": {
+        "A": "WHERE",
+        "B": "ORDER BY only, with no condition",
+        "C": "CREATE TABLE",
+        "D": "DROP DATABASE"
+      },
+      "correct": "A",
+      "explanation": "The WHERE clause filters records according to a condition."
+    },
+    {
+      "id": "ict-el-db-sql-sq-1005",
+      "subject": "ict",
+      "topicId": "ict-el-db-sql",
+      "topicLabel": "SQL",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "A table Book has fields BookID, Title and Price.\n\n(a) Write an SQL statement that lists the Title of every book with Price greater than 80.\n(b) The matching prices are 90, 120 and 150. Find the average of these three prices.",
+      "solutionSteps": [
+        "(a) SELECT Title FROM Book WHERE Price > 80;",
+        "(b) Average = (90+120+150)/3 = 360/3 = 120."
+      ],
+      "finalAnswer": "(a) SELECT Title FROM Book WHERE Price > 80; (b) 120"
+    },
+    {
+      "id": "ict-el-db-design-mc-1005",
+      "subject": "ict",
+      "topicId": "ict-el-db-design",
+      "topicLabel": "Database Design Methodology",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "What is the main purpose of data normalisation in database design?",
+      "options": {
+        "A": "To reduce unnecessary duplication of data",
+        "B": "To increase the screen brightness",
+        "C": "To compress every image in the database",
+        "D": "To replace all primary keys with blank values"
+      },
+      "correct": "A",
+      "explanation": "Normalisation organises tables so that redundant data and update anomalies are reduced."
+    },
+    {
+      "id": "ict-el-db-design-sq-1005",
+      "subject": "ict",
+      "topicId": "ict-el-db-design",
+      "topicLabel": "Database Design Methodology",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "An unnormalised order record stores OrderID, CustomerName, CustomerPhone, Product1, Product2 and Product3 in one row.\n\n(a) Identify one problem caused by storing several products in the same row.\n(b) Suggest how the products should be stored instead.",
+      "solutionSteps": [
+        "(a) An order with more than three products cannot be stored easily, and unused product fields waste space.",
+        "(b) Store each ordered product in a separate row of an OrderItem table linked by OrderID."
+      ],
+      "finalAnswer": "(a) Repeating product fields limit the number of products and waste space. (b) Store each product in a separate related record."
+    },
+    {
+      "id": "ict-el-db-design-lq-1005",
+      "subject": "ict",
+      "topicId": "ict-el-db-design",
+      "topicLabel": "Database Design Methodology",
+      "type": "long",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "A clinic wants a database for doctors and appointments. Each doctor has a unique DoctorID, name and specialty. Each appointment has a unique AppointmentID, date, time and the DoctorID of the doctor involved. A doctor may have many appointments.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Identify the two entities.",
+          "marks": 2,
+          "solutionSteps": [
+            "The entities are Doctor and Appointment."
+          ],
+          "answer": "Doctor and Appointment",
+          "markingPoints": [
+            "Identifies Doctor (1 mark)",
+            "Identifies Appointment (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "State the relationship between Doctor and Appointment.",
+          "marks": 1,
+          "solutionSteps": [
+            "One doctor can have many appointments, so the relationship is one-to-many."
+          ],
+          "answer": "One-to-many from Doctor to Appointment",
+          "markingPoints": [
+            "States a one-to-many relationship (1 mark)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "Suggest a primary key for each table and the foreign key needed in Appointment.",
+          "marks": 3,
+          "solutionSteps": [
+            "DoctorID is the primary key of Doctor.",
+            "AppointmentID is the primary key of Appointment.",
+            "DoctorID in Appointment is the foreign key."
+          ],
+          "answer": "Doctor primary key DoctorID; Appointment primary key AppointmentID; foreign key DoctorID in Appointment.",
+          "markingPoints": [
+            "Gives DoctorID as the Doctor primary key (1 mark)",
+            "Gives AppointmentID as the Appointment primary key (1 mark)",
+            "Gives DoctorID as the foreign key in Appointment (1 mark)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ict-el-web-net-mc-1005",
+      "subject": "ict",
+      "topicId": "ict-el-web-net",
+      "topicLabel": "Network Services and Implementation",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "Which device forwards packets between different networks using IP addresses?",
+      "options": {
+        "A": "Router",
+        "B": "Keyboard",
+        "C": "Monitor",
+        "D": "Speaker"
+      },
+      "correct": "A",
+      "explanation": "A router forwards packets between networks by examining destination IP addresses."
+    },
+    {
+      "id": "ict-el-web-net-sq-1005",
+      "subject": "ict",
+      "topicId": "ict-el-web-net",
+      "topicLabel": "Network Services and Implementation",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "(a) State the purpose of DHCP on a local network.\n(b) Give one advantage of using DHCP rather than configuring every host manually.",
+      "solutionSteps": [
+        "(a) DHCP automatically assigns IP configuration, such as an IP address, to hosts.",
+        "(b) It reduces configuration errors and makes it easier to add new devices."
+      ],
+      "finalAnswer": "(a) DHCP automatically assigns IP settings. (b) It reduces errors and simplifies adding devices."
+    },
+    {
+      "id": "ict-el-web-net-lq-1005",
+      "subject": "ict",
+      "topicId": "ict-el-web-net",
+      "topicLabel": "Network Services and Implementation",
+      "type": "long",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "A small office network uses a switch to connect eight computers and a router to connect the office to the Internet. The router also provides DHCP.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Explain the main difference between the roles of the switch and the router in this network.",
+          "marks": 2,
+          "solutionSteps": [
+            "The switch connects devices within the local network.",
+            "The router forwards traffic between the local network and the Internet."
+          ],
+          "answer": "The switch connects local devices; the router connects the LAN to other networks.",
+          "markingPoints": [
+            "States the local connecting role of the switch (1 mark)",
+            "States the inter-network role of the router (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "A new computer is connected and obtains 192.168.10.24 from DHCP. Give one other setting that DHCP commonly provides.",
+          "marks": 1,
+          "solutionSteps": [
+            "DHCP commonly provides the default gateway, subnet mask or DNS server address."
+          ],
+          "answer": "Default gateway, subnet mask or DNS server address.",
+          "markingPoints": [
+            "Names one other valid DHCP setting (1 mark)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "The office link to the Internet has a transfer rate of 20 Mbps. A 50 MB file is uploaded. Assume 1 MB = 8 Mb. Find the upload time in seconds, ignoring overhead.",
+          "marks": 2,
+          "solutionSteps": [
+            "50 MB = 400 Mb.",
+            "Time = 400 / 20 = 20 seconds."
+          ],
+          "answer": "20 seconds",
+          "markingPoints": [
+            "Converts 50 MB to 400 Mb (1 mark)",
+            "Obtains 20 seconds (1 mark)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ict-el-web-prog-mc-1005",
+      "subject": "ict",
+      "topicId": "ict-el-web-prog",
+      "topicLabel": "Web Programming and Applications",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "Which of the following runs mainly on the client side in a web browser?",
+      "options": {
+        "A": "JavaScript used to validate a form before submission",
+        "B": "A database query executed only on the database server",
+        "C": "A server backup job",
+        "D": "A router firmware update"
+      },
+      "correct": "A",
+      "explanation": "Client-side JavaScript runs in the browser and can check form input before it is sent to the server."
+    },
+    {
+      "id": "ict-el-web-prog-sq-1005",
+      "subject": "ict",
+      "topicId": "ict-el-web-prog",
+      "topicLabel": "Web Programming and Applications",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "(a) Distinguish between client-side and server-side processing for a web form.\n(b) Give one reason why important validation should also be done on the server.",
+      "solutionSteps": [
+        "(a) Client-side processing runs in the browser. Server-side processing runs on the web server after the data are submitted.",
+        "(b) Client-side checks can be bypassed, so the server must still reject invalid or unsafe input."
+      ],
+      "finalAnswer": "(a) Client-side runs in the browser; server-side runs on the server. (b) Browser checks can be bypassed."
+    },
+    {
+      "id": "ict-el-web-prog-lq-1005",
+      "subject": "ict",
+      "topicId": "ict-el-web-prog",
+      "topicLabel": "Web Programming and Applications",
+      "type": "long",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "A club website has a registration form that asks for a member name and an age. The data are stored in a database after submission.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Give one check that JavaScript can perform in the browser before the form is submitted.",
+          "marks": 1,
+          "solutionSteps": [
+            "JavaScript can check that the name is not empty or that the age is within a valid range."
+          ],
+          "answer": "Check that the name is not empty, or that the age is in range.",
+          "markingPoints": [
+            "Gives a valid client-side check (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "Explain why the server should use a parameterised query when inserting the submitted data.",
+          "marks": 2,
+          "solutionSteps": [
+            "A parameterised query treats the input as data rather than as part of the SQL command.",
+            "This helps prevent SQL injection."
+          ],
+          "answer": "It treats input as data and helps prevent SQL injection.",
+          "markingPoints": [
+            "States that input is treated as data (1 mark)",
+            "Mentions prevention of SQL injection or command alteration (1 mark)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "State one reason for using a session after a member logs in.",
+          "marks": 1,
+          "solutionSteps": [
+            "A session lets the server remember that the member is logged in across several page requests."
+          ],
+          "answer": "A session keeps the login state across page requests.",
+          "markingPoints": [
+            "States that the session maintains login or user state (1 mark)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ict-el-algo-prog-mc-1005",
+      "subject": "ict",
+      "topicId": "ict-el-algo-prog",
+      "topicLabel": "Programming",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "An array A stores the values 4, 9, 2, 7. What is the value of A[2] if the index starts at 0?",
+      "options": {
+        "A": "4",
+        "B": "9",
+        "C": "2",
+        "D": "7"
+      },
+      "correct": "C",
+      "explanation": "With zero-based indexing, A[0] = 4, A[1] = 9 and A[2] = 2."
+    },
+    {
+      "id": "ict-el-algo-prog-sq-1005",
+      "subject": "ict",
+      "topicId": "ict-el-algo-prog",
+      "topicLabel": "Programming",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "A stack is initially empty. The operations push(5), push(8), pop(), push(3) are performed in that order.\n\n(a) What value is returned by the pop operation?\n(b) What values remain on the stack, from bottom to top?",
+      "solutionSteps": [
+        "(a) After push(5) and push(8), pop removes and returns 8.",
+        "(b) push(3) then places 3 above 5, so the stack is 5, 3 from bottom to top."
+      ],
+      "finalAnswer": "(a) 8 (b) 5, 3"
+    },
+    {
+      "id": "ict-el-algo-prog-lq-1005",
+      "subject": "ict",
+      "topicId": "ict-el-algo-prog",
+      "topicLabel": "Programming",
+      "type": "long",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "An array Score stores 6, 11, 4, 11, 9. The following algorithm is used.\n\ncount ← 0\nfor i from 0 to 4\n    if Score[i] = 11 then\n        count ← count + 1\noutput count",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "What value is output?",
+          "marks": 1,
+          "solutionSteps": [
+            "The value 11 appears twice, so the output is 2."
+          ],
+          "answer": "2",
+          "markingPoints": [
+            "Obtains 2 (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "State the purpose of the algorithm.",
+          "marks": 1,
+          "solutionSteps": [
+            "It counts how many entries in Score are equal to 11."
+          ],
+          "answer": "It counts the number of scores equal to 11.",
+          "markingPoints": [
+            "States that the algorithm counts occurrences of 11 (1 mark)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "The algorithm is changed so that the if-condition becomes Score[i] > 8. What value is then output?",
+          "marks": 2,
+          "solutionSteps": [
+            "The values greater than 8 are 11, 11 and 9.",
+            "The output is 3."
+          ],
+          "answer": "3",
+          "markingPoints": [
+            "Identifies the values greater than 8 (1 mark)",
+            "Obtains 3 (1 mark)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ict-el-algo-apps-mc-1005",
+      "subject": "ict",
+      "topicId": "ict-el-algo-apps",
+      "topicLabel": "Applications of Programming in Real Life",
+      "type": "mc",
+      "difficulty": "easy",
+      "source": "Original practice",
+      "stem": "A program controls a greenhouse fan. The fan is switched on when the temperature sensor reading is above 30°C. Which programming construct is essential for this decision?",
+      "options": {
+        "A": "A selection statement such as if",
+        "B": "A comment that is never executed",
+        "C": "A blank line",
+        "D": "A file rename operation only"
+      },
+      "correct": "A",
+      "explanation": "The program must choose whether to switch the fan on, so a selection statement is required."
+    },
+    {
+      "id": "ict-el-algo-apps-sq-1005",
+      "subject": "ict",
+      "topicId": "ict-el-algo-apps",
+      "topicLabel": "Applications of Programming in Real Life",
+      "type": "short",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "A vending machine program stores the stock of 5 drinks in an array.\n\n(a) Explain why an array is suitable for this data.\n(b) After one drink of type 3 is sold, what update should the program make if the array index starts at 1?",
+      "solutionSteps": [
+        "(a) The five stock values are of the same type and can be accessed by drink number.",
+        "(b) The program should decrease the value stored in stock[3] by 1, provided the stock is greater than 0."
+      ],
+      "finalAnswer": "(a) The stock values are similar items that can be indexed by drink number. (b) Decrease stock[3] by 1 if it is greater than 0."
+    },
+    {
+      "id": "ict-el-algo-apps-lq-1005",
+      "subject": "ict",
+      "topicId": "ict-el-algo-apps",
+      "topicLabel": "Applications of Programming in Real Life",
+      "type": "long",
+      "difficulty": "medium",
+      "source": "Original practice",
+      "stem": "A car park barrier program reads the number of free spaces, Free, and whether a valid ticket is presented. The barrier opens only when Free > 0 and the ticket is valid. After a car enters, Free is decreased by 1.",
+      "parts": [
+        {
+          "label": "a",
+          "stem": "Write a Boolean condition that must be true before the barrier opens.",
+          "marks": 2,
+          "solutionSteps": [
+            "Both conditions must hold.",
+            "Free > 0 AND ticket is valid."
+          ],
+          "answer": "Free > 0 AND ticket is valid",
+          "markingPoints": [
+            "Includes the free-space test (1 mark)",
+            "Combines it with the valid-ticket test using AND (1 mark)"
+          ]
+        },
+        {
+          "label": "b",
+          "stem": "Free is 1 and a valid ticket is presented. State whether the barrier opens, and give the new value of Free after the car enters.",
+          "marks": 2,
+          "solutionSteps": [
+            "Both conditions are true, so the barrier opens.",
+            "Free becomes 0."
+          ],
+          "answer": "The barrier opens; Free becomes 0.",
+          "markingPoints": [
+            "States that the barrier opens (1 mark)",
+            "Obtains Free = 0 (1 mark)"
+          ]
+        },
+        {
+          "label": "c",
+          "stem": "Free is 0 and a valid ticket is presented. Explain why the barrier should remain closed.",
+          "marks": 1,
+          "solutionSteps": [
+            "There is no free space, so the condition Free > 0 is false."
+          ],
+          "answer": "There is no free space, so entry must be refused.",
+          "markingPoints": [
+            "States that Free is not greater than 0 or that the car park is full (1 mark)"
+          ]
+        }
+      ]
+    }
+  ]
+}
