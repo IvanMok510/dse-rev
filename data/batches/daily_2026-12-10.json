@@ -16,6 +16,7 @@
         {
           "point": "義以為質：把義作為根本",
           "keywords": [
+            "義",
             "根本"
           ]
         },
@@ -785,7 +786,8 @@
           "point": "我舞影零亂：我跳舞時，影子紛亂晃動",
           "keywords": [
             "跳舞",
-            "紛亂"
+            "紛亂",
+            "零亂"
           ]
         },
         {
@@ -798,6 +800,7 @@
         {
           "point": "醉後各分散：醉了以後各自散開",
           "keywords": [
+            "醉",
             "各自散開"
           ]
         }
@@ -876,8 +879,7 @@
         {
           "point": "三杯兩盞淡酒：喝了三杯兩盞淡酒",
           "keywords": [
-            "味道淡薄的酒",
-            "三杯兩盞"
+            "味道淡薄的酒"
           ]
         },
         {
@@ -2700,7 +2702,7 @@
       "topicLabel": "Algorithm Design",
       "type": "mc",
       "difficulty": "medium",
-      "stem": "Consider the following pseudocode:\n\ntotal ← 0\ni ← 1\nwhile i <= 4\n    total ← total + i * i\n    i ← i + 1\nendwhile\nOutput total\n\nWhat is the output?",
+      "stem": "Consider the following pseudocode:\n\n```\ntotal ← 0\ni ← 1\nwhile i <= 4\n    total ← total + i * i\n    i ← i + 1\nendwhile\nOutput total\n```\n\nWhat is the output?",
       "options": {
         "A": "10",
         "B": "16",
@@ -2728,7 +2730,7 @@
         "Read the first number and store it as the largest so far.",
         "For each of the remaining numbers, compare it with the largest so far and replace the largest if the number is bigger."
       ],
-      "finalAnswer": "Input num\nlargest ← num\nfor i from 2 to 10\n    Input num\n    if num > largest then\n        largest ← num\n    endif\nendfor\nOutput largest",
+      "finalAnswer": "```\nInput num\nlargest ← num\nfor i from 2 to 10\n    Input num\n    if num > largest then\n        largest ← num\n    endif\nendfor\nOutput largest\n```",
       "explanation": "Keeping a running maximum avoids storing all the numbers. The first input initialises the largest value.",
       "source": "Original practice"
     },
@@ -2765,7 +2767,7 @@
         "Initialise a counter to 0.",
         "Loop through the array and increase the counter whenever the mark is at least 60."
       ],
-      "finalAnswer": "count ← 0\nfor i from 1 to 6\n    if SCORE[i] >= 60 then\n        count ← count + 1\n    endif\nendfor\nOutput count\n\n(The output is 4.)",
+      "finalAnswer": "```\ncount ← 0\nfor i from 1 to 6\n    if SCORE[i] >= 60 then\n        count ← count + 1\n    endif\nendfor\nOutput count\n```\n\n(The output is 4.)",
       "explanation": "The marks 72, 64, 81 and 90 are 60 or above, so the count is 4.",
       "source": "Original practice"
     },
@@ -3195,7 +3197,7 @@
         "Copy Y into X.",
         "Copy TEMP into Y."
       ],
-      "finalAnswer": "TEMP ← X\nX ← Y\nY ← TEMP",
+      "finalAnswer": "```\nTEMP ← X\nX ← Y\nY ← TEMP\n```",
       "explanation": "The temporary variable keeps the original value of X so that it is not lost when X is overwritten by Y.",
       "source": "Original practice"
     },

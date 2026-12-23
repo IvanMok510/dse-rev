@@ -16,27 +16,33 @@
         {
           "point": "約：窮困",
           "keywords": [
-            "窮困"
+            "窮困",
+            "貧困",
+            "困苦"
           ]
         },
         {
           "point": "安仁：安於實行仁",
           "keywords": [
-            "安於實行仁"
+            "安於實行仁",
+            "安於仁",
+            "安然行仁"
           ]
         },
         {
           "point": "知：通「智」，有智慧的人",
           "keywords": [
             "有智慧",
-            "智慧的人"
+            "智慧的人",
+            "智者"
           ]
         },
         {
           "point": "利仁：知道行仁有利而實行仁",
           "keywords": [
             "有利",
-            "對自己有利"
+            "對自己有利",
+            "利於自己"
           ]
         }
       ],
@@ -96,33 +102,38 @@
       "difficulty": "medium",
       "stem": "語譯以下文句。",
       "sourceText": "嘑爾而與之，行道之人弗受；蹴爾而與之，乞人不屑也。",
-      "standardTranslation": "呼喝着施捨給別人，過路的飢餓的人也不肯接受；用腳踢着施捨給別人，乞丐也不屑於接受。",
+      "standardTranslation": "呼喝着施捨給別人，過路的飢餓的人也不肯接受；用腳踢着施捨給別人，乞丐也不屑接受。",
       "scoringPoints": [
         {
           "point": "嘑爾：呼喝着",
           "keywords": [
             "呼喝",
+            "吆喝",
             "呼喝着"
           ]
         },
         {
           "point": "行道之人：過路的人",
           "keywords": [
-            "過路"
+            "過路",
+            "路上的人",
+            "行人"
           ]
         },
         {
           "point": "蹴爾：用腳踢着",
           "keywords": [
             "用腳踢",
-            "踢着"
+            "踢着",
+            "踐踏"
           ]
         },
         {
           "point": "不屑：不屑接受",
           "keywords": [
-            "不屑於接受",
-            "不屑於"
+            "不屑",
+            "不願接受",
+            "看不起"
           ]
         }
       ],
@@ -186,26 +197,32 @@
         {
           "point": "瓠落：大而平淺",
           "keywords": [
-            "平淺"
+            "平淺",
+            "大而平淺",
+            "空廓"
           ]
         },
         {
           "point": "無所容：沒有甚麼可裝",
           "keywords": [
-            "沒有甚麼可裝"
+            "沒有甚麼可裝",
+            "不能裝",
+            "無所容納"
           ]
         },
         {
           "point": "呺然：大的樣子",
           "keywords": [
-            "大得平淺",
-            "並不是不大"
+            "大",
+            "巨大"
           ]
         },
         {
           "point": "掊之：把它砸碎",
           "keywords": [
-            "砸碎"
+            "砸碎",
+            "打破",
+            "擊破"
           ]
         }
       ],
@@ -269,19 +286,25 @@
         {
           "point": "生：通「性」，本性",
           "keywords": [
-            "本性"
+            "本性",
+            "天性",
+            "資質"
           ]
         },
         {
           "point": "非異：沒有不同",
           "keywords": [
-            "沒有不同"
+            "沒有不同",
+            "並無不同",
+            "沒有差別"
           ]
         },
         {
           "point": "假於物：借助外物",
           "keywords": [
-            "借助外物"
+            "借助外物",
+            "利用外物",
+            "憑藉外物"
           ]
         }
       ],
@@ -345,25 +368,33 @@
         {
           "point": "視：看出",
           "keywords": [
-            "看出"
+            "看出",
+            "看到",
+            "察覺"
           ]
         },
         {
           "point": "無意償趙城：沒有誠意把城池償付給趙國",
           "keywords": [
-            "沒有誠意"
+            "沒有誠意",
+            "無意",
+            "不打算"
           ]
         },
         {
           "point": "瑕：斑點、疵病",
           "keywords": [
-            "斑點"
+            "斑點",
+            "疵病",
+            "毛病"
           ]
         },
         {
           "point": "指示王：指給大王看",
           "keywords": [
-            "指給大王看"
+            "指給大王看",
+            "指給您看",
+            "指出來給"
           ]
         }
       ],
@@ -427,7 +458,8 @@
         {
           "point": "故：所以",
           "keywords": [
-            "所以"
+            "所以",
+            "因此"
           ]
         },
         {
@@ -442,7 +474,8 @@
           "point": "不毛：草木不生的荒涼地方",
           "keywords": [
             "草木不生",
-            "荒涼"
+            "荒涼",
+            "不毛之地"
           ]
         }
       ],
@@ -513,13 +546,17 @@
         {
           "point": "必有我師：必定有可以做我老師的人",
           "keywords": [
-            "必定有"
+            "必定有",
+            "一定有",
+            "必有"
           ]
         },
         {
           "point": "師：老師",
           "keywords": [
-            "老師"
+            "老師",
+            "師法的人",
+            "學習的對象"
           ]
         }
       ],
@@ -583,20 +620,25 @@
         {
           "point": "意：心意、思緒",
           "keywords": [
-            "心裏"
+            "心裏",
+            "心意",
+            "思緒"
           ]
         },
         {
           "point": "極：至、到達",
           "keywords": [
             "到達",
-            "到哪裏"
+            "到哪裏",
+            "至"
           ]
         },
         {
           "point": "同趣：往同一個方向，到達同樣的地方",
           "keywords": [
-            "同樣的地方"
+            "同樣的地方",
+            "同一個方向",
+            "相同"
           ]
         }
       ],
@@ -660,19 +702,25 @@
         {
           "point": "為國者：治理國家的人",
           "keywords": [
-            "治理國家"
+            "治理國家",
+            "治國的人",
+            "為政者"
           ]
         },
         {
           "point": "積威：積久而成的威勢",
           "keywords": [
-            "積久"
+            "積久",
+            "積累",
+            "長久形成"
           ]
         },
         {
           "point": "劫：脅迫",
           "keywords": [
-            "脅迫"
+            "脅迫",
+            "威逼",
+            "挾制"
           ]
         }
       ],
@@ -737,19 +785,24 @@
           "point": "暫伴：暫且作伴",
           "keywords": [
             "暫且",
+            "暫時",
             "暫且以"
           ]
         },
         {
           "point": "月將影：明月和影子",
           "keywords": [
-            "明月和影子"
+            "明月和影子",
+            "月亮和影子",
+            "月與影"
           ]
         },
         {
           "point": "行樂須及春：尋歡作樂必須把握春天",
           "keywords": [
-            "把握春天"
+            "把握春天",
+            "及時行樂",
+            "趁着春天"
           ]
         }
       ],
@@ -814,19 +867,23 @@
           "point": "守着窗兒：守在窗邊",
           "keywords": [
             "窗邊",
+            "窗前",
             "守着窗"
           ]
         },
         {
           "point": "獨自：獨自一人",
           "keywords": [
-            "獨自一人"
+            "獨自",
+            "一個人",
+            "孤身"
           ]
         },
         {
           "point": "怎生得黑：怎樣才能挨到天黑",
           "keywords": [
             "挨到天黑",
+            "等到天黑",
             "怎樣才能"
           ]
         }
@@ -891,19 +948,24 @@
         {
           "point": "嘗：曾經",
           "keywords": [
-            "曾經"
+            "曾經",
+            "曾"
           ]
         },
         {
           "point": "求：探求",
           "keywords": [
-            "探求"
+            "探求",
+            "探究",
+            "尋求"
           ]
         },
         {
           "point": "古仁人：古代品德高尚的人",
           "keywords": [
-            "品德高尚"
+            "品德高尚",
+            "仁人",
+            "古時的仁人"
           ]
         },
         {
@@ -3324,7 +3386,7 @@
       "type": "short",
       "difficulty": "medium",
       "source": "Original practice",
-      "stem": "Consider the following pseudocode.\n\nn ← 1\nwhile n ≤ 4\n    output n × n\n    n ← n + 1\n\nWrite down the four values that are output.",
+      "stem": "Consider the following pseudocode.\n\n```\nn ← 1\nwhile n ≤ 4\n    output n × n\n    n ← n + 1\n```\n\nWrite down the four values that are output.",
       "solutionSteps": [
         "When n = 1, output 1.",
         "When n = 2, output 4.",
@@ -3508,7 +3570,7 @@
       "type": "long",
       "difficulty": "medium",
       "source": "Original practice",
-      "stem": "The following pseudocode is intended to find the sum of the integers from 1 to 5.\n\nsum ← 0\nk ← 1\nwhile k < 5\n    sum ← sum + k\n    k ← k + 1\noutput sum",
+      "stem": "The following pseudocode is intended to find the sum of the integers from 1 to 5.\n\n```\nsum ← 0\nk ← 1\nwhile k < 5\n    sum ← sum + k\n    k ← k + 1\noutput sum\n```",
       "parts": [
         {
           "label": "a",
@@ -4164,7 +4226,7 @@
       "type": "long",
       "difficulty": "medium",
       "source": "Original practice",
-      "stem": "An array Score stores 6, 11, 4, 11, 9. The following algorithm is used.\n\ncount ← 0\nfor i from 0 to 4\n    if Score[i] = 11 then\n        count ← count + 1\noutput count",
+      "stem": "An array Score stores 6, 11, 4, 11, 9. The following algorithm is used.\n\n```\ncount ← 0\nfor i from 0 to 4\n    if Score[i] = 11 then\n        count ← count + 1\noutput count\n```",
       "parts": [
         {
           "label": "a",

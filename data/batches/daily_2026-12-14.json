@@ -17,19 +17,26 @@
           "point": "父母之年，不可不知也：父母的年紀，不可以不知道",
           "keywords": [
             "年紀",
-            "不知道"
+            "年齡",
+            "不知道",
+            "不可不知"
           ]
         },
         {
           "point": "一則以喜：一方面因此而高興",
           "keywords": [
-            "高興"
+            "高興",
+            "歡喜",
+            "欣喜"
           ]
         },
         {
           "point": "一則以懼：一方面因此而憂懼",
           "keywords": [
-            "憂懼"
+            "憂懼",
+            "憂慮",
+            "擔心",
+            "害怕"
           ]
         }
       ],
@@ -91,26 +98,36 @@
         {
           "point": "如使：假如",
           "keywords": [
-            "假如"
+            "假如",
+            "如果",
+            "假使"
           ]
         },
         {
           "point": "所欲莫甚於生：所喜愛的沒有超過生命的",
           "keywords": [
-            "沒有超過"
+            "沒有超過",
+            "沒有比",
+            "更重要",
+            "更甚"
           ]
         },
         {
           "point": "凡可以得生者何不用也：凡是可以用來求生的手段，哪一樣不會採用",
           "keywords": [
             "求生",
-            "哪一樣不"
+            "保全生命",
+            "哪一樣不",
+            "甚麼不"
           ]
         },
         {
           "point": "辟患：避禍",
           "keywords": [
-            "避禍"
+            "避禍",
+            "躲避禍患",
+            "避開禍患",
+            "逃避禍患"
           ]
         }
       ],
@@ -173,26 +190,36 @@
         {
           "point": "以說吳王：用它去遊說吳王",
           "keywords": [
-            "遊說"
+            "遊說",
+            "勸說"
           ]
         },
         {
           "point": "越有難：越國入侵",
           "keywords": [
-            "入侵"
+            "入侵",
+            "發難",
+            "來犯",
+            "侵犯"
           ]
         },
         {
           "point": "使之將：派他領兵",
           "keywords": [
-            "領兵"
+            "領兵",
+            "率領軍隊",
+            "帶兵",
+            "統率"
           ]
         },
         {
           "point": "裂地而封之：劃出土地封賞他",
           "keywords": [
             "劃出土地",
-            "封賞"
+            "分出土地",
+            "割地",
+            "封賞",
+            "封"
           ]
         }
       ],
@@ -262,20 +289,27 @@
           "point": "爪牙之利，筋骨之強：鋒利的爪牙，強健的筋骨",
           "keywords": [
             "鋒利",
-            "強健"
+            "銳利",
+            "強健",
+            "堅強",
+            "堅強"
           ]
         },
         {
           "point": "上食埃土，下飲黃泉：向上吃泥土，向下喝地下水",
           "keywords": [
             "泥土",
-            "泉水"
+            "塵土",
+            "地下水",
+            "泉水",
+            "地下的水"
           ]
         },
         {
           "point": "用心一也：用心專一",
           "keywords": [
-            "專一"
+            "專一",
+            "專心"
           ]
         }
       ],
@@ -338,19 +372,26 @@
         {
           "point": "聞之：聽說了這番話",
           "keywords": [
-            "聽說"
+            "聽說",
+            "聽到",
+            "知道了"
           ]
         },
         {
           "point": "肉袒：袒露上身",
           "keywords": [
-            "袒露"
+            "袒露",
+            "赤裸上身",
+            "赤膊",
+            "脫去上衣",
+            "裸露上身"
           ]
         },
         {
           "point": "負荊：背着荊條",
           "keywords": [
             "背着荊條",
+            "揹着荊條",
             "荊條"
           ]
         },
@@ -358,13 +399,17 @@
           "point": "因賓客：通過賓客引領",
           "keywords": [
             "賓客",
-            "引領"
+            "門客",
+            "引領",
+            "帶領"
           ]
         },
         {
           "point": "謝罪：請罪",
           "keywords": [
-            "請罪"
+            "請罪",
+            "謝罪",
+            "道歉"
           ]
         }
       ],
@@ -427,26 +472,34 @@
         {
           "point": "不懈於內：在宮內毫不懈怠",
           "keywords": [
-            "懈怠"
+            "懈怠",
+            "鬆懈"
           ]
         },
         {
           "point": "忘身於外：在外奮不顧身",
           "keywords": [
-            "奮不顧身"
+            "奮不顧身",
+            "不顧自身",
+            "捨身"
           ]
         },
         {
           "point": "追先帝之殊遇：追念先帝的特殊恩遇",
           "keywords": [
             "追念",
-            "特殊恩遇"
+            "懷念",
+            "感念",
+            "特殊恩遇",
+            "特殊的待遇",
+            "特殊恩寵"
           ]
         },
         {
           "point": "欲報之於陛下：想在陛下身上報答先帝",
           "keywords": [
-            "報答"
+            "報答",
+            "報效"
           ]
         }
       ],
@@ -510,26 +563,34 @@
           "point": "句讀之不知，惑之不解：不懂句讀，不能解惑",
           "keywords": [
             "句讀",
-            "疑惑"
+            "疑惑",
+            "不解"
           ]
         },
         {
           "point": "或師焉，或不焉：有人從師，有人卻不從師",
           "keywords": [
-            "向老師學習"
+            "從師",
+            "向老師學習",
+            "拜師"
           ]
         },
         {
           "point": "小學而大遺：小的方面學習，大的方面放棄",
           "keywords": [
             "小的方面",
-            "放棄"
+            "小處",
+            "放棄",
+            "遺漏",
+            "丟棄"
           ]
         },
         {
           "point": "吾未見其明也：我看不出他們是明智的",
           "keywords": [
-            "明智"
+            "明智",
+            "明白",
+            "聰明"
           ]
         }
       ],
@@ -592,26 +653,35 @@
         {
           "point": "其隙也：空閒的時候",
           "keywords": [
-            "空閒"
+            "空閒",
+            "閒暇",
+            "閑暇"
           ]
         },
         {
           "point": "施施而行：緩步而行",
           "keywords": [
-            "緩步"
+            "緩步",
+            "慢慢地走",
+            "緩緩",
+            "慢慢"
           ]
         },
         {
           "point": "漫漫而遊：漫無目的地遊玩",
           "keywords": [
             "漫無目的",
+            "隨意",
+            "漫不經心",
             "無目的"
           ]
         },
         {
           "point": "窮迴溪：走到曲折溪流的盡頭",
           "keywords": [
-            "盡頭"
+            "盡頭",
+            "窮盡",
+            "走遍"
           ]
         }
       ],
@@ -671,27 +741,35 @@
         {
           "point": "悲夫：可悲啊",
           "keywords": [
-            "可悲"
+            "可悲",
+            "悲哀"
           ]
         },
         {
           "point": "有如此之勢：有這樣的有利形勢",
           "keywords": [
             "形勢",
+            "優勢",
             "有利"
           ]
         },
         {
           "point": "為秦人積威之所劫：被秦國積久的威勢所脅迫",
           "keywords": [
-            "脅迫"
+            "脅迫",
+            "威懾",
+            "挾制",
+            "威逼",
+            "制服"
           ]
         },
         {
           "point": "日削月割：一天天、一月月地被削減割讓",
           "keywords": [
             "削減",
-            "割讓"
+            "割讓",
+            "割削",
+            "削割"
           ]
         }
       ],
@@ -753,13 +831,17 @@
         {
           "point": "花近高樓：繁花靠近高樓",
           "keywords": [
-            "繁花"
+            "繁花",
+            "花朵",
+            "花"
           ]
         },
         {
           "point": "傷客心：令客居在外的我傷心",
           "keywords": [
-            "傷心"
+            "傷心",
+            "傷感",
+            "悲傷"
           ]
         },
         {
@@ -767,12 +849,17 @@
           "keywords": [
             "天下",
             "各地",
+            "四方",
+            "災難",
+            "災難深重",
             "多難"
           ]
         },
         {
           "point": "此登臨：登上這座高樓",
           "keywords": [
+            "登臨",
+            "登樓",
             "登上"
           ]
         }
@@ -828,12 +915,14 @@
       "difficulty": "medium",
       "stem": "語譯以下文句。",
       "sourceText": "遙想公瑾當年，小喬初嫁了，雄姿英發。",
-      "standardTranslation": "遙遙想起當年的周瑜，那時小喬剛剛嫁給他，他英姿勃發，神采飛揚。",
+      "standardTranslation": "遙想當年的周瑜，那時小喬剛剛嫁給他，他英姿勃發，神采飛揚。",
       "scoringPoints": [
         {
           "point": "遙想：遙想",
           "keywords": [
-            "遙遙想起"
+            "遙想",
+            "遙遠地回想",
+            "回想"
           ]
         },
         {
@@ -846,14 +935,17 @@
         {
           "point": "小喬初嫁了：小喬剛剛嫁給他",
           "keywords": [
-            "剛剛"
+            "剛剛",
+            "剛"
           ]
         },
         {
           "point": "雄姿英發：英姿勃發，神采飛揚",
           "keywords": [
             "英姿",
-            "神采"
+            "英武",
+            "神采",
+            "威武"
           ]
         }
       ],
@@ -916,26 +1008,33 @@
           "point": "北通巫峽，南極瀟湘：北面通向巫峽，南面直達瀟湘",
           "keywords": [
             "通向",
-            "直達"
+            "直達",
+            "到達",
+            "抵達"
           ]
         },
         {
           "point": "遷客騷人：被貶謫的官員和詩人",
           "keywords": [
             "貶謫",
+            "降職",
             "詩人"
           ]
         },
         {
           "point": "多會於此：大多在這裏聚會",
           "keywords": [
-            "聚會"
+            "聚會",
+            "聚集",
+            "相會"
           ]
         },
         {
           "point": "得無異乎：難道會沒有不同嗎",
           "keywords": [
-            "不同"
+            "不同",
+            "差異",
+            "區別"
           ]
         }
       ],
@@ -2714,10 +2813,10 @@
       "solutionSteps": [
         "Use the IF function: IF(condition, value_if_true, value_if_false).",
         "The condition compares B2 with the target in E1. E1 must be an absolute reference so that it does not change when the formula is copied.",
-        "Formula: $=\\mathrm{IF}(B2>=\\$E$1,\\text{\"Reached\"},\\text{\"Not reached\"})$."
+        "Formula: $=\\mathrm{IF}(B2>=\\$E\\$1,\\text{\"Reached\"},\\text{\"Not reached\"})$."
       ],
-      "finalAnswer": "$=\\mathrm{IF}(B2>=\\$E$1,\\text{\"Reached\"},\\text{\"Not reached\"})$",
-      "explanation": "The IF function returns one of two values depending on the condition. The absolute reference $\\$E$1$ keeps the target cell fixed when the formula is copied down.",
+      "finalAnswer": "$=\\mathrm{IF}(B2>=\\$E\\$1,\\text{\"Reached\"},\\text{\"Not reached\"})$",
+      "explanation": "The IF function returns one of two values depending on the condition. The absolute reference $\\$E\\$1$ keeps the target cell fixed when the formula is copied down.",
       "source": "Original practice"
     },
     {
@@ -3192,7 +3291,7 @@
       "topicLabel": "Algorithm Design",
       "type": "short",
       "difficulty": "medium",
-      "stem": "Consider the following pseudocode, where A is an array with A[1] = 4, A[2] = 9, A[3] = 2, A[4] = 7 and A[5] = 5.\n\ns ← 0\nfor i from 1 to 5\n    if A[i] > 4 then\n        s ← s + A[i]\n    endif\nendfor\noutput s\n\nWrite down the value of s that is output, and describe what the algorithm does.",
+      "stem": "Consider the following pseudocode, where A is an array with A[1] = 4, A[2] = 9, A[3] = 2, A[4] = 7 and A[5] = 5.\n\n```\ns ← 0\nfor i from 1 to 5\n    if A[i] > 4 then\n        s ← s + A[i]\n    endif\nendfor\noutput s\n```\n\nWrite down the value of s that is output, and describe what the algorithm does.",
       "solutionSteps": [
         "i = 1: A[1] = 4, not greater than 4, s = 0.",
         "i = 2: A[2] = 9 > 4, s = 9.",
@@ -3223,7 +3322,7 @@
             "Use a loop to read each mark and increase the counter if the mark is at least 50.",
             "Output count."
           ],
-          "answer": "input n\ncount ← 0\nfor i from 1 to n\n    input mark\n    if mark >= 50 then\n        count ← count + 1\n    endif\nendfor\noutput count\n",
+          "answer": "```\ninput n\ncount ← 0\nfor i from 1 to n\n    input mark\n    if mark >= 50 then\n        count ← count + 1\n    endif\nendfor\noutput count\n```\n",
           "markingPoints": [
             "Initialises a counter and inputs $n$ (1 mark)",
             "Uses a loop that reads each mark (1 mark)",
@@ -3962,7 +4061,7 @@
       "topicLabel": "Programming",
       "type": "mc",
       "difficulty": "medium",
-      "stem": "An array NUM has NUM[1] = 5, NUM[2] = 3, NUM[3] = 8 and NUM[4] = 1. Consider the following pseudocode:\n\nfor i from 1 to 3\n    if NUM[i] > NUM[i+1] then\n        temp ← NUM[i]\n        NUM[i] ← NUM[i+1]\n        NUM[i+1] ← temp\n    endif\nendfor\n\nWhat are the contents of NUM after the pseudocode is executed?",
+      "stem": "An array NUM has NUM[1] = 5, NUM[2] = 3, NUM[3] = 8 and NUM[4] = 1. Consider the following pseudocode:\n\n```\nfor i from 1 to 3\n    if NUM[i] > NUM[i+1] then\n        temp ← NUM[i]\n        NUM[i] ← NUM[i+1]\n        NUM[i+1] ← temp\n    endif\nendfor\n```\n\nWhat are the contents of NUM after the pseudocode is executed?",
       "options": {
         "A": "3, 5, 1, 8",
         "B": "1, 3, 5, 8",
@@ -4015,7 +4114,7 @@
             "Loop through the array and increase the counter when SCORE[i] > v.",
             "Return the counter."
           ],
-          "answer": "function countHigher(SCORE, n, v)\n    count ← 0\n    for i from 1 to n\n        if SCORE[i] > v then\n            count ← count + 1\n        endif\n    endfor\n    return count\n",
+          "answer": "```\nfunction countHigher(SCORE, n, v)\n    count ← 0\n    for i from 1 to n\n        if SCORE[i] > v then\n            count ← count + 1\n        endif\n    endfor\n    return count\n```\n",
           "markingPoints": [
             "Defines the sub-program with suitable parameters (1 mark)",
             "Uses a loop with a correct condition to count (1 mark)",
@@ -4085,7 +4184,7 @@
         "Read the temperature from the sensor.",
         "Use an if statement to switch the fan on or off."
       ],
-      "finalAnswer": "while true\n    read temp from the temperature sensor\n    if temp > 28 then\n        switch the fan on\n    else\n        switch the fan off\n    endif\nendwhile\n",
+      "finalAnswer": "```\nwhile true\n    read temp from the temperature sensor\n    if temp > 28 then\n        switch the fan on\n    else\n        switch the fan off\n    endif\nendwhile\n```\n",
       "explanation": "The program continuously reads the sensor and controls the fan according to the threshold of $28^{\\circ}\\mathrm{C}$.",
       "source": "Original practice"
     },

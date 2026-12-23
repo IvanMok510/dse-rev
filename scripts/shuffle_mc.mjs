@@ -86,9 +86,12 @@ function skipReason(q) {
 
 function replaceLetterRefs(text, mapping) {
   if (!text) return text;
-  return String(text).replace(/\b([Oo]ption|[Cc]hoice|[Aa]nswer is|[Aa]nswer)\s*([A-D])\b/g, (all, label, letter) => {
-    return label + " " + mapping[letter];
-  }).replace(/\bSo the answer is ([A-D])\b/g, (_, letter) => "So the answer is " + mapping[letter]);
+  return String(text)
+    .replace(/\bSo the answer is ([A-D])\b/g, (_, letter) => "So the answer is " + mapping[letter])
+    .replace(/\b([Oo]ption|[Cc]hoice)\s*([A-D])\b/g, (all, label, letter) => label + " " + mapping[letter])
+    .replace(/答案為\s*([A-D])/g, (_, letter) => "答案為 " + mapping[letter])
+    .replace(/答案是\s*([A-D])/g, (_, letter) => "答案是 " + mapping[letter])
+    .replace(/選項\s*([A-D])/g, (_, letter) => "選項 " + mapping[letter]);
 }
 
 function applyShuffle(q, targetLetter) {

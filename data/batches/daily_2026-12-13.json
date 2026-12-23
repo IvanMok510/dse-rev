@@ -17,19 +17,25 @@
           "point": "成人之美：成全別人的好事",
           "keywords": [
             "成全",
-            "好事"
+            "促成",
+            "好事",
+            "美事"
           ]
         },
         {
           "point": "不成人之惡：不成全別人的壞事",
           "keywords": [
-            "壞事"
+            "壞事",
+            "惡事",
+            "惡行"
           ]
         },
         {
           "point": "反是：與此相反",
           "keywords": [
-            "相反"
+            "相反",
+            "與此反",
+            "反過來"
           ]
         }
       ],
@@ -95,26 +101,36 @@
         {
           "point": "由是：由此看來",
           "keywords": [
-            "由此"
+            "由此",
+            "從這裏",
+            "這樣看來"
           ]
         },
         {
           "point": "則生而有不用也：可以保全生命卻不採用",
           "keywords": [
             "保全生命",
-            "不採用"
+            "活命",
+            "生存",
+            "不採用",
+            "不用"
           ]
         },
         {
           "point": "辟：通「避」，避開",
           "keywords": [
-            "避開"
+            "避開",
+            "躲避",
+            "避免",
+            "避"
           ]
         },
         {
           "point": "有不為也：卻不去做",
           "keywords": [
-            "不去做"
+            "不去做",
+            "不做",
+            "不為"
           ]
         }
       ],
@@ -180,13 +196,17 @@
         {
           "point": "善為：擅長製造",
           "keywords": [
-            "擅長"
+            "擅長",
+            "善於",
+            "會"
           ]
         },
         {
           "point": "不龜手：使手不凍裂。龜，通「皸」",
           "keywords": [
-            "不凍裂"
+            "不凍裂",
+            "不皸裂",
+            "不裂"
           ]
         },
         {
@@ -200,7 +220,8 @@
         {
           "point": "洴澼絖：漂洗棉絮",
           "keywords": [
-            "漂洗"
+            "漂洗",
+            "漂絮"
           ]
         }
       ],
@@ -267,13 +288,16 @@
           "point": "積土成山：積土成為高山",
           "keywords": [
             "積土",
-            "高山"
+            "高山",
+            "山"
           ]
         },
         {
           "point": "淵：深淵",
           "keywords": [
-            "深淵"
+            "深淵",
+            "深潭",
+            "淵"
           ]
         },
         {
@@ -281,20 +305,24 @@
           "keywords": [
             "積累善",
             "善行",
-            "品德"
+            "品德",
+            "道德"
           ]
         },
         {
           "point": "神明自得：智慧自然獲得",
           "keywords": [
-            "智慧"
+            "智慧",
+            "自然獲得",
+            "自然得到"
           ]
         },
         {
           "point": "聖心備焉：聖人的心境具備了",
           "keywords": [
             "聖人",
-            "具備"
+            "具備",
+            "完備"
           ]
         }
       ],
@@ -373,16 +401,17 @@
         {
           "point": "傳以示美人及左右：把璧傳給妃嬪和左右侍從觀看",
           "keywords": [
+            "傳給",
+            "傳遞",
             "妃嬪",
             "侍從",
-            "左右侍從"
+            "左右"
           ]
         },
         {
           "point": "左右皆呼萬歲：左右的人都高呼萬歲",
           "keywords": [
-            "高呼萬歲",
-            "都高呼"
+            "高呼萬歲"
           ]
         }
       ],
@@ -449,25 +478,34 @@
           "point": "臨崩寄臣以大事：臨終時把大事託付給我",
           "keywords": [
             "臨終",
-            "託付"
+            "臨死",
+            "託付",
+            "交託",
+            "交付"
           ]
         },
         {
           "point": "夙夜：早晚、日夜",
           "keywords": [
-            "早晚"
+            "早晚",
+            "日夜",
+            "朝夕"
           ]
         },
         {
           "point": "不效：沒有成效",
           "keywords": [
-            "成效"
+            "成效",
+            "效果",
+            "成功"
           ]
         },
         {
           "point": "先帝之明：先帝的知人之明",
           "keywords": [
-            "知人之明"
+            "知人之明",
+            "明察",
+            "英明"
           ]
         }
       ],
@@ -533,32 +571,44 @@
         {
           "point": "出人：超出一般人",
           "keywords": [
-            "超出"
+            "超出",
+            "超過",
+            "高於"
           ]
         },
         {
           "point": "猶且：尚且",
           "keywords": [
-            "尚且"
+            "尚且",
+            "仍然",
+            "還"
           ]
         },
         {
           "point": "從師而問：跟從老師請教",
           "keywords": [
             "跟從老師",
+            "跟隨老師",
+            "拜師",
             "請教"
           ]
         },
         {
           "point": "下聖人：比聖人低下",
           "keywords": [
-            "低下"
+            "低下",
+            "低於",
+            "不如",
+            "差"
           ]
         },
         {
           "point": "恥學於師：以向老師學習為恥",
           "keywords": [
-            "為恥"
+            "為恥",
+            "羞恥",
+            "恥於",
+            "感到羞"
           ]
         }
       ],
@@ -624,13 +674,18 @@
         {
           "point": "緣：沿着",
           "keywords": [
-            "沿着"
+            "沿着",
+            "順著",
+            "沿"
           ]
         },
         {
           "point": "斫榛莽：砍去雜亂的樹叢",
           "keywords": [
-            "樹叢"
+            "砍",
+            "樹叢",
+            "草木",
+            "灌木"
           ]
         },
         {
@@ -642,7 +697,10 @@
         {
           "point": "窮山之高而止：一直走到山頂才停",
           "keywords": [
-            "山頂"
+            "山頂",
+            "最高處",
+            "山的高處",
+            "停"
           ]
         }
       ],
@@ -708,28 +766,36 @@
         {
           "point": "且：況且",
           "keywords": [
-            "況且"
+            "況且",
+            "而且",
+            "再說"
           ]
         },
         {
           "point": "革滅殆盡：幾乎消滅乾淨",
           "keywords": [
             "幾乎",
-            "消滅"
+            "差不多",
+            "消滅",
+            "滅"
           ]
         },
         {
           "point": "智力孤危：智謀和力量孤立危殆",
           "keywords": [
             "孤立",
-            "危殆"
+            "危殆",
+            "危急",
+            "孤單"
           ]
         },
         {
           "point": "誠不得已：實在是不得已",
           "keywords": [
             "實在",
-            "不得已"
+            "確實",
+            "不得已",
+            "無可奈何"
           ]
         }
       ],
@@ -790,38 +856,43 @@
       "difficulty": "easy",
       "stem": "語譯以下詩句。",
       "sourceText": "可憐後主還祠廟，日暮聊為梁甫吟。",
-      "standardTranslation": "可歎像劉禪那樣的亡國之君，竟然還有祠廟受人祭祀；日暮時分，我姑且像諸葛亮那樣吟詠《梁甫吟》這首古詩。",
+      "standardTranslation": "可歎像劉禪那樣的亡國之君，竟然還有祠廟受人祭祀；日暮時分，我姑且像諸葛亮那樣吟詠《梁甫吟》。",
       "scoringPoints": [
         {
           "point": "可憐：可歎",
           "keywords": [
-            "可歎"
+            "可歎",
+            "可嘆",
+            "可惜"
           ]
         },
         {
           "point": "後主：蜀漢後主劉禪",
           "keywords": [
-            "劉禪"
+            "劉禪",
+            "後主"
           ]
         },
         {
           "point": "還祠廟：還有祠廟受人祭祀",
           "keywords": [
             "祠廟",
-            "祭祀"
+            "祭祀",
+            "廟"
           ]
         },
         {
           "point": "聊：姑且",
           "keywords": [
-            "姑且"
+            "姑且",
+            "暫且"
           ]
         },
         {
           "point": "梁甫吟：古樂府篇名，諸葛亮好為《梁甫吟》",
           "keywords": [
-            "這首古詩",
-            "吟詠"
+            "梁甫吟",
+            "梁父吟"
           ]
         }
       ],
@@ -882,25 +953,30 @@
       "difficulty": "medium",
       "stem": "語譯以下詞句。",
       "sourceText": "滿地黃花堆積，憔悴損，如今有誰堪摘？",
-      "standardTranslation": "滿地都是堆積的菊花，它們已經十分枯萎憔悴，如今還有哪一朵值得摘取呢？",
+      "standardTranslation": "滿地都是堆積的菊花，它們已經十分憔悴，如今還有哪一朵值得摘取呢？",
       "scoringPoints": [
         {
           "point": "黃花：菊花",
           "keywords": [
-            "菊花"
+            "菊花",
+            "黃花"
           ]
         },
         {
           "point": "憔悴損：十分憔悴",
           "keywords": [
-            "十分枯萎",
-            "枯萎憔悴"
+            "憔悴",
+            "枯萎",
+            "凋零"
           ]
         },
         {
           "point": "有誰堪摘：有哪一朵值得摘取",
           "keywords": [
-            "值得"
+            "值得",
+            "可以摘",
+            "堪摘",
+            "摘"
           ]
         }
       ],
@@ -966,14 +1042,17 @@
         {
           "point": "乃：於是",
           "keywords": [
-            "於是"
+            "於是",
+            "就"
           ]
         },
         {
           "point": "增其舊制：擴大它原有的規模",
           "keywords": [
             "擴大",
+            "增加",
             "原有",
+            "舊有",
             "規模"
           ]
         },
@@ -981,13 +1060,16 @@
           "point": "唐賢：唐代名人",
           "keywords": [
             "唐代",
-            "名人"
+            "名人",
+            "賢人"
           ]
         },
         {
           "point": "屬：通「囑」，囑咐",
           "keywords": [
-            "囑咐"
+            "囑咐",
+            "囑託",
+            "叮囑"
           ]
         }
       ],
@@ -2863,7 +2945,7 @@
       "topicLabel": "Algorithm Design",
       "type": "mc",
       "difficulty": "medium",
-      "stem": "Consider the following pseudocode:\n\nx ← 3\ny ← 0\nwhile x < 20\n    y ← y + x\n    x ← x + 4\nOutput y\n\nWhat is the output?",
+      "stem": "Consider the following pseudocode:\n\n```\nx ← 3\ny ← 0\nwhile x < 20\n    y ← y + x\n    x ← x + 4\nOutput y\n```\n\nWhat is the output?",
       "options": {
         "D": "55",
         "A": "36",
@@ -2896,7 +2978,7 @@
         "Repeat n times: input a mark, and if the mark is at least 50, increase pass by 1.",
         "Output pass."
       ],
-      "finalAnswer": "Input n\npass ← 0\nfor i ← 1 to n\n    Input mark\n    if mark >= 50 then\n        pass ← pass + 1\nOutput pass",
+      "finalAnswer": "```\nInput n\npass ← 0\nfor i ← 1 to n\n    Input mark\n    if mark >= 50 then\n        pass ← pass + 1\nOutput pass\n```",
       "explanation": "The algorithm uses a counter that starts at 0 and is increased each time an input mark is at least 50. After all n marks are processed, the counter is output.",
       "source": "Original practice"
     },
@@ -2933,7 +3015,7 @@
       "solutionSteps": [
         "score[0] = 72, score[1] = 58, score[2] = 91. So score[2] is 91.",
         "Use a variable total starting at 0 and add each item in a loop.",
-        "total ← 0\nfor i ← 0 to 4\n    total ← total + score[i]"
+        "```\ntotal ← 0\nfor i ← 0 to 4\n    total ← total + score[i]\n```"
       ],
       "finalAnswer": "score[2] = 91. Pseudocode: total ← 0; for i ← 0 to 4 do total ← total + score[i].",
       "explanation": "With indices starting at 0, index 2 refers to the third item, 91. A loop that adds each item to a running total finds the sum, which is 370.",
@@ -2969,7 +3051,7 @@
       "topicLabel": "Program Testing and Debugging",
       "type": "short",
       "difficulty": "medium",
-      "stem": "The following pseudocode is intended to count how many of the numbers from 1 to n are divisible by 3:\n\ncount ← 0\ni ← 1\nwhile i < n\n    if i mod 3 = 0 then\n        count ← count + 1\n    i ← i + 1\nOutput count\n\nWhen n = 9, the output is 2, but the correct answer is 3. Identify the logic error and write the corrected line.",
+      "stem": "The following pseudocode is intended to count how many of the numbers from 1 to n are divisible by 3:\n\n```\ncount ← 0\ni ← 1\nwhile i < n\n    if i mod 3 = 0 then\n        count ← count + 1\n    i ← i + 1\nOutput count\n```\n\nWhen n = 9, the output is 2, but the correct answer is 3. Identify the logic error and write the corrected line.",
       "solutionSteps": [
         "For n = 9, the numbers divisible by 3 are 3, 6 and 9.",
         "The condition i < n stops the loop before i = 9 is checked, so 9 is not counted.",
@@ -3101,7 +3183,7 @@
       "topicLabel": "Program Testing and Debugging",
       "type": "long",
       "difficulty": "hard",
-      "stem": "A program calculates the delivery fee for an online order. The fee is \\$0 if the order amount is \\$300 or more, \\$20 if the order amount is at least \\$100 but less than \\$300, and \\$40 otherwise. The following pseudocode is written for this task:\n\nInput amount\nif amount > 300 then\n    fee ← 0\nelse if amount > 100 then\n    fee ← 20\nelse\n    fee ← 40\nOutput fee",
+      "stem": "A program calculates the delivery fee for an online order. The fee is \\$0 if the order amount is \\$300 or more, \\$20 if the order amount is at least \\$100 but less than \\$300, and \\$40 otherwise. The following pseudocode is written for this task:\n\n```\nInput amount\nif amount > 300 then\n    fee ← 0\nelse if amount > 100 then\n    fee ← 20\nelse\n    fee ← 40\nOutput fee\n```",
       "parts": [
         {
           "label": "a",

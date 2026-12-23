@@ -17,26 +17,36 @@
           "point": "君子不憂不懼：君子不憂愁，不恐懼",
           "keywords": [
             "不憂愁",
-            "不恐懼"
+            "不憂慮",
+            "不恐懼",
+            "不害怕"
           ]
         },
         {
           "point": "斯謂之君子已乎：這樣就可以稱為君子了嗎（疑問語氣）",
           "keywords": [
-            "就可以稱為君子"
+            "就可以稱為君子",
+            "就叫做君子",
+            "就是君子",
+            "可稱為君子"
           ]
         },
         {
           "point": "內省不疚：自我反省而問心無愧",
           "keywords": [
-            "問心無愧"
+            "問心無愧",
+            "沒有愧疚",
+            "沒有內疚",
+            "無所愧疚"
           ]
         },
         {
           "point": "夫何憂何懼：還有甚麼可憂可懼",
           "keywords": [
             "還有甚麼可憂",
-            "有甚麼可憂"
+            "有甚麼可憂",
+            "何憂何懼",
+            "有甚麼值得憂"
           ]
         }
       ],
@@ -100,19 +110,29 @@
         {
           "point": "是故：所以",
           "keywords": [
-            "所以"
+            "所以",
+            "因此",
+            "由此可見"
           ]
         },
         {
           "point": "所欲有甚於生者：所想要的有比生命更重要的",
           "keywords": [
-            "比生命更重要"
+            "比生命更重要",
+            "比生命更值得",
+            "比生命更寶貴",
+            "超過生命",
+            "甚於生命"
           ]
         },
         {
           "point": "所惡有甚於死者：所厭惡的有比死亡更厲害的",
           "keywords": [
-            "比死亡更厲害"
+            "比死亡更厲害",
+            "比死亡更可怕",
+            "比死亡更厭惡",
+            "超過死亡",
+            "甚於死亡"
           ]
         }
       ],
@@ -177,21 +197,29 @@
           "point": "聚族而謀：聚集族人商量",
           "keywords": [
             "聚集族人",
-            "族人商量"
+            "聚集家人",
+            "召集族人",
+            "族人商量",
+            "家人商量"
           ]
         },
         {
           "point": "世世為洴澼絖，不過數金：世世代代漂洗棉絮，所得不過幾金",
           "keywords": [
             "漂洗棉絮",
-            "幾金"
+            "漂洗絲絮",
+            "漂絮",
+            "幾金",
+            "數金"
           ]
         },
         {
           "point": "今一朝而鬻技百金：現在一下子賣出技藝，可得百金",
           "keywords": [
             "一下子",
+            "一旦",
             "賣出",
+            "出售",
             "百金"
           ]
         },
@@ -199,6 +227,7 @@
           "point": "請與之：就賣給他吧",
           "keywords": [
             "賣給他",
+            "賣給客人",
             "給他吧"
           ]
         }
@@ -262,15 +291,20 @@
         {
           "point": "木直中繩：木材挺直，合乎墨線",
           "keywords": [
-            "合乎墨線"
+            "合乎墨線",
+            "符合墨線",
+            "合於墨線"
           ]
         },
         {
           "point": "輮以為輪，其曲中規：用火烘烤彎成車輪，彎度合乎圓規",
           "keywords": [
             "烘烤",
+            "烘彎",
             "彎成車輪",
-            "合乎圓規"
+            "做成車輪",
+            "合乎圓規",
+            "符合圓規"
           ]
         },
         {
@@ -278,13 +312,18 @@
           "keywords": [
             "枯乾",
             "曝曬",
-            "不會再挺直"
+            "不會再挺直",
+            "不再挺直",
+            "不會再變直"
           ]
         },
         {
           "point": "輮使之然也：這是烘烤使它變成這樣的",
           "keywords": [
-            "使它變成這樣"
+            "使它變成這樣",
+            "使它這樣",
+            "使之如此",
+            "造成的"
           ]
         }
       ],
@@ -348,23 +387,34 @@
           "point": "舍人相與諫曰：門客一起勸諫",
           "keywords": [
             "門客",
+            "舍人",
             "一起",
-            "勸諫"
+            "共同",
+            "勸諫",
+            "勸"
           ]
         },
         {
           "point": "去親戚而事君：離開親人來侍奉您",
           "keywords": [
             "離開親人",
-            "侍奉您"
+            "離開親屬",
+            "離開親戚",
+            "侍奉您",
+            "侍奉你",
+            "事奉您"
           ]
         },
         {
           "point": "徒慕君之高義：只是仰慕您崇高的道義",
           "keywords": [
             "只是",
+            "只因",
             "仰慕",
-            "崇高的道義"
+            "敬慕",
+            "崇高的道義",
+            "高尚的道義",
+            "高尚的品德"
           ]
         }
       ],
@@ -428,27 +478,37 @@
           "point": "親賢臣，遠小人：親近賢臣，疏遠小人",
           "keywords": [
             "親近賢臣",
-            "疏遠小人"
+            "親近賢能",
+            "疏遠小人",
+            "遠離小人"
           ]
         },
         {
           "point": "此先漢所以興隆也：這是前漢興盛的原因",
           "keywords": [
             "前漢",
-            "興盛"
+            "西漢",
+            "興盛",
+            "興隆"
           ]
         },
         {
           "point": "此後漢所以傾頹也：這是後漢衰敗的原因",
           "keywords": [
             "後漢",
-            "衰敗"
+            "東漢",
+            "衰敗",
+            "衰落",
+            "衰亡",
+            "傾頹"
           ]
         },
         {
           "point": "所以：……的原因",
           "keywords": [
-            "原因"
+            "原因",
+            "緣故",
+            "所以"
           ]
         }
       ],
@@ -512,13 +572,18 @@
           "point": "百工之人：各種工匠",
           "keywords": [
             "各種工匠",
-            "工匠"
+            "各類工匠",
+            "工匠",
+            "手工業者"
           ]
         },
         {
           "point": "君子不齒：君子不屑與他們同列",
           "keywords": [
             "不屑",
+            "看不起",
+            "不願與",
+            "不與之同列",
             "同列"
           ]
         },
@@ -526,13 +591,16 @@
           "point": "今其智乃反不能及：現在君子的智慧反而比不上他們",
           "keywords": [
             "反而",
-            "比不上"
+            "比不上",
+            "趕不上",
+            "不及"
           ]
         },
         {
           "point": "其可怪也歟：這難道不值得奇怪嗎",
           "keywords": [
             "奇怪",
+            "可怪",
             "值得奇怪"
           ]
         }
@@ -604,14 +672,21 @@
         {
           "point": "望西山：望見西山",
           "keywords": [
-            "望見西山"
+            "望見西山",
+            "遠望西山",
+            "看見西山",
+            "眺望西山"
           ]
         },
         {
           "point": "始指異之：才指點着它，覺得它奇特",
           "keywords": [
+            "才",
             "指點",
-            "奇特"
+            "奇特",
+            "奇異",
+            "與眾不同",
+            "特別"
           ]
         }
       ],
@@ -674,27 +749,39 @@
         {
           "point": "未嘗賂秦：未曾賄賂秦國",
           "keywords": [
-            "未曾賄賂"
+            "未曾賄賂",
+            "沒有賄賂",
+            "不曾賄賂",
+            "未嘗賄賂"
           ]
         },
         {
           "point": "終繼五國遷滅：最終隨着五國滅亡",
           "keywords": [
             "隨着五國",
+            "跟着五國",
+            "接著五國",
+            "接著五國滅亡",
             "滅亡"
           ]
         },
         {
           "point": "何哉：為甚麼呢",
           "keywords": [
-            "為甚麼"
+            "為甚麼",
+            "為什麼",
+            "何故"
           ]
         },
         {
           "point": "與嬴而不助五國：親近秦國而不幫助五國",
           "keywords": [
             "親近秦國",
-            "不幫助五國"
+            "親附秦國",
+            "結交秦國",
+            "依附秦國",
+            "不幫助五國",
+            "不援助五國"
           ]
         }
       ],
@@ -761,6 +848,7 @@
             "錦江",
             "春色",
             "天地之間",
+            "天地間",
             "從天地"
           ]
         },
@@ -840,13 +928,17 @@
           "point": "故國神遊：神遊於舊日的戰場",
           "keywords": [
             "神遊",
-            "舊日的戰場"
+            "舊日的戰場",
+            "昔日的戰場",
+            "舊地",
+            "赤壁"
           ]
         },
         {
           "point": "多情應笑我：應該笑自己太多情",
           "keywords": [
             "笑自己",
+            "自笑",
             "太多情",
             "多情善感"
           ]
@@ -855,7 +947,10 @@
           "point": "早生華髮：過早長出花白的頭髮",
           "keywords": [
             "過早",
-            "花白的頭髮"
+            "早早",
+            "花白的頭髮",
+            "白髮",
+            "華髮"
           ]
         }
       ],
@@ -919,28 +1014,40 @@
           "point": "去國懷鄉：離開國都、懷念家鄉",
           "keywords": [
             "離開國都",
-            "懷念家鄉"
+            "離開京城",
+            "離開京師",
+            "懷念家鄉",
+            "思念家鄉",
+            "懷鄉"
           ]
         },
         {
           "point": "憂讒畏譏：擔心別人說壞話，害怕別人譏諷",
           "keywords": [
+            "讒言",
+            "讒害",
             "說壞話",
-            "譏諷"
+            "譏諷",
+            "譏笑"
           ]
         },
         {
           "point": "滿目蕭然：滿眼蕭條的景象",
           "keywords": [
             "滿眼",
-            "蕭條"
+            "蕭條",
+            "蕭瑟",
+            "淒涼"
           ]
         },
         {
           "point": "感極而悲者矣：感慨到極點而悲傷",
           "keywords": [
             "感慨到極點",
-            "悲傷"
+            "感慨萬分",
+            "感傷到極點",
+            "悲傷",
+            "悲哀"
           ]
         }
       ],
@@ -2283,7 +2390,7 @@
       "solutionSteps": [
         "COUNTIF counts the cells in a range that satisfy a given condition.",
         "COUNT counts numeric cells, SUMIF adds values that satisfy a condition, and AVERAGE finds the mean.",
-        "So the answer is B."
+        "So the answer is C."
       ],
       "explanation": "$\\texttt{=COUNTIF(B2:B31,\">80\")}$ counts how many cells in B2:B31 contain a value greater than $80$."
     },
@@ -2322,7 +2429,7 @@
       "solutionSteps": [
         "The program counter stores the address of the next instruction to be fetched.",
         "The instruction register holds the current instruction, and the accumulator holds intermediate results of the ALU.",
-        "So the answer is B."
+        "So the answer is A."
       ],
       "explanation": "The program counter (PC) holds the memory address of the next instruction to be fetched. The instruction register holds the instruction currently being decoded.",
       "source": "Original practice"
@@ -2416,7 +2523,7 @@
       "solutionSteps": [
         "When parts of files are scattered on a disk, the disk is fragmented.",
         "A disk defragmenter rearranges the parts of files so that each file is stored in contiguous areas, which can speed up access.",
-        "So the answer is B."
+        "So the answer is A."
       ],
       "explanation": "A disk defragmenter reorganises fragmented files so that the parts of each file are stored together, which can improve access speed.",
       "source": "Original practice"
@@ -2510,7 +2617,7 @@
       "solutionSteps": [
         "A switch learns the addresses of connected devices and forwards data only to the intended destination.",
         "A hub broadcasts incoming data to all connected devices.",
-        "So the answer is B."
+        "So the answer is C."
       ],
       "explanation": "A switch forwards data only to the destination device, reducing unnecessary traffic and collisions, whereas a hub broadcasts data to all ports.",
       "source": "Original practice"
@@ -2551,7 +2658,7 @@
       "solutionSteps": [
         "Streaming delivers media continuously so that it can be played while it is being received.",
         "The other options are not methods of delivering live media.",
-        "So the answer is A."
+        "So the answer is B."
       ],
       "explanation": "Streaming allows audio or video to be played as it is received, without downloading the whole file first."
     },
@@ -2739,7 +2846,7 @@
       "solutionSteps": [
         "Ransomware encrypts or locks a victim's files or system and demands payment for restoring access.",
         "Adware displays unwanted advertisements.",
-        "So the answer is C."
+        "So the answer is D."
       ],
       "explanation": "Malware that encrypts files and demands payment for the decryption key is ransomware."
     },
@@ -2917,7 +3024,7 @@
       "topicLabel": "Algorithm Design",
       "type": "mc",
       "difficulty": "medium",
-      "stem": "Consider the following pseudocode.\n\nx ← 3\ny ← 0\nwhile x < 10\n    y ← y + x\n    x ← x + 2\nendwhile\noutput y\n\nThe value of y output is",
+      "stem": "Consider the following pseudocode.\n\n```\nx ← 3\ny ← 0\nwhile x < 10\n    y ← y + x\n    x ← x + 2\nendwhile\noutput y\n```\n\nThe value of y output is",
       "options": {
         "A": "$15$",
         "B": "$18$",
@@ -2949,7 +3056,7 @@
         "Output max.",
         "Trace: max = 55; 78 > 55, max = 78; 62 < 78; 91 > 78, max = 91; 47 < 91; 84 < 91. Output 91."
       ],
-      "finalAnswer": "max ← MARK[1]\nfor i from 2 to 6\n    if MARK[i] > max then\n        max ← MARK[i]\n    endif\nendfor\noutput max\n\nThe output is $91$.",
+      "finalAnswer": "```\nmax ← MARK[1]\nfor i from 2 to 6\n    if MARK[i] > max then\n        max ← MARK[i]\n    endif\nendfor\noutput max\n```\n\nThe output is $91$.",
       "explanation": "The algorithm starts with the first mark as the current maximum and replaces it whenever a larger mark is found. The highest mark is $91$.",
       "source": "Original practice"
     },
@@ -2971,7 +3078,7 @@
             "Loop through the array and increase the counter when TEMP[i] > 33.",
             "Output the counter."
           ],
-          "answer": "count ← 0\nfor i from 1 to n\n    if TEMP[i] > 33 then\n        count ← count + 1\n    endif\nendfor\noutput count",
+          "answer": "```\ncount ← 0\nfor i from 1 to n\n    if TEMP[i] > 33 then\n        count ← count + 1\n    endif\nendfor\noutput count\n```",
           "markingPoints": [
             "Initialises the counter to 0 and uses a loop over all n elements (1 mark)",
             "Uses the condition TEMP[i] > 33 to increase the counter (1 mark)",
@@ -2999,7 +3106,7 @@
             "Keep a total of the temperatures above 33 as well as the count.",
             "After the loop, divide the total by the count, checking that the count is not zero."
           ],
-          "answer": "Add a variable total, initialised to 0, and add TEMP[i] to total whenever TEMP[i] > 33. After the loop, if count > 0, output total / count; otherwise output a message that there were no such days.\n\ncount ← 0\ntotal ← 0\nfor i from 1 to n\n    if TEMP[i] > 33 then\n        count ← count + 1\n        total ← total + TEMP[i]\n    endif\nendfor\nif count > 0 then\n    output total / count\nelse\n    output \"No such days\"\nendif",
+          "answer": "Add a variable total, initialised to 0, and add TEMP[i] to total whenever TEMP[i] > 33. After the loop, if count > 0, output total / count; otherwise output a message that there were no such days.\n\n```\ncount ← 0\ntotal ← 0\nfor i from 1 to n\n    if TEMP[i] > 33 then\n        count ← count + 1\n        total ← total + TEMP[i]\n    endif\nendfor\nif count > 0 then\n    output total / count\nelse\n    output \"No such days\"\nendif\n```",
           "markingPoints": [
             "Accumulates the total of temperatures above 33 (1 mark)",
             "Divides the total by the count, with a check to avoid division by zero (1 mark)"
@@ -3162,7 +3269,7 @@
       "solutionSteps": [
         "Virtual reality places the user in a computer-generated environment, often through a headset.",
         "The other options do not create an immersive simulated environment.",
-        "So the answer is C."
+        "So the answer is D."
       ],
       "explanation": "Virtual reality creates an immersive computer-generated environment, which is useful for practising dangerous tasks safely."
     },
@@ -3440,7 +3547,7 @@
         "ClassID uniquely identifies each class, so it is the primary key of CLASS.",
         "CLASS.TeacherID refers to the primary key TEACHER.TeacherID to link each class to its teacher.",
         "A class teacher may teach more than one class, so TeacherID can repeat in CLASS.",
-        "So the answer is C."
+        "So the answer is D."
       ],
       "explanation": "CLASS.TeacherID links each class record to a record in TEACHER, so it is a foreign key in CLASS referring to TEACHER.",
       "source": "Original practice"
@@ -3536,7 +3643,7 @@
         "SELECT Name chooses the Name field.",
         "WHERE Age > 15 filters the records.",
         "ORDER BY Name sorts by name in ascending order by default.",
-        "So the answer is A."
+        "So the answer is B."
       ],
       "explanation": "Option B selects names, filters by Age > 15 and sorts by name. Option C puts WHERE after ORDER BY, which is invalid, and option A sorts by age.",
       "source": "Original practice"
@@ -3670,7 +3777,7 @@
       "solutionSteps": [
         "A static IP address does not change, so the server can always be found at the same address.",
         "A dynamic IP address may change, and a MAC address or subnet mask is not used to locate a server over the Internet.",
-        "So the answer is C."
+        "So the answer is D."
       ],
       "explanation": "A static IP address remains fixed, so users can always reach the server at the same address. A dynamic IP address may change over time.",
       "source": "Original practice"
@@ -3847,7 +3954,7 @@
       "topicLabel": "Programming",
       "type": "mc",
       "difficulty": "medium",
-      "stem": "Consider the following pseudocode.\n\nA ← [4, 7, 2, 9, 5]\ns ← 0\nfor i from 1 to 5\n    if A[i] mod 2 = 0 then\n        s ← s + A[i]\n    endif\nendfor\noutput s\n\nThe value of s output is",
+      "stem": "Consider the following pseudocode.\n\n```\nA ← [4, 7, 2, 9, 5]\ns ← 0\nfor i from 1 to 5\n    if A[i] mod 2 = 0 then\n        s ← s + A[i]\n    endif\nendfor\noutput s\n```\n\nThe value of s output is",
       "options": {
         "A": "$6$",
         "B": "$11$",
@@ -3870,7 +3977,7 @@
       "topicLabel": "Programming",
       "type": "short",
       "difficulty": "medium",
-      "stem": "A two-dimensional array GRID has 2 rows and 3 columns:\n\nGRID[1,1] = 3, GRID[1,2] = 8, GRID[1,3] = 1\nGRID[2,1] = 6, GRID[2,2] = 4, GRID[2,3] = 7\n\nConsider the following pseudocode.\n\nt ← 0\nfor r from 1 to 2\n    for c from 1 to 3\n        if GRID[r,c] > 4 then\n            t ← t + GRID[r,c]\n        endif\n    endfor\nendfor\noutput t\n\nWrite down the value of t output, and describe what the pseudocode does.",
+      "stem": "A two-dimensional array GRID has 2 rows and 3 columns:\n\nGRID[1,1] = 3, GRID[1,2] = 8, GRID[1,3] = 1\nGRID[2,1] = 6, GRID[2,2] = 4, GRID[2,3] = 7\n\nConsider the following pseudocode.\n\n```\nt ← 0\nfor r from 1 to 2\n    for c from 1 to 3\n        if GRID[r,c] > 4 then\n            t ← t + GRID[r,c]\n        endif\n    endfor\nendfor\noutput t\n```\n\nWrite down the value of t output, and describe what the pseudocode does.",
       "solutionSteps": [
         "Elements greater than 4: GRID[1,2] = 8, GRID[2,1] = 6 and GRID[2,3] = 7.",
         "t = 8 + 6 + 7 = 21.",
@@ -3898,7 +4005,7 @@
             "Compare each remaining member's points with the current highest.",
             "Output the name of the member with the highest points."
           ],
-          "answer": "pos ← 1\nfor i from 2 to n\n    if POINT[i] > POINT[pos] then\n        pos ← i\n    endif\nendfor\noutput NAME[pos]",
+          "answer": "```\npos ← 1\nfor i from 2 to n\n    if POINT[i] > POINT[pos] then\n        pos ← i\n    endif\nendfor\noutput NAME[pos]\n```",
           "markingPoints": [
             "Initialises the position of the highest points and loops through the arrays (1 mark)",
             "Updates the position when a higher value in POINT is found (1 mark)",
@@ -3954,7 +4061,7 @@
       "solutionSteps": [
         "The sensor collects temperature data and sends them to the microcontroller.",
         "Devices that provide data to a system are input devices.",
-        "So the answer is B."
+        "So the answer is C."
       ],
       "explanation": "A sensor collects data from the environment and sends it to the processor, so it is an input device. The fan is an output device.",
       "source": "Original practice"
@@ -4007,7 +4114,7 @@
             "Both conditions must be true.",
             "Use AND."
           ],
-          "answer": "if (it is dark) AND (motion is detected) then\n    switch on the street light\nendif\n\nFor example: if lightLevel < threshold AND motionDetected = true then ...",
+          "answer": "if (it is dark) AND (motion is detected) then\n```\n    switch on the street light\nendif\n\nFor example: if lightLevel < threshold AND motionDetected = true then ...\n```",
           "markingPoints": [
             "Includes the condition that it is dark (1 mark)",
             "Combines it with motion detected using AND (1 mark)"

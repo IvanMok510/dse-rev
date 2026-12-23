@@ -17,21 +17,26 @@
           "point": "造次：倉卒匆忙",
           "keywords": [
             "倉卒",
-            "匆忙"
+            "匆忙",
+            "急忙"
           ]
         },
         {
           "point": "顛沛：顛沛流離、困頓挫折",
           "keywords": [
             "顛沛",
-            "流離"
+            "流離",
+            "困頓",
+            "挫折"
           ]
         },
         {
           "point": "必於是：必定依循仁、與仁同在",
           "keywords": [
             "必定",
-            "依循仁"
+            "依循仁",
+            "與仁同在",
+            "不離開仁"
           ]
         }
       ],
@@ -96,21 +101,25 @@
           "point": "簞：竹筐；豆：古代盛食物的木碗",
           "keywords": [
             "竹筐",
-            "木碗"
+            "筐",
+            "木碗",
+            "碗"
           ]
         },
         {
           "point": "得之則生：得到了就能生存",
           "keywords": [
             "得到",
-            "生存"
+            "生存",
+            "活"
           ]
         },
         {
           "point": "弗得則死：得不到就會死亡",
           "keywords": [
             "得不到",
-            "死亡"
+            "死亡",
+            "死"
           ]
         }
       ],
@@ -175,13 +184,15 @@
           "point": "夭：夭折，指被砍伐",
           "keywords": [
             "夭折",
-            "砍伐"
+            "砍伐",
+            "砍"
           ]
         },
         {
           "point": "斤斧：斧頭",
           "keywords": [
-            "斧頭"
+            "斧頭",
+            "斧"
           ]
         },
         {
@@ -252,19 +263,25 @@
         {
           "point": "槁暴：曬乾",
           "keywords": [
-            "曬乾"
+            "曬乾",
+            "晒乾",
+            "枯乾"
           ]
         },
         {
           "point": "挺：挺直",
           "keywords": [
-            "挺直"
+            "挺直",
+            "伸直",
+            "直"
           ]
         },
         {
           "point": "輮：用火烤使木材彎曲",
           "keywords": [
             "火烤",
+            "烤",
+            "烘烤",
             "彎曲"
           ]
         }
@@ -336,13 +353,15 @@
           "point": "當誅：應當被處死",
           "keywords": [
             "應當",
-            "處死"
+            "處死",
+            "死罪"
           ]
         },
         {
           "point": "就湯鑊：接受湯鑊之刑（受烹刑）",
           "keywords": [
             "湯鑊",
+            "烹刑",
             "接受"
           ]
         }
@@ -415,13 +434,15 @@
           "keywords": [
             "進獻",
             "忠誠",
-            "意見"
+            "意見",
+            "忠言"
           ]
         },
         {
           "point": "任：責任",
           "keywords": [
-            "責任"
+            "責任",
+            "職責"
           ]
         }
       ],
@@ -566,19 +587,24 @@
         {
           "point": "披草：撥開草",
           "keywords": [
-            "撥開"
+            "撥開",
+            "分開",
+            "草"
           ]
         },
         {
           "point": "傾壺：倒盡壺中的酒",
           "keywords": [
-            "倒盡"
+            "倒盡",
+            "倒",
+            "壺"
           ]
         },
         {
           "point": "醉：喝醉",
           "keywords": [
-            "喝醉"
+            "喝醉",
+            "醉"
           ]
         }
       ],
@@ -654,7 +680,9 @@
           "point": "率賂秦耶：難道全都是因為賄賂秦國嗎",
           "keywords": [
             "全都",
-            "賄賂"
+            "都",
+            "賄賂",
+            "嗎"
           ]
         }
       ],
@@ -720,20 +748,23 @@
           "keywords": [
             "不懂得",
             "不懂",
-            "喝酒"
+            "喝酒",
+            "飲酒"
           ]
         },
         {
           "point": "徒：徒然、白白地",
           "keywords": [
             "徒然",
+            "白白",
             "只是"
           ]
         },
         {
           "point": "隨我身：跟隨着我",
           "keywords": [
-            "跟隨"
+            "跟隨",
+            "跟着"
           ]
         }
       ],
@@ -795,22 +826,23 @@
         {
           "point": "淡酒：味道淡薄的酒",
           "keywords": [
-            "味道淡薄的酒",
-            "三杯兩盞"
+            "味道淡薄的酒"
           ]
         },
         {
           "point": "怎敵他：怎麼抵擋得住",
           "keywords": [
             "怎麼",
-            "抵擋"
+            "抵擋",
+            "抵禦"
           ]
         },
         {
           "point": "晚來風急：傍晚吹來的急風",
           "keywords": [
             "傍晚",
-            "急風"
+            "急風",
+            "風急"
           ]
         }
       ],
@@ -872,7 +904,9 @@
         {
           "point": "其必曰：他們一定會說",
           "keywords": [
-            "一定"
+            "一定",
+            "必定",
+            "說"
           ]
         },
         {
@@ -3338,7 +3372,7 @@
       "type": "short",
       "difficulty": "medium",
       "source": "Original practice",
-      "stem": "Consider the following pseudocode.\n\nsum ← 0\ni ← 1\nwhile i <= 4\n    sum ← sum + i * i\n    i ← i + 1\noutput sum\n\n(a) Trace the values of sum after each iteration.\n(b) What is the output?",
+      "stem": "Consider the following pseudocode.\n\n```\nsum ← 0\ni ← 1\nwhile i <= 4\n    sum ← sum + i * i\n    i ← i + 1\noutput sum\n```\n\n(a) Trace the values of sum after each iteration.\n(b) What is the output?",
       "solutionSteps": [
         "(a) After iteration 1: 1; after iteration 2: 1 + 4 = 5; after iteration 3: 5 + 9 = 14; after iteration 4: 14 + 16 = 30.",
         "(b) 30"
@@ -3353,7 +3387,7 @@
       "type": "long",
       "difficulty": "medium",
       "source": "Original practice",
-      "stem": "The following pseudocode finds a value in a list.\n\nA ← [3, 8, 12, 17, 21, 30]\nlow ← 1\nhigh ← 6\nfound ← FALSE\ninput target\nwhile low <= high AND NOT found\n    mid ← (low + high) DIV 2\n    if A[mid] = target then\n        found ← TRUE\n    else if A[mid] < target then\n        low ← mid + 1\n    else\n        high ← mid − 1\noutput found",
+      "stem": "The following pseudocode finds a value in a list.\n\n```\nA ← [3, 8, 12, 17, 21, 30]\nlow ← 1\nhigh ← 6\nfound ← FALSE\ninput target\nwhile low <= high AND NOT found\n    mid ← (low + high) DIV 2\n    if A[mid] = target then\n        found ← TRUE\n    else if A[mid] < target then\n        low ← mid + 1\n    else\n        high ← mid − 1\noutput found\n```",
       "parts": [
         {
           "label": "a",
@@ -3523,7 +3557,7 @@
       "type": "long",
       "difficulty": "medium",
       "source": "Original practice",
-      "stem": "A program calculates the delivery charge for an order. If the order amount is \\$300 or more, delivery is free; otherwise the charge is \\$25. The programmer writes:\n\nif amount > 300 then\n    charge ← 0\nelse\n    charge ← 25",
+      "stem": "A program calculates the delivery charge for an order. If the order amount is \\$300 or more, delivery is free; otherwise the charge is \\$25. The programmer writes:\n\n```\nif amount > 300 then\n    charge ← 0\nelse\n    charge ← 25\n```",
       "parts": [
         {
           "label": "a",
@@ -4284,7 +4318,7 @@
       "type": "short",
       "difficulty": "medium",
       "source": "Original practice",
-      "stem": "An array B stores the values 7, 3, 9, 4, 6 in B[1] to B[5]. Consider the pseudocode:\n\ntotal ← 0\nfor i from 1 to 5\n    if B[i] MOD 2 = 0 then\n        total ← total + B[i]\noutput total\n\nWhat is the output? Explain briefly.",
+      "stem": "An array B stores the values 7, 3, 9, 4, 6 in B[1] to B[5]. Consider the pseudocode:\n\n```\ntotal ← 0\nfor i from 1 to 5\n    if B[i] MOD 2 = 0 then\n        total ← total + B[i]\noutput total\n```\n\nWhat is the output? Explain briefly.",
       "solutionSteps": [
         "The condition B[i] MOD 2 = 0 is true for even numbers.",
         "The even values are 4 and 6.",
@@ -4300,7 +4334,7 @@
       "type": "long",
       "difficulty": "medium",
       "source": "Original practice",
-      "stem": "A program uses the following sub-program:\n\nFUNCTION calc(n)\n    result ← 1\n    for i from 1 to n\n        result ← result * i\n    return result",
+      "stem": "A program uses the following sub-program:\n\n```\nFUNCTION calc(n)\n    result ← 1\n    for i from 1 to n\n        result ← result * i\n    return result\n```",
       "parts": [
         {
           "label": "a",

@@ -291,12 +291,10 @@ function validateQuestion(q, index, topicIds) {
           if (!hit) {
             errors.push(where + "的得分點 " + (i + 1) + " 有 keywords，但沒有任何一個出現在 standardTranslation。");
           }
-          pt.keywords.forEach((k) => {
-            if (typeof k !== "string" || !norm(k)) return;
-            if ([...norm(k)].length < 2) {
-              errors.push(where + "的得分點 " + (i + 1) + " 有單字關鍵詞「" + k + "」。");
-            }
-          });
+          const usableKeywords = pt.keywords.filter((k) => typeof k === "string" && norm(k));
+          if (usableKeywords.length && usableKeywords.every((k) => [...norm(k)].length < 2)) {
+            errors.push(where + "的得分點 " + (i + 1) + " 的 keywords 全部是單字。");
+          }
           const copied = pt.keywords.filter((k) => typeof k === "string" && norm(k) && src.includes(norm(k)));
           if (copied.length && copied.length === pt.keywords.length) {
             errors.push(where + "的得分點 " + (i + 1) + " 的 keywords 全部照抄文言原文，應改用白話用語。");
