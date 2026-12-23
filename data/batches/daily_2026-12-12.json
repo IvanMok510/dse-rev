@@ -17,26 +17,20 @@
           "point": "志士仁人：有志之士和有仁德的人",
           "keywords": [
             "有志之士",
-            "仁德的人",
-            "仁人"
+            "仁德的人"
           ]
         },
         {
           "point": "求生以害仁：為了求生而損害仁德",
           "keywords": [
-            "求生",
-            "保住性命",
-            "活命",
-            "損害仁",
-            "傷害仁"
+            "損害仁"
           ]
         },
         {
           "point": "殺身以成仁：犧牲生命來成全仁德",
           "keywords": [
             "犧牲",
-            "成全仁",
-            "成就仁"
+            "成全仁"
           ]
         }
       ],
@@ -102,26 +96,20 @@
         {
           "point": "生亦我所欲：生命也是我想要的",
           "keywords": [
-            "生命",
-            "生存",
-            "活"
+            "生命"
           ]
         },
         {
           "point": "所欲有甚於生者：所想要的有比生命更重要的",
           "keywords": [
-            "比生命更重要",
-            "比生命更寶貴",
-            "比生存更重要",
-            "勝過生命"
+            "比生命更重要"
           ]
         },
         {
           "point": "苟得：苟且求得，指苟且偷生",
           "keywords": [
             "苟且",
-            "苟且偷生",
-            "苟且求生"
+            "苟且偷生"
           ]
         }
       ],
@@ -187,21 +175,21 @@
         {
           "point": "貽：送給",
           "keywords": [
-            "送給",
-            "贈送",
-            "給"
+            "送給"
           ]
         },
         {
           "point": "樹：種植",
           "keywords": [
-            "種"
+            "把它種下",
+            "種下"
           ]
         },
         {
           "point": "實五石：結出的果實有五石之大",
           "keywords": [
-            "五石"
+            "五石那麼大",
+            "有五石那麼大"
           ]
         }
       ],
@@ -267,35 +255,26 @@
         {
           "point": "終日而思：整天思索",
           "keywords": [
-            "整天",
-            "整日",
-            "一天"
+            "整天"
           ]
         },
         {
           "point": "須臾：片刻",
           "keywords": [
-            "片刻",
-            "一會兒",
-            "短時間",
-            "短暫"
+            "片刻"
           ]
         },
         {
           "point": "跂：踮起腳跟",
           "keywords": [
-            "踮",
-            "提起腳跟",
-            "翹起腳"
+            "踮起腳跟",
+            "踮起腳"
           ]
         },
         {
           "point": "博見：看得廣闊",
           "keywords": [
-            "廣闊",
-            "廣",
-            "遠",
-            "多"
+            "廣闊"
           ]
         }
       ],
@@ -361,18 +340,13 @@
         {
           "point": "度：估計、揣度",
           "keywords": [
-            "估計",
-            "揣度",
-            "料想",
-            "猜想"
+            "估計"
           ]
         },
         {
           "point": "決負約：必定違背約定",
           "keywords": [
-            "必定",
-            "一定",
-            "肯定"
+            "必定"
           ]
         },
         {
@@ -384,8 +358,7 @@
         {
           "point": "徑道：小路",
           "keywords": [
-            "小路",
-            "小道"
+            "小路"
           ]
         }
       ],
@@ -452,37 +425,27 @@
           "point": "作姦犯科：做壞事、觸犯法令",
           "keywords": [
             "做壞事",
-            "作惡",
             "犯法",
-            "觸犯法令",
-            "違法"
+            "觸犯法令"
           ]
         },
         {
           "point": "有司：主管的官吏",
           "keywords": [
             "主管",
-            "官吏",
-            "官員",
-            "部門"
+            "官吏"
           ]
         },
         {
           "point": "昭：表明、顯示",
           "keywords": [
-            "表明",
-            "顯示",
-            "彰顯",
-            "顯明"
+            "表明"
           ]
         },
         {
           "point": "偏私：偏袒徇私",
           "keywords": [
-            "偏袒",
-            "偏私",
-            "徇私",
-            "私心"
+            "偏袒"
           ]
         }
       ],
@@ -548,23 +511,19 @@
         {
           "point": "不必：不一定",
           "keywords": [
-            "不一定",
-            "未必"
+            "不一定"
           ]
         },
         {
           "point": "聞道有先後：懂得道理有先有後",
           "keywords": [
-            "先後",
             "有先有後"
           ]
         },
         {
           "point": "術業有專攻：學問技藝各有專門研究",
           "keywords": [
-            "專門",
-            "專長",
-            "專攻"
+            "專門"
           ]
         }
       ],
@@ -625,42 +584,31 @@
       "difficulty": "medium",
       "stem": "語譯以下文句。",
       "sourceText": "攀援而登，箕踞而遨，則凡數州之土壤，皆在衽席之下。",
-      "standardTranslation": "我攀援着登上山頂，張開兩腿坐着，觀賞四周，只見幾個州的土地，都在座席之下。",
+      "standardTranslation": "我攀着藤蔓登上山頂，張開兩腿坐着，觀賞四周，只見幾個州的土地，都在座席之下。",
       "scoringPoints": [
         {
           "point": "攀援而登：攀援着登上",
           "keywords": [
-            "攀援",
-            "攀爬",
-            "攀着"
+            "攀着藤蔓",
+            "登上山頂"
           ]
         },
         {
           "point": "箕踞：張開兩腿而坐",
           "keywords": [
-            "張開兩腿",
-            "伸開兩腿",
-            "岔開兩腿",
-            "兩腿分開",
-            "箕踞"
+            "張開兩腿"
           ]
         },
         {
           "point": "遨：遊賞",
           "keywords": [
-            "觀賞",
-            "遊賞",
-            "遊覽",
-            "眺望"
+            "觀賞"
           ]
         },
         {
           "point": "衽席：座席",
           "keywords": [
-            "座席",
-            "坐席",
-            "席子",
-            "座位"
+            "座席"
           ]
         }
       ],
@@ -727,25 +675,20 @@
           "point": "賂秦：割地討好秦國",
           "keywords": [
             "討好秦國",
-            "賄賂秦國",
-            "割地",
-            "奉送"
+            "割地"
           ]
         },
         {
           "point": "力虧：力量虧損",
           "keywords": [
             "力量",
-            "虧損",
-            "削弱",
-            "虧"
+            "虧損"
           ]
         },
         {
           "point": "破滅之道：滅亡的原因／途徑",
           "keywords": [
-            "滅亡",
-            "破滅"
+            "滅亡"
           ]
         }
       ],
@@ -811,25 +754,20 @@
         {
           "point": "無情：忘情，不計較得失",
           "keywords": [
-            "忘情",
-            "不計較",
-            "超脫",
-            "沒有俗情"
+            "忘情"
           ]
         },
         {
           "point": "相期：相約",
           "keywords": [
-            "約定",
-            "相約"
+            "約定"
           ]
         },
         {
           "point": "邈雲漢：遙遠的銀河",
           "keywords": [
             "遙遠",
-            "銀河",
-            "天河"
+            "銀河"
           ]
         }
       ],
@@ -895,26 +833,20 @@
         {
           "point": "大江：長江",
           "keywords": [
-            "長江",
-            "大江"
+            "長江"
           ]
         },
         {
           "point": "淘盡：淘洗淨盡",
           "keywords": [
             "淘洗",
-            "沖洗",
-            "淘汰",
-            "沖刷"
+            "淘洗盡"
           ]
         },
         {
           "point": "風流人物：傑出的人物",
           "keywords": [
-            "傑出",
-            "出色",
-            "英雄",
-            "才華"
+            "傑出"
           ]
         }
       ],
@@ -979,27 +911,21 @@
         {
           "point": "越明年：到了第二年",
           "keywords": [
-            "第二年",
-            "次年"
+            "第二年"
           ]
         },
         {
           "point": "政通人和：政事順利，百姓和樂",
           "keywords": [
             "政事順利",
-            "政事通達",
-            "百姓和樂",
-            "人民和樂",
-            "政通人和"
+            "百姓和樂"
           ]
         },
         {
           "point": "百廢具興：各種荒廢的事業都興辦起來；具，通「俱」",
           "keywords": [
             "荒廢",
-            "興辦",
-            "振興",
-            "興起"
+            "興辦"
           ]
         }
       ],
@@ -1141,12 +1067,12 @@
       "difficulty": "medium",
       "stem": "If $\\alpha$ and $\\beta$ are the roots of the equation $x^{2}-5x+3=0$, then $\\dfrac{1}{\\alpha}+\\dfrac{1}{\\beta}=$",
       "options": {
-        "A": "$\\dfrac{3}{5}$",
-        "B": "$-\\dfrac{5}{3}$",
-        "C": "$\\dfrac{5}{3}$",
+        "A": "$\\dfrac{5}{3}$",
+        "B": "$\\dfrac{3}{5}$",
+        "C": "$-\\dfrac{5}{3}$",
         "D": "$5$"
       },
-      "correct": "C",
+      "correct": "A",
       "solutionSteps": [
         "By the relations between roots and coefficients, $\\alpha+\\beta=5$ and $\\alpha\\beta=3$.",
         "$\\dfrac{1}{\\alpha}+\\dfrac{1}{\\beta}=\\dfrac{\\alpha+\\beta}{\\alpha\\beta}=\\dfrac{5}{3}$."
@@ -1254,12 +1180,12 @@
       "difficulty": "medium",
       "stem": "It is given that $z$ varies directly as $x$ and inversely as the square root of $y$. If $x$ is increased by $20\\%$ and $y$ is decreased by $36\\%$, then $z$ is",
       "options": {
+        "D": "increased by $50\\%$",
         "A": "decreased by $4\\%$",
         "B": "increased by $25\\%$",
-        "C": "increased by $50\\%$",
-        "D": "increased by $87.5\\%$"
+        "C": "increased by $87.5\\%$"
       },
-      "correct": "C",
+      "correct": "D",
       "solutionSteps": [
         "$z=\\dfrac{kx}{\\sqrt{y}}$ for some non-zero constant $k$.",
         "The new value is $z'=\\dfrac{k(1.2x)}{\\sqrt{0.64y}}=\\dfrac{1.2}{0.8}\\cdot\\dfrac{kx}{\\sqrt{y}}=1.5z$.",
@@ -1336,12 +1262,12 @@
       "difficulty": "medium",
       "stem": "The graph of $y=f(x)$ is reflected about the $x$-axis and then translated upwards by $3$ units. The equation of the resulting graph is",
       "options": {
+        "D": "$y=-f(x)+3$",
         "A": "$y=-f(x)-3$",
-        "B": "$y=-f(x)+3$",
-        "C": "$y=f(-x)+3$",
-        "D": "$y=-f(x+3)$"
+        "B": "$y=f(-x)+3$",
+        "C": "$y=-f(x+3)$"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "Reflecting about the $x$-axis gives $y=-f(x)$.",
         "Translating upwards by $3$ units adds $3$ to the $y$-value, giving $y=-f(x)+3$."
@@ -1449,12 +1375,12 @@
       "difficulty": "medium",
       "stem": "If $\\log x+\\log(x-3)=1$, where the logarithms are of base $10$, then $x=$",
       "options": {
+        "D": "$5$",
         "A": "$-2$",
-        "B": "$5$",
-        "C": "$-2$ or $5$",
-        "D": "$2$ or $5$"
+        "B": "$-2$ or $5$",
+        "C": "$2$ or $5$"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "$\\log[x(x-3)]=1$, so $x(x-3)=10$.",
         "$x^{2}-3x-10=0$, so $(x-5)(x+2)=0$ and $x=5$ or $x=-2$.",
@@ -1772,12 +1698,12 @@
       "difficulty": "medium",
       "stem": "The angles of elevation of the top of a vertical tower from two points $A$ and $B$ on level ground are $30^\\circ$ and $60^\\circ$ respectively. $A$ and $B$ are on the same straight line from the foot of the tower, and $AB=40\\ \\mathrm{m}$, with $B$ nearer the tower. The height of the tower is",
       "options": {
-        "A": "$20\\ \\mathrm{m}$",
-        "B": "$20\\sqrt{3}\\ \\mathrm{m}$",
+        "A": "$20\\sqrt{3}\\ \\mathrm{m}$",
+        "B": "$20\\ \\mathrm{m}$",
         "C": "$40\\sqrt{3}\\ \\mathrm{m}$",
         "D": "$60\\ \\mathrm{m}$"
       },
-      "correct": "B",
+      "correct": "A",
       "solutionSteps": [
         "Let the height be $h$ and let $B$ be at distance $d$ from the foot.",
         "$\\tan 60^\\circ=\\dfrac{h}{d}$, so $d=\\dfrac{h}{\\sqrt{3}}$.",
@@ -1886,12 +1812,12 @@
       "difficulty": "medium",
       "stem": "The straight line $L$ passes through the point $(2,-1)$ and is perpendicular to the straight line $3x-y+4=0$. The equation of $L$ is",
       "options": {
-        "A": "$x+3y+1=0$",
-        "B": "$3x-y-7=0$",
-        "C": "$x+3y-5=0$",
-        "D": "$x-3y-5=0$"
+        "D": "$x+3y+1=0$",
+        "A": "$3x-y-7=0$",
+        "B": "$x+3y-5=0$",
+        "C": "$x-3y-5=0$"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "$3x-y+4=0$ can be written as $y=3x+4$, so its slope is $3$.",
         "The slope of $L$ is $-\\dfrac{1}{3}$.",
@@ -1927,12 +1853,12 @@
       "difficulty": "medium",
       "stem": "The equation of the circle with centre $(3,-2)$ which passes through the point $(7,1)$ is",
       "options": {
-        "A": "$x^{2}+y^{2}-6x+4y-12=0$",
-        "B": "$x^{2}+y^{2}+6x-4y-12=0$",
-        "C": "$x^{2}+y^{2}-6x+4y-25=0$",
-        "D": "$x^{2}+y^{2}-6x-4y-12=0$"
+        "D": "$x^{2}+y^{2}-6x+4y-12=0$",
+        "A": "$x^{2}+y^{2}+6x-4y-12=0$",
+        "B": "$x^{2}+y^{2}-6x+4y-25=0$",
+        "C": "$x^{2}+y^{2}-6x-4y-12=0$"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "Radius $=\\sqrt{(7-3)^{2}+(1-(-2))^{2}}=\\sqrt{16+9}=5$.",
         "$(x-3)^{2}+(y+2)^{2}=25$.",
@@ -2164,12 +2090,12 @@
       "difficulty": "medium",
       "stem": "A box contains $4$ red pens and $6$ blue pens. Two pens are drawn at random one after the other without replacement. The probability that the two pens are of different colours is",
       "options": {
-        "A": "$\\dfrac{4}{15}$",
-        "B": "$\\dfrac{8}{15}$",
+        "A": "$\\dfrac{8}{15}$",
+        "B": "$\\dfrac{4}{15}$",
         "C": "$\\dfrac{2}{5}$",
         "D": "$\\dfrac{7}{15}$"
       },
-      "correct": "B",
+      "correct": "A",
       "solutionSteps": [
         "Probability of red then blue $=\\dfrac{4}{10}\\times\\dfrac{6}{9}=\\dfrac{24}{90}$.",
         "Probability of blue then red $=\\dfrac{6}{10}\\times\\dfrac{4}{9}=\\dfrac{24}{90}$.",
@@ -2382,12 +2308,12 @@
       "difficulty": "easy",
       "stem": "A web page uses an external CSS file to set the text colour of all its paragraphs. Which of the following is an advantage of using an external CSS file rather than formatting each paragraph separately?",
       "options": {
+        "C": "The appearance of many pages can be changed by editing one file.",
         "A": "The page will be displayed without using a web browser.",
-        "B": "The appearance of many pages can be changed by editing one file.",
-        "C": "The HTML file no longer needs any tags.",
+        "B": "The HTML file no longer needs any tags.",
         "D": "Images on the page are automatically compressed."
       },
-      "correct": "B",
+      "correct": "C",
       "solutionSteps": [
         "An external CSS file stores presentation rules separately from the content.",
         "Several web pages can link to the same CSS file.",
@@ -2464,12 +2390,12 @@
       "difficulty": "medium",
       "stem": "Which of the following best describes the difference between a compiler and an interpreter?",
       "options": {
-        "A": "A compiler translates the whole source program before it is run, while an interpreter translates and executes the program statement by statement.",
-        "B": "A compiler executes a program, while an interpreter only checks spelling in the source code.",
-        "C": "A compiler is used only for web pages, while an interpreter is used only for spreadsheets.",
+        "C": "A compiler translates the whole source program before it is run, while an interpreter translates and executes the program statement by statement.",
+        "A": "A compiler executes a program, while an interpreter only checks spelling in the source code.",
+        "B": "A compiler is used only for web pages, while an interpreter is used only for spreadsheets.",
         "D": "A compiler removes all logic errors, while an interpreter removes all syntax errors."
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "A compiler translates the entire source program into object code, which can then be executed.",
         "An interpreter translates and executes the source program one statement at a time.",
@@ -2487,12 +2413,12 @@
       "difficulty": "medium",
       "stem": "A program should accept a mark from 0 to 100 inclusive. Which of the following sets of test data is most suitable for checking the boundary values of the valid range?",
       "options": {
-        "A": "25, 50 and 75",
-        "B": "-1, 0, 100 and 101",
+        "A": "-1, 0, 100 and 101",
+        "B": "25, 50 and 75",
         "C": "10, 20 and 30",
         "D": "50 only"
       },
-      "correct": "B",
+      "correct": "A",
       "solutionSteps": [
         "Boundary testing uses values at and just outside the limits of the valid range.",
         "The limits are 0 and 100.",
@@ -2625,12 +2551,12 @@
       "difficulty": "medium",
       "stem": "A computer in a school network is configured to obtain its IP address automatically. Which service assigns the IP address to this computer?",
       "options": {
-        "A": "DNS",
-        "B": "DHCP",
+        "A": "DHCP",
+        "B": "DNS",
         "C": "HTTP",
         "D": "SMTP"
       },
-      "correct": "B",
+      "correct": "A",
       "solutionSteps": [
         "DNS translates domain names into IP addresses.",
         "DHCP automatically assigns IP addresses and other network settings to computers.",
@@ -2684,12 +2610,12 @@
       "difficulty": "medium",
       "stem": "A smart street lamp turns on automatically when a light sensor detects that the surroundings are dark, and turns off when it is bright. This is an example of",
       "options": {
-        "A": "a control system that uses sensor input to control an output device",
-        "B": "a database query that sorts records",
-        "C": "a spreadsheet formula that calculates an average",
-        "D": "a word processor checking spelling"
+        "D": "a control system that uses sensor input to control an output device",
+        "A": "a database query that sorts records",
+        "B": "a spreadsheet formula that calculates an average",
+        "C": "a word processor checking spelling"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "The light sensor provides input about the brightness of the surroundings.",
         "The program decides whether the lamp should be on or off.",

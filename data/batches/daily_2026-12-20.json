@@ -16,27 +16,19 @@
         {
           "point": "病：擔憂、憂慮",
           "keywords": [
-            "擔憂",
-            "憂慮",
-            "憂愁",
-            "愁"
+            "擔憂"
           ]
         },
         {
           "point": "無能：沒有才能",
           "keywords": [
-            "沒有才能",
-            "沒有能力",
-            "才能不足"
+            "沒有才能"
           ]
         },
         {
           "point": "不己知：不知道自己（賓語前置，「知己」）",
           "keywords": [
-            "不知道自己",
-            "不了解自己",
-            "不認識自己",
-            "不明白自己"
+            "不知道自己"
           ]
         }
       ],
@@ -95,37 +87,31 @@
       "difficulty": "medium",
       "stem": "語譯以下文句。",
       "sourceText": "鄉為身死而不受，今為所識窮乏者得我而為之，是亦不可以已乎？此之謂失其本心。",
-      "standardTranslation": "從前寧願死也不接受的，現在卻為了讓所認識的窮困的人感激自己而接受了，這種行為難道不可以停止嗎？這就叫作喪失了自己的本心。",
+      "standardTranslation": "從前寧願死也不接受的，現在卻為了讓所認識的窮困的人感激自己而接受了，這種行為難道不可以停止嗎？這就叫作喪失了自己原有的本心。",
       "scoringPoints": [
         {
           "point": "鄉：通「嚮」，從前",
           "keywords": [
-            "從前",
-            "以前",
-            "過去"
+            "從前"
           ]
         },
         {
           "point": "所識窮乏者得我：所認識的窮困的人感激自己",
           "keywords": [
-            "感激",
-            "感恩",
-            "感念"
+            "感激"
           ]
         },
         {
           "point": "是亦不可以已乎：這種行為難道不可以停止嗎",
           "keywords": [
-            "停止",
-            "罷休",
-            "不再這樣做"
+            "停止"
           ]
         },
         {
           "point": "失其本心：喪失了自己的本心",
           "keywords": [
-            "本心",
-            "本性"
+            "原有的本心",
+            "喪失了自己"
           ]
         }
       ],
@@ -189,16 +175,13 @@
         {
           "point": "不龜手之藥：防止手凍裂的藥",
           "keywords": [
-            "凍裂",
-            "皸裂",
-            "破裂"
+            "凍裂"
           ]
         },
         {
           "point": "世世以洴澼絖為事：世世代代以漂洗棉絮為業",
           "keywords": [
             "漂洗",
-            "漂絮",
             "為業"
           ]
         },
@@ -213,15 +196,14 @@
           "point": "聚族而謀：聚集族人商量",
           "keywords": [
             "聚集",
-            "召集",
             "族人"
           ]
         },
         {
           "point": "一朝而鬻技：一下子賣出這個技藝",
           "keywords": [
-            "賣",
-            "出售"
+            "一下子賣出",
+            "賣出這個技藝"
           ]
         },
         {
@@ -287,7 +269,7 @@
       "difficulty": "medium",
       "stem": "語譯以下文句。",
       "sourceText": "登高而招，臂非加長也，而見者遠；順風而呼，聲非加疾也，而聞者彰。假輿馬者，非利足也，而致千里；假舟楫者，非能水也，而絕江河。",
-      "standardTranslation": "登上高處招手，手臂並沒有加長，但遠處的人也能看見；順着風呼喊，聲音並沒有加大，但聽的人聽得更清楚。借助車馬的人，並不是腳走得快，卻能到達千里之外；借助船隻的人，並不是懂得游泳，卻能橫渡江河。",
+      "standardTranslation": "登上高處招手，手臂並沒有因此加長，但遠處的人也能看見；順着風呼喊，聲音並沒有加大，但聽的人聽得更清楚。借助車馬的人，並不是腳走得快，卻能到達千里之外；借助船隻的人，並不是懂得游泳，卻能橫渡江河。",
       "scoringPoints": [
         {
           "point": "登高而招：登上高處招手",
@@ -299,47 +281,38 @@
         {
           "point": "臂非加長：手臂並沒有加長",
           "keywords": [
-            "加長",
-            "變長"
+            "因此加長",
+            "並沒有因此"
           ]
         },
         {
           "point": "見者遠：遠處的人也能看見",
           "keywords": [
-            "遠處",
-            "遠"
+            "遠處"
           ]
         },
         {
           "point": "聲非加疾：聲音並沒有加大／加快",
           "keywords": [
-            "加大",
-            "增強",
-            "變大",
-            "加快",
-            "更大"
+            "加大"
           ]
         },
         {
           "point": "聞者彰：聽的人聽得清楚",
           "keywords": [
-            "清楚",
-            "清晰"
+            "清楚"
           ]
         },
         {
           "point": "假輿馬者，非利足也：借助車馬的人，並不是腳走得快",
           "keywords": [
-            "借助",
-            "憑藉",
-            "利用"
+            "借助"
           ]
         },
         {
           "point": "絕江河：橫渡江河",
           "keywords": [
-            "橫渡",
-            "渡過"
+            "橫渡"
           ]
         }
       ],
@@ -403,23 +376,19 @@
         {
           "point": "既罷：事情結束以後",
           "keywords": [
-            "結束",
-            "完畢",
-            "會後"
+            "結束"
           ]
         },
         {
           "point": "拜為上卿：任命為上卿",
           "keywords": [
-            "任命",
-            "封"
+            "任命"
           ]
         },
         {
           "point": "位在廉頗之右：職位在廉頗之上",
           "keywords": [
-            "之上",
-            "以上"
+            "之上"
           ]
         }
       ],
@@ -483,34 +452,25 @@
         {
           "point": "自謀：自己考慮、自己謀劃",
           "keywords": [
-            "自己考慮",
-            "自己謀劃",
-            "自己思量",
-            "自己籌劃"
+            "自己考慮"
           ]
         },
         {
           "point": "諮諏善道：徵詢治國的好道理",
           "keywords": [
-            "徵詢",
-            "詢問",
-            "請教"
+            "徵詢"
           ]
         },
         {
           "point": "察納雅言：審察並採納正確的意見",
           "keywords": [
-            "採納",
-            "接納"
+            "採納"
           ]
         },
         {
           "point": "深追先帝遺詔：深切追念先帝的遺詔",
           "keywords": [
-            "追念",
-            "追思",
-            "記取",
-            "遵循"
+            "追念"
           ]
         }
       ],
@@ -583,41 +543,33 @@
           "keywords": [
             "為恥",
             "感到羞恥",
-            "羞恥",
-            "覺得羞恥"
+            "羞恥"
           ]
         },
         {
           "point": "羣聚而笑之：成羣聚在一起譏笑他們",
           "keywords": [
-            "譏笑",
-            "嘲笑",
-            "笑話"
+            "譏笑"
           ]
         },
         {
           "point": "年相若：年紀相近",
           "keywords": [
             "相近",
-            "相若",
-            "差不多",
-            "相仿"
+            "差不多"
           ]
         },
         {
           "point": "位卑則足羞：向地位低的人學習就感到羞恥",
           "keywords": [
             "羞恥",
-            "羞",
             "地位低"
           ]
         },
         {
           "point": "官盛則近諛：向官職高的人學習就近於諂媚",
           "keywords": [
-            "諂媚",
-            "阿諛",
-            "奉承"
+            "諂媚"
           ]
         }
       ],
@@ -681,32 +633,26 @@
         {
           "point": "其徒：同伴",
           "keywords": [
-            "同伴",
-            "朋友",
-            "隨從"
+            "同伴"
           ]
         },
         {
           "point": "窮迴溪：走到曲折溪流的盡頭",
           "keywords": [
-            "盡頭",
-            "走到盡頭"
+            "盡頭"
           ]
         },
         {
           "point": "無遠不到：再遠的地方也沒有不去的",
           "keywords": [
             "再遠",
-            "沒有不去",
-            "都去"
+            "沒有不去"
           ]
         },
         {
           "point": "披草而坐：分開野草坐下",
           "keywords": [
-            "分開",
-            "撥開",
-            "披開"
+            "分開"
           ]
         }
       ],
@@ -770,33 +716,25 @@
         {
           "point": "以賂秦之地封天下之謀臣：用賄賂秦國的土地封賞天下的謀臣",
           "keywords": [
-            "封賞",
-            "封給",
-            "賞賜"
+            "封賞"
           ]
         },
         {
           "point": "以事秦之心禮天下之奇才：用事奉秦國的心意禮待天下的傑出人才",
           "keywords": [
-            "禮待",
-            "禮遇",
-            "厚待"
+            "禮待"
           ]
         },
         {
           "point": "幷力西嚮：合力向西（對付秦國）",
           "keywords": [
-            "合力",
-            "同心協力",
-            "一起"
+            "合力"
           ]
         },
         {
           "point": "食之不得下嚥：吃飯也吞不下去",
           "keywords": [
-            "吞不下去",
-            "嚥不下去",
-            "咽不下"
+            "吞不下去"
           ]
         }
       ],
@@ -855,30 +793,24 @@
       "difficulty": "medium",
       "stem": "語譯以下文句。",
       "sourceText": "對影成三人。月既不解飲，影徒隨我身。",
-      "standardTranslation": "加上自己的影子，就成了三個人。月亮既然不會喝酒，影子也只是徒然跟隨着我。",
+      "standardTranslation": "加上自己的影子，就成了三個人。月亮既然不懂得喝酒，影子也只是徒然跟隨着我。",
       "scoringPoints": [
         {
           "point": "對影成三人：加上自己的影子，成了三個人",
           "keywords": [
-            "影子",
-            "影",
-            "三人"
+            "影子"
           ]
         },
         {
           "point": "解：懂得、會",
           "keywords": [
-            "懂得",
-            "會",
-            "了解"
+            "不懂得喝酒"
           ]
         },
         {
           "point": "徒：徒然、白白地",
           "keywords": [
             "徒然",
-            "白白",
-            "空自",
             "只是"
           ]
         },
@@ -886,8 +818,7 @@
           "point": "影徒隨我身：影子只是徒然跟隨着我",
           "keywords": [
             "跟隨",
-            "隨着",
-            "跟"
+            "隨着"
           ]
         }
       ],
@@ -952,33 +883,26 @@
           "point": "寶馬雕車：駿馬和雕花的車子",
           "keywords": [
             "駿馬",
-            "寶馬",
             "雕花"
           ]
         },
         {
           "point": "香滿路：香氣瀰漫整條路",
           "keywords": [
-            "香氣",
-            "香味",
-            "芳香"
+            "香氣"
           ]
         },
         {
           "point": "玉壺：比喻明月",
           "keywords": [
-            "明月",
-            "月亮",
-            "月"
+            "明月"
           ]
         },
         {
           "point": "魚龍舞：魚燈、龍燈飛舞",
           "keywords": [
             "魚燈",
-            "龍燈",
-            "魚形",
-            "龍形"
+            "龍燈"
           ]
         }
       ],
@@ -1043,42 +967,31 @@
           "point": "霪雨霏霏：連綿的雨紛紛下着",
           "keywords": [
             "連綿",
-            "久雨",
-            "細雨",
             "紛紛"
           ]
         },
         {
           "point": "連月不開：一連幾個月不放晴",
           "keywords": [
-            "不放晴",
-            "不開朗",
-            "不晴"
+            "不放晴"
           ]
         },
         {
           "point": "濁浪排空：渾濁的浪濤衝向天空",
           "keywords": [
-            "衝向天空",
-            "衝上天空",
-            "拍向天空",
-            "騰空"
+            "衝向天空"
           ]
         },
         {
           "point": "檣傾楫摧：船桅傾倒、船槳折斷",
           "keywords": [
-            "船桅",
-            "桅杆",
-            "桅"
+            "船桅"
           ]
         },
         {
           "point": "薄暮冥冥：傍晚天色昏暗",
           "keywords": [
-            "昏暗",
-            "昏沉",
-            "陰暗"
+            "昏暗"
           ]
         }
       ],
@@ -1138,12 +1051,12 @@
       "source": "Original practice",
       "stem": "A greenhouse uses sensors to record the soil moisture level every ten minutes. Which of the following processes turns these readings into a warning message telling the gardener that the plants need watering?",
       "options": {
+        "D": "Data processing",
         "A": "Data collection",
-        "B": "Data processing",
-        "C": "Data transmission only",
-        "D": "Data storage only"
+        "B": "Data transmission only",
+        "C": "Data storage only"
       },
-      "correct": "B",
+      "correct": "D",
       "explanation": "The readings are raw data. Comparing them with a threshold and producing a meaningful warning is data processing, which turns data into information."
     },
     {
@@ -1225,12 +1138,12 @@
       "source": "Original practice",
       "stem": "In a database, which of the following is the smallest unit of data that describes one characteristic of an entity?",
       "options": {
-        "A": "File",
-        "B": "Record",
-        "C": "Field",
+        "A": "Field",
+        "B": "File",
+        "C": "Record",
         "D": "Table"
       },
-      "correct": "C",
+      "correct": "A",
       "explanation": "A field stores one characteristic, such as a student's name. Records are made of fields, and files/tables are made of records."
     },
     {
@@ -1345,12 +1258,12 @@
       "source": "Original practice",
       "stem": "In a spreadsheet, cell B2 contains $15$ and cell B3 contains $25$. What is the result of the formula $=AVERAGE(B2:B3)*2$ ?",
       "options": {
+        "C": "$40$",
         "A": "$20$",
-        "B": "$40$",
-        "C": "$30$",
+        "B": "$30$",
         "D": "$80$"
       },
-      "correct": "B",
+      "correct": "C",
       "explanation": "AVERAGE(B2:B3) $=(15+25)/2=20$, and $20\\times 2=40$."
     },
     {
@@ -1430,12 +1343,12 @@
       "source": "Original practice",
       "stem": "A computer technician wants to increase the speed of data transfer between the CPU and main memory by storing frequently used data in a small, very fast memory located close to the CPU. What is this memory called?",
       "options": {
-        "A": "Cache memory",
-        "B": "Virtual memory on a hard disk",
-        "C": "Read-only memory used for the boot program",
-        "D": "Optical disc storage"
+        "D": "Cache memory",
+        "A": "Virtual memory on a hard disk",
+        "B": "Read-only memory used for the boot program",
+        "C": "Optical disc storage"
       },
-      "correct": "A",
+      "correct": "D",
       "explanation": "Cache memory is a small, high-speed memory that stores frequently used data and instructions so that the CPU can access them quickly."
     },
     {
@@ -1463,12 +1376,12 @@
       "source": "Original practice",
       "stem": "A user wants to make a backup copy of important files and reduce the total size of the backup. Which utility program is most useful for reducing the size?",
       "options": {
-        "A": "A file compression program",
-        "B": "A web browser",
-        "C": "A spreadsheet",
+        "C": "A file compression program",
+        "A": "A web browser",
+        "B": "A spreadsheet",
         "D": "A media player"
       },
-      "correct": "A",
+      "correct": "C",
       "explanation": "A file compression utility reduces file size, which is useful when making backups or sending files."
     },
     {
@@ -1548,12 +1461,12 @@
       "source": "Original practice",
       "stem": "Which of the following is an advantage of using fibre optic cable instead of copper cable for a long-distance network connection?",
       "options": {
+        "C": "It can transmit data at higher speeds with less signal loss over long distances",
         "A": "It is usually cheaper to install in every case",
-        "B": "It can transmit data at higher speeds with less signal loss over long distances",
-        "C": "It can be bent sharply without any risk of damage",
+        "B": "It can be bent sharply without any risk of damage",
         "D": "It transmits data using electrical signals only"
       },
-      "correct": "B",
+      "correct": "C",
       "explanation": "Fibre optic cable carries data as light pulses, allowing high speeds and lower signal loss over long distances, and it is immune to electromagnetic interference."
     },
     {
@@ -1719,12 +1632,12 @@
       "source": "Original practice",
       "stem": "In HTML, which attribute of the <a> element specifies the destination of a hyperlink?",
       "options": {
-        "A": "src",
-        "B": "href",
+        "A": "href",
+        "B": "src",
         "C": "alt",
         "D": "link"
       },
-      "correct": "B",
+      "correct": "A",
       "explanation": "The href attribute of the anchor element specifies the URL that the hyperlink points to."
     },
     {
@@ -1752,12 +1665,12 @@
       "source": "Original practice",
       "stem": "An employee receives a phone call from someone claiming to be from the company's IT department, asking for the employee's password to 'fix an account problem'. Which type of threat does this best illustrate?",
       "options": {
-        "A": "Social engineering",
-        "B": "Disk fragmentation",
-        "C": "Data compression",
-        "D": "Hardware failure"
+        "D": "Social engineering",
+        "A": "Disk fragmentation",
+        "B": "Data compression",
+        "C": "Hardware failure"
       },
-      "correct": "A",
+      "correct": "D",
       "explanation": "Social engineering manipulates people into revealing confidential information, such as passwords, rather than attacking the technology directly."
     },
     {
@@ -1838,12 +1751,12 @@
       "source": "Original practice",
       "stem": "When analysing a problem before designing a solution, which of the following identifies the data that must be provided to the solution?",
       "options": {
+        "D": "Input",
         "A": "Output",
-        "B": "Input",
-        "C": "Testing",
-        "D": "Documentation"
+        "B": "Testing",
+        "C": "Documentation"
       },
-      "correct": "B",
+      "correct": "D",
       "explanation": "Input is the data supplied to a solution. Output is what the solution produces."
     },
     {
@@ -2016,12 +1929,12 @@
       "source": "Original practice",
       "stem": "Which of the following is a feature of a high-level programming language?",
       "options": {
-        "A": "It consists only of binary codes.",
-        "B": "It is closer to human language and easier to read than machine code.",
+        "A": "It is closer to human language and easier to read than machine code.",
+        "B": "It consists only of binary codes.",
         "C": "It can be executed directly by the CPU without translation.",
         "D": "It is different for every CPU and cannot be translated."
       },
-      "correct": "B",
+      "correct": "A",
       "explanation": "High-level languages use statements closer to human language. They must be translated into machine code before execution."
     },
     {
@@ -2103,12 +2016,12 @@
       "source": "Original practice",
       "stem": "A program runs without error messages but produces an incorrect result. What type of error is this most likely to be?",
       "options": {
+        "C": "Logic error",
         "A": "Syntax error",
-        "B": "Logic error",
-        "C": "Compilation error caused by a missing bracket",
+        "B": "Compilation error caused by a missing bracket",
         "D": "Hardware failure only"
       },
-      "correct": "B",
+      "correct": "C",
       "explanation": "A logic error allows the program to run but produces incorrect results."
     },
     {
@@ -2136,12 +2049,12 @@
       "source": "Original practice",
       "stem": "Which of the following is an example of using artificial intelligence?",
       "options": {
+        "C": "A voice assistant that recognises spoken commands and responds",
         "A": "A calculator adding two numbers using fixed rules only",
-        "B": "A voice assistant that recognises spoken commands and responds",
-        "C": "A USB flash drive storing files",
+        "B": "A USB flash drive storing files",
         "D": "A printer printing a document"
       },
-      "correct": "B",
+      "correct": "C",
       "explanation": "Voice assistants use AI techniques such as speech recognition. The other options are ordinary computing tasks without AI."
     },
     {
@@ -2221,12 +2134,12 @@
       "source": "Original practice",
       "stem": "Which of the following is a good way to reduce the risk of repetitive strain injury when using a keyboard for long periods?",
       "options": {
-        "A": "Keep the wrists bent upwards all the time",
-        "B": "Keep the wrists in a neutral position and take regular breaks",
+        "A": "Keep the wrists in a neutral position and take regular breaks",
+        "B": "Keep the wrists bent upwards all the time",
         "C": "Type as quickly as possible without stopping",
         "D": "Place the keyboard far above elbow level"
       },
-      "correct": "B",
+      "correct": "A",
       "explanation": "Keeping the wrists neutral and taking regular breaks reduces strain. The other practices increase the risk of injury."
     },
     {
@@ -2307,12 +2220,12 @@
       "source": "Original practice",
       "stem": "A designer creates an original logo for a company. Which of the following rights mainly protects the logo as an original artistic work?",
       "options": {
-        "A": "Copyright",
-        "B": "A computer password",
+        "B": "Copyright",
+        "A": "A computer password",
         "C": "A network protocol",
         "D": "Data compression"
       },
-      "correct": "A",
+      "correct": "B",
       "explanation": "Copyright protects original creative works, such as artistic designs, by giving the creator exclusive rights over copying and distribution."
     },
     {
@@ -2478,12 +2391,12 @@
       "source": "Original practice",
       "stem": "Which SQL statement adds a new record to a table?",
       "options": {
+        "D": "INSERT INTO",
         "A": "SELECT",
-        "B": "INSERT INTO",
-        "C": "UPDATE",
-        "D": "DELETE"
+        "B": "UPDATE",
+        "C": "DELETE"
       },
-      "correct": "B",
+      "correct": "D",
       "explanation": "INSERT INTO adds new records. UPDATE modifies existing records and DELETE removes records."
     },
     {
@@ -2511,12 +2424,12 @@
       "source": "Original practice",
       "stem": "In an entity-relationship diagram, which of the following can describe the relationship between two entities?",
       "options": {
-        "A": "One-to-many",
-        "B": "Ascending order",
+        "B": "One-to-many",
+        "A": "Ascending order",
         "C": "Primary colour",
         "D": "File size"
       },
-      "correct": "A",
+      "correct": "B",
       "explanation": "Relationships can be one-to-one, one-to-many or many-to-many."
     },
     {
@@ -2595,12 +2508,12 @@
       "source": "Original practice",
       "stem": "Which device connects a home network to the Internet and forwards packets between the home network and the external network?",
       "options": {
-        "A": "Router",
-        "B": "Printer",
-        "C": "Keyboard",
-        "D": "Projector"
+        "D": "Router",
+        "A": "Printer",
+        "B": "Keyboard",
+        "C": "Projector"
       },
-      "correct": "A",
+      "correct": "D",
       "explanation": "A router forwards packets between networks, including between a home network and the Internet."
     },
     {
@@ -2763,12 +2676,12 @@
       "source": "Original practice",
       "stem": "In programming, what is an array mainly used for?",
       "options": {
-        "A": "Storing a collection of values of the same type",
-        "B": "Connecting to the Internet",
-        "C": "Displaying only one character",
+        "C": "Storing a collection of values of the same type",
+        "A": "Connecting to the Internet",
+        "B": "Displaying only one character",
         "D": "Replacing the operating system"
       },
-      "correct": "A",
+      "correct": "C",
       "explanation": "An array stores multiple values, usually of the same type, under one name."
     },
     {
@@ -2853,12 +2766,12 @@
       "source": "Original practice",
       "stem": "Which search method requires the list to be sorted and repeatedly divides the search range in half?",
       "options": {
-        "A": "Linear search",
-        "B": "Binary search",
+        "A": "Binary search",
+        "B": "Linear search",
         "C": "Bubble sort",
         "D": "Sequential search"
       },
-      "correct": "B",
+      "correct": "A",
       "explanation": "Binary search works on a sorted list by repeatedly halving the search range."
     },
     {
@@ -3607,12 +3520,12 @@
       "source": "Original practice",
       "stem": "Find the coordinates of the vertex of the graph of $y=x^2-6x+5$.",
       "options": {
-        "A": "$(3,-4)$",
-        "B": "$(3,4)$",
-        "C": "$(-3,-4)$",
-        "D": "$(6,5)$"
+        "D": "$(3,-4)$",
+        "A": "$(3,4)$",
+        "B": "$(-3,-4)$",
+        "C": "$(6,5)$"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "$y=x^2-6x+5=(x-3)^2-9+5=(x-3)^2-4$.",
         "The vertex is $(3,-4)$."
@@ -3983,12 +3896,12 @@
       "source": "Original practice",
       "stem": "The areas of two similar triangles are $18$ cm$^2$ and $32$ cm$^2$. If the shortest side of the smaller triangle is $6$ cm, find the shortest side of the larger triangle.",
       "options": {
-        "A": "$8$ cm",
-        "B": "$\\dfrac{32}{3}$ cm",
-        "C": "$10$ cm",
+        "C": "$8$ cm",
+        "A": "$\\dfrac{32}{3}$ cm",
+        "B": "$10$ cm",
         "D": "$12$ cm"
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "Ratio of areas $=18:32=9:16$.",
         "Ratio of corresponding sides $=\\sqrt{9}:\\sqrt{16}=3:4$.",
@@ -4120,12 +4033,12 @@
       "source": "Original practice",
       "stem": "If $180^\\circ<\\theta<270^\\circ$ and $\\tan\\theta=\\dfrac{3}{4}$, find $\\sin\\theta$.",
       "options": {
+        "C": "$-\\dfrac{3}{5}$",
         "A": "$\\dfrac{3}{5}$",
-        "B": "$-\\dfrac{3}{5}$",
-        "C": "$-\\dfrac{4}{5}$",
+        "B": "$-\\dfrac{4}{5}$",
         "D": "$\\dfrac{4}{5}$"
       },
-      "correct": "B",
+      "correct": "C",
       "solutionSteps": [
         "In the third quadrant, both sine and cosine are negative.",
         "The reference triangle has opposite side $3$ and adjacent side $4$, so the hypotenuse is $5$.",
@@ -4485,12 +4398,12 @@
       "source": "Original practice",
       "stem": "Find the radius of the circle $x^2+y^2-6x+8y=0$.",
       "options": {
-        "A": "$5$",
-        "B": "$10$",
-        "C": "$25$",
-        "D": "$\\sqrt{5}$"
+        "D": "$5$",
+        "A": "$10$",
+        "B": "$25$",
+        "C": "$\\sqrt{5}$"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "$x^2-6x+y^2+8y=0$.",
         "$(x-3)^2+(y+4)^2=9+16=25$.",
@@ -4807,12 +4720,12 @@
       "source": "Original practice",
       "stem": "A box contains $3$ red pens, $5$ blue pens and $2$ black pens. A pen is drawn at random. Find the probability that the pen is not blue.",
       "options": {
-        "A": "$\\dfrac{1}{2}$",
-        "B": "$\\dfrac{3}{10}$",
+        "B": "$\\dfrac{1}{2}$",
+        "A": "$\\dfrac{3}{10}$",
         "C": "$\\dfrac{1}{5}$",
         "D": "$\\dfrac{7}{10}$"
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "Total pens $=10$.",
         "Pens that are not blue $=3+2=5$.",

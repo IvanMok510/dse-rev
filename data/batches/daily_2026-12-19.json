@@ -16,19 +16,13 @@
         {
           "point": "恥：以……為可恥",
           "keywords": [
-            "可恥",
-            "感到羞恥",
-            "羞恥",
-            "為恥"
+            "可恥"
           ]
         },
         {
           "point": "其言而過其行：自己的言語超過自己的行為（說得多、做得少）",
           "keywords": [
-            "超過",
-            "多於",
-            "說過",
-            "言行不符"
+            "超過"
           ]
         }
       ],
@@ -93,19 +87,13 @@
           "point": "萬鍾：優厚的俸祿",
           "keywords": [
             "優厚的俸祿",
-            "豐厚的俸祿",
-            "優厚",
-            "豐厚",
-            "高薪"
+            "優厚"
           ]
         },
         {
           "point": "不辯禮義：不辨別是否合乎禮義",
           "keywords": [
-            "不辨別",
-            "不加辨別",
-            "不管",
-            "不考慮"
+            "不辨別"
           ]
         },
         {
@@ -175,33 +163,25 @@
         {
           "point": "患其無用：憂慮它沒有用處",
           "keywords": [
-            "憂慮",
-            "擔憂",
-            "擔心"
+            "憂慮"
           ]
         },
         {
           "point": "何不：為甚麼不",
           "keywords": [
-            "為甚麼不",
-            "何不",
-            "怎麼不"
+            "為甚麼不"
           ]
         },
         {
           "point": "無何有之鄉：甚麼都沒有的地方",
           "keywords": [
-            "甚麼都沒有",
-            "一無所有",
-            "虛無"
+            "甚麼都沒有"
           ]
         },
         {
           "point": "廣莫之野：廣闊無邊的原野",
           "keywords": [
             "廣闊",
-            "遼闊",
-            "空曠",
             "原野"
           ]
         }
@@ -267,26 +247,21 @@
           "point": "積善成德：積累善行，養成高尚的品德",
           "keywords": [
             "積累善行",
-            "積累善事",
-            "品德",
-            "德行"
+            "品德"
           ]
         },
         {
           "point": "神明自得：精神自然會得到提升",
           "keywords": [
             "精神",
-            "自然",
-            "智慧"
+            "自然"
           ]
         },
         {
           "point": "聖心備焉：聖人的心志也就具備了",
           "keywords": [
             "聖人的心志",
-            "聖人的思想",
-            "具備",
-            "完備"
+            "具備"
           ]
         }
       ],
@@ -350,27 +325,19 @@
         {
           "point": "卒：終於",
           "keywords": [
-            "終於",
-            "最終",
-            "最後"
+            "終於"
           ]
         },
         {
           "point": "相與驩：彼此和好／交好",
           "keywords": [
-            "和好",
-            "交好",
-            "友好",
-            "和睦"
+            "和好"
           ]
         },
         {
           "point": "刎頸之交：誓同生死的朋友",
           "keywords": [
-            "誓同生死",
-            "同生共死",
-            "生死之交",
-            "生死與共"
+            "誓同生死"
           ]
         }
       ],
@@ -435,7 +402,6 @@
           "point": "此悉貞良死節之臣：這些都是堅貞可靠、能以死報國的忠臣",
           "keywords": [
             "堅貞",
-            "忠貞",
             "以死報國",
             "堅貞可靠"
           ]
@@ -451,10 +417,7 @@
           "point": "漢室之隆，可計日而待也：漢朝的興隆可以計算日子等到",
           "keywords": [
             "興隆",
-            "振興",
-            "計算日子",
-            "指日可待",
-            "不久"
+            "計算日子"
           ]
         }
       ],
@@ -518,25 +481,19 @@
         {
           "point": "吾師道也：我學習的是道理",
           "keywords": [
-            "道理",
-            "道"
+            "道理"
           ]
         },
         {
           "point": "夫庸知：哪裏用得着考慮／何必考慮",
           "keywords": [
-            "哪裏",
-            "何必",
-            "哪用",
-            "怎麼"
+            "哪裏"
           ]
         },
         {
           "point": "其年之先後生於吾乎：他的年齡比我大還是比我小",
           "keywords": [
             "年齡",
-            "出生",
-            "年紀",
             "比我大",
             "比我小"
           ]
@@ -603,7 +560,6 @@
           "point": "縈青繚白：青山和白水互相繚繞",
           "keywords": [
             "繚繞",
-            "纏繞",
             "青山",
             "白水"
           ]
@@ -612,17 +568,14 @@
           "point": "外與天際：向外延伸與天邊相接",
           "keywords": [
             "天邊",
-            "天際",
-            "相接",
-            "相連"
+            "相接"
           ]
         },
         {
           "point": "四望如一：四面望去都是一樣",
           "keywords": [
             "四面",
-            "一樣",
-            "相同"
+            "一樣"
           ]
         }
       ],
@@ -687,7 +640,6 @@
           "point": "始有遠略：起初有長遠的謀略",
           "keywords": [
             "長遠的謀略",
-            "遠大的謀略",
             "長遠",
             "謀略"
           ]
@@ -695,27 +647,21 @@
         {
           "point": "義不賂秦：堅持道義而不賄賂秦國",
           "keywords": [
-            "不賄賂",
-            "不賂",
-            "不肯賄賂",
-            "堅守道義"
+            "不賄賂"
           ]
         },
         {
           "point": "燕雖小國而後亡：燕國雖然是小國卻較遲滅亡",
           "keywords": [
             "小國",
-            "較遲",
-            "最後",
-            "遲"
+            "較遲"
           ]
         },
         {
           "point": "斯用兵之效也：這是用兵抗秦的效果",
           "keywords": [
             "用兵",
-            "效果",
-            "功效"
+            "效果"
           ]
         }
       ],
@@ -780,9 +726,7 @@
           "point": "竹喧歸浣女：竹林中傳來喧笑聲，是洗衣的女子回家了",
           "keywords": [
             "洗衣",
-            "浣衣",
-            "喧笑",
-            "喧鬧"
+            "喧笑"
           ]
         },
         {
@@ -790,25 +734,20 @@
           "keywords": [
             "蓮葉",
             "搖動",
-            "漁舟",
-            "漁船"
+            "漁舟"
           ]
         },
         {
           "point": "隨意春芳歇：任憑春天的花草凋謝",
           "keywords": [
             "任憑",
-            "隨意",
-            "凋謝",
-            "凋落"
+            "凋謝"
           ]
         },
         {
           "point": "王孫自可留：我仍然可以留在這山中",
           "keywords": [
-            "留在",
-            "留下",
-            "逗留"
+            "留在"
           ]
         }
       ],
@@ -873,26 +812,20 @@
           "point": "故壘：舊營壘",
           "keywords": [
             "舊營壘",
-            "舊時的營壘",
-            "舊堡壘",
             "營壘"
           ]
         },
         {
           "point": "人道是：人們說那是",
           "keywords": [
-            "人們說",
-            "相傳",
-            "據說",
-            "人們傳說"
+            "人們說"
           ]
         },
         {
           "point": "三國周郎赤壁：三國時周瑜的赤壁",
           "keywords": [
             "三國",
-            "周瑜",
-            "周郎"
+            "周瑜"
           ]
         }
       ],
@@ -956,28 +889,20 @@
         {
           "point": "大觀：壯麗的景色",
           "keywords": [
-            "壯麗",
-            "雄偉",
-            "壯觀",
-            "景象"
+            "壯麗"
           ]
         },
         {
           "point": "前人之述：前人的描述",
           "keywords": [
             "前人",
-            "描述",
-            "記述",
-            "敘述"
+            "描述"
           ]
         },
         {
           "point": "備矣：已經很詳盡了",
           "keywords": [
-            "詳盡",
-            "完備",
-            "詳備",
-            "全面"
+            "詳盡"
           ]
         }
       ],
@@ -1225,12 +1150,12 @@
       "source": "Original practice",
       "stem": "The quadratic equation $x^{2}-4x+k=0$ has two distinct real roots, where $k$ is a constant. Which of the following can be the value of $k$?",
       "options": {
+        "B": "$3$",
         "A": "$5$",
-        "B": "$4$",
-        "C": "$3$",
+        "C": "$4$",
         "D": "$6$"
       },
-      "correct": "C",
+      "correct": "B",
       "solutionSteps": [
         "For two distinct real roots, the discriminant $16-4k>0$, so $k<4$.",
         "Among the options, only $3<4$. $k=4$ gives equal roots, and $k=5$ and $k=6$ give no real roots."
@@ -1320,12 +1245,12 @@
       "source": "Original practice",
       "stem": "Which of the following is the solution of the compound inequality $-2\\le 3x+4<10$?",
       "options": {
-        "A": "$-2\\le x<2$",
-        "B": "$-2<x\\le 2$",
-        "C": "$-6\\le x<2$",
+        "C": "$-2\\le x<2$",
+        "A": "$-2<x\\le 2$",
+        "B": "$-6\\le x<2$",
         "D": "$2\\le x<6$"
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "Subtract $4$ from all parts: $-6\\le 3x<6$.",
         "Divide by $3$: $-2\\le x<2$."
@@ -1605,12 +1530,12 @@
       "source": "Original practice",
       "stem": "Let $f(x)=2x+1$. Which of the following is equal to $f(x+2)-f(x)$?",
       "options": {
+        "D": "$4$",
         "A": "$2$",
         "B": "$3$",
-        "C": "$4$",
-        "D": "$2x+5$"
+        "C": "$2x+5$"
       },
-      "correct": "C",
+      "correct": "D",
       "solutionSteps": [
         "$f(x+2)=2(x+2)+1=2x+5$.",
         "$f(x+2)-f(x)=(2x+5)-(2x+1)=4$."
@@ -1645,12 +1570,12 @@
       "source": "Original practice",
       "stem": "The vertex of the graph of $y=(x-3)^{2}-4$ is",
       "options": {
-        "A": "$(3,-4)$",
-        "B": "$(-3,-4)$",
-        "C": "$(3,4)$",
-        "D": "$(-3,4)$"
+        "D": "$(3,-4)$",
+        "A": "$(-3,-4)$",
+        "B": "$(3,4)$",
+        "C": "$(-3,4)$"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "In the form $y=(x-h)^{2}+k$, the vertex is $(h,k)$.",
         "Here $h=3$ and $k=-4$, so the vertex is $(3,-4)$."
@@ -2204,12 +2129,12 @@
       "source": "Original practice",
       "stem": "In $\\triangle ABC$, $AB=10\\text{ cm}$, $\\angle BAC=30^\\circ$ and $\\angle ABC=45^\\circ$. $BC=$",
       "options": {
-        "A": "$5(\\sqrt{6}-\\sqrt{2})\\text{ cm}$",
-        "B": "$5(\\sqrt{6}+\\sqrt{2})\\text{ cm}$",
-        "C": "$5\\sqrt{2}\\text{ cm}$",
+        "C": "$5(\\sqrt{6}-\\sqrt{2})\\text{ cm}$",
+        "A": "$5(\\sqrt{6}+\\sqrt{2})\\text{ cm}$",
+        "B": "$5\\sqrt{2}\\text{ cm}$",
         "D": "$10\\text{ cm}$"
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "$\\angle ACB=180^\\circ-30^\\circ-45^\\circ=105^\\circ$.",
         "By the sine formula, $\\dfrac{BC}{\\sin\\angle BAC}=\\dfrac{AB}{\\sin\\angle ACB}$.",
@@ -2524,12 +2449,12 @@
       "source": "Original practice",
       "stem": "Which of the following points lies on the circle $x^{2}+y^{2}=25$?",
       "options": {
+        "D": "$(3,4)$",
         "A": "$(1,5)$",
-        "B": "$(3,4)$",
-        "C": "$(4,4)$",
-        "D": "$(5,1)$"
+        "B": "$(4,4)$",
+        "C": "$(5,1)$"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "Substitute each point into $x^{2}+y^{2}$.",
         "$(3,4)$: $9+16=25$. The others give $26$, $32$ and $26$."
@@ -2736,12 +2661,12 @@
       "source": "Original practice",
       "stem": "A number is chosen at random from the integers $1$ to $20$ inclusive. The probability that the number is a multiple of $3$ or a multiple of $5$ is",
       "options": {
-        "A": "$\\dfrac{9}{20}$",
-        "B": "$\\dfrac{1}{2}$",
+        "B": "$\\dfrac{9}{20}$",
+        "A": "$\\dfrac{1}{2}$",
         "C": "$\\dfrac{11}{20}$",
         "D": "$\\dfrac{3}{5}$"
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "Multiples of $3$: $3,6,9,12,15,18$ ($6$ numbers).",
         "Multiples of $5$: $5,10,15,20$ ($4$ numbers).",
@@ -2829,12 +2754,12 @@
       "source": "Original practice",
       "stem": "Which of the following best describes the relationship between data and information?",
       "options": {
-        "A": "Data and information are always the same thing.",
-        "B": "Information is data that has been processed and given meaning.",
+        "A": "Information is data that has been processed and given meaning.",
+        "B": "Data and information are always the same thing.",
         "C": "Data is information that has been deleted from a database.",
         "D": "Information can only exist in printed form."
       },
-      "correct": "B",
+      "correct": "A",
       "explanation": "Data are raw facts. When data are processed, organised or interpreted so that they become meaningful and useful, they become information."
     },
     {
@@ -2918,12 +2843,12 @@
       "source": "Original practice",
       "stem": "A student enters '31/02/2026' as a date of birth. Which validation check can detect that this date is invalid?",
       "options": {
+        "D": "A check that the day is valid for the given month",
         "A": "Length check only",
-        "B": "A check that the day is valid for the given month",
-        "C": "Presence check only",
-        "D": "Spell check"
+        "B": "Presence check only",
+        "C": "Spell check"
       },
-      "correct": "B",
+      "correct": "D",
       "explanation": "February does not have 31 days, so a consistency/validity check on the day for the given month can detect the error. A presence check only checks that a value is entered, and a length check only checks the number of characters."
     },
     {
@@ -2951,12 +2876,12 @@
       "source": "Original practice",
       "stem": "Convert the binary number $10110110_2$ into hexadecimal.",
       "options": {
-        "A": "$A6_{16}$",
-        "B": "$B6_{16}$",
+        "A": "$B6_{16}$",
+        "B": "$A6_{16}$",
         "C": "$B5_{16}$",
         "D": "$C6_{16}$"
       },
-      "correct": "B",
+      "correct": "A",
       "explanation": "Group the bits into nibbles: $1011\\,0110$. $1011_2=B_{16}$ and $0110_2=6_{16}$, so the result is $B6_{16}$."
     },
     {
@@ -3075,12 +3000,12 @@
       "source": "Original practice",
       "stem": "Which of the following memories loses its contents when the power is switched off?",
       "options": {
-        "A": "ROM",
-        "B": "RAM",
+        "A": "RAM",
+        "B": "ROM",
         "C": "Flash memory used as a USB drive",
         "D": "A hard disk"
       },
-      "correct": "B",
+      "correct": "A",
       "explanation": "RAM is volatile, so its contents are lost when the power is switched off. ROM, flash memory and hard disks are non-volatile."
     },
     {
@@ -3108,12 +3033,12 @@
       "source": "Original practice",
       "stem": "A computer runs several programs at the same time by switching the CPU between them very quickly. What is this technique called?",
       "options": {
-        "A": "Multitasking",
-        "B": "Defragmentation",
-        "C": "Formatting",
-        "D": "Compression"
+        "D": "Multitasking",
+        "A": "Defragmentation",
+        "B": "Formatting",
+        "C": "Compression"
       },
-      "correct": "A",
+      "correct": "D",
       "explanation": "Multitasking allows several programs to run apparently at the same time by sharing CPU time. Defragmentation rearranges files on a disk, formatting prepares a storage medium, and compression reduces file size."
     },
     {
@@ -3261,12 +3186,12 @@
       "source": "Original practice",
       "stem": "In HTML, which attribute of the <img> element specifies the path of the image file?",
       "options": {
+        "C": "src",
         "A": "href",
-        "B": "src",
-        "C": "alt",
+        "B": "alt",
         "D": "link"
       },
-      "correct": "B",
+      "correct": "C",
       "explanation": "The src attribute specifies the path of the image. The alt attribute gives alternative text, and href is used with the <a> element for links."
     },
     {
@@ -3383,12 +3308,12 @@
       "source": "Original practice",
       "stem": "Which of the following is an example of decomposition in computational thinking?",
       "options": {
-        "A": "Breaking a large problem into smaller sub-problems",
-        "B": "Ignoring all details of a problem",
+        "B": "Breaking a large problem into smaller sub-problems",
+        "A": "Ignoring all details of a problem",
         "C": "Writing a program without testing it",
         "D": "Copying a solution from another program"
       },
-      "correct": "A",
+      "correct": "B",
       "explanation": "Decomposition means breaking a complex problem into smaller, more manageable sub-problems."
     },
     {
@@ -3416,12 +3341,12 @@
       "source": "Original practice",
       "stem": "In a flowchart, which symbol is usually used to represent a decision?",
       "options": {
+        "B": "Diamond",
         "A": "Oval",
-        "B": "Rectangle",
-        "C": "Diamond",
+        "C": "Rectangle",
         "D": "Parallelogram"
       },
-      "correct": "C",
+      "correct": "B",
       "explanation": "A diamond represents a decision. An oval represents the start or end, a rectangle represents a process, and a parallelogram represents input or output."
     },
     {
@@ -3453,12 +3378,12 @@
       "source": "Original practice",
       "stem": "Which of the following translates the whole source program into machine code before the program is executed?",
       "options": {
-        "A": "Compiler",
-        "B": "Interpreter",
-        "C": "Editor",
-        "D": "Linker only"
+        "D": "Compiler",
+        "A": "Interpreter",
+        "B": "Editor",
+        "C": "Linker only"
       },
-      "correct": "A",
+      "correct": "D",
       "explanation": "A compiler translates the whole source program into object/machine code before execution. An interpreter translates and executes the program line by line."
     },
     {
@@ -3486,12 +3411,12 @@
       "source": "Original practice",
       "stem": "A program should accept ages from 0 to 120 inclusive. Which of the following sets of test data is the most suitable for boundary testing?",
       "options": {
-        "A": "30, 45, 60",
-        "B": "-1, 0, 120, 121",
+        "A": "-1, 0, 120, 121",
+        "B": "30, 45, 60",
         "C": "50, 50, 50",
         "D": "abc, 10, 200"
       },
-      "correct": "B",
+      "correct": "A",
       "explanation": "Boundary testing uses values at and just outside the boundaries. The boundaries are 0 and 120, so -1, 0, 120 and 121 test the values just below, at, and just above the boundaries."
     },
     {
@@ -3553,12 +3478,12 @@
       "source": "Original practice",
       "stem": "Which of the following is a symptom commonly associated with prolonged use of a keyboard and mouse in an unsuitable posture?",
       "options": {
-        "A": "Repetitive strain injury",
-        "B": "Improved blood circulation only",
+        "B": "Repetitive strain injury",
+        "A": "Improved blood circulation only",
         "C": "Increased storage capacity",
         "D": "Faster network speed"
       },
-      "correct": "A",
+      "correct": "B",
       "explanation": "Repeated movements and poor posture can cause repetitive strain injury (RSI) in the hands, wrists, arms or neck."
     },
     {
@@ -3586,12 +3511,12 @@
       "source": "Original practice",
       "stem": "A student downloads a copyrighted song from an unauthorised website and shares copies with classmates. Which of the following statements is correct?",
       "options": {
-        "A": "The student has infringed copyright because the song was copied and distributed without permission.",
-        "B": "The student has not infringed copyright because the song was free on the website.",
+        "B": "The student has infringed copyright because the song was copied and distributed without permission.",
+        "A": "The student has not infringed copyright because the song was free on the website.",
         "C": "Copyright applies only to printed books, not to music.",
         "D": "Sharing copies with classmates is always allowed for personal use."
       },
-      "correct": "A",
+      "correct": "B",
       "explanation": "Copying and distributing a copyrighted work without the permission of the copyright owner infringes copyright, even if the file was obtained for free. Copyright protects music as well as printed works."
     },
     {
@@ -3619,12 +3544,12 @@
       "source": "Original practice",
       "stem": "In a relational database, a primary key is a field that",
       "options": {
-        "A": "can contain duplicate values",
-        "B": "uniquely identifies each record in a table",
+        "A": "uniquely identifies each record in a table",
+        "B": "can contain duplicate values",
         "C": "must store only numeric values",
         "D": "is used only to sort records"
       },
-      "correct": "B",
+      "correct": "A",
       "explanation": "A primary key uniquely identifies each record in a table, so its values must be unique and cannot be null."
     },
     {
@@ -3652,12 +3577,12 @@
       "source": "Original practice",
       "stem": "Which SQL keyword is used to sort the records in the result of a query?",
       "options": {
-        "A": "WHERE",
-        "B": "ORDER BY",
+        "A": "ORDER BY",
+        "B": "WHERE",
         "C": "INSERT",
         "D": "UPDATE"
       },
-      "correct": "B",
+      "correct": "A",
       "explanation": "ORDER BY sorts the result. WHERE filters records, INSERT adds records and UPDATE modifies records."
     },
     {
@@ -3742,12 +3667,12 @@
       "source": "Original practice",
       "stem": "Which of the following is a main purpose of normalising a relational database?",
       "options": {
+        "C": "To reduce data redundancy and avoid update anomalies",
         "A": "To increase data redundancy",
-        "B": "To reduce data redundancy and avoid update anomalies",
-        "C": "To encrypt all data in the database",
+        "B": "To encrypt all data in the database",
         "D": "To convert the database into a spreadsheet"
       },
-      "correct": "B",
+      "correct": "C",
       "explanation": "Normalisation organises data to reduce redundancy and prevent insertion, update and deletion anomalies."
     },
     {
@@ -3863,12 +3788,12 @@
       "source": "Original practice",
       "stem": "A web form checks that a username is not empty before the form is submitted, and the check is performed by the browser without contacting the server. Where is this validation carried out?",
       "options": {
-        "A": "On the client side",
-        "B": "On the database server only",
-        "C": "By the DNS server",
+        "C": "On the client side",
+        "A": "On the database server only",
+        "B": "By the DNS server",
         "D": "By the printer driver"
       },
-      "correct": "A",
+      "correct": "C",
       "explanation": "Validation performed by the browser before data are sent to the server is client-side validation."
     },
     {
@@ -3930,12 +3855,12 @@
       "source": "Original practice",
       "stem": "A linear search is used to find a target value in a list of n items. In the worst case, how many comparisons are needed?",
       "options": {
+        "D": "n",
         "A": "1",
         "B": "log₂ n",
-        "C": "n",
-        "D": "n²"
+        "C": "n²"
       },
-      "correct": "C",
+      "correct": "D",
       "explanation": "In the worst case, linear search examines every item, so n comparisons are needed."
     },
     {

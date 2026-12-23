@@ -17,9 +17,7 @@
           "point": "坦蕩蕩：心胸寬廣、平坦舒暢",
           "keywords": [
             "寬廣",
-            "平坦",
-            "坦蕩",
-            "舒暢"
+            "平坦"
           ]
         },
         {
@@ -27,8 +25,7 @@
           "keywords": [
             "經常",
             "憂愁",
-            "不安",
-            "憂慮"
+            "不安"
           ]
         }
       ],
@@ -91,7 +88,6 @@
           "point": "簞：盛飯的竹器；豆：盛食物的器皿",
           "keywords": [
             "一筐飯",
-            "一竹籃飯",
             "一碗湯"
           ]
         },
@@ -99,15 +95,13 @@
           "point": "嘑爾而與之：輕蔑地呼喝着給人",
           "keywords": [
             "呼喝",
-            "輕蔑",
-            "吆喝"
+            "輕蔑"
           ]
         },
         {
           "point": "蹴爾而與之：用腳踢着給人",
           "keywords": [
-            "用腳踢",
-            "踢"
+            "用腳踢"
           ]
         },
         {
@@ -183,23 +177,19 @@
           "point": "瓠落無所容：平淺而容不下東西",
           "keywords": [
             "平淺",
-            "不能容納",
-            "容不下"
+            "不能容納"
           ]
         },
         {
           "point": "呺然：大的樣子",
           "keywords": [
-            "巨大",
-            "很大"
+            "巨大"
           ]
         },
         {
           "point": "掊之：擊破它、砸碎它",
           "keywords": [
-            "砸碎",
-            "擊破",
-            "打破"
+            "砸碎"
           ]
         }
       ],
@@ -279,9 +269,7 @@
           "point": "知明而行無過：智慧明達，行為沒有過失",
           "keywords": [
             "智慧明達",
-            "明智",
-            "沒有過失",
-            "無過失"
+            "沒有過失"
           ]
         }
       ],
@@ -340,20 +328,18 @@
       "difficulty": "medium",
       "stem": "語譯以下文句。",
       "sourceText": "相如曰：「五步之內，相如請得以頸血濺大王矣！」左右欲刃相如，相如張目叱之，左右皆靡。",
-      "standardTranslation": "相如說：「在五步之內，我請求讓頸上的血濺到大王身上！」秦王左右的侍從想用刀殺相如，相如瞪大眼睛呵斥他們，左右的人都嚇得倒退。",
+      "standardTranslation": "相如說：「在五步的距離之內，我請求讓頸上的血濺到大王身上！」秦王左右的侍從想用刀殺相如，相如瞪大眼睛呵斥他們，左右的人都嚇得倒退。",
       "scoringPoints": [
         {
           "point": "五步之內：在五步的距離之內",
           "keywords": [
-            "五步"
+            "五步的距離"
           ]
         },
         {
           "point": "請得以頸血濺大王：請求讓頸上的血濺到大王身上",
           "keywords": [
-            "頸上的血",
-            "頸血",
-            "濺"
+            "頸上的血"
           ]
         },
         {
@@ -367,17 +353,13 @@
           "point": "張目叱之：瞪大眼睛呵斥他們",
           "keywords": [
             "瞪大眼睛",
-            "瞪眼",
             "呵斥"
           ]
         },
         {
           "point": "左右皆靡：左右的人都倒退、退避",
           "keywords": [
-            "倒退",
-            "退避",
-            "後退",
-            "嚇退"
+            "倒退"
           ]
         }
       ],
@@ -446,25 +428,20 @@
         {
           "point": "中道崩殂：中途去世",
           "keywords": [
-            "中途去世",
-            "中途逝世",
-            "中途死去"
+            "中途去世"
           ]
         },
         {
           "point": "天下三分：天下分成三國",
           "keywords": [
-            "分成三國",
-            "分為三國",
-            "三分"
+            "分成三國"
           ]
         },
         {
           "point": "疲弊：人力疲乏、民生凋敝",
           "keywords": [
             "疲乏",
-            "凋敝",
-            "疲憊"
+            "凋敝"
           ]
         },
         {
@@ -542,24 +519,19 @@
           "point": "孔子師郯子……：孔子以郯子等人為老師",
           "keywords": [
             "為老師",
-            "為師",
             "老師"
           ]
         },
         {
           "point": "郯子之徒：郯子這些人",
           "keywords": [
-            "這些人",
-            "等人",
-            "之流"
+            "這些人"
           ]
         },
         {
           "point": "其賢不及孔子：他們的賢能比不上孔子",
           "keywords": [
-            "比不上",
-            "不及",
-            "不如"
+            "比不上"
           ]
         }
       ],
@@ -621,9 +593,7 @@
         {
           "point": "蒼然：灰暗的樣子",
           "keywords": [
-            "灰暗",
-            "蒼茫",
-            "昏暗"
+            "灰暗"
           ]
         },
         {
@@ -636,16 +606,13 @@
         {
           "point": "至無所見：直到甚麼也看不見",
           "keywords": [
-            "看不見",
-            "無所見"
+            "看不見"
           ]
         },
         {
           "point": "猶不欲歸：仍然不想回去",
           "keywords": [
-            "不想回去",
-            "不願回去",
-            "不想歸去"
+            "不想回去"
           ]
         }
       ],
@@ -713,32 +680,25 @@
           "point": "暴霜露：冒着霜露",
           "keywords": [
             "冒着霜露",
-            "暴露在霜露",
             "霜露"
           ]
         },
         {
           "point": "斬荊棘：披荊斬棘，開墾土地",
           "keywords": [
-            "披荊斬棘",
-            "斬除荊棘",
-            "荊棘"
+            "披荊斬棘"
           ]
         },
         {
           "point": "尺寸之地：一點點土地",
           "keywords": [
-            "一點點土地",
-            "少量土地",
-            "很小的土地",
-            "尺寸"
+            "一點點土地"
           ]
         },
         {
           "point": "如棄草芥：如同拋棄小草",
           "keywords": [
-            "小草",
-            "草芥"
+            "小草"
           ]
         }
       ],
@@ -800,33 +760,26 @@
         {
           "point": "空山：空寂的山",
           "keywords": [
-            "空寂",
-            "空曠",
-            "空山"
+            "空寂"
           ]
         },
         {
           "point": "新雨後：剛下過雨之後",
           "keywords": [
-            "剛下過雨",
-            "新雨",
-            "雨後"
+            "剛下過雨"
           ]
         },
         {
           "point": "晚來秋：傍晚天氣轉涼，有秋意",
           "keywords": [
             "秋意",
-            "轉涼",
-            "秋天"
+            "轉涼"
           ]
         },
         {
           "point": "明月松間照：明月從松林間照下來",
           "keywords": [
-            "松林",
-            "松間",
-            "照"
+            "松林"
           ]
         },
         {
@@ -903,24 +856,19 @@
         {
           "point": "點點滴滴：雨聲一點一滴",
           "keywords": [
-            "一點一滴",
-            "點點滴滴"
+            "一點一滴"
           ]
         },
         {
           "point": "這次第：這種情景、這般光景",
           "keywords": [
-            "這種情景",
-            "這般光景",
-            "這種情況"
+            "這種情景"
           ]
         },
         {
           "point": "怎一個愁字了得：怎能用一個愁字說盡",
           "keywords": [
-            "說得盡",
-            "說盡",
-            "概括"
+            "說得盡"
           ]
         }
       ],
@@ -976,28 +924,24 @@
       "difficulty": "easy",
       "stem": "語譯以下文句。",
       "sourceText": "噫！微斯人，吾誰與歸？",
-      "standardTranslation": "唉！如果沒有這樣的人，我還能和誰同道呢？",
+      "standardTranslation": "唉，可歎啊！如果沒有這樣的人，我還能和誰同道呢？",
       "scoringPoints": [
         {
           "point": "噫：唉，感嘆詞",
           "keywords": [
-            "唉"
+            "可歎"
           ]
         },
         {
           "point": "微斯人：如果沒有這樣的人",
           "keywords": [
-            "沒有這樣的人",
-            "沒有這種人"
+            "沒有這樣的人"
           ]
         },
         {
           "point": "吾誰與歸：我還能和誰同道",
           "keywords": [
-            "和誰同道",
-            "與誰同道",
-            "跟誰一道",
-            "和誰一道"
+            "和誰同道"
           ]
         }
       ],
@@ -1135,12 +1079,12 @@
       "difficulty": "easy",
       "stem": "The equation $3x^{2}-2x+1=0$",
       "options": {
+        "B": "has no real roots.",
         "A": "has two distinct real roots.",
-        "B": "has two equal real roots.",
-        "C": "has no real roots.",
+        "C": "has two equal real roots.",
         "D": "has one positive real root and one negative real root."
       },
-      "correct": "C",
+      "correct": "B",
       "solutionSteps": [
         "The discriminant is $\\Delta=b^{2}-4ac=(-2)^{2}-4(3)(1)=4-12=-8$.",
         "Since $\\Delta<0$, the equation has no real roots."
@@ -1192,12 +1136,12 @@
       "difficulty": "medium",
       "stem": "The solution of $2x-5>3x+1$ is",
       "options": {
-        "A": "$x>-6$",
-        "B": "$x<-6$",
+        "A": "$x<-6$",
+        "B": "$x>-6$",
         "C": "$x>6$",
         "D": "$x<-4$"
       },
-      "correct": "B",
+      "correct": "A",
       "solutionSteps": [
         "Subtract $3x$ from both sides: $-x-5>1$.",
         "Add $5$ to both sides: $-x>6$.",
@@ -1610,12 +1554,12 @@
       "difficulty": "medium",
       "stem": "Consider the straight lines $L_{1}:2x-y+1=0$ and $L_{2}:x+2y-3=0$. Which of the following is true?",
       "options": {
-        "A": "$L_{1}$ and $L_{2}$ are parallel.",
-        "B": "$L_{1}$ and $L_{2}$ are perpendicular.",
+        "A": "$L_{1}$ and $L_{2}$ are perpendicular.",
+        "B": "$L_{1}$ and $L_{2}$ are parallel.",
         "C": "$L_{1}$ and $L_{2}$ are the same line.",
         "D": "The slope of $L_{1}$ is $-2$."
       },
-      "correct": "B",
+      "correct": "A",
       "solutionSteps": [
         "$L_{1}$: $y=2x+1$, so its slope is $2$.",
         "$L_{2}$: $2y=-x+3$, so $y=-\\dfrac{1}{2}x+\\dfrac{3}{2}$ and its slope is $-\\dfrac{1}{2}$.",
@@ -1650,12 +1594,12 @@
       "difficulty": "medium",
       "stem": "The centre of the circle $x^{2}+y^{2}+6x-8y=0$ is",
       "options": {
+        "D": "$(-3,4)$",
         "A": "$(3,-4)$",
-        "B": "$(-3,4)$",
-        "C": "$(6,-8)$",
-        "D": "$(-6,8)$"
+        "B": "$(6,-8)$",
+        "C": "$(-6,8)$"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "Complete the square: $x^{2}+6x+y^{2}-8y=0$.",
         "$(x+3)^{2}-9+(y-4)^{2}-16=0$.",
@@ -1755,12 +1699,12 @@
       "difficulty": "easy",
       "stem": "Which of the following can be read directly from a box-and-whisker diagram?",
       "options": {
-        "A": "The mean and the standard deviation.",
-        "B": "The median, the quartiles and the least and greatest data.",
+        "A": "The median, the quartiles and the least and greatest data.",
+        "B": "The mean and the standard deviation.",
         "C": "The frequency of every individual datum.",
         "D": "The equation of a regression line."
       },
-      "correct": "B",
+      "correct": "A",
       "solutionSteps": [
         "A box-and-whisker diagram shows five values: the least datum, the lower quartile, the median, the upper quartile and the greatest datum.",
         "It does not show the mean or the standard deviation directly."
@@ -1811,12 +1755,12 @@
       "difficulty": "easy",
       "stem": "A weather station stores hourly temperature readings. At the end of each day it calculates the highest reading and prints a daily report. Which list gives the stages in the correct order?",
       "options": {
-        "A": "Input, processing, output",
-        "B": "Output, input, processing",
-        "C": "Processing, output, input",
-        "D": "Input, output, processing"
+        "D": "Input, processing, output",
+        "A": "Output, input, processing",
+        "B": "Processing, output, input",
+        "C": "Input, output, processing"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "The hourly readings are collected, so they are input.",
         "Finding the highest reading is processing.",
@@ -1886,12 +1830,12 @@
       "difficulty": "easy",
       "stem": "A spreadsheet column lists the prices of items sold in a week. A user wants to show only the rows whose price is greater than 100, and to hide the other rows without deleting them. Which feature should be used?",
       "options": {
+        "D": "Filter",
         "A": "Sort",
-        "B": "Filter",
-        "C": "Merge cells",
-        "D": "Find and replace"
+        "B": "Merge cells",
+        "C": "Find and replace"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "Sorting reorders all rows but does not hide any row.",
         "A filter shows only the rows that meet a condition and hides the others.",
@@ -1988,12 +1932,12 @@
       "difficulty": "medium",
       "stem": "Which of the following best describes a protocol in computer networking?",
       "options": {
+        "C": "A set of rules that governs how devices communicate",
         "A": "A physical cable that connects two computers",
-        "B": "A set of rules that governs how devices communicate",
-        "C": "A program that draws pictures on a web page",
+        "B": "A program that draws pictures on a web page",
         "D": "A device that only supplies electrical power"
       },
-      "correct": "B",
+      "correct": "C",
       "solutionSteps": [
         "Devices from different makers must agree on how data is formatted and exchanged.",
         "A protocol is that agreed set of rules.",
@@ -2011,12 +1955,12 @@
       "difficulty": "easy",
       "stem": "A student stores presentation files on an online storage service and later opens them from a different computer. Which Internet service is being used?",
       "options": {
-        "A": "Cloud storage",
-        "B": "A local printer queue",
-        "C": "A spreadsheet formula",
+        "C": "Cloud storage",
+        "A": "A local printer queue",
+        "B": "A spreadsheet formula",
         "D": "An offline keyboard driver"
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "The files are stored on servers accessed through the Internet, not only on one computer.",
         "They can be opened from another computer with the right account.",
@@ -2068,12 +2012,12 @@
       "difficulty": "medium",
       "stem": "Which of the following is the best description of encryption?",
       "options": {
-        "A": "Deleting a file so that nobody can find it",
-        "B": "Converting data into a form that cannot be understood without the correct key",
+        "A": "Converting data into a form that cannot be understood without the correct key",
+        "B": "Deleting a file so that nobody can find it",
         "C": "Making a backup copy of a file on the same disk",
         "D": "Increasing the brightness of a screen"
       },
-      "correct": "B",
+      "correct": "A",
       "solutionSteps": [
         "Encryption transforms readable data into ciphertext.",
         "Only someone with the correct key can convert it back into readable data.",
@@ -2108,12 +2052,12 @@
       "difficulty": "easy",
       "stem": "Before writing a program to calculate the area of a rectangle, a student lists what must be known and what must be produced. Which pair is the input and the output?",
       "options": {
+        "C": "Input: the length and the width; output: the area",
         "A": "Input: the area; output: the length and the width",
-        "B": "Input: the length and the width; output: the area",
-        "C": "Input: the colour of the rectangle; output: the brand of the computer",
+        "B": "Input: the colour of the rectangle; output: the brand of the computer",
         "D": "Input: the printer; output: the keyboard"
       },
-      "correct": "B",
+      "correct": "C",
       "solutionSteps": [
         "The area of a rectangle is length multiplied by width.",
         "The length and the width must be provided, so they are inputs.",
@@ -2183,12 +2127,12 @@
       "difficulty": "medium",
       "stem": "Which control structure repeats a set of statements while a condition remains true?",
       "options": {
+        "D": "A loop (iteration)",
         "A": "Sequence",
-        "B": "A loop (iteration)",
-        "C": "A single assignment only",
-        "D": "A comment"
+        "B": "A single assignment only",
+        "C": "A comment"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "Sequence means statements are carried out one after another.",
         "Iteration means a set of statements is repeated.",
@@ -2246,12 +2190,12 @@
       "difficulty": "easy",
       "stem": "Which of the following is an example of the Internet of Things (IoT)?",
       "options": {
-        "A": "A smart thermostat that sends room-temperature readings to a phone app over the Internet",
-        "B": "A pencil used only on paper",
-        "C": "A printed book with no electronic parts",
-        "D": "A blackboard in a classroom"
+        "D": "A smart thermostat that sends room-temperature readings to a phone app over the Internet",
+        "A": "A pencil used only on paper",
+        "B": "A printed book with no electronic parts",
+        "C": "A blackboard in a classroom"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "The Internet of Things connects everyday physical devices to the Internet so that they can send or receive data.",
         "A smart thermostat that reports readings to an app is such a device.",
@@ -2343,12 +2287,12 @@
       "difficulty": "medium",
       "stem": "In a relational database, which of the following is true of a candidate key?",
       "options": {
-        "A": "It can identify each record uniquely, and it may be chosen as the primary key.",
-        "B": "It must be a field that stores only pictures.",
-        "C": "It is always the same as a foreign key in every table.",
-        "D": "It allows duplicate values for different records."
+        "D": "It can identify each record uniquely, and it may be chosen as the primary key.",
+        "A": "It must be a field that stores only pictures.",
+        "B": "It is always the same as a foreign key in every table.",
+        "C": "It allows duplicate values for different records."
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "A candidate key is a field, or a set of fields, that uniquely identifies each record.",
         "One candidate key is selected to be the primary key.",
@@ -2366,12 +2310,12 @@
       "difficulty": "medium",
       "stem": "The table Product has the columns ProductID, Name and Price. Which SQL statement lists the names of products with a price less than 50, in ascending order of price?",
       "options": {
-        "A": "SELECT Name FROM Product WHERE Price < 50 ORDER BY Price ASC;",
-        "B": "SELECT Name FROM Product WHERE Price > 50 ORDER BY Price ASC;",
-        "C": "SELECT * FROM Product ORDER BY Name WHERE Price < 50;",
-        "D": "UPDATE Product SET Price = 50;"
+        "D": "SELECT Name FROM Product WHERE Price < 50 ORDER BY Price ASC;",
+        "A": "SELECT Name FROM Product WHERE Price > 50 ORDER BY Price ASC;",
+        "B": "SELECT * FROM Product ORDER BY Name WHERE Price < 50;",
+        "C": "UPDATE Product SET Price = 50;"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "SELECT Name lists only the product names.",
         "WHERE Price < 50 keeps products cheaper than 50.",
@@ -2468,12 +2412,12 @@
       "difficulty": "easy",
       "stem": "Which protocol is commonly used by a web browser to request a web page from a web server?",
       "options": {
-        "A": "HTTP",
-        "B": "A spreadsheet formula",
-        "C": "A printer cable standard only",
+        "C": "HTTP",
+        "A": "A spreadsheet formula",
+        "B": "A printer cable standard only",
         "D": "A file-compression format only"
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "Web browsers and web servers use the Hypertext Transfer Protocol.",
         "HTTP defines how the request and the response are formatted.",
@@ -2548,12 +2492,12 @@
       "difficulty": "medium",
       "stem": "A queue is used at a ticket counter. Which statement about a queue is correct?",
       "options": {
-        "A": "The item added first is the item removed first.",
-        "B": "The item added last is always the item removed first.",
+        "B": "The item added first is the item removed first.",
+        "A": "The item added last is always the item removed first.",
         "C": "Items can be removed only from the middle.",
         "D": "A queue cannot store more than one item."
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "A queue follows first-in, first-out.",
         "The item that has waited longest is served first.",
@@ -2587,12 +2531,12 @@
       "difficulty": "easy",
       "stem": "A lift program receives a signal from a weight sensor in the lift car. If the total weight is above the limit, the program keeps the doors open and sounds a warning. Which statement is correct?",
       "options": {
-        "A": "The weight sensor is an input device, and the warning sound is an output.",
-        "B": "The weight sensor is an output device, and the warning sound is an input.",
-        "C": "Both the sensor and the warning sound are database records.",
+        "C": "The weight sensor is an input device, and the warning sound is an output.",
+        "A": "The weight sensor is an output device, and the warning sound is an input.",
+        "B": "Both the sensor and the warning sound are database records.",
         "D": "The lift program does not use any input."
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "The weight sensor measures the load and sends the reading to the program, so it is an input device.",
         "The program decides whether to keep the doors open and sound the warning.",

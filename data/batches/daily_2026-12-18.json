@@ -16,46 +16,32 @@
         {
           "point": "富與貴，是人之所欲也：財富和尊貴是人人所希望得到的",
           "keywords": [
-            "希望",
-            "想要",
-            "嚮往",
-            "欲望"
+            "希望"
           ]
         },
         {
           "point": "不以其道得之：不是用正當的方法得到",
           "keywords": [
             "正當",
-            "正道",
-            "合乎道義",
-            "正當的方法",
-            "正當的途徑"
+            "正當的方法"
           ]
         },
         {
           "point": "不處也：不接受／不居於其中",
           "keywords": [
-            "不接受",
-            "不居",
-            "不處",
-            "不會接受",
-            "不享有"
+            "不會接受"
           ]
         },
         {
           "point": "貧與賤，是人之所惡也：貧窮和卑賤是人人所厭惡的",
           "keywords": [
-            "厭惡",
-            "討厭",
-            "不喜歡"
+            "厭惡"
           ]
         },
         {
           "point": "不去也：不擺脫",
           "keywords": [
-            "擺脫",
-            "離開",
-            "避開"
+            "擺脫"
           ]
         }
       ],
@@ -117,54 +103,39 @@
         {
           "point": "生亦我所欲：生命也是我所希望得到的",
           "keywords": [
-            "生命",
-            "生存",
-            "活着"
+            "生命"
           ]
         },
         {
           "point": "所欲有甚於生者：所希望得到的有比生命更寶貴的",
           "keywords": [
             "比生命更",
-            "比生存更",
-            "比活着更",
-            "勝過生命",
-            "比生命更寶貴",
-            "比生命更重要"
+            "比生命更寶貴"
           ]
         },
         {
           "point": "故不為苟得也：所以不願意苟且偷生",
           "keywords": [
             "苟且",
-            "苟且偷生",
-            "苟且求得",
-            "苟且求生"
+            "苟且偷生"
           ]
         },
         {
           "point": "死亦我所惡：死亡也是我所厭惡的",
           "keywords": [
-            "厭惡",
-            "討厭",
-            "害怕"
+            "厭惡"
           ]
         },
         {
           "point": "所惡有甚於死者：所厭惡的有比死亡更嚴重的",
           "keywords": [
-            "比死亡更",
-            "比死更",
-            "勝過死亡"
+            "比死亡更"
           ]
         },
         {
           "point": "故患有所不辟也：所以有的禍患不躲避",
           "keywords": [
-            "不躲避",
-            "不逃避",
-            "不迴避",
-            "不避"
+            "不躲避"
           ]
         }
       ],
@@ -221,38 +192,32 @@
       "difficulty": "medium",
       "stem": "語譯以下文句。",
       "sourceText": "莊子曰：「夫子固拙於用大矣！宋人有善為不龜手之藥者，世世以洴澼絖為事。客聞之，請買其方百金。",
-      "standardTranslation": "莊子說：「您實在是不善於使用大的東西啊！」宋國有一個人善於製造預防手部皮膚凍裂的藥，他家世世代代都以漂洗棉絮為職業。有個客人聽說了這件事，請求用百金購買這個藥方。",
+      "standardTranslation": "莊子說：「先生，您實在是不善於使用大的東西啊！」宋國有一個人善於製造預防手部皮膚凍裂的藥，他家世世代代都以漂洗棉絮為職業。有個客人聽說了這件事，請求用百金購買這個藥方。",
       "scoringPoints": [
         {
           "point": "夫子：您（對惠子的尊稱）",
           "keywords": [
-            "您"
+            "先生",
+            "您實在是"
           ]
         },
         {
           "point": "固拙於用大矣：實在不善於使用大的東西",
           "keywords": [
             "不善於",
-            "不善",
-            "不懂得",
-            "拙於"
+            "不善"
           ]
         },
         {
           "point": "善為不龜手之藥者：善於製造預防手部皮膚凍裂的藥的人",
           "keywords": [
-            "凍裂",
-            "皸裂",
-            "不龜裂",
-            "皮膚裂"
+            "凍裂"
           ]
         },
         {
           "point": "世世以洴澼絖為事：世世代代以漂洗棉絮為職業",
           "keywords": [
             "漂洗",
-            "漂洗棉絮",
-            "漂絮",
             "漂洗棉絮"
           ]
         },
@@ -260,8 +225,7 @@
           "point": "請買其方百金：請求用百金購買這個藥方",
           "keywords": [
             "百金",
-            "藥方",
-            "方子"
+            "藥方"
           ]
         }
       ],
@@ -324,7 +288,6 @@
           "point": "不積跬步：不積累一步半步",
           "keywords": [
             "積累",
-            "累積",
             "一步半步",
             "半步"
           ]
@@ -332,42 +295,32 @@
         {
           "point": "無以至千里：不能到達千里之外",
           "keywords": [
-            "千里"
+            "千里之外",
+            "到達千里"
           ]
         },
         {
           "point": "不積小流，無以成江海：不匯聚細小的流水，就不能形成江河大海",
           "keywords": [
-            "細小的流水",
-            "小水流",
-            "小溪流",
-            "涓涓細流",
-            "小流"
+            "細小的流水"
           ]
         },
         {
           "point": "騏驥一躍，不能十步：駿馬一跳，不能超過十步",
           "keywords": [
-            "駿馬",
-            "千里馬",
-            "良馬"
+            "駿馬"
           ]
         },
         {
           "point": "駑馬十駕：劣馬走十天的路程",
           "keywords": [
-            "劣馬",
-            "不好的馬",
-            "駑馬"
+            "劣馬"
           ]
         },
         {
           "point": "功在不舍：成功在於不停止",
           "keywords": [
-            "不停止",
-            "不捨棄",
-            "不放棄",
-            "堅持"
+            "不停止"
           ]
         }
       ],
@@ -430,45 +383,34 @@
           "point": "攻城野戰之大功：攻佔城池、在野外作戰的大功勞",
           "keywords": [
             "攻佔城池",
-            "攻城",
-            "野外作戰",
-            "野戰"
+            "野外作戰"
           ]
         },
         {
           "point": "徒以口舌為勞：只不過憑口舌立下功勞",
           "keywords": [
             "口舌",
-            "只不過",
-            "只是",
-            "僅僅"
+            "只不過"
           ]
         },
         {
           "point": "位居我上：職位在我之上",
           "keywords": [
             "職位",
-            "地位",
-            "在我之上",
-            "比我高"
+            "在我之上"
           ]
         },
         {
           "point": "素賤人：本來是卑賤的人",
           "keywords": [
-            "卑賤",
-            "地位低",
-            "出身低"
+            "卑賤"
           ]
         },
         {
           "point": "吾羞，不忍為之下：我感到羞恥，不甘心位居他之下",
           "keywords": [
             "羞恥",
-            "羞愧",
-            "不甘心",
-            "不願意",
-            "不能忍受"
+            "不甘心"
           ]
         }
       ],
@@ -531,42 +473,33 @@
           "point": "此皆良實：這些人都善良誠實",
           "keywords": [
             "善良",
-            "誠實",
-            "忠良",
-            "老實"
+            "誠實"
           ]
         },
         {
           "point": "志慮忠純：志向和心思忠誠純正",
           "keywords": [
             "忠誠",
-            "忠貞",
-            "純正",
-            "忠純"
+            "純正"
           ]
         },
         {
           "point": "是以：因此",
           "keywords": [
-            "因此",
-            "所以"
+            "因此"
           ]
         },
         {
           "point": "簡拔：選拔",
           "keywords": [
-            "選拔",
-            "挑選"
+            "選拔"
           ]
         },
         {
           "point": "以遺陛下：留給陛下／交給陛下",
           "keywords": [
             "留給",
-            "交給",
-            "留給陛下",
-            "交給陛下",
-            "遺留給"
+            "留給陛下"
           ]
         }
       ],
@@ -628,42 +561,32 @@
         {
           "point": "古之學者：古代求學的人",
           "keywords": [
-            "求學",
-            "學習的人",
-            "讀書人"
+            "求學"
           ]
         },
         {
           "point": "必有師：一定有老師",
           "keywords": [
-            "一定",
-            "必定"
+            "一定"
           ]
         },
         {
           "point": "傳道：傳授道理",
           "keywords": [
             "傳授道理",
-            "傳授道",
-            "傳道"
+            "傳授道"
           ]
         },
         {
           "point": "受業：教授學業",
           "keywords": [
-            "教授學業",
-            "傳授學業",
-            "講授學業",
-            "授業"
+            "教授學業"
           ]
         },
         {
           "point": "解惑：解答疑難",
           "keywords": [
-            "解答疑難",
-            "解除疑惑",
-            "解答疑惑",
-            "解惑"
+            "解答疑難"
           ]
         }
       ],
@@ -725,9 +648,7 @@
         {
           "point": "凡是州之山：凡是這個州的山",
           "keywords": [
-            "這個州",
-            "本州",
-            "這州"
+            "這個州"
           ]
         },
         {
@@ -735,28 +656,20 @@
           "keywords": [
             "形態奇特",
             "奇特",
-            "奇異",
-            "形態特別",
-            "特異"
+            "奇異"
           ]
         },
         {
           "point": "皆我有也：都已經被我遊覽遍了／都為我所有",
           "keywords": [
             "遊覽",
-            "遊遍",
-            "為我所有",
-            "擁有",
             "都已"
           ]
         },
         {
           "point": "未始知：從來不知道",
           "keywords": [
-            "從來",
-            "未曾",
-            "不曾",
-            "從未"
+            "從來"
           ]
         },
         {
@@ -764,8 +677,7 @@
           "keywords": [
             "奇異",
             "獨特",
-            "奇特",
-            "怪異"
+            "奇特"
           ]
         }
       ],
@@ -822,46 +734,38 @@
       "difficulty": "medium",
       "stem": "語譯以下文句。",
       "sourceText": "秦以攻取之外，小則獲邑，大則得城。較秦之所得，與戰勝而得者，其實百倍；諸侯之所亡，與戰敗而亡者，其實亦百倍。則秦之所大欲，諸侯之所大患，固不在戰矣。",
-      "standardTranslation": "秦國在用戰爭奪取土地之外，小的就能獲得城鎮，大的就能得到城池。比較秦國所得到的土地，和戰勝而得到的相比，實際上多了百倍；諸侯所失去的土地，和戰敗而失去的相比，實際上也多了百倍。那麼秦國最想得到的，諸侯最擔心的，本來就不在於戰爭了。",
+      "standardTranslation": "秦國在用戰爭奪取土地之外，小的就能獲得城鎮，大的就能得到城池。比較秦國所得到的土地，和戰勝而得到的相比，實際上多出百倍；諸侯所失去的土地，和戰敗而失去的相比，實際上也多出百倍。那麼秦國最想得到的，諸侯最擔心的，本來就不在於戰爭了。",
       "scoringPoints": [
         {
           "point": "秦以攻取之外：秦國在用戰爭奪取土地之外",
           "keywords": [
-            "戰爭",
-            "攻打",
-            "攻取",
-            "武力"
+            "戰爭"
           ]
         },
         {
           "point": "小則獲邑，大則得城：小的獲得城鎮，大的得到城池",
           "keywords": [
             "城鎮",
-            "城池",
-            "城邑"
+            "城池"
           ]
         },
         {
           "point": "其實百倍：實際上多了百倍",
           "keywords": [
-            "百倍",
-            "一百倍"
+            "多出百倍",
+            "實際上多出"
           ]
         },
         {
           "point": "諸侯之所亡：諸侯所失去的",
           "keywords": [
-            "失去",
-            "喪失",
-            "損失"
+            "失去"
           ]
         },
         {
           "point": "固不在戰矣：本來就不在於戰爭",
           "keywords": [
-            "本來",
-            "原來",
-            "固然"
+            "本來"
           ]
         }
       ],
@@ -923,49 +827,39 @@
         {
           "point": "明月松間照：明月的光輝從松林間灑落",
           "keywords": [
-            "松林",
-            "松樹",
-            "松間"
+            "松林"
           ]
         },
         {
           "point": "清泉石上流：清澈的泉水在石頭上流淌",
           "keywords": [
-            "泉水",
-            "清泉"
+            "泉水"
           ]
         },
         {
           "point": "竹喧：竹林中傳來喧鬧聲",
           "keywords": [
             "竹林",
-            "喧鬧",
-            "喧"
+            "喧鬧"
           ]
         },
         {
           "point": "歸浣女：洗衣的女子回家",
           "keywords": [
-            "洗衣",
-            "浣衣",
-            "洗紗",
-            "浣紗"
+            "洗衣"
           ]
         },
         {
           "point": "蓮動：蓮葉搖動",
           "keywords": [
             "蓮葉",
-            "荷葉",
-            "蓮花",
             "搖動"
           ]
         },
         {
           "point": "下漁舟：漁船順流而下",
           "keywords": [
-            "漁船",
-            "漁舟"
+            "漁船"
           ]
         }
       ],
@@ -1028,39 +922,33 @@
           "point": "人間：人世間",
           "keywords": [
             "人世",
-            "人間",
             "世間"
           ]
         },
         {
           "point": "如夢：就像一場夢",
           "keywords": [
-            "夢"
+            "一場夢",
+            "就像一場夢"
           ]
         },
         {
           "point": "一尊：一杯酒",
           "keywords": [
             "一杯",
-            "杯酒",
-            "酒"
+            "杯酒"
           ]
         },
         {
           "point": "酹：把酒倒在地上祭奠",
           "keywords": [
-            "祭奠",
-            "祭",
-            "灑",
-            "倒"
+            "祭奠"
           ]
         },
         {
           "point": "江月：江上的明月",
           "keywords": [
-            "明月",
-            "月亮",
-            "月"
+            "明月"
           ]
         }
       ],
@@ -1124,26 +1012,21 @@
           "keywords": [
             "春風和暖",
             "和暖",
-            "陽光明媚",
-            "風和日麗",
-            "春光明媚"
+            "陽光明媚"
           ]
         },
         {
           "point": "波瀾不驚：湖面平靜，沒有波瀾",
           "keywords": [
             "平靜",
-            "沒有波瀾",
-            "不起波瀾",
-            "波平"
+            "沒有波瀾"
           ]
         },
         {
           "point": "上下天光，一碧萬頃：天色和湖光相連，一片碧綠，廣闊無邊",
           "keywords": [
             "碧綠",
-            "一片碧綠",
-            "天光"
+            "一片碧綠"
           ]
         },
         {
@@ -1156,7 +1039,6 @@
         {
           "point": "錦鱗游泳：美麗的魚兒在水中游動",
           "keywords": [
-            "魚",
             "魚兒"
           ]
         },
@@ -1165,9 +1047,7 @@
           "keywords": [
             "香草",
             "蘭花",
-            "蘭草",
-            "青翠",
-            "茂盛"
+            "青翠"
           ]
         }
       ],
@@ -1225,12 +1105,12 @@
       "source": "Original practice",
       "stem": "If $5^{x-1}\\times 25^{x}=125$, then $x=$",
       "options": {
+        "B": "$\\dfrac{4}{3}$",
         "A": "$\\dfrac{2}{3}$",
-        "B": "$1$",
-        "C": "$\\dfrac{4}{3}$",
+        "C": "$1$",
         "D": "$2$"
       },
-      "correct": "C",
+      "correct": "B",
       "solutionSteps": [
         "Write each term as a power of $5$: $25^{x}=(5^{2})^{x}=5^{2x}$ and $125=5^{3}$.",
         "$5^{x-1}\\times 5^{2x}=5^{3}$, so $5^{3x-1}=5^{3}$.",
@@ -1598,12 +1478,12 @@
       "source": "Original practice",
       "stem": "The solution of $\\dfrac{7-3x}{2}<5$ is",
       "options": {
+        "D": "$x>-1$",
         "A": "$x<-1$",
-        "B": "$x>-1$",
-        "C": "$x<1$",
-        "D": "$x>1$"
+        "B": "$x<1$",
+        "C": "$x>1$"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "Multiplying both sides by $2$: $7-3x<10$.",
         "$-3x<3$.",
@@ -1993,12 +1873,12 @@
       "source": "Original practice",
       "stem": "A sector of a circle has radius $12\\ \\mathrm{cm}$ and angle $135^{\\circ}$. The arc length of the sector is",
       "options": {
+        "C": "$9\\pi\\ \\mathrm{cm}$",
         "A": "$\\dfrac{9\\pi}{2}\\ \\mathrm{cm}$",
-        "B": "$9\\pi\\ \\mathrm{cm}$",
-        "C": "$18\\pi\\ \\mathrm{cm}$",
+        "B": "$18\\pi\\ \\mathrm{cm}$",
         "D": "$54\\pi\\ \\mathrm{cm}$"
       },
-      "correct": "B",
+      "correct": "C",
       "solutionSteps": [
         "Arc length $=\\dfrac{135}{360}\\times 2\\pi (12)=\\dfrac{3}{8}\\times 24\\pi=9\\pi\\ \\mathrm{cm}$."
       ],
@@ -2087,12 +1967,12 @@
       "source": "Original practice",
       "stem": "Two similar solid metal spheres have radii $2\\ \\mathrm{cm}$ and $5\\ \\mathrm{cm}$. The ratio of the mass of the smaller sphere to the mass of the larger sphere is",
       "options": {
-        "A": "$2:5$",
-        "B": "$4:25$",
-        "C": "$8:125$",
+        "A": "$8:125$",
+        "B": "$2:5$",
+        "C": "$4:25$",
         "D": "$\\sqrt{2}:\\sqrt{5}$"
       },
-      "correct": "C",
+      "correct": "A",
       "solutionSteps": [
         "Ratio of radii $=2:5$.",
         "For similar solids made of the same metal, the ratio of masses equals the ratio of volumes.",
@@ -2128,12 +2008,12 @@
       "source": "Original practice",
       "stem": "If $\\tan\\theta=\\dfrac{7}{24}$ and $\\theta$ is acute, then $\\sin\\theta+\\cos\\theta=$",
       "options": {
-        "A": "$\\dfrac{17}{25}$",
-        "B": "$\\dfrac{25}{31}$",
-        "C": "$\\dfrac{31}{25}$",
+        "A": "$\\dfrac{31}{25}$",
+        "B": "$\\dfrac{17}{25}$",
+        "C": "$\\dfrac{25}{31}$",
         "D": "$\\dfrac{31}{24}$"
       },
-      "correct": "C",
+      "correct": "A",
       "solutionSteps": [
         "Since $\\tan\\theta=\\dfrac{7}{24}$, take the opposite side as $7$ and the adjacent side as $24$.",
         "Hypotenuse $=\\sqrt{7^{2}+24^{2}}=\\sqrt{625}=25$.",
@@ -2262,12 +2142,12 @@
       "source": "Original practice",
       "stem": "The points $A(-3,\\ k)$ and $B(5,\\ 2)$ are given, where $k$ is a constant. If the slope of $AB$ is $\\dfrac{3}{4}$, then $k=$",
       "options": {
-        "A": "$-4$",
-        "B": "$4$",
-        "C": "$-8$",
-        "D": "$8$"
+        "D": "$-4$",
+        "A": "$4$",
+        "B": "$-8$",
+        "C": "$8$"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "$\\dfrac{2-k}{5-(-3)}=\\dfrac{3}{4}$.",
         "$\\dfrac{2-k}{8}=\\dfrac{3}{4}$, so $2-k=6$.",
@@ -2303,12 +2183,12 @@
       "source": "Original practice",
       "stem": "The slope of the straight line $4x-2y+7=0$ is",
       "options": {
-        "A": "$-2$",
-        "B": "$-\\dfrac{1}{2}$",
-        "C": "$\\dfrac{1}{2}$",
-        "D": "$2$"
+        "A": "$2$",
+        "B": "$-2$",
+        "C": "$-\\dfrac{1}{2}$",
+        "D": "$\\dfrac{1}{2}$"
       },
-      "correct": "D",
+      "correct": "A",
       "solutionSteps": [
         "$4x-2y+7=0$ gives $2y=4x+7$, so $y=2x+\\dfrac{7}{2}$.",
         "The slope is $2$."
@@ -2478,12 +2358,12 @@
       "source": "Original practice",
       "stem": "A box contains $5$ orange balls and $7$ purple balls. A ball is drawn at random from the box. The probability that the ball is purple is",
       "options": {
+        "D": "$\\dfrac{7}{12}$",
         "A": "$\\dfrac{5}{12}$",
-        "B": "$\\dfrac{7}{12}$",
-        "C": "$\\dfrac{5}{7}$",
-        "D": "$\\dfrac{7}{5}$"
+        "B": "$\\dfrac{5}{7}$",
+        "C": "$\\dfrac{7}{5}$"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "Total number of balls $=5+7=12$.",
         "Probability $=\\dfrac{7}{12}$."
@@ -2811,12 +2691,12 @@
       "source": "Original practice",
       "stem": "A researcher wants to show how the daily number of visitors to a museum changed over $30$ consecutive days. The most suitable diagram is",
       "options": {
+        "D": "a broken line graph",
         "A": "a pie chart",
-        "B": "a broken line graph",
-        "C": "a stem-and-leaf diagram",
-        "D": "a box-and-whisker diagram"
+        "B": "a stem-and-leaf diagram",
+        "C": "a box-and-whisker diagram"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "A broken line graph shows how a quantity changes over time.",
         "Pie charts compare parts of a whole, and stem-and-leaf diagrams and box-and-whisker diagrams show the distribution of data."
@@ -2983,12 +2863,12 @@
       "source": "Original practice",
       "stem": "In a spreadsheet, cell A2 contains $72$. Cell B2 contains the formula `=IF(A2>=80,\"A\",IF(A2>=60,\"B\",\"C\"))`. The value shown in B2 is",
       "options": {
-        "A": "A",
-        "B": "B",
+        "A": "B",
+        "B": "A",
         "C": "C",
         "D": "$72$"
       },
-      "correct": "B",
+      "correct": "A",
       "solutionSteps": [
         "$A2=72$, so the condition $A2>=80$ is false.",
         "The second condition $A2>=60$ is true, so the formula returns \"B\"."
@@ -3021,12 +2901,12 @@
       "source": "Original practice",
       "stem": "Which bus carries the data being transferred between the CPU and the main memory?",
       "options": {
+        "D": "Data bus",
         "A": "Address bus",
-        "B": "Data bus",
-        "C": "Control bus",
-        "D": "Power bus"
+        "B": "Control bus",
+        "C": "Power bus"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "The data bus carries the actual data between the CPU and memory.",
         "The address bus carries the memory address, and the control bus carries control signals."
@@ -3059,12 +2939,12 @@
       "source": "Original practice",
       "stem": "The binary number $10101101$ is equal to the hexadecimal number",
       "options": {
+        "D": "$AD$",
         "A": "$9D$",
-        "B": "$AD$",
-        "C": "$B5$",
-        "D": "$DA$"
+        "B": "$B5$",
+        "C": "$DA$"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "Split the binary number into two groups of four bits: $1010$ and $1101$.",
         "$1010_{2}=10=A_{16}$ and $1101_{2}=13=D_{16}$.",
@@ -3100,12 +2980,12 @@
       "source": "Original practice",
       "stem": "Which of the following is an example of utility software?",
       "options": {
-        "A": "A word processor",
-        "B": "A disk defragmenter",
+        "A": "A disk defragmenter",
+        "B": "A word processor",
         "C": "A web browser for viewing web pages only",
         "D": "A spreadsheet"
       },
-      "correct": "B",
+      "correct": "A",
       "solutionSteps": [
         "Utility software performs maintenance tasks for the computer system.",
         "A disk defragmenter reorganises files on a disk, so it is utility software.",
@@ -3177,12 +3057,12 @@
       "source": "Original practice",
       "stem": "When a user visits a website whose address begins with https://, the data exchanged between the browser and the web server is",
       "options": {
-        "A": "sent without any protection",
-        "B": "encrypted so that it cannot easily be read if intercepted",
+        "A": "encrypted so that it cannot easily be read if intercepted",
+        "B": "sent without any protection",
         "C": "compressed so that it is transmitted faster",
         "D": "stored permanently in the browser's cache"
       },
-      "correct": "B",
+      "correct": "A",
       "solutionSteps": [
         "HTTPS uses SSL/TLS to encrypt the data transmitted between the browser and the server.",
         "If the data is intercepted, it cannot easily be read without the decryption key."
@@ -3253,12 +3133,12 @@
       "source": "Original practice",
       "stem": "A web designer uses an external CSS file linked to all the pages of a website. Which of the following is an advantage of using an external CSS file?",
       "options": {
+        "D": "The style of all pages can be changed by editing only one file.",
         "A": "The content of each page is stored in the CSS file.",
-        "B": "The style of all pages can be changed by editing only one file.",
-        "C": "The web pages no longer need HTML.",
-        "D": "Images on the pages are compressed automatically."
+        "B": "The web pages no longer need HTML.",
+        "C": "Images on the pages are compressed automatically."
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "An external CSS file stores the style rules for the pages linked to it.",
         "Changing the rules in that one file updates the appearance of all linked pages, which makes maintenance easier."
@@ -3292,12 +3172,12 @@
       "source": "Original practice",
       "stem": "A database has the tables MEMBER (MemberID, MemberName) and LOAN (LoanID, MemberID, BookID). Which of the following describes the role of MemberID in the LOAN table?",
       "options": {
+        "D": "It is a foreign key that refers to the MEMBER table.",
         "A": "It is the primary key of the LOAN table.",
-        "B": "It is a foreign key that refers to the MEMBER table.",
-        "C": "It is a calculated field.",
-        "D": "It stores the total number of loans."
+        "B": "It is a calculated field.",
+        "C": "It stores the total number of loans."
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "The primary key of LOAN is LoanID.",
         "MemberID in LOAN links each loan to a record in MEMBER, so it is a foreign key."
@@ -3330,12 +3210,12 @@
       "source": "Original practice",
       "stem": "Consider the following pseudocode.\n\n```\nx <- 2\ny <- 1\nwhile x <= 10 do\n    y <- y * x\n    x <- x + 3\noutput y\n```\n\nWhat is the output?",
       "options": {
+        "D": "$80$",
         "A": "$10$",
         "B": "$16$",
-        "C": "$80$",
-        "D": "$40$"
+        "C": "$40$"
       },
-      "correct": "C",
+      "correct": "D",
       "solutionSteps": [
         "Start: $x=2$, $y=1$.",
         "First loop: $x=2\\le 10$, so $y=1\\times 2=2$, $x=5$.",
@@ -3373,12 +3253,12 @@
       "source": "Original practice",
       "stem": "In a library database, a book can be borrowed by many members over time, and a member can borrow many books. To represent the many-to-many relationship between BOOK and MEMBER, the database designer should",
       "options": {
+        "D": "create a linking table, such as LOAN, containing foreign keys that refer to BOOK and MEMBER",
         "A": "add a foreign key to only one of the two tables",
-        "B": "create a linking table, such as LOAN, containing foreign keys that refer to BOOK and MEMBER",
-        "C": "merge the two tables into one table",
-        "D": "remove the primary keys from both tables"
+        "B": "merge the two tables into one table",
+        "C": "remove the primary keys from both tables"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "A many-to-many relationship cannot be represented directly by a foreign key in one of the two tables.",
         "A linking (junction) table with foreign keys referring to both tables resolves it into two one-to-many relationships."
@@ -3412,12 +3292,12 @@
       "source": "Original practice",
       "stem": "A student often uses a smartphone for several hours without a break and feels pain in the wrists and fingers. Which of the following measures is most helpful in reducing this problem?",
       "options": {
+        "C": "Taking regular breaks and stretching the hands and wrists",
         "A": "Holding the phone more tightly",
-        "B": "Taking regular breaks and stretching the hands and wrists",
-        "C": "Using the phone in a dark room",
+        "B": "Using the phone in a dark room",
         "D": "Typing faster to finish earlier"
       },
-      "correct": "B",
+      "correct": "C",
       "solutionSteps": [
         "Pain in the wrists and fingers from repeated use is related to repetitive strain.",
         "Regular breaks and stretching reduce the strain on the muscles and joints."
@@ -3450,12 +3330,12 @@
       "source": "Original practice",
       "stem": "Which of the following is an example of copyright infringement?",
       "options": {
+        "C": "Downloading a film from an unauthorised website and sharing it with friends",
         "A": "Buying an original music album from a licensed online store",
-        "B": "Downloading a film from an unauthorised website and sharing it with friends",
-        "C": "Using open-source software according to its licence",
+        "B": "Using open-source software according to its licence",
         "D": "Creating your own photo and posting it online"
       },
-      "correct": "B",
+      "correct": "C",
       "solutionSteps": [
         "Copyright protects original works such as films and music.",
         "Downloading and sharing a film without permission from the copyright owner is copyright infringement."
@@ -3488,12 +3368,12 @@
       "source": "Original practice",
       "stem": "A community hall wants a program that calculates the hire fee for a room. The fee depends on the number of hours hired and whether the booking is made by a member. Which of the following is an input of the program?",
       "options": {
-        "A": "The hire fee to be paid",
-        "B": "The number of hours hired",
+        "A": "The number of hours hired",
+        "B": "The hire fee to be paid",
         "C": "The printed receipt",
         "D": "The calculation of the fee"
       },
-      "correct": "B",
+      "correct": "A",
       "solutionSteps": [
         "Inputs are the data given to the program.",
         "The number of hours hired (and whether the booking is by a member) is input.",
@@ -3529,12 +3409,12 @@
       "source": "Original practice",
       "stem": "Which data type is most suitable for storing a student's name in a program?",
       "options": {
-        "A": "Integer",
-        "B": "Real (floating-point)",
-        "C": "String",
+        "A": "String",
+        "B": "Integer",
+        "C": "Real (floating-point)",
         "D": "Boolean"
       },
-      "correct": "C",
+      "correct": "A",
       "solutionSteps": [
         "A name is made up of characters, which are stored as a string.",
         "Integer and real types store numbers, and Boolean stores true or false."
@@ -3661,12 +3541,12 @@
       "source": "Original practice",
       "stem": "A home has smart lights, a smart thermostat and a smart door lock that are connected to the Internet and can be controlled from a mobile phone. These devices are examples of",
       "options": {
-        "A": "the Internet of Things (IoT)",
-        "B": "optical character recognition",
-        "C": "a relational database",
-        "D": "batch processing"
+        "D": "the Internet of Things (IoT)",
+        "A": "optical character recognition",
+        "B": "a relational database",
+        "C": "batch processing"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "The Internet of Things refers to everyday devices connected to the Internet that can collect data and be controlled remotely."
       ],
@@ -3698,12 +3578,12 @@
       "source": "Original practice",
       "stem": "Which SQL clause is used to specify a condition for selecting records?",
       "options": {
+        "D": "WHERE",
         "A": "ORDER BY",
-        "B": "WHERE",
-        "C": "GROUP BY",
-        "D": "FROM"
+        "B": "GROUP BY",
+        "C": "FROM"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "The WHERE clause specifies the condition that records must satisfy to be selected."
       ],
@@ -3737,12 +3617,12 @@
       "source": "Original practice",
       "stem": "Which protocol is used by a web browser to request web pages from a web server?",
       "options": {
-        "A": "HTTP",
-        "B": "SMTP",
-        "C": "FTP",
+        "C": "HTTP",
+        "A": "SMTP",
+        "B": "FTP",
         "D": "DHCP"
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "HTTP (Hypertext Transfer Protocol) is used to transfer web pages between a web server and a browser.",
         "SMTP is used to send email, FTP is used to transfer files, and DHCP assigns IP addresses."
@@ -3775,12 +3655,12 @@
       "source": "Original practice",
       "stem": "A web page uses a script that runs in the user's browser to check whether a form field is empty before the form is sent. This script is an example of",
       "options": {
-        "A": "client-side scripting",
-        "B": "server-side scripting",
+        "B": "client-side scripting",
+        "A": "server-side scripting",
         "C": "database querying",
         "D": "network routing"
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "A script that runs in the browser on the user's device is client-side.",
         "Server-side scripts run on the web server."
@@ -3854,12 +3734,12 @@
       "source": "Original practice",
       "stem": "A data structure stores items so that the last item added is the first item removed. This data structure is a",
       "options": {
-        "A": "queue",
-        "B": "stack",
+        "A": "stack",
+        "B": "queue",
         "C": "linked list used as a queue",
         "D": "sorted array"
       },
-      "correct": "B",
+      "correct": "A",
       "solutionSteps": [
         "A stack follows last-in, first-out (LIFO).",
         "A queue follows first-in, first-out (FIFO)."

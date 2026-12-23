@@ -10,8 +10,11 @@
  * schema errors, unknown topicIds, Chinese translation sourceText that
  * matches an earlier question after norm(), Math/ICT/BAFS stems that match
  * after collapsing whitespace, and translation keywords that never appear in
- * standardTranslation. Exit 0 when a valid batch is applied, or when every
- * new id was a duplicate. Exit 1 on fatal validation errors.
+ * standardTranslation. Also rejected: single-character translation keywords,
+ * scoring points whose keywords are all copied from the classical source,
+ * truncated stems, unpaired math delimiters, and bare currency `$` amounts.
+ * Exit 0 when a valid batch is applied, or when every new id was a duplicate.
+ * Exit 1 on fatal validation errors.
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -70,6 +73,112 @@ function collapseWs(s) {
   return String(s || "").replace(/\s+/g, " ").trim();
 }
 
+function looksLikeMath(inner) {
+  const text = String(inner || "");
+  if (!text || text.length > 240) return false;
+  if (/\\[A-Za-z%]+/.test(text) || /[\^_{}]/.test(text)) return true;
+  const words = text.match(/[A-Za-z]{3,}/g) || [];
+  const mathWords = /^(sin|cos|tan|cot|sec|csc|log|ln|max|min|lim|det|mod|deg|rad|cdot|times|div|leq|geq|neq|approx|mathrm|text|left|right|frac|sqrt|sum|prod|int)$/i;
+  if (words.some((w) => !mathWords.test(w))) return false;
+  if (/^[=<>+\-*/:(),.\\]+$/.test(text)) return true;
+  if (/[=<>+\-*/:(),.]/.test(text) && /[A-Za-z0-9]/.test(text)) return true;
+  if (/^[A-Za-z][A-Za-z0-9]*$/.test(text)) return true;
+  if (/^-?\d+(?:\.\d+)?$/.test(text.replace(/\\,/g, ""))) return true;
+  if (/^[\d\s:(),.+\-\\]+$/.test(text)) return true;
+  if (/[A-Za-z]/.test(text) && !/[A-Za-z]{3,}/.test(text.replace(/\\[A-Za-z]+/g, ""))) return true;
+  if (words.length && words.every((w) => mathWords.test(w))) return true;
+  return false;
+}
+
+function findClosingDollar(src, from) {
+  for (let i = from; i < src.length; i++) {
+    if (src[i] === "\\" && src[i + 1] === "$") {
+      i += 1;
+      continue;
+    }
+    if (src[i] === "$") return i;
+  }
+  return -1;
+}
+
+function scanDollarIssues(text) {
+  const src = String(text || "");
+  const issues = [];
+  let i = 0;
+  while (i < src.length) {
+    if (src[i] === "\\" && src[i + 1] === "$") {
+      i += 2;
+      continue;
+    }
+    const abs = src.slice(i).match(/^\$[A-Za-z]{1,3}\$\d+/);
+    if (abs) {
+      i += abs[0].length;
+      continue;
+    }
+    if (src.startsWith("$$", i)) {
+      const end = src.indexOf("$$", i + 2);
+      if (end === -1) {
+        issues.push("broken-display-math");
+        break;
+      }
+      i = end + 2;
+      continue;
+    }
+    if (src[i] === "$") {
+      const end = findClosingDollar(src, i + 1);
+      if (end !== -1) {
+        const inner = src.slice(i + 1, end);
+        const mathInner = inner.replace(/\\\$/g, "");
+        const currencyLead = /^\d/.test(inner) && !looksLikeMath(mathInner);
+        if (!currencyLead && (looksLikeMath(mathInner) || /\\\$/.test(inner))) {
+          i = end + 1;
+          continue;
+        }
+      }
+      if (/^\$\d/.test(src.slice(i))) {
+        issues.push("currency-dollar");
+        const money = src.slice(i).match(/^\$\d[\d,]*(?:\.\d+)?/);
+        i += money ? money[0].length : 1;
+        continue;
+      }
+      if (end === -1 && /[A-Za-z\\]/.test(src[i + 1] || "")) {
+        issues.push("unpaired-dollar");
+      }
+      i += 1;
+      continue;
+    }
+    const mixed = src.slice(i).match(/^[A-Za-z]{1,3}\$\d+/);
+    if (mixed && (i === 0 || !/[A-Za-z0-9]/.test(src[i - 1]))) {
+      i += mixed[0].length;
+      continue;
+    }
+    i += 1;
+  }
+  return issues;
+}
+
+function collectStrings(value, acc) {
+  if (typeof value === "string") acc.push(value);
+  else if (Array.isArray(value)) value.forEach((item) => collectStrings(item, acc));
+  else if (value && typeof value === "object") {
+    Object.keys(value).forEach((key) => collectStrings(value[key], acc));
+  }
+  return acc;
+}
+
+function stemLooksTruncated(stem) {
+  const text = String(stem || "").trim();
+  if (!text) return false;
+  if (/[=＝]\s*$/.test(text)) return true;
+  const stripped = text
+    .replace(/\\\$/g, "")
+    .replace(/\$[A-Za-z]{1,3}\$\d+/g, "")
+    .replace(/[A-Za-z]{1,3}\$\d+/g, "");
+  const dollars = stripped.match(/\$/g) || [];
+  if (dollars.length % 2 === 1) return true;
+  return false;
+}
+
 function looseStem(s) {
   return collapseWs(s).toLowerCase().replace(/[，。、；：「」『』（）(),.！？!?'"“”]/g, "");
 }
@@ -108,6 +217,7 @@ function validateQuestion(q, index, topicIds) {
   if (!SUBJECTS.has(q.subject)) errors.push(where + "的 subject 必須是 chinese、math、ict 或 bafs。");
   if (!TYPES.has(q.type)) errors.push(where + "的 type 必須是 translation、mc、short 或 long。");
   if (!nonEmpty(q.stem)) errors.push(where + "缺少 stem。");
+  else if (stemLooksTruncated(q.stem)) errors.push(where + "的 stem 在句子或公式中途截斷。");
   if (!nonEmpty(q.topicId)) errors.push(where + "缺少 topicId。");
   else if (topicIds && SUBJECTS.has(q.subject)) {
     const known = topicIds[q.subject];
@@ -150,6 +260,7 @@ function validateQuestion(q, index, topicIds) {
         }
         if (!nonEmpty(part.label)) errors.push(label + "缺少 label。");
         if (!nonEmpty(part.stem)) errors.push(label + "缺少 stem。");
+        else if (stemLooksTruncated(part.stem)) errors.push(label + "的 stem 在句子或公式中途截斷。");
         if (typeof part.marks !== "number" || !Number.isFinite(part.marks)) errors.push(label + "的 marks 必須是數字。");
         if (!Array.isArray(part.solutionSteps) || part.solutionSteps.some((s) => !nonEmpty(s))) {
           errors.push(label + "需要 solutionSteps 字串陣列。");
@@ -175,14 +286,34 @@ function validateQuestion(q, index, topicIds) {
           errors.push(where + "的得分點 " + (i + 1) + " 必須是字串或 { point }。");
         } else if (Array.isArray(pt.keywords) && pt.keywords.length > 0) {
           const std = norm(q.standardTranslation);
+          const src = norm(q.sourceText);
           const hit = pt.keywords.some((k) => typeof k === "string" && norm(k) && std.includes(norm(k)));
           if (!hit) {
             errors.push(where + "的得分點 " + (i + 1) + " 有 keywords，但沒有任何一個出現在 standardTranslation。");
+          }
+          pt.keywords.forEach((k) => {
+            if (typeof k !== "string" || !norm(k)) return;
+            if ([...norm(k)].length < 2) {
+              errors.push(where + "的得分點 " + (i + 1) + " 有單字關鍵詞「" + k + "」。");
+            }
+          });
+          const copied = pt.keywords.filter((k) => typeof k === "string" && norm(k) && src.includes(norm(k)));
+          if (copied.length && copied.length === pt.keywords.length) {
+            errors.push(where + "的得分點 " + (i + 1) + " 的 keywords 全部照抄文言原文，應改用白話用語。");
           }
         }
       });
     }
   }
+  collectStrings(q, []).forEach((text) => {
+    const issues = scanDollarIssues(text);
+    if (issues.includes("currency-dollar")) {
+      errors.push(where + "有貨幣金額的 $，會被當成數學分隔符。請改寫成 \\$ 或 HKD。");
+    }
+    if (issues.includes("unpaired-dollar") || issues.includes("broken-display-math")) {
+      errors.push(where + "有未配對或截斷的數學 $ 分隔符。");
+    }
+  });
   return errors;
 }
 

@@ -470,12 +470,12 @@
       "difficulty": "easy",
       "stem": "Simplify $\\dfrac{(2a^{2}b^{-3})^{3}}{4a^{-1}b^{2}}$.",
       "options": {
-        "A": "$\\dfrac{2a^{7}}{b^{11}}$",
-        "B": "$\\dfrac{2a^{5}}{b^{11}}$",
-        "C": "$\\dfrac{8a^{7}}{b^{7}}$",
-        "D": "$2a^{7}b^{11}$"
+        "D": "$\\dfrac{2a^{7}}{b^{11}}$",
+        "A": "$\\dfrac{2a^{5}}{b^{11}}$",
+        "B": "$\\dfrac{8a^{7}}{b^{7}}$",
+        "C": "$2a^{7}b^{11}$"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "Numerator: $(2a^{2}b^{-3})^{3}=8a^{6}b^{-9}$.",
         "Divide by $4a^{-1}b^{2}$: the coefficient is $8/4=2$, the index of $a$ is $6-(-1)=7$, and the index of $b$ is $-9-2=-11$.",
@@ -493,12 +493,12 @@
       "difficulty": "easy",
       "stem": "The roots of the equation $2x^{2}-7x+3=0$ are",
       "options": {
-        "A": "$3$ or $\\dfrac{1}{2}$",
-        "B": "$-3$ or $-\\dfrac{1}{2}$",
-        "C": "$3$ or $2$",
+        "C": "$3$ or $\\dfrac{1}{2}$",
+        "A": "$-3$ or $-\\dfrac{1}{2}$",
+        "B": "$3$ or $2$",
         "D": "$\\dfrac{7}{2}$ or $3$"
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "Factorise: $2x^{2}-7x+3=(2x-1)(x-3)$.",
         "$2x-1=0$ gives $x=\\dfrac{1}{2}$, and $x-3=0$ gives $x=3$.",
@@ -538,12 +538,12 @@
       "difficulty": "easy",
       "stem": "The first term of an arithmetic sequence is $5$ and the common difference is $3$. The 15th term is",
       "options": {
-        "A": "$44$",
-        "B": "$47$",
+        "A": "$47$",
+        "B": "$44$",
         "C": "$50$",
         "D": "$42$"
       },
-      "correct": "B",
+      "correct": "A",
       "solutionSteps": [
         "$T_n=a+(n-1)d$.",
         "$T_{15}=5+(15-1)\\cdot 3=5+42=47$."
@@ -649,12 +649,12 @@
       "difficulty": "easy",
       "stem": "If $f(x)=2x+1$, then $f(3)-f(-1)=$",
       "options": {
+        "D": "$8$",
         "A": "$6$",
-        "B": "$8$",
-        "C": "$4$",
-        "D": "$10$"
+        "B": "$4$",
+        "C": "$10$"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "$f(3)=7$ and $f(-1)=-1$.",
         "$7-(-1)=8$."
@@ -693,12 +693,12 @@
       "difficulty": "easy",
       "stem": "The domain of $f(x)=\\dfrac{1}{x-2}$ is",
       "options": {
+        "D": "$x\\neq 2$",
         "A": "$x\\neq 0$",
-        "B": "$x\\neq 2$",
-        "C": "$x>2$",
-        "D": "all real numbers"
+        "B": "$x>2$",
+        "C": "all real numbers"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "The denominator cannot be zero.",
         "$x-2\\neq 0$, so $x\\neq 2$."
@@ -824,12 +824,12 @@
       "difficulty": "easy",
       "stem": "$AB$ is a diameter of a circle and $C$ is a point on the circumference. $\\angle ACB=$",
       "options": {
-        "A": "$90^\\circ$",
-        "B": "$45^\\circ$",
-        "C": "$60^\\circ$",
-        "D": "$180^\\circ$"
+        "D": "$90^\\circ$",
+        "A": "$45^\\circ$",
+        "B": "$60^\\circ$",
+        "C": "$180^\\circ$"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "The angle in a semicircle is a right angle.",
         "Hence $\\angle ACB=90^\\circ$."
@@ -846,12 +846,12 @@
       "difficulty": "easy",
       "stem": "In the cyclic quadrilateral $ABCD$, $\\angle A=70^\\circ$. $\\angle C=$",
       "options": {
+        "C": "$110^\\circ$",
         "A": "$70^\\circ$",
-        "B": "$110^\\circ$",
-        "C": "$20^\\circ$",
+        "B": "$20^\\circ$",
         "D": "$140^\\circ$"
       },
-      "correct": "B",
+      "correct": "C",
       "solutionSteps": [
         "Opposite angles of a cyclic quadrilateral are supplementary.",
         "$\\angle C=180^\\circ-70^\\circ=110^\\circ$."
@@ -889,12 +889,12 @@
       "difficulty": "medium",
       "stem": "The corresponding sides of two similar triangles are in the ratio $2:3$. The ratio of their areas is",
       "options": {
+        "D": "$4:9$",
         "A": "$2:3$",
-        "B": "$4:9$",
-        "C": "$8:27$",
-        "D": "$3:2$"
+        "B": "$8:27$",
+        "C": "$3:2$"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "The ratio of the areas of similar figures is the square of the ratio of corresponding lengths.",
         "$\\left(\\dfrac{2}{3}\\right)^{2}=\\dfrac{4}{9}$."
@@ -1018,12 +1018,12 @@
       "difficulty": "medium",
       "stem": "In $\\triangle ABC$, $a=8$, $\\angle A=30^\\circ$ and $\\angle B=45^\\circ$. Using the sine formula, $b=$",
       "options": {
-        "A": "$8\\sqrt{2}$",
-        "B": "$4\\sqrt{2}$",
+        "B": "$8\\sqrt{2}$",
+        "A": "$4\\sqrt{2}$",
         "C": "$16$",
         "D": "$8\\sqrt{3}$"
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "$\\dfrac{b}{\\sin 45^\\circ}=\\dfrac{8}{\\sin 30^\\circ}$.",
         "$b=8\\cdot\\dfrac{\\sqrt{2}/2}{1/2}=8\\sqrt{2}$."
@@ -1040,12 +1040,12 @@
       "difficulty": "easy",
       "stem": "$\\tan 45^\\circ+\\cos 60^\\circ=$",
       "options": {
+        "C": "$\\dfrac{3}{2}$",
         "A": "$1$",
-        "B": "$\\dfrac{3}{2}$",
-        "C": "$\\dfrac{1}{2}$",
+        "B": "$\\dfrac{1}{2}$",
         "D": "$2$"
       },
-      "correct": "B",
+      "correct": "C",
       "solutionSteps": [
         "$\\tan 45^\\circ=1$ and $\\cos 60^\\circ=\\dfrac{1}{2}$.",
         "The sum is $\\dfrac{3}{2}$."
@@ -1062,12 +1062,12 @@
       "difficulty": "easy",
       "stem": "$\\theta$ is acute and $\\cos\\theta=\\dfrac{3}{5}$. $\\sin\\theta=$",
       "options": {
-        "A": "$\\dfrac{4}{5}$",
-        "B": "$\\dfrac{3}{4}$",
+        "B": "$\\dfrac{4}{5}$",
+        "A": "$\\dfrac{3}{4}$",
         "C": "$\\dfrac{5}{4}$",
         "D": "$\\dfrac{5}{3}$"
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "$\\sin^{2}\\theta=1-\\cos^{2}\\theta=1-\\dfrac{9}{25}=\\dfrac{16}{25}$.",
         "Since $\\theta$ is acute, $\\sin\\theta$ is positive, so $\\sin\\theta=\\dfrac{4}{5}$."
@@ -1171,12 +1171,12 @@
       "difficulty": "easy",
       "stem": "$A$ is the point $(1,2)$ and $B$ is the point $(5,5)$. The slope of $AB$ is",
       "options": {
-        "A": "$\\dfrac{3}{4}$",
-        "B": "$\\dfrac{4}{3}$",
-        "C": "$\\dfrac{3}{5}$",
-        "D": "$1$"
+        "D": "$\\dfrac{3}{4}$",
+        "A": "$\\dfrac{4}{3}$",
+        "B": "$\\dfrac{3}{5}$",
+        "C": "$1$"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "$m=\\dfrac{5-2}{5-1}=\\dfrac{3}{4}$."
       ],
@@ -1344,12 +1344,12 @@
       "difficulty": "easy",
       "stem": "The mean of the data $2, 5, 5, 8, 10$ is",
       "options": {
+        "D": "$6$",
         "A": "$5$",
-        "B": "$6$",
-        "C": "$5.5$",
-        "D": "$8$"
+        "B": "$5.5$",
+        "C": "$8$"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "The sum is $30$, so the mean is $30/5=6$."
       ],
@@ -1365,12 +1365,12 @@
       "difficulty": "easy",
       "stem": "The median of the data $2, 5, 5, 8, 10$ is",
       "options": {
-        "A": "$5$",
-        "B": "$6$",
+        "B": "$5$",
+        "A": "$6$",
         "C": "$8$",
         "D": "$2$"
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "The data are already in order. There are 5 values, so the median is the 3rd value, which is 5."
       ],
@@ -1386,12 +1386,12 @@
       "difficulty": "easy",
       "stem": "A bag contains $3$ red balls and $2$ blue balls. A ball is drawn at random. The probability that it is red is",
       "options": {
-        "A": "$\\dfrac{3}{5}$",
-        "B": "$\\dfrac{2}{5}$",
-        "C": "$\\dfrac{3}{2}$",
+        "C": "$\\dfrac{3}{5}$",
+        "A": "$\\dfrac{2}{5}$",
+        "B": "$\\dfrac{3}{2}$",
         "D": "$\\dfrac{1}{2}$"
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "There are $5$ balls, of which $3$ are red, so the probability is $\\dfrac{3}{5}$."
       ],
@@ -1595,12 +1595,12 @@
       "difficulty": "easy",
       "stem": "A teacher wants to show how many students joined each of four clubs. The most suitable diagram is",
       "options": {
-        "A": "a bar chart",
-        "B": "a cumulative frequency polygon",
-        "C": "a scatter diagram",
+        "C": "a bar chart",
+        "A": "a cumulative frequency polygon",
+        "B": "a scatter diagram",
         "D": "a histogram"
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "The clubs are separate categories, and the data are frequencies.",
         "A bar chart displays the frequency of each category.",

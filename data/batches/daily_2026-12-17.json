@@ -16,25 +16,19 @@
         {
           "point": "不重：不莊重；不威：沒有威嚴",
           "keywords": [
-            "不莊重",
-            "不穩重",
-            "不夠莊重"
+            "不莊重"
           ]
         },
         {
           "point": "學則不固：所學的不鞏固",
           "keywords": [
-            "不鞏固",
-            "不牢固",
-            "不堅固",
-            "不會鞏固"
+            "不鞏固"
           ]
         },
         {
           "point": "主忠信：以忠誠和信實為主",
           "keywords": [
-            "忠誠",
-            "忠信"
+            "忠誠"
           ]
         },
         {
@@ -46,9 +40,7 @@
         {
           "point": "過則勿憚改：有了過失，不要害怕改正",
           "keywords": [
-            "不要害怕",
-            "不要怕",
-            "不怕"
+            "不要害怕"
           ]
         }
       ],
@@ -110,37 +102,27 @@
         {
           "point": "是亦不可以已乎：這種做法難道不可以停止嗎（已：停止）",
           "keywords": [
-            "停止",
-            "停下來",
-            "罷休"
+            "停止"
           ]
         },
         {
           "point": "乎：嗎（反問語氣）",
           "keywords": [
-            "嗎",
-            "呢"
+            "停止嗎",
+            "不可以停止"
           ]
         },
         {
           "point": "此之謂：這就叫做",
           "keywords": [
             "這就叫做",
-            "這叫做",
-            "這就叫",
-            "這就是所謂"
+            "這就叫"
           ]
         },
         {
           "point": "失其本心：失去他的本心",
           "keywords": [
-            "失去他的本心",
-            "失去本心",
-            "喪失本心",
-            "失掉本心",
-            "失去了他的本心",
-            "喪失了本心",
-            "失去了本心"
+            "失去了他的本心"
           ]
         }
       ],
@@ -204,26 +186,19 @@
         {
           "point": "謂：對……說",
           "keywords": [
-            "對莊子說",
-            "向莊子說"
+            "對莊子說"
           ]
         },
         {
           "point": "吾有大樹：我有一棵大樹",
           "keywords": [
-            "我有一棵大樹",
-            "我有一株大樹",
-            "我有大樹"
+            "我有一棵大樹"
           ]
         },
         {
           "point": "人謂之樗：人們叫它做樗",
           "keywords": [
-            "叫它做樗",
-            "叫它樗",
-            "稱為樗",
-            "稱它為樗",
-            "叫它作樗"
+            "叫它做樗"
           ]
         }
       ],
@@ -292,16 +267,13 @@
         {
           "point": "學：學習",
           "keywords": [
-            "學習",
-            "求學"
+            "學習"
           ]
         },
         {
           "point": "不可以已：不可以停止（已：停止）",
           "keywords": [
-            "停止",
-            "停頓",
-            "終止"
+            "停止"
           ]
         }
       ],
@@ -363,41 +335,31 @@
         {
           "point": "謀：商量",
           "keywords": [
-            "商量",
-            "商議",
-            "商討"
+            "商量"
           ]
         },
         {
           "point": "秦城恐不可得：怕得不到秦國的城池",
           "keywords": [
-            "得不到",
-            "不能得到",
-            "無法得到"
+            "得不到"
           ]
         },
         {
           "point": "徒見欺：白白被欺騙",
           "keywords": [
-            "白白",
-            "徒然",
-            "空自"
+            "白白"
           ]
         },
         {
           "point": "欲勿予：想不給",
           "keywords": [
-            "不給",
-            "不給予",
-            "不把璧給"
+            "不給"
           ]
         },
         {
           "point": "患秦兵之來：擔心秦國的軍隊打來",
           "keywords": [
-            "擔心",
-            "憂慮",
-            "害怕"
+            "擔心"
           ]
         }
       ],
@@ -460,44 +422,31 @@
         {
           "point": "愚以為：我認為（愚：謙辭）",
           "keywords": [
-            "我認為",
-            "我以為"
+            "我認為"
           ]
         },
         {
           "point": "事無大小：不論事情大小",
           "keywords": [
-            "不論大小",
-            "無論大小",
-            "不管大小",
-            "不分大小"
+            "不論大小"
           ]
         },
         {
           "point": "悉以咨之：都拿來跟他們商議",
           "keywords": [
-            "商議",
-            "詢問",
-            "請教",
-            "商量"
+            "商議"
           ]
         },
         {
           "point": "裨補闕漏：補救缺漏",
           "keywords": [
-            "補救缺漏",
-            "彌補缺漏",
-            "補救缺失",
-            "彌補缺失"
+            "補救缺漏"
           ]
         },
         {
           "point": "有所廣益：得到更多的好處",
           "keywords": [
-            "更多的好處",
-            "更多好處",
-            "更多的益處",
-            "更多益處"
+            "更多的好處"
           ]
         }
       ],
@@ -555,38 +504,30 @@
       "difficulty": "medium",
       "stem": "語譯以下文句。",
       "sourceText": "嗟乎！師道之不傳也久矣，欲人之無惑也難矣。",
-      "standardTranslation": "唉！從師的風尚不流傳已經很久了，想要人們沒有疑惑是很難的了。",
+      "standardTranslation": "唉，可歎啊！從師的風尚不流傳已經很久了，想要人們沒有疑惑是很難的了。",
       "scoringPoints": [
         {
           "point": "嗟乎：唉（歎詞）",
           "keywords": [
-            "唉",
-            "哎"
+            "可歎"
           ]
         },
         {
           "point": "師道：從師的風尚／從師學習的道理",
           "keywords": [
-            "從師的風尚",
-            "從師之道",
-            "從師的道理",
-            "從師學習",
-            "尊師"
+            "從師的風尚"
           ]
         },
         {
           "point": "不傳也久矣：不流傳已經很久",
           "keywords": [
-            "很久",
-            "長久",
-            "久遠"
+            "很久"
           ]
         },
         {
           "point": "欲人之無惑也難矣：想要人們沒有疑惑很難",
           "keywords": [
-            "沒有疑惑",
-            "無疑惑"
+            "沒有疑惑"
           ]
         }
       ],
@@ -650,40 +591,31 @@
           "point": "醉則：喝醉了就",
           "keywords": [
             "喝醉",
-            "醉了",
-            "酒醉"
+            "醉了"
           ]
         },
         {
           "point": "更相枕以臥：互相靠着睡覺（更：互相）",
           "keywords": [
-            "互相",
-            "相互"
+            "互相"
           ]
         },
         {
           "point": "臥而夢：睡着了就做夢",
           "keywords": [
-            "做夢",
-            "作夢",
-            "入夢"
+            "做夢"
           ]
         },
         {
           "point": "意有所極：心中想到哪裏",
           "keywords": [
-            "想到哪裏",
-            "想到哪裡",
-            "心之所至",
-            "意念所到",
-            "想到的地方"
+            "想到哪裏"
           ]
         },
         {
           "point": "夢亦同趣：夢也到達哪裏（趣：往、到）",
           "keywords": [
-            "夢也",
-            "夢亦"
+            "夢也"
           ]
         }
       ],
@@ -753,17 +685,13 @@
           "point": "再：兩次",
           "keywords": [
             "兩次",
-            "二次",
-            "再度",
-            "再次"
+            "兩次攻打"
           ]
         },
         {
           "point": "連卻之：接連打退秦軍",
           "keywords": [
             "打退",
-            "擊退",
-            "擊退秦軍",
             "打退秦軍"
           ]
         },
@@ -779,15 +707,13 @@
           "point": "邯鄲為郡：邯鄲成了秦國的郡縣",
           "keywords": [
             "郡縣",
-            "秦國的郡",
-            "成為郡"
+            "秦國的郡"
           ]
         },
         {
           "point": "惜其用武而不終：可惜用武力抗秦而不能堅持到底",
           "keywords": [
-            "可惜",
-            "惋惜"
+            "可惜"
           ]
         }
       ],
@@ -850,36 +776,25 @@
         {
           "point": "醒時：清醒的時候",
           "keywords": [
-            "清醒",
-            "醒着"
+            "清醒"
           ]
         },
         {
           "point": "同交歡：一起歡樂",
           "keywords": [
-            "一起歡樂",
-            "一同歡樂",
-            "一起歡聚",
-            "一起快樂",
-            "共同歡樂",
-            "一起歡欣"
+            "一起歡樂"
           ]
         },
         {
           "point": "醉後：酒醉之後",
           "keywords": [
-            "酒醉",
-            "醉了",
-            "醉後",
-            "喝醉"
+            "酒醉"
           ]
         },
         {
           "point": "各分散：各自分散",
           "keywords": [
             "各自分散",
-            "各自散去",
-            "各自離開",
             "分散"
           ]
         }
@@ -950,10 +865,7 @@
         {
           "point": "一時：那個時代",
           "keywords": [
-            "那個時代",
-            "當時",
-            "那一時代",
-            "一時之間"
+            "那個時代"
           ]
         },
         {
@@ -1022,24 +934,19 @@
         {
           "point": "慶曆四年春：慶曆四年的春天",
           "keywords": [
-            "慶曆四年"
+            "慶曆四年的春天"
           ]
         },
         {
           "point": "謫：被貶官",
           "keywords": [
-            "貶官",
-            "貶謫",
-            "貶"
+            "貶官"
           ]
         },
         {
           "point": "守巴陵郡：做巴陵郡的太守",
           "keywords": [
-            "太守",
-            "守巴陵郡",
-            "治理巴陵郡",
-            "擔任巴陵郡"
+            "太守"
           ]
         }
       ],
@@ -1098,12 +1005,12 @@
       "source": "Original practice",
       "stem": "Simplify $\\dfrac{(2a^{3})^{4}}{4a^{5}}$, where $a\\ne 0$.",
       "options": {
+        "C": "$4a^{7}$",
         "A": "$2a^{7}$",
-        "B": "$4a^{7}$",
-        "C": "$2a^{12}$",
+        "B": "$2a^{12}$",
         "D": "$4a^{12}$"
       },
-      "correct": "B",
+      "correct": "C",
       "solutionSteps": [
         "$(2a^{3})^{4}=2^{4}(a^{3})^{4}=16a^{12}$.",
         "$\\dfrac{16a^{12}}{4a^{5}}=4a^{12-5}=4a^{7}$."
@@ -1238,12 +1145,12 @@
       "source": "Original practice",
       "stem": "The roots of the equation $x^{2}-7x+12=0$ are",
       "options": {
+        "D": "$3$ and $4$",
         "A": "$-3$ and $-4$",
         "B": "$-3$ and $4$",
-        "C": "$3$ and $4$",
-        "D": "$2$ and $6$"
+        "C": "$2$ and $6$"
       },
-      "correct": "C",
+      "correct": "D",
       "solutionSteps": [
         "$x^{2}-7x+12=(x-3)(x-4)$.",
         "So $x=3$ or $x=4$."
@@ -1279,12 +1186,12 @@
       "source": "Original practice",
       "stem": "The solution of $5-2x>11$ is",
       "options": {
-        "A": "$x>-3$",
-        "B": "$x<-3$",
+        "A": "$x<-3$",
+        "B": "$x>-3$",
         "C": "$x>3$",
         "D": "$x<-8$"
       },
-      "correct": "B",
+      "correct": "A",
       "solutionSteps": [
         "$-2x>6$.",
         "Dividing by $-2$ and reversing the inequality sign: $x<-3$."
@@ -1455,7 +1362,7 @@
       "type": "mc",
       "difficulty": "easy",
       "source": "Original practice",
-      "stem": "Let $f(x)=x^{2}-3x+1$. Then $f(a+1)=",
+      "stem": "Let $f(x)=x^{2}-3x+1$. What is $f(a+1)$?",
       "options": {
         "A": "$a^{2}-a-1$",
         "B": "$a^{2}-3a+2$",
@@ -1560,12 +1467,12 @@
       "source": "Original practice",
       "stem": "The axis of symmetry of the graph of $y=x^{2}-6x+5$ is",
       "options": {
-        "A": "$x=-3$",
-        "B": "$x=3$",
+        "A": "$x=3$",
+        "B": "$x=-3$",
         "C": "$x=5$",
         "D": "$x=6$"
       },
-      "correct": "B",
+      "correct": "A",
       "solutionSteps": [
         "Axis of symmetry: $x=-\\dfrac{b}{2a}=-\\dfrac{-6}{2}=3$."
       ],
@@ -1968,12 +1875,12 @@
       "source": "Original practice",
       "stem": "If $\\theta$ is an acute angle and $\\tan\\theta=\\dfrac{8}{15}$, then $\\cos\\theta=$",
       "options": {
+        "D": "$\\dfrac{15}{17}$",
         "A": "$\\dfrac{8}{17}$",
-        "B": "$\\dfrac{15}{17}$",
-        "C": "$\\dfrac{15}{8}$",
-        "D": "$\\dfrac{17}{15}$"
+        "B": "$\\dfrac{15}{8}$",
+        "C": "$\\dfrac{17}{15}$"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "Consider a right-angled triangle with opposite side $8$ and adjacent side $15$.",
         "Hypotenuse $=\\sqrt{8^{2}+15^{2}}=\\sqrt{64+225}=\\sqrt{289}=17$.",
@@ -2057,12 +1964,12 @@
       "source": "Original practice",
       "stem": "In $\\triangle ABC$, $AB=7$ cm, $AC=9$ cm and $\\angle BAC=60^{\\circ}$. Then $BC=$",
       "options": {
-        "A": "$\\sqrt{67}$ cm",
-        "B": "$\\sqrt{109}$ cm",
+        "B": "$\\sqrt{67}$ cm",
+        "A": "$\\sqrt{109}$ cm",
         "C": "$\\sqrt{130}$ cm",
         "D": "$13$ cm"
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "By the cosine formula, $BC^{2}=AB^{2}+AC^{2}-2(AB)(AC)\\cos\\angle BAC$.",
         "$BC^{2}=49+81-2(7)(9)\\cos 60^{\\circ}=130-126\\times\\dfrac{1}{2}=130-63=67$.",
@@ -2230,12 +2137,12 @@
       "source": "Original practice",
       "stem": "The equation of the straight line with slope $3$ passing through $(2,-1)$ is",
       "options": {
-        "A": "$y=3x-7$",
-        "B": "$y=3x+5$",
-        "C": "$y=3x-5$",
-        "D": "$y=-3x+5$"
+        "D": "$y=3x-7$",
+        "A": "$y=3x+5$",
+        "B": "$y=3x-5$",
+        "C": "$y=-3x+5$"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "$y-(-1)=3(x-2)$.",
         "$y+1=3x-6$, so $y=3x-7$."
@@ -2270,12 +2177,12 @@
       "source": "Original practice",
       "stem": "The centre and the radius of the circle $x^{2}+y^{2}-6x+4y-12=0$ are respectively",
       "options": {
-        "A": "$(3,-2)$ and $5$",
-        "B": "$(-3,2)$ and $5$",
-        "C": "$(3,-2)$ and $25$",
-        "D": "$(6,-4)$ and $5$"
+        "D": "$(3,-2)$ and $5$",
+        "A": "$(-3,2)$ and $5$",
+        "B": "$(3,-2)$ and $25$",
+        "C": "$(6,-4)$ and $5$"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "Completing the square: $(x-3)^{2}+(y+2)^{2}=12+9+4=25$.",
         "Centre $(3,-2)$, radius $\\sqrt{25}=5$."
@@ -2582,12 +2489,12 @@
       "source": "Original practice",
       "stem": "A bag contains $4$ red balls and $6$ blue balls. A ball is drawn at random from the bag. The probability that the ball is red is",
       "options": {
-        "A": "$\\dfrac{2}{5}$",
-        "B": "$\\dfrac{3}{5}$",
-        "C": "$\\dfrac{2}{3}$",
+        "C": "$\\dfrac{2}{5}$",
+        "A": "$\\dfrac{3}{5}$",
+        "B": "$\\dfrac{2}{3}$",
         "D": "$\\dfrac{4}{6}$"
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "Total number of balls $=4+6=10$.",
         "Probability $=\\dfrac{4}{10}=\\dfrac{2}{5}$."
@@ -2623,12 +2530,12 @@
       "source": "Original practice",
       "stem": "A weather station records the temperature every hour and a computer converts the readings into a daily summary showing the highest, lowest and average temperatures. In this process, the hourly readings are best described as",
       "options": {
+        "C": "data, and the daily summary is information",
         "A": "information, and the daily summary is data",
-        "B": "data, and the daily summary is information",
-        "C": "both data",
+        "B": "both data",
         "D": "both information"
       },
-      "correct": "B",
+      "correct": "C",
       "solutionSteps": [
         "Data are raw facts that have not yet been processed, such as the hourly temperature readings.",
         "Information is data that has been processed and organised so that it is meaningful, such as the daily summary."
@@ -2662,12 +2569,12 @@
       "source": "Original practice",
       "stem": "Which of the following is arranged from the smallest to the largest unit of data organisation?",
       "options": {
+        "C": "Character, field, record, file",
         "A": "Field, character, record, file",
-        "B": "Character, field, record, file",
-        "C": "Character, record, field, file",
+        "B": "Character, record, field, file",
         "D": "File, record, field, character"
       },
-      "correct": "B",
+      "correct": "C",
       "solutionSteps": [
         "A character is a single letter, digit or symbol.",
         "A field is a group of characters representing one item of data.",
@@ -2745,12 +2652,12 @@
       "source": "Original practice",
       "stem": "In a spreadsheet, cell B2 contains $12$ and cell C2 contains $5$. If cell D2 contains the formula `=B2*C2+3`, the value displayed in D2 is",
       "options": {
+        "D": "$63$",
         "A": "$60$",
-        "B": "$63$",
-        "C": "$96$",
-        "D": "$20$"
+        "B": "$96$",
+        "C": "$20$"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "Multiplication is performed before addition.",
         "B2*C2 $=12\\times 5=60$.",
@@ -2785,12 +2692,12 @@
       "source": "Original practice",
       "stem": "Which of the following components of the central processing unit (CPU) performs arithmetic and logical operations?",
       "options": {
+        "D": "Arithmetic and logic unit (ALU)",
         "A": "Control unit",
-        "B": "Arithmetic and logic unit (ALU)",
-        "C": "Register",
-        "D": "Cache memory"
+        "B": "Register",
+        "C": "Cache memory"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "The ALU carries out arithmetic operations such as addition and logical operations such as comparisons.",
         "The control unit coordinates the operations of the CPU, and registers store data temporarily."
@@ -2877,12 +2784,12 @@
       "source": "Original practice",
       "stem": "A computer runs a word processor, a web browser and a music player at the same time. Which part of the system software decides how processor time is shared among these programs?",
       "options": {
-        "A": "The compiler",
-        "B": "The operating system",
+        "A": "The operating system",
+        "B": "The compiler",
         "C": "The device driver for the printer",
         "D": "The utility program for disk clean-up"
       },
-      "correct": "B",
+      "correct": "A",
       "solutionSteps": [
         "The operating system manages processes and schedules processor time among running programs (multitasking).",
         "A compiler translates programs, a device driver controls a specific device, and a disk clean-up utility removes unnecessary files."
@@ -2916,12 +2823,12 @@
       "source": "Original practice",
       "stem": "Which of the following devices connects different networks and forwards data packets between them based on IP addresses?",
       "options": {
-        "A": "Hub",
-        "B": "Switch",
-        "C": "Router",
+        "A": "Router",
+        "B": "Hub",
+        "C": "Switch",
         "D": "Modem"
       },
-      "correct": "C",
+      "correct": "A",
       "solutionSteps": [
         "A router connects different networks and uses IP addresses to forward packets to their destinations.",
         "A switch forwards frames within a local area network using MAC addresses, and a hub broadcasts data to all ports."
@@ -2955,12 +2862,12 @@
       "source": "Original practice",
       "stem": "A student wants to transfer a $2$ GB video file to a web server using a protocol designed for file transfer. Which protocol is most suitable?",
       "options": {
-        "A": "FTP",
-        "B": "SMTP",
+        "B": "FTP",
+        "A": "SMTP",
         "C": "POP3",
         "D": "DNS"
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "FTP (File Transfer Protocol) is designed for transferring files between computers over a network.",
         "SMTP and POP3 are for email, and DNS resolves domain names."
@@ -2994,12 +2901,12 @@
       "source": "Original practice",
       "stem": "Which HTML element is used to create a hyperlink?",
       "options": {
-        "A": "`<a>`",
-        "B": "`<link>`",
+        "B": "`<a>`",
+        "A": "`<link>`",
         "C": "`<p>`",
         "D": "`<img>`"
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "The `<a>` element with the `href` attribute creates a hyperlink.",
         "`<img>` inserts an image, `<p>` defines a paragraph, and `<link>` links external resources such as style sheets in the head section."
@@ -3088,12 +2995,12 @@
       "source": "Original practice",
       "stem": "An email that appears to come from a bank asks the recipient to click a link and enter login details on a fake website. This is an example of",
       "options": {
-        "A": "phishing",
-        "B": "denial-of-service attack",
-        "C": "data backup",
+        "C": "phishing",
+        "A": "denial-of-service attack",
+        "B": "data backup",
         "D": "disk defragmentation"
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "Phishing uses fake messages and websites to trick users into revealing sensitive information such as passwords.",
         "A denial-of-service attack floods a server to make it unavailable."
@@ -3127,12 +3034,12 @@
       "source": "Original practice",
       "stem": "Breaking a large problem into smaller, more manageable sub-problems is known as",
       "options": {
-        "A": "decomposition",
-        "B": "pattern recognition",
-        "C": "abstraction",
-        "D": "iteration"
+        "D": "decomposition",
+        "A": "pattern recognition",
+        "B": "abstraction",
+        "C": "iteration"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "Decomposition means dividing a problem into smaller parts that can be solved separately.",
         "Abstraction removes unnecessary details, and pattern recognition finds similarities."
@@ -3206,12 +3113,12 @@
       "source": "Original practice",
       "stem": "In programming, a named memory location whose value does not change during program execution is called a",
       "options": {
-        "A": "constant",
-        "B": "loop counter",
-        "C": "parameter",
-        "D": "function"
+        "D": "constant",
+        "A": "loop counter",
+        "B": "parameter",
+        "C": "function"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "A constant is a named value that remains unchanged while the program runs.",
         "A loop counter changes during execution."
@@ -3359,12 +3266,12 @@
       "source": "Original practice",
       "stem": "A student downloads a font from a website. The font's licence states that it may be used for personal projects but not for commercial products. The student then sells posters that use this font. Which statement is correct?",
       "options": {
+        "D": "The student has breached the licence by using the font for a commercial product.",
         "A": "The student has followed the licence because the font was downloaded legally.",
-        "B": "The student has breached the licence by using the font for a commercial product.",
-        "C": "Fonts cannot be protected by intellectual property rights, so there is no problem.",
-        "D": "The student may sell the posters as long as the font file itself is not sold."
+        "B": "Fonts cannot be protected by intellectual property rights, so there is no problem.",
+        "C": "The student may sell the posters as long as the font file itself is not sold."
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "The licence allows personal use only and excludes commercial products.",
         "Selling posters that use the font is commercial use, which breaches the licence."
@@ -3397,12 +3304,12 @@
       "source": "Original practice",
       "stem": "In a relational database, a field that uniquely identifies each record in a table is called a",
       "options": {
+        "C": "primary key",
         "A": "foreign key",
-        "B": "primary key",
-        "C": "index",
+        "B": "index",
         "D": "attribute value"
       },
-      "correct": "B",
+      "correct": "C",
       "solutionSteps": [
         "A primary key uniquely identifies each record in a table.",
         "A foreign key is a field that refers to the primary key of another table."
@@ -3436,12 +3343,12 @@
       "source": "Original practice",
       "stem": "Which SQL statement lists the names of students in class '3A' from the table STUDENT(StudentID, Name, Class)?",
       "options": {
-        "A": "SELECT Name FROM STUDENT WHERE Class = '3A'",
-        "B": "SELECT * FROM STUDENT WHERE Name = '3A'",
-        "C": "SELECT Class FROM STUDENT WHERE Name = '3A'",
+        "C": "SELECT Name FROM STUDENT WHERE Class = '3A'",
+        "A": "SELECT * FROM STUDENT WHERE Name = '3A'",
+        "B": "SELECT Class FROM STUDENT WHERE Name = '3A'",
         "D": "UPDATE STUDENT SET Name = '3A'"
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "SELECT Name chooses the Name field.",
         "FROM STUDENT specifies the table.",
@@ -3515,12 +3422,12 @@
       "source": "Original practice",
       "stem": "Which of the following protocols is used by web browsers to request web pages securely with encryption?",
       "options": {
-        "A": "HTTPS",
-        "B": "FTP",
+        "B": "HTTPS",
+        "A": "FTP",
         "C": "SMTP",
         "D": "DHCP"
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "HTTPS is HTTP combined with encryption (TLS/SSL).",
         "FTP transfers files, SMTP sends email and DHCP assigns IP addresses."

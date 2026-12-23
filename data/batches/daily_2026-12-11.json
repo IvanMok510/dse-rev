@@ -16,26 +16,22 @@
         {
           "point": "非禮：不合禮的（事物）",
           "keywords": [
-            "不合禮",
-            "不符合禮",
-            "違反禮"
+            "不合禮"
           ]
         },
         {
           "point": "勿：不要",
           "keywords": [
-            "不要",
-            "不可",
-            "不應"
+            "不要"
           ]
         },
         {
           "point": "視、聽、言、動：看、聽、說、做",
           "keywords": [
-            "看",
-            "聽",
-            "說",
-            "做"
+            "不要看",
+            "不要聽",
+            "不要說",
+            "不要做"
           ]
         }
       ],
@@ -96,30 +92,25 @@
       "difficulty": "medium",
       "stem": "語譯以下文句。",
       "sourceText": "萬鍾則不辯禮義而受之，萬鍾於我何加焉？",
-      "standardTranslation": "（到了）萬鍾的俸祿，卻不分辨是否合乎禮義就接受它，萬鍾的俸祿對我有甚麼益處呢？",
+      "standardTranslation": "（到了）豐厚的俸祿，卻不分辨是否合乎禮義就接受它，這樣優厚的俸祿對我有甚麼益處呢？",
       "scoringPoints": [
         {
           "point": "萬鍾：豐厚的俸祿",
           "keywords": [
-            "萬鍾"
+            "豐厚的俸祿",
+            "優厚的俸祿"
           ]
         },
         {
           "point": "不辯禮義：不分辨是否合乎禮義（辯通辨）",
           "keywords": [
-            "分辨",
-            "辨別",
-            "區分"
+            "分辨"
           ]
         },
         {
           "point": "何加焉：有甚麼益處呢",
           "keywords": [
-            "有甚麼益處",
-            "有甚麼好處",
-            "有甚麼補益",
-            "增加甚麼",
-            "有何益處"
+            "有甚麼益處"
           ]
         }
       ],
@@ -178,34 +169,32 @@
       "difficulty": "medium",
       "stem": "語譯以下文句。",
       "sourceText": "今夫斄牛，其大若垂天之雲。此能為大矣，而不能執鼠。",
-      "standardTranslation": "再看那斄牛，牠的身體大得像垂掛在天邊的雲。牠能長得這麼大，卻不能捕捉老鼠。",
+      "standardTranslation": "再看那一種大牛斄牛，牠的身體大得像垂掛在天邊的雲。牠能長得這麼大，卻不能捕捉老鼠。",
       "scoringPoints": [
         {
           "point": "斄牛：一種大牛（保留「斄牛」亦可）",
           "keywords": [
-            "斄牛",
-            "犛牛",
-            "大牛"
+            "一種大牛"
           ]
         },
         {
           "point": "其大若垂天之雲：身體大得像垂在天邊的雲",
           "keywords": [
-            "雲"
+            "天邊的雲",
+            "垂掛在天邊"
           ]
         },
         {
           "point": "此能為大矣：能長得這麼大",
           "keywords": [
-            "大"
+            "長得這麼大",
+            "能長得這麼大"
           ]
         },
         {
           "point": "而不能執鼠：卻不能捕捉老鼠",
           "keywords": [
-            "捕捉",
-            "捉",
-            "捕"
+            "捕捉"
           ]
         }
       ],
@@ -276,22 +265,20 @@
         {
           "point": "無以至千里：不能到達千里之外",
           "keywords": [
-            "千里"
+            "千里之外",
+            "到達千里"
           ]
         },
         {
           "point": "不積小流：不積聚細小的流水",
           "keywords": [
-            "小流",
-            "細小的流水",
-            "細流",
-            "小的水流"
+            "細小的流水"
           ]
         },
         {
           "point": "無以成江海：不能匯成江海",
           "keywords": [
-            "江海"
+            "匯成江海"
           ]
         }
       ],
@@ -357,15 +344,13 @@
           "point": "布衣之交：平民百姓之間的交往",
           "keywords": [
             "平民",
-            "百姓",
-            "普通人"
+            "百姓"
           ]
         },
         {
           "point": "尚不相欺：尚且不會互相欺騙",
           "keywords": [
-            "尚且",
-            "還"
+            "尚且"
           ]
         },
         {
@@ -377,8 +362,7 @@
         {
           "point": "況大國乎：何況是大國呢",
           "keywords": [
-            "何況",
-            "況且"
+            "何況"
           ]
         }
       ],
@@ -442,24 +426,20 @@
         {
           "point": "後值傾覆：後來遇到兵敗",
           "keywords": [
-            "兵敗",
-            "失敗",
-            "傾覆"
+            "兵敗"
           ]
         },
         {
           "point": "受任於敗軍之際：在兵敗的時候接受委任",
           "keywords": [
             "接受委任",
-            "接受任命",
-            "受委任",
-            "受任命"
+            "受委任"
           ]
         },
         {
           "point": "奉命於危難之間：在危難的關頭奉行使命",
           "keywords": [
-            "危難"
+            "危難的關頭"
           ]
         },
         {
@@ -529,31 +509,26 @@
         {
           "point": "生而知之者：生下來就懂得道理的人",
           "keywords": [
-            "生下來就",
-            "生來就",
-            "天生"
+            "生下來就"
           ]
         },
         {
           "point": "孰能無惑：誰能沒有疑惑呢",
           "keywords": [
-            "誰"
+            "誰能沒有疑惑",
+            "誰能沒有"
           ]
         },
         {
           "point": "惑：疑惑",
           "keywords": [
-            "疑惑",
-            "疑問"
+            "疑惑"
           ]
         },
         {
           "point": "終不解矣：始終不能解決",
           "keywords": [
-            "始終",
-            "最終",
-            "終究",
-            "永遠"
+            "始終"
           ]
         }
       ],
@@ -618,23 +593,20 @@
           "point": "引觴滿酌：拿起酒杯斟滿酒",
           "keywords": [
             "酒杯",
-            "斟滿",
-            "倒滿"
+            "斟滿"
           ]
         },
         {
           "point": "頹然就醉：醉醺醺地倒下",
           "keywords": [
-            "醉"
+            "醉醺醺"
           ]
         },
         {
           "point": "不知日之入：不知道太陽已經下山",
           "keywords": [
             "太陽",
-            "下山",
-            "落山",
-            "日落"
+            "下山"
           ]
         }
       ],
@@ -693,38 +665,32 @@
       "difficulty": "easy",
       "stem": "語譯以下文句。",
       "sourceText": "今日割五城，明日割十城，然後得一夕安寢。起視四境，而秦兵又至矣。",
-      "standardTranslation": "今天割讓五座城，明天割讓十座城，然後才能得到一夜的安睡。起床看看四周邊境，秦兵又到了。",
+      "standardTranslation": "今天割讓五座城，明天割讓十座城，然後才能得到一夜的安睡。起床看看四周邊境，秦國的軍隊又到了。",
       "scoringPoints": [
         {
           "point": "割五城、割十城：割讓五座城、十座城",
           "keywords": [
-            "割讓",
-            "割"
+            "割讓"
           ]
         },
         {
           "point": "得一夕安寢：得到一夜的安睡",
           "keywords": [
             "一夜",
-            "安睡",
-            "安穩地睡",
-            "安寢"
+            "安睡"
           ]
         },
         {
           "point": "起視四境：起來看看四方邊境",
           "keywords": [
-            "邊境",
-            "四境",
-            "四方"
+            "邊境"
           ]
         },
         {
           "point": "而秦兵又至矣：秦兵又到了",
           "keywords": [
-            "秦兵",
             "秦國的軍隊",
-            "秦軍"
+            "軍隊又到"
           ]
         }
       ],
@@ -783,38 +749,31 @@
       "difficulty": "medium",
       "stem": "語譯以下文句。",
       "sourceText": "隨意春芳歇，王孫自可留。",
-      "standardTranslation": "任憑春天的花草凋謝吧，我（王孫）自然可以留在這裏。",
+      "standardTranslation": "任憑春天的花草凋謝吧，詩人自己自然可以留在這裏。",
       "scoringPoints": [
         {
           "point": "隨意：任憑",
           "keywords": [
-            "任憑",
-            "任由",
-            "隨便"
+            "任憑"
           ]
         },
         {
           "point": "春芳歇：春天的花草凋謝",
           "keywords": [
-            "凋謝",
-            "凋落",
-            "消歇",
-            "衰謝",
-            "萎謝"
+            "凋謝"
           ]
         },
         {
           "point": "王孫：本指貴族子弟，這裏指詩人自己",
           "keywords": [
-            "王孫",
-            "詩人",
-            "我"
+            "詩人自己"
           ]
         },
         {
           "point": "自可留：自然可以留下",
           "keywords": [
-            "留"
+            "自然可以留",
+            "留在這裏"
           ]
         }
       ],
@@ -873,29 +832,25 @@
       "difficulty": "medium",
       "stem": "語譯以下文句。",
       "sourceText": "雁過也，正傷心，卻是舊時相識。",
-      "standardTranslation": "雁兒飛過，我正傷心的時候，原來牠們卻是從前的舊相識。",
+      "standardTranslation": "雁兒飛過，我正感到傷心的時候，原來牠們卻是從前的舊相識。",
       "scoringPoints": [
         {
           "point": "雁過也：雁兒飛過",
           "keywords": [
-            "雁"
+            "雁兒飛過"
           ]
         },
         {
           "point": "正傷心：正在傷心的時候",
           "keywords": [
-            "傷心",
-            "悲傷",
-            "難過"
+            "感到傷心",
+            "正感到傷心"
           ]
         },
         {
           "point": "舊時相識：從前的舊相識",
           "keywords": [
             "舊相識",
-            "舊時相識",
-            "從前認識",
-            "舊友",
             "相識"
           ]
         }
@@ -961,31 +916,27 @@
           "point": "心曠神怡：心胸開闊、精神愉快",
           "keywords": [
             "心胸開闊",
-            "心曠神怡",
-            "心胸寬廣",
-            "精神愉快",
-            "精神舒暢"
+            "精神愉快"
           ]
         },
         {
           "point": "寵辱偕忘：榮耀和屈辱都一起忘掉",
           "keywords": [
-            "忘掉",
-            "忘記",
-            "忘卻"
+            "忘掉"
           ]
         },
         {
           "point": "把酒臨風：在風中端着酒杯",
           "keywords": [
-            "酒"
+            "端着酒杯",
+            "在風中端着"
           ]
         },
         {
           "point": "其喜洋洋者矣：喜氣洋洋",
           "keywords": [
-            "喜",
-            "樂"
+            "喜氣洋洋",
+            "歡樂"
           ]
         }
       ],
@@ -1044,12 +995,12 @@
       "difficulty": "medium",
       "stem": "The value of $\\left(\\dfrac{27}{8}\\right)^{-\\frac{2}{3}}$ is",
       "options": {
+        "D": "$\\dfrac{4}{9}$",
         "A": "$\\dfrac{9}{4}$",
-        "B": "$\\dfrac{4}{9}$",
-        "C": "$-\\dfrac{4}{9}$",
-        "D": "$\\dfrac{4}{27}$"
+        "B": "$-\\dfrac{4}{9}$",
+        "C": "$\\dfrac{4}{27}$"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "$\\left(\\dfrac{27}{8}\\right)^{-\\frac{2}{3}}=\\left(\\dfrac{8}{27}\\right)^{\\frac{2}{3}}$.",
         "$\\left(\\dfrac{8}{27}\\right)^{\\frac{2}{3}}=\\left(\\dfrac{2}{3}\\right)^{2}=\\dfrac{4}{9}$."
@@ -1083,12 +1034,12 @@
       "difficulty": "hard",
       "stem": "Let $f(x)=x^{3}-2x^{2}+ax+b$, where $a$ and $b$ are constants. When $f(x)$ is divided by $x-1$, the remainder is $-4$. When $f(x)$ is divided by $x+2$, the remainder is $-10$. Then $a=$",
       "options": {
+        "B": "$-3$",
         "A": "$3$",
-        "B": "$0$",
-        "C": "$-3$",
+        "C": "$0$",
         "D": "$-1$"
       },
-      "correct": "C",
+      "correct": "B",
       "solutionSteps": [
         "$f(1)=-4$: $1-2+a+b=-4$, so $a+b=-3$.",
         "$f(-2)=-10$: $-8-8-2a+b=-10$, so $-2a+b=6$.",
@@ -1224,12 +1175,12 @@
       "difficulty": "easy",
       "stem": "The solution of $5-3x<11$ is",
       "options": {
+        "D": "$x>-2$",
         "A": "$x<-2$",
-        "B": "$x>-2$",
-        "C": "$x>2$",
-        "D": "$x<2$"
+        "B": "$x>2$",
+        "C": "$x<2$"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "$-3x<6$.",
         "Dividing by $-3$ and reversing the inequality sign gives $x>-2$."
@@ -1264,12 +1215,12 @@
       "difficulty": "easy",
       "stem": "$y$ varies inversely as $x^{2}$. When $x=4$, $y=9$. When $x=6$, $y=$",
       "options": {
+        "B": "$4$",
         "A": "$\\dfrac{27}{2}$",
-        "B": "$6$",
-        "C": "$4$",
+        "C": "$6$",
         "D": "$\\dfrac{81}{4}$"
       },
-      "correct": "C",
+      "correct": "B",
       "solutionSteps": [
         "$y=\\dfrac{k}{x^{2}}$.",
         "$9=\\dfrac{k}{16}$, so $k=144$.",
@@ -1306,12 +1257,12 @@
       "difficulty": "easy",
       "stem": "The three numbers $7$, $a$ and $19$ are consecutive terms of an arithmetic sequence. The value of $a$ is",
       "options": {
-        "A": "$13$",
-        "B": "$12$",
-        "C": "$26$",
-        "D": "$\\sqrt{133}$"
+        "D": "$13$",
+        "A": "$12$",
+        "B": "$26$",
+        "C": "$\\sqrt{133}$"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "The middle term is the average of the other two.",
         "$a=\\dfrac{7+19}{2}=13$."
@@ -1402,12 +1353,12 @@
       "difficulty": "medium",
       "stem": "The graph of $y=f(x-3)+2$, relative to the graph of $y=f(x)$, is obtained by a translation of",
       "options": {
-        "A": "$3$ units to the left and $2$ units upwards.",
-        "B": "$2$ units to the right and $3$ units upwards.",
-        "C": "$3$ units to the right and $2$ units downwards.",
-        "D": "$3$ units to the right and $2$ units upwards."
+        "A": "$3$ units to the right and $2$ units upwards.",
+        "B": "$3$ units to the left and $2$ units upwards.",
+        "C": "$2$ units to the right and $3$ units upwards.",
+        "D": "$3$ units to the right and $2$ units downwards."
       },
-      "correct": "D",
+      "correct": "A",
       "solutionSteps": [
         "Replacing $x$ by $x-3$ translates the graph $3$ units to the right.",
         "Adding $2$ translates the graph $2$ units upwards."
@@ -1440,12 +1391,12 @@
       "difficulty": "medium",
       "stem": "The graph of $y=x^{2}-4x-5$ cuts the $x$-axis at",
       "options": {
-        "A": "$x=1$ and $x=-5$",
-        "B": "$x=-1$ and $x=5$",
+        "A": "$x=-1$ and $x=5$",
+        "B": "$x=1$ and $x=-5$",
         "C": "$x=-1$ and $x=-5$",
         "D": "$x=4$ and $x=-5$"
       },
-      "correct": "B",
+      "correct": "A",
       "solutionSteps": [
         "On the $x$-axis, $y=0$: $x^{2}-4x-5=0$.",
         "$(x-5)(x+1)=0$.",
@@ -1614,12 +1565,12 @@
       "difficulty": "easy",
       "stem": "Each exterior angle of a regular polygon is $24^{\\circ}$. The number of sides of the polygon is",
       "options": {
-        "A": "$15$",
-        "B": "$12$",
-        "C": "$18$",
+        "C": "$15$",
+        "A": "$12$",
+        "B": "$18$",
         "D": "$24$"
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "The exterior angles of a convex polygon add up to $360^{\\circ}$.",
         "Number of sides $=\\dfrac{360^{\\circ}}{24^{\\circ}}=15$."
@@ -1653,12 +1604,12 @@
       "difficulty": "easy",
       "stem": "In $\\triangle ABC$ and $\\triangle PQR$, $\\angle A=\\angle P$ and $\\angle B=\\angle Q$. Which of the following must be true?",
       "options": {
-        "A": "$\\triangle ABC\\cong\\triangle PQR$",
-        "B": "$AB=PQ$",
-        "C": "$\\triangle ABC\\sim\\triangle PQR$",
+        "A": "$\\triangle ABC\\sim\\triangle PQR$",
+        "B": "$\\triangle ABC\\cong\\triangle PQR$",
+        "C": "$AB=PQ$",
         "D": "The two triangles have equal areas."
       },
-      "correct": "C",
+      "correct": "A",
       "solutionSteps": [
         "If two angles of one triangle equal two angles of another, the third angles are also equal.",
         "Two triangles with equal corresponding angles are similar (AAA)."
@@ -1730,12 +1681,12 @@
       "difficulty": "medium",
       "stem": "If $\\theta$ is acute and $\\cos\\theta=\\dfrac{8}{17}$, then $\\tan\\theta=$",
       "options": {
+        "B": "$\\dfrac{15}{8}$",
         "A": "$\\dfrac{17}{8}$",
-        "B": "$\\dfrac{8}{15}$",
-        "C": "$\\dfrac{15}{17}$",
-        "D": "$\\dfrac{15}{8}$"
+        "C": "$\\dfrac{8}{15}$",
+        "D": "$\\dfrac{15}{17}$"
       },
-      "correct": "D",
+      "correct": "B",
       "solutionSteps": [
         "$\\sin\\theta=\\sqrt{1-\\cos^{2}\\theta}=\\sqrt{1-\\dfrac{64}{289}}=\\dfrac{15}{17}$.",
         "$\\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}=\\dfrac{15}{8}$."
@@ -1770,12 +1721,12 @@
       "difficulty": "medium",
       "stem": "In $\\triangle ABC$, $b=6$, $c=9$ and $\\angle A=60^{\\circ}$. The length of $BC$ is",
       "options": {
+        "B": "$3\\sqrt{7}$",
         "A": "$3\\sqrt{3}$",
-        "B": "$3\\sqrt{13}$",
-        "C": "$3\\sqrt{7}$",
+        "C": "$3\\sqrt{13}$",
         "D": "$15$"
       },
-      "correct": "C",
+      "correct": "B",
       "solutionSteps": [
         "$a^{2}=b^{2}+c^{2}-2bc\\cos A$.",
         "$a^{2}=36+81-2\\times 6\\times 9\\times\\dfrac{1}{2}=117-54=63$.",
@@ -1869,12 +1820,12 @@
       "difficulty": "medium",
       "stem": "Point $B$ is $50\\ \\mathrm{m}$ east and $120\\ \\mathrm{m}$ north of point $A$. The bearing of $B$ from $A$ is",
       "options": {
+        "D": "$023^{\\circ}$",
         "A": "$067^{\\circ}$",
-        "B": "$023^{\\circ}$",
-        "C": "$113^{\\circ}$",
-        "D": "$337^{\\circ}$"
+        "B": "$113^{\\circ}$",
+        "C": "$337^{\\circ}$"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "The angle between $AB$ and the north direction is $\\tan^{-1}\\dfrac{50}{120}\\approx 22.6^{\\circ}$.",
         "$B$ is north-east of $A$, so the bearing is $023^{\\circ}$, correct to the nearest degree."
@@ -1946,12 +1897,12 @@
       "difficulty": "medium",
       "stem": "The $x$-intercept and the $y$-intercept of the straight line $3x-4y+12=0$ are respectively",
       "options": {
-        "A": "$3$ and $-4$",
-        "B": "$4$ and $3$",
-        "C": "$-4$ and $-3$",
-        "D": "$-4$ and $3$"
+        "A": "$-4$ and $3$",
+        "B": "$3$ and $-4$",
+        "C": "$4$ and $3$",
+        "D": "$-4$ and $-3$"
       },
-      "correct": "D",
+      "correct": "A",
       "solutionSteps": [
         "When $y=0$, $3x+12=0$, so $x=-4$.",
         "When $x=0$, $-4y+12=0$, so $y=3$."
@@ -1984,12 +1935,12 @@
       "difficulty": "medium",
       "stem": "The circle $x^{2}+y^{2}-6x-16=0$ cuts the $x$-axis at",
       "options": {
+        "D": "$(-2,0)$ and $(8,0)$",
         "A": "$(-2,0)$ and $(-8,0)$",
         "B": "$(2,0)$ and $(-8,0)$",
-        "C": "$(-2,0)$ and $(8,0)$",
-        "D": "$(4,0)$ and $(-4,0)$"
+        "C": "$(4,0)$ and $(-4,0)$"
       },
-      "correct": "C",
+      "correct": "D",
       "solutionSteps": [
         "On the $x$-axis, $y=0$: $x^{2}-6x-16=0$.",
         "$(x-8)(x+2)=0$.",
@@ -2107,12 +2058,12 @@
       "difficulty": "easy",
       "stem": "A student wants to compare the distributions of the heights of boys and girls in a class by showing the five-number summaries of both groups side by side. The most suitable diagram is",
       "options": {
+        "B": "a pair of box-and-whisker diagrams",
         "A": "a scatter diagram",
-        "B": "a pie chart",
-        "C": "a pair of box-and-whisker diagrams",
+        "C": "a pie chart",
         "D": "a pictogram"
       },
-      "correct": "C",
+      "correct": "B",
       "solutionSteps": [
         "A box-and-whisker diagram shows the least value, lower quartile, median, upper quartile and greatest value.",
         "Two box-and-whisker diagrams drawn on the same scale allow the five-number summaries of two groups to be compared."
@@ -2188,12 +2139,12 @@
       "difficulty": "easy",
       "stem": "A supermarket checkout system scans the barcode of each item, looks up its price, adds the prices and prints a receipt. Which of the following is the processing stage?",
       "options": {
+        "C": "Adding the prices of the items to find the total",
         "A": "Scanning the barcode of each item",
-        "B": "Adding the prices of the items to find the total",
-        "C": "Printing the receipt",
+        "B": "Printing the receipt",
         "D": "The barcode printed on each item"
       },
-      "correct": "B",
+      "correct": "C",
       "solutionSteps": [
         "Scanning the barcode is input.",
         "Adding the prices is a calculation carried out on the data, so it is processing.",
@@ -2324,12 +2275,12 @@
       "difficulty": "medium",
       "stem": "The hexadecimal number 3C is equal to the denary number",
       "options": {
-        "A": "312",
-        "B": "48",
-        "C": "36",
-        "D": "60"
+        "A": "60",
+        "B": "312",
+        "C": "48",
+        "D": "36"
       },
-      "correct": "D",
+      "correct": "A",
       "solutionSteps": [
         "3C in hexadecimal means $3\\times 16 + 12$.",
         "$48+12=60$."
@@ -2402,12 +2353,12 @@
       "difficulty": "easy",
       "stem": "Which of the following is an input device?",
       "options": {
+        "D": "A barcode scanner",
         "A": "A laser printer",
-        "B": "A barcode scanner",
-        "C": "A loudspeaker",
-        "D": "A monitor"
+        "B": "A loudspeaker",
+        "C": "A monitor"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "An input device sends data into the computer.",
         "A barcode scanner reads barcodes and sends the data to the computer.",
@@ -2442,12 +2393,12 @@
       "difficulty": "medium",
       "stem": "A user wants to reduce the size of a folder before attaching it to an email. Which type of utility program is designed for this task?",
       "options": {
+        "D": "A file compression utility",
         "A": "A web browser",
         "B": "A word processor",
-        "C": "A file compression utility",
-        "D": "A presentation application"
+        "C": "A presentation application"
       },
-      "correct": "C",
+      "correct": "D",
       "solutionSteps": [
         "Utility programs perform housekeeping tasks for the system and its files.",
         "A file compression utility reduces the size of files or folders, for example by creating a compressed archive.",
@@ -2482,12 +2433,12 @@
       "difficulty": "easy",
       "stem": "Which of the following is a transmission medium that sends data as pulses of light?",
       "options": {
-        "A": "Wi-Fi radio waves",
-        "B": "Twisted-pair copper cable",
-        "C": "Coaxial copper cable",
-        "D": "Fibre-optic cable"
+        "A": "Fibre-optic cable",
+        "B": "Wi-Fi radio waves",
+        "C": "Twisted-pair copper cable",
+        "D": "Coaxial copper cable"
       },
-      "correct": "D",
+      "correct": "A",
       "solutionSteps": [
         "Fibre-optic cable carries data as pulses of light.",
         "Twisted-pair and coaxial cables carry electrical signals.",
@@ -2576,12 +2527,12 @@
       "difficulty": "easy",
       "stem": "A group of students works together on the same online document at the same time, and each student can see the others' changes immediately. Which type of Internet application does this best describe?",
       "options": {
-        "A": "A cloud-based collaborative editing tool",
-        "B": "A standalone word processor that saves files only on one computer",
-        "C": "An offline calculator",
+        "C": "A cloud-based collaborative editing tool",
+        "A": "A standalone word processor that saves files only on one computer",
+        "B": "An offline calculator",
         "D": "A printer driver"
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "The document is stored online and several users edit it together.",
         "This is a cloud-based collaborative tool."
@@ -2615,12 +2566,12 @@
       "difficulty": "easy",
       "stem": "Which HTML element is used to insert an image into a web page?",
       "options": {
+        "D": "<img>",
         "A": "<p>",
         "B": "<a>",
-        "C": "<img>",
-        "D": "<table>"
+        "C": "<table>"
       },
-      "correct": "C",
+      "correct": "D",
       "solutionSteps": [
         "The <img> element embeds an image, with the src attribute giving the image file.",
         "<a> creates a hyperlink, <p> creates a paragraph and <table> creates a table."
@@ -2654,12 +2605,12 @@
       "difficulty": "medium",
       "stem": "An attacker sets up a fake Wi-Fi hotspot with a name similar to that of a café's free Wi-Fi, so that users connect to it and their traffic can be intercepted. This attack is best described as",
       "options": {
+        "D": "an evil twin attack.",
         "A": "a disk defragmentation.",
-        "B": "an evil twin attack.",
-        "C": "a data backup.",
-        "D": "a parity check."
+        "B": "a data backup.",
+        "C": "a parity check."
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "The fake hotspot imitates a legitimate one.",
         "Users who connect to it send their traffic through the attacker's device.",
@@ -2694,12 +2645,12 @@
       "difficulty": "easy",
       "stem": "A program will work out the body mass index (BMI) of a person from the person's weight and height. Which of the following is an input of this problem?",
       "options": {
+        "B": "The weight of the person",
         "A": "The colour of the output screen",
-        "B": "The BMI value displayed",
-        "C": "The formula used to calculate the BMI",
-        "D": "The weight of the person"
+        "C": "The BMI value displayed",
+        "D": "The formula used to calculate the BMI"
       },
-      "correct": "D",
+      "correct": "B",
       "solutionSteps": [
         "Inputs are the data given to the program.",
         "The program needs the weight and the height.",
@@ -2734,12 +2685,12 @@
       "difficulty": "medium",
       "stem": "Consider the following pseudocode:\n\nx ← 3\ny ← 10\nwhile x < y\n    x ← x + 2\n    y ← y - 1\nendwhile\nOutput x\n\nWhat is the output?",
       "options": {
+        "B": "9",
         "A": "7",
-        "B": "5",
-        "C": "9",
+        "C": "5",
         "D": "8"
       },
-      "correct": "C",
+      "correct": "B",
       "solutionSteps": [
         "Start: x = 3, y = 10. Since 3 < 10, the loop runs: x = 5, y = 9.",
         "Since 5 < 9, the loop runs again: x = 7, y = 8.",
@@ -2814,12 +2765,12 @@
       "difficulty": "medium",
       "stem": "A program calculates the average of a list of numbers. When the list is empty, the program stops with a \"division by zero\" message. This is an example of",
       "options": {
+        "C": "a run-time error.",
         "A": "a comment in the program.",
         "B": "a syntax error that stops the program from being translated.",
-        "C": "a successful test.",
-        "D": "a run-time error."
+        "D": "a successful test."
       },
-      "correct": "D",
+      "correct": "C",
       "solutionSteps": [
         "The program was translated and started running.",
         "It failed while running because it divided by zero.",
@@ -2854,12 +2805,12 @@
       "difficulty": "easy",
       "stem": "A smart watch measures the wearer's heart rate and step count and sends the data to a phone app. This is best described as an example of",
       "options": {
+        "C": "a wearable device connected to other devices.",
         "A": "a paper filing system.",
-        "B": "a wearable device connected to other devices.",
-        "C": "a standalone calculator.",
+        "B": "a standalone calculator.",
         "D": "a printed map."
       },
-      "correct": "B",
+      "correct": "C",
       "solutionSteps": [
         "The watch is worn on the body and contains sensors.",
         "It sends data to another device.",
@@ -2894,12 +2845,12 @@
       "difficulty": "medium",
       "stem": "Which of the following is the best example of cyberbullying?",
       "options": {
-        "A": "Sharing a link to a public museum website",
-        "B": "Sending a classmate a reminder about homework",
-        "C": "Repeatedly posting insulting messages and embarrassing photos about a classmate online",
+        "A": "Repeatedly posting insulting messages and embarrassing photos about a classmate online",
+        "B": "Sharing a link to a public museum website",
+        "C": "Sending a classmate a reminder about homework",
         "D": "Asking a teacher a question by email"
       },
-      "correct": "C",
+      "correct": "A",
       "solutionSteps": [
         "Cyberbullying is bullying carried out through digital means.",
         "Repeated insulting posts and embarrassing photos harm the victim."
@@ -2933,12 +2884,12 @@
       "difficulty": "medium",
       "stem": "A student downloads a film from an unauthorised website and shares copies with friends. Which of the following has most likely been infringed?",
       "options": {
+        "C": "The copyright of the film",
         "A": "No rights, because sharing with friends is always allowed",
         "B": "A patent on the student's computer",
-        "C": "The student's own trade mark",
-        "D": "The copyright of the film"
+        "D": "The student's own trade mark"
       },
-      "correct": "D",
+      "correct": "C",
       "solutionSteps": [
         "Films are protected by copyright.",
         "Copying and distributing a film without permission infringes copyright."
@@ -2972,12 +2923,12 @@
       "difficulty": "medium",
       "stem": "In a relational database, a primary key must",
       "options": {
+        "C": "uniquely identify each record in its table.",
         "A": "always be a text field.",
-        "B": "uniquely identify each record in its table.",
-        "C": "contain the same value in every record.",
+        "B": "contain the same value in every record.",
         "D": "be the first field of every table."
       },
-      "correct": "B",
+      "correct": "C",
       "solutionSteps": [
         "A primary key is a field or combination of fields that identifies each record.",
         "Its values must be unique and not empty."
@@ -3011,12 +2962,12 @@
       "difficulty": "medium",
       "stem": "The table BOOK has the fields BookID, Title, Author and Price. Which SQL statement lists the titles of books with a price greater than 80?",
       "options": {
-        "A": "SELECT Title FROM BOOK WHERE Price > 80",
-        "B": "SELECT * FROM BOOK WHERE Title > 80",
-        "C": "SELECT Price FROM BOOK WHERE Price > 80",
+        "C": "SELECT Title FROM BOOK WHERE Price > 80",
+        "A": "SELECT * FROM BOOK WHERE Title > 80",
+        "B": "SELECT Price FROM BOOK WHERE Price > 80",
         "D": "SELECT Title FROM BOOK ORDER BY Price > 80"
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "The titles are required, so select Title.",
         "The condition is Price > 80, written in the WHERE clause."
@@ -3049,12 +3000,12 @@
       "difficulty": "medium",
       "stem": "A student may borrow many books, and a book may be borrowed by many students at different times. Which type of relationship is this, and how is it usually represented in a relational database?",
       "options": {
+        "B": "Many-to-many, resolved by a linking table such as LOAN",
         "A": "Many-to-many, stored as a repeating group in the STUDENT table",
-        "B": "One-to-one, stored in a single field",
-        "C": "Many-to-many, resolved by a linking table such as LOAN",
+        "C": "One-to-one, stored in a single field",
         "D": "One-to-many, with no extra table needed"
       },
-      "correct": "C",
+      "correct": "B",
       "solutionSteps": [
         "Each student can be linked to many books, and each book to many students.",
         "This is a many-to-many relationship.",
@@ -3146,12 +3097,12 @@
       "difficulty": "medium",
       "stem": "A school wants Internet requests from student computers to pass through an intermediate server that stores copies of frequently requested web pages and can block certain websites. Which type of server is this?",
       "options": {
+        "D": "A proxy server",
         "A": "A DHCP server",
-        "B": "A proxy server",
-        "C": "A print server",
-        "D": "A file server only"
+        "B": "A print server",
+        "C": "A file server only"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "A proxy server acts as an intermediary between clients and web servers.",
         "It can cache web pages and apply access rules.",
@@ -3186,12 +3137,12 @@
       "difficulty": "medium",
       "stem": "Which of the following is a client-side scripting language commonly used to make web pages interactive in the browser?",
       "options": {
+        "C": "JavaScript",
         "A": "HTML alone, which cannot respond to user actions",
         "B": "SQL only",
-        "C": "A spreadsheet macro stored on paper",
-        "D": "JavaScript"
+        "D": "A spreadsheet macro stored on paper"
       },
-      "correct": "D",
+      "correct": "C",
       "solutionSteps": [
         "JavaScript runs in the browser and can respond to user actions.",
         "SQL is used to query databases.",
@@ -3226,12 +3177,12 @@
       "difficulty": "medium",
       "stem": "A sub-program receives a list of numbers and returns their average. The average is passed back to the calling program as",
       "options": {
+        "B": "a return value.",
         "A": "a file name only.",
-        "B": "a syntax error.",
-        "C": "a return value.",
+        "C": "a syntax error.",
         "D": "a network address."
       },
-      "correct": "C",
+      "correct": "B",
       "solutionSteps": [
         "A function-type sub-program returns a value to the caller.",
         "The average is the result returned."
@@ -3267,12 +3218,12 @@
       "difficulty": "easy",
       "stem": "An automatic door opens when a motion sensor detects a person approaching. In this system, the motion sensor is",
       "options": {
-        "A": "a programming language.",
-        "B": "an output device.",
-        "C": "the only storage device.",
-        "D": "an input device."
+        "A": "an input device.",
+        "B": "a programming language.",
+        "C": "an output device.",
+        "D": "the only storage device."
       },
-      "correct": "D",
+      "correct": "A",
       "solutionSteps": [
         "The sensor detects movement and sends a signal to the control program.",
         "A device that sends data into the system is an input device."

@@ -17,7 +17,6 @@
           "point": "幾諫：委婉、點到即止地勸諫",
           "keywords": [
             "委婉",
-            "婉轉",
             "勸諫"
           ]
         },
@@ -25,7 +24,6 @@
           "point": "見志不從，又敬不違：意見不被接納，仍然恭敬，不冒犯父母",
           "keywords": [
             "不被聽從",
-            "不被接納",
             "恭敬",
             "不冒犯"
           ]
@@ -34,7 +32,6 @@
           "point": "勞而不怨：心裏憂愁，但不怨恨",
           "keywords": [
             "憂愁",
-            "憂勞",
             "不怨恨"
           ]
         }
@@ -96,7 +93,6 @@
         {
           "point": "魚與熊掌都是想要的",
           "keywords": [
-            "魚",
             "熊掌",
             "想要"
           ]
@@ -105,7 +101,6 @@
           "point": "不可得兼：兩樣不能同時得到",
           "keywords": [
             "不能同時",
-            "不可兼得",
             "兩樣"
           ]
         },
@@ -113,7 +108,6 @@
           "point": "舍魚而取熊掌：放棄魚，選取熊掌",
           "keywords": [
             "捨棄魚",
-            "放棄魚",
             "選取熊掌",
             "取熊掌"
           ]
@@ -178,7 +172,6 @@
           "point": "大本擁腫而不中繩墨：主幹臃腫，不合墨線",
           "keywords": [
             "主幹",
-            "樹幹",
             "臃腫",
             "墨線"
           ]
@@ -187,17 +180,14 @@
           "point": "小枝卷曲而不中規矩：小枝彎曲，不合圓規曲尺",
           "keywords": [
             "小枝",
-            "彎曲",
-            "規矩"
+            "彎曲"
           ]
         },
         {
           "point": "立之塗，匠者不顧：長在路上，木匠不理睬",
           "keywords": [
             "路旁",
-            "路上",
             "木匠",
-            "不理",
             "不看"
           ]
         }
@@ -260,7 +250,6 @@
           "point": "騏驥一躍，不能十步：駿馬一跳，不能達到十步",
           "keywords": [
             "駿馬",
-            "一跳",
             "十步"
           ]
         },
@@ -276,8 +265,7 @@
           "point": "功在不舍：成功在於不放棄",
           "keywords": [
             "成功",
-            "不放棄",
-            "不停止"
+            "不放棄"
           ]
         }
       ],
@@ -339,24 +327,18 @@
           "keywords": [
             "秦國",
             "不敢",
-            "用兵",
-            "攻打"
+            "用兵"
           ]
         },
         {
           "point": "徒以吾兩人在也：只是因為有我們兩人在",
           "keywords": [
-            "只是",
-            "我們兩人",
-            "兩人在"
+            "只是"
           ]
         },
         {
           "point": "兩虎共鬥，其勢不俱生：兩虎相鬥，勢必不能共存",
           "keywords": [
-            "兩虎",
-            "相鬥",
-            "不能共存",
             "不能都活"
           ]
         }
@@ -417,7 +399,6 @@
         {
           "point": "宮中、府中，俱為一體：宮中侍臣和丞相府官吏是一個整體",
           "keywords": [
-            "宮中",
             "丞相府",
             "整體"
           ]
@@ -497,24 +478,20 @@
           "point": "愛其子，擇師而教之：愛孩子，就選老師教導他",
           "keywords": [
             "孩子",
-            "選擇老師",
-            "教導"
+            "選擇老師"
           ]
         },
         {
           "point": "於其身也，則恥師焉：對自己卻以從師為恥",
           "keywords": [
             "自己",
-            "以從師為恥",
-            "恥於從師"
+            "以從師為恥"
           ]
         },
         {
           "point": "惑矣：真是糊塗",
           "keywords": [
-            "糊塗",
-            "迷惑",
-            "不明"
+            "糊塗"
           ]
         }
       ],
@@ -575,16 +552,12 @@
           "point": "與顥氣俱：與天地浩氣融為一體",
           "keywords": [
             "浩氣",
-            "顥氣",
-            "融",
             "一起"
           ]
         },
         {
           "point": "莫得其涯：找不到邊際",
           "keywords": [
-            "邊際",
-            "涯際",
             "邊際"
           ]
         },
@@ -655,8 +628,7 @@
           "point": "以地事秦：用土地侍奉秦國",
           "keywords": [
             "土地",
-            "侍奉秦國",
-            "賄賂秦國"
+            "侍奉秦國"
           ]
         },
         {
@@ -669,9 +641,7 @@
         {
           "point": "薪不盡，火不滅：柴不燒完，火不會滅",
           "keywords": [
-            "柴不燒完",
-            "火不會滅",
-            "火不滅"
+            "柴不燒完"
           ]
         }
       ],
@@ -732,16 +702,14 @@
           "point": "月既不解飲：月亮不會喝酒",
           "keywords": [
             "月亮",
-            "不會喝酒",
-            "不懂飲"
+            "不會喝酒"
           ]
         },
         {
           "point": "影徒隨我身：影子只是空隨着我",
           "keywords": [
             "影子",
-            "空隨",
-            "徒然"
+            "空隨"
           ]
         },
         {
@@ -811,8 +779,7 @@
           "point": "亂石穿空：亂石高聳，直插天空",
           "keywords": [
             "亂石",
-            "天空",
-            "高聳"
+            "天空"
           ]
         },
         {
@@ -826,9 +793,7 @@
         {
           "point": "捲起千堆雪：捲起千萬堆如雪的浪花",
           "keywords": [
-            "浪花",
-            "如雪",
-            "千堆雪"
+            "浪花"
           ]
         }
       ],
@@ -890,17 +855,14 @@
           "point": "進亦憂：在朝廷做官也憂慮",
           "keywords": [
             "進朝",
-            "做官",
-            "在朝",
-            "憂"
+            "做官"
           ]
         },
         {
           "point": "退亦憂：退處江湖也憂慮",
           "keywords": [
             "退處",
-            "江湖",
-            "憂"
+            "江湖"
           ]
         },
         {
@@ -981,12 +943,12 @@
       "difficulty": "medium",
       "stem": "Let $f(x)=x^{3}-2x^{2}+kx-6$. When $f(x)$ is divided by $x-1$, the remainder is $3$. The value of $k$ is",
       "options": {
+        "D": "$10$",
         "A": "$4$",
-        "B": "$10$",
-        "C": "$-4$",
-        "D": "$3$"
+        "B": "$-4$",
+        "C": "$3$"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "By the remainder theorem, the remainder is $f(1)$.",
         "$f(1)=1-2+k-6=k-7$.",
@@ -1068,12 +1030,12 @@
       "difficulty": "easy",
       "stem": "The roots of the equation $2x^{2}+x-6=0$ are",
       "options": {
-        "A": "$3$ or $-2$",
-        "B": "$-\\dfrac{3}{2}$ or $2$",
-        "C": "$\\dfrac{3}{2}$ or $-2$",
+        "A": "$\\dfrac{3}{2}$ or $-2$",
+        "B": "$3$ or $-2$",
+        "C": "$-\\dfrac{3}{2}$ or $2$",
         "D": "$\\dfrac{1}{2}$ or $-3$"
       },
-      "correct": "C",
+      "correct": "A",
       "solutionSteps": [
         "Factorise: $2x^{2}+x-6=(2x-3)(x+2)$.",
         "So $2x-3=0$ or $x+2=0$.",
@@ -1091,12 +1053,12 @@
       "difficulty": "easy",
       "stem": "The solution of $4-3x\\ge 10$ is",
       "options": {
+        "C": "$x\\le -2$",
         "A": "$x\\ge 2$",
         "B": "$x\\ge -2$",
-        "C": "$x\\le 2$",
-        "D": "$x\\le -2$"
+        "D": "$x\\le 2$"
       },
-      "correct": "D",
+      "correct": "C",
       "solutionSteps": [
         "Subtract $4$: $-3x\\ge 6$.",
         "Divide both sides by $-3$ and reverse the inequality sign: $x\\le -2$."
@@ -1234,12 +1196,12 @@
       "difficulty": "easy",
       "stem": "The vertex of the graph of $y=(x+1)^{2}-4$ is",
       "options": {
-        "A": "$(-1,-4)$",
-        "B": "$(1,-4)$",
-        "C": "$(-1,4)$",
-        "D": "$(1,4)$"
+        "D": "$(-1,-4)$",
+        "A": "$(1,-4)$",
+        "B": "$(-1,4)$",
+        "C": "$(1,4)$"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "The form $y=(x-h)^{2}+k$ has vertex $(h,k)$.",
         "Here $x+1=x-(-1)$, so $h=-1$ and $k=-4$.",
@@ -1517,12 +1479,12 @@
       "difficulty": "easy",
       "stem": "The slope of the straight line $3x+4y-12=0$ is",
       "options": {
-        "A": "$-\\dfrac{3}{4}$",
-        "B": "$\\dfrac{3}{4}$",
-        "C": "$-\\dfrac{4}{3}$",
-        "D": "$\\dfrac{4}{3}$"
+        "D": "$-\\dfrac{3}{4}$",
+        "A": "$\\dfrac{3}{4}$",
+        "B": "$-\\dfrac{4}{3}$",
+        "C": "$\\dfrac{4}{3}$"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "Rewrite as $4y=-3x+12$, so $y=-\\dfrac{3}{4}x+3$.",
         "The slope is $-\\dfrac{3}{4}$."
@@ -1539,12 +1501,12 @@
       "difficulty": "easy",
       "stem": "The circle $(x-1)^{2}+(y+4)^{2}=9$ has",
       "options": {
+        "D": "centre $(1,-4)$ and radius $3$",
         "A": "centre $(-1,4)$ and radius $3$",
-        "B": "centre $(1,-4)$ and radius $3$",
-        "C": "centre $(1,-4)$ and radius $9$",
-        "D": "centre $(-1,-4)$ and radius $3$"
+        "B": "centre $(1,-4)$ and radius $9$",
+        "C": "centre $(-1,-4)$ and radius $3$"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "The form $(x-h)^{2}+(y-k)^{2}=r^{2}$ has centre $(h,k)$ and radius $r$.",
         "$y+4=y-(-4)$, so the centre is $(1,-4)$.",
@@ -1637,12 +1599,12 @@
       "difficulty": "easy",
       "stem": "Each datum in a set is increased by $5$. The standard deviation of the new set",
       "options": {
-        "A": "is multiplied by $5$",
-        "B": "is increased by $5$",
-        "C": "is unchanged",
+        "A": "is unchanged",
+        "B": "is multiplied by $5$",
+        "C": "is increased by $5$",
         "D": "becomes $0$"
       },
-      "correct": "C",
+      "correct": "A",
       "solutionSteps": [
         "Adding the same constant to every datum shifts the whole set, but does not change the gaps between the data.",
         "The mean increases by $5$, and each deviation $x-\\bar{x}$ stays the same.",
@@ -1660,12 +1622,12 @@
       "difficulty": "medium",
       "stem": "The waiting times of $50$ customers are grouped into continuous class intervals. Which diagram is the most suitable for estimating the median waiting time?",
       "options": {
+        "B": "A cumulative frequency curve",
         "A": "A pictogram of the number of counters",
-        "B": "A bar chart of four unrelated categories",
-        "C": "A pie chart of favourite colours",
-        "D": "A cumulative frequency curve"
+        "C": "A bar chart of four unrelated categories",
+        "D": "A pie chart of favourite colours"
       },
-      "correct": "D",
+      "correct": "B",
       "solutionSteps": [
         "The median of grouped continuous data is read from the cumulative frequency at $\\dfrac{n}{2}$.",
         "For $50$ customers, read the waiting time corresponding to a cumulative frequency of $25$ on the cumulative frequency curve."
@@ -1699,12 +1661,12 @@
       "difficulty": "easy",
       "stem": "Besides its purpose, which list best names the usual parts of an information system?",
       "options": {
-        "A": "Data, processes, technologies and people",
-        "B": "Only the brand of the computer",
-        "C": "Only the colour of the screen",
+        "C": "Data, processes, technologies and people",
+        "A": "Only the brand of the computer",
+        "B": "Only the colour of the screen",
         "D": "A single cable, with no user involved"
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "An information system is built to serve a purpose.",
         "It uses data, carries out processes, depends on technologies, and involves people.",
@@ -1854,12 +1816,12 @@
       "difficulty": "medium",
       "stem": "A student finds two web pages about the same health claim. Which page is the more dependable source?",
       "options": {
-        "A": "A copy of a rumour with no date and no organisation named",
-        "B": "An anonymous post that gives no source and asks the reader to share it immediately",
-        "C": "A page whose only content is an advertisement for a product",
-        "D": "A page published by a public health department, with a named author and a date"
+        "A": "A page published by a public health department, with a named author and a date",
+        "B": "A copy of a rumour with no date and no organisation named",
+        "C": "An anonymous post that gives no source and asks the reader to share it immediately",
+        "D": "A page whose only content is an advertisement for a product"
       },
-      "correct": "D",
+      "correct": "A",
       "solutionSteps": [
         "A dependable source can be identified: who published it, who wrote it, and when.",
         "A public health department page with a named author and a date can be checked.",
@@ -1928,12 +1890,12 @@
       "difficulty": "easy",
       "stem": "A program will decide whether a library loan is overdue. Which set of inputs is the most useful starting point?",
       "options": {
-        "A": "The due date and today's date",
-        "B": "The colour of the library walls",
-        "C": "The name of the programmer only",
-        "D": "A photograph of the library door"
+        "D": "The due date and today's date",
+        "A": "The colour of the library walls",
+        "B": "The name of the programmer only",
+        "C": "A photograph of the library door"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "Overdue means that today is later than the due date.",
         "The due date and today's date are the inputs needed for that comparison.",
@@ -2068,12 +2030,12 @@
       "difficulty": "easy",
       "stem": "Which of the following is an example of virtual reality?",
       "options": {
+        "C": "A headset shows a simulated museum hall, and the user can look around inside that simulated space",
         "A": "A folder is renamed on a desktop",
         "B": "A printer produces a paper copy of a paragraph",
-        "C": "A calculator adds two whole numbers",
-        "D": "A headset shows a simulated museum hall, and the user can look around inside that simulated space"
+        "D": "A calculator adds two whole numbers"
       },
-      "correct": "D",
+      "correct": "C",
       "solutionSteps": [
         "Virtual reality places the user in a simulated environment.",
         "A headset that shows a simulated museum hall and lets the user look around is virtual reality.",
@@ -2171,12 +2133,12 @@
       "difficulty": "medium",
       "stem": "The table Course has the columns CourseID, Title and Fee. Which statement lists the titles of courses with a fee from 200 to 500 inclusive, in ascending order of title?",
       "options": {
-        "A": "DELETE Title FROM Course ORDER BY Fee;",
-        "B": "SELECT Course WHERE Title BETWEEN 200 AND 500;",
-        "C": "SELECT Title FROM Course WHERE Fee BETWEEN 200 AND 500 ORDER BY Title ASC;",
+        "A": "SELECT Title FROM Course WHERE Fee BETWEEN 200 AND 500 ORDER BY Title ASC;",
+        "B": "DELETE Title FROM Course ORDER BY Fee;",
+        "C": "SELECT Course WHERE Title BETWEEN 200 AND 500;",
         "D": "UPDATE Course SET Title = Fee;"
       },
-      "correct": "C",
+      "correct": "A",
       "solutionSteps": [
         "SELECT Title chooses the title column.",
         "WHERE Fee BETWEEN 200 AND 500 keeps fees in that inclusive range.",
@@ -2285,12 +2247,12 @@
       "difficulty": "medium",
       "stem": "A browser asks a web server for a page. Which statement best describes this exchange?",
       "options": {
-        "A": "No request is sent; the page appears without communication.",
-        "B": "The browser assigns all IP addresses on the Internet.",
-        "C": "The web server must be the same device as the user's keyboard.",
-        "D": "The browser is the client. It sends a request, and the web server returns a response."
+        "A": "The browser is the client. It sends a request, and the web server returns a response.",
+        "B": "No request is sent; the page appears without communication.",
+        "C": "The browser assigns all IP addresses on the Internet.",
+        "D": "The web server must be the same device as the user's keyboard."
       },
-      "correct": "D",
+      "correct": "A",
       "solutionSteps": [
         "In a client-server exchange, the client asks and the server answers.",
         "The browser is the client, and the web server provides the page in its response."
@@ -2324,12 +2286,12 @@
       "difficulty": "easy",
       "stem": "Several pages of a club website should share the same colours and type style. The most suitable way to keep that look in one place is to use",
       "options": {
-        "A": "one CSS file linked by those pages",
-        "B": "a different unconnected style typed into each paragraph, with no shared file",
+        "B": "one CSS file linked by those pages",
+        "A": "a different unconnected style typed into each paragraph, with no shared file",
         "C": "a database password written in the page title",
         "D": "removing all headings from the pages"
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "CSS controls presentation, such as colour and type.",
         "If the pages link to one CSS file, one change updates the shared look.",
@@ -2364,12 +2326,12 @@
       "difficulty": "medium",
       "stem": "A list of 1 000 membership numbers is already sorted. Which search repeatedly halves the part of the list that may still contain the target?",
       "options": {
-        "A": "Linear search that always starts at the first item and never uses the order",
-        "B": "Binary search",
+        "A": "Binary search",
+        "B": "Linear search that always starts at the first item and never uses the order",
         "C": "Deleting the list",
         "D": "Displaying the list as an image"
       },
-      "correct": "B",
+      "correct": "A",
       "solutionSteps": [
         "Binary search compares the target with the middle item of the remaining part.",
         "It then discards the half that cannot contain the target.",
@@ -2404,12 +2366,12 @@
       "difficulty": "easy",
       "stem": "A lamp is controlled by a program. The program should turn the lamp on when a light sensor reading falls below a set value. The sensor reading is an example of",
       "options": {
+        "D": "an input that the program can test",
         "A": "a database primary key",
         "B": "a printed user manual",
-        "C": "an input that the program can test",
-        "D": "a copyright licence"
+        "C": "a copyright licence"
       },
-      "correct": "C",
+      "correct": "D",
       "solutionSteps": [
         "The light sensor supplies a reading to the program.",
         "The program tests that input against the set value and then controls the lamp.",

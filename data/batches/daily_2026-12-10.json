@@ -16,7 +16,6 @@
         {
           "point": "義以為質：把義作為根本",
           "keywords": [
-            "義",
             "根本"
           ]
         },
@@ -619,8 +618,9 @@
         {
           "point": "尺寸千里：千里之景濃縮在尺寸之間",
           "keywords": [
-            "千里",
-            "尺寸"
+            "千里之景",
+            "尺寸之間",
+            "濃縮"
           ]
         },
         {
@@ -785,8 +785,7 @@
           "point": "我舞影零亂：我跳舞時，影子紛亂晃動",
           "keywords": [
             "跳舞",
-            "紛亂",
-            "零亂"
+            "紛亂"
           ]
         },
         {
@@ -799,7 +798,6 @@
         {
           "point": "醉後各分散：醉了以後各自散開",
           "keywords": [
-            "醉",
             "各自散開"
           ]
         }
@@ -859,7 +857,7 @@
       "difficulty": "medium",
       "stem": "語譯以下文句。",
       "sourceText": "乍煖還寒時候，最難將息。三杯兩盞淡酒，怎敵他、晚來風急！",
-      "standardTranslation": "天氣忽然轉暖，又忽然轉寒的時候，最難調養休息。喝了三杯兩盞淡酒，又怎能抵擋得住傍晚急吹的寒風！",
+      "standardTranslation": "天氣忽然轉暖，又忽然轉寒的時候，最難調養休息。喝了三杯兩盞味道淡薄的酒，又怎能抵擋得住傍晚急吹的寒風！",
       "scoringPoints": [
         {
           "point": "乍煖還寒時候：天氣忽暖忽寒的時候",
@@ -878,7 +876,8 @@
         {
           "point": "三杯兩盞淡酒：喝了三杯兩盞淡酒",
           "keywords": [
-            "淡酒"
+            "味道淡薄的酒",
+            "三杯兩盞"
           ]
         },
         {
@@ -1032,12 +1031,12 @@
       "difficulty": "easy",
       "stem": "Simplify $\\dfrac{x^{-3}\\times x^{5}}{x^{-2}}$.",
       "options": {
+        "D": "$x^{4}$",
         "A": "$x^{0}$",
         "B": "$x^{2}$",
-        "C": "$x^{4}$",
-        "D": "$x^{6}$"
+        "C": "$x^{6}$"
       },
-      "correct": "C",
+      "correct": "D",
       "solutionSteps": [
         "Multiply in the numerator: $x^{-3}\\times x^{5}=x^{-3+5}=x^{2}$.",
         "Divide by $x^{-2}$: $x^{2-(-2)}=x^{4}$."
@@ -1163,12 +1162,12 @@
       "difficulty": "medium",
       "stem": "If the equation $x^{2}-4x+k=0$ has two distinct real roots, then the range of values of $k$ is",
       "options": {
-        "A": "$k<4$",
-        "B": "$k>4$",
-        "C": "$k<16$",
+        "C": "$k<4$",
+        "A": "$k>4$",
+        "B": "$k<16$",
         "D": "$k\\le 4$"
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "Two distinct real roots: discriminant $>0$.",
         "$\\Delta=(-4)^{2}-4(1)(k)=16-4k$.",
@@ -1259,12 +1258,12 @@
       "difficulty": "easy",
       "stem": "The solution of $\\dfrac{2x-1}{3}>x-2$ is",
       "options": {
-        "A": "$x<5$",
-        "B": "$x>5$",
+        "B": "$x<5$",
+        "A": "$x>5$",
         "C": "$x<-5$",
         "D": "$x>7$"
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "Multiply both sides by $3$: $2x-1>3x-6$.",
         "$2x-3x>-6+1$, so $-x>-5$.",
@@ -1380,12 +1379,12 @@
       "difficulty": "easy",
       "stem": "If $f(x)=x^{2}-3x+2$, then $f(a+1)=$",
       "options": {
-        "A": "$a^{2}-a$",
-        "B": "$a^{2}-a+2$",
-        "C": "$a^{2}-3a+3$",
-        "D": "$a^{2}+a$"
+        "D": "$a^{2}-a$",
+        "A": "$a^{2}-a+2$",
+        "B": "$a^{2}-3a+3$",
+        "C": "$a^{2}+a$"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "Replace $x$ by $a+1$: $f(a+1)=(a+1)^{2}-3(a+1)+2$.",
         "$=a^{2}+2a+1-3a-3+2=a^{2}-a$."
@@ -1457,12 +1456,12 @@
       "difficulty": "easy",
       "stem": "If $\\log_{3}x=4$, then $x=$",
       "options": {
-        "A": "$12$",
-        "B": "$64$",
-        "C": "$81$",
+        "A": "$81$",
+        "B": "$12$",
+        "C": "$64$",
         "D": "$\\dfrac{4}{3}$"
       },
-      "correct": "C",
+      "correct": "A",
       "solutionSteps": [
         "Change to exponential form: $x=3^{4}$.",
         "$3^{4}=81$."
@@ -1675,12 +1674,12 @@
       "difficulty": "easy",
       "stem": "In a circle, $AB$ is a chord and $O$ is the centre. $M$ is the mid-point of $AB$. Which of the following must be true?",
       "options": {
-        "A": "$OM$ is perpendicular to $AB$.",
-        "B": "$OM=AB$.",
-        "C": "$OM$ is a tangent to the circle.",
-        "D": "$M$ lies on the circumference."
+        "D": "$OM$ is perpendicular to $AB$.",
+        "A": "$OM=AB$.",
+        "B": "$OM$ is a tangent to the circle.",
+        "C": "$M$ lies on the circumference."
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "The line from the centre of a circle to the mid-point of a chord is perpendicular to the chord.",
         "$M$ is an interior point of the chord, so $M$ is not on the circumference and $OM$ is not a tangent."
@@ -1714,12 +1713,12 @@
       "difficulty": "medium",
       "stem": "If $\\theta$ is acute and $\\tan\\theta=\\dfrac{5}{12}$, then $\\sin\\theta=$",
       "options": {
-        "A": "$\\dfrac{5}{13}$",
-        "B": "$\\dfrac{12}{13}$",
-        "C": "$\\dfrac{5}{12}$",
-        "D": "$\\dfrac{13}{5}$"
+        "D": "$\\dfrac{5}{13}$",
+        "A": "$\\dfrac{12}{13}$",
+        "B": "$\\dfrac{5}{12}$",
+        "C": "$\\dfrac{13}{5}$"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "Draw a right-angled triangle with opposite side $5$ and adjacent side $12$.",
         "Hypotenuse $=\\sqrt{5^{2}+12^{2}}=\\sqrt{169}=13$.",
@@ -1834,12 +1833,12 @@
       "difficulty": "easy",
       "stem": "The slope of the line segment joining $P(-2,5)$ and $Q(4,-1)$ is",
       "options": {
-        "A": "$-1$",
-        "B": "$1$",
-        "C": "$-\\dfrac{2}{3}$",
-        "D": "$\\dfrac{3}{2}$"
+        "D": "$-1$",
+        "A": "$1$",
+        "B": "$-\\dfrac{2}{3}$",
+        "C": "$\\dfrac{3}{2}$"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "Slope $=\\dfrac{y_{Q}-y_{P}}{x_{Q}-x_{P}}=\\dfrac{-1-5}{4-(-2)}$.",
         "$=\\dfrac{-6}{6}=-1$."
@@ -1873,12 +1872,12 @@
       "difficulty": "easy",
       "stem": "The equation of the straight line passing through $(0,-3)$ and $(2,1)$ is",
       "options": {
-        "A": "$2x-y-3=0$",
-        "B": "$2x+y-3=0$",
-        "C": "$x-2y-6=0$",
-        "D": "$2x-y+3=0$"
+        "D": "$2x-y-3=0$",
+        "A": "$2x+y-3=0$",
+        "B": "$x-2y-6=0$",
+        "C": "$2x-y+3=0$"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "Slope $=\\dfrac{1-(-3)}{2-0}=2$.",
         "Using the $y$-intercept $-3$: $y=2x-3$, i.e. $2x-y-3=0$."
@@ -1913,12 +1912,12 @@
       "difficulty": "medium",
       "stem": "The radius of the circle $x^{2}+y^{2}+4x-10y+20=0$ is",
       "options": {
-        "A": "$3$",
-        "B": "$\\sqrt{29}$",
-        "C": "$9$",
-        "D": "$49$"
+        "D": "$3$",
+        "A": "$\\sqrt{29}$",
+        "B": "$9$",
+        "C": "$49$"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "Complete the square: $(x+2)^{2}-4+(y-5)^{2}-25+20=0$.",
         "$(x+2)^{2}+(y-5)^{2}=9$.",
@@ -2031,12 +2030,12 @@
       "difficulty": "easy",
       "stem": "A sports club wants to show the percentage of its members who play each of five different sports. The most suitable chart is",
       "options": {
-        "A": "a pie chart",
-        "B": "a cumulative frequency polygon",
-        "C": "a stem-and-leaf diagram",
+        "C": "a pie chart",
+        "A": "a cumulative frequency polygon",
+        "B": "a stem-and-leaf diagram",
         "D": "a scatter diagram"
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "The data are categorical (five sports) and the question is about percentages of a whole.",
         "A pie chart shows how a whole is divided into parts."
@@ -2069,12 +2068,12 @@
       "difficulty": "easy",
       "stem": "A box contains $4$ black pens and $6$ blue pens. Two pens are drawn at random at the same time. The probability that both pens are black is",
       "options": {
-        "A": "$\\dfrac{2}{15}$",
-        "B": "$\\dfrac{4}{25}$",
-        "C": "$\\dfrac{2}{5}$",
-        "D": "$\\dfrac{6}{25}$"
+        "D": "$\\dfrac{2}{15}$",
+        "A": "$\\dfrac{4}{25}$",
+        "B": "$\\dfrac{2}{5}$",
+        "C": "$\\dfrac{6}{25}$"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "Number of ways to choose $2$ pens from $10$: ${}^{10}C_{2}=45$.",
         "Number of ways to choose $2$ black pens from $4$: ${}^{4}C_{2}=6$.",
@@ -2166,12 +2165,12 @@
       "difficulty": "easy",
       "stem": "A public library keeps a computerised catalogue of its books. Which of the following is an example of data transmission in this system?",
       "options": {
-        "A": "Sending a search request from a terminal to the catalogue server over the network",
-        "B": "Scanning the barcode of a returned book",
+        "B": "Sending a search request from a terminal to the catalogue server over the network",
+        "A": "Scanning the barcode of a returned book",
         "C": "Sorting the list of overdue books by date",
         "D": "Keeping the catalogue on the server's hard disk"
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "Scanning a barcode is data collection (input).",
         "Sorting is processing.",
@@ -2208,12 +2207,12 @@
       "difficulty": "easy",
       "stem": "In a database of library members, one member's details, such as member number, name and telephone number, form",
       "options": {
-        "A": "a field.",
-        "B": "a record.",
+        "A": "a record.",
+        "B": "a field.",
         "C": "a file.",
         "D": "a database."
       },
-      "correct": "B",
+      "correct": "A",
       "solutionSteps": [
         "A single item such as the member number is a field.",
         "All the fields for one member together form a record.",
@@ -2249,12 +2248,12 @@
       "difficulty": "medium",
       "stem": "The 8-bit two's complement representation 11100110 is equal to the denary number",
       "options": {
-        "A": "$-26$",
-        "B": "$-25$",
+        "B": "$-26$",
+        "A": "$-25$",
         "C": "$26$",
         "D": "$-102$"
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "The leftmost bit is 1, so the number is negative.",
         "Invert all bits: 00011001. Add 1: 00011010.",
@@ -2344,12 +2343,12 @@
       "difficulty": "medium",
       "stem": "In a spreadsheet, cell A2 contains 45. Cell B2 contains the formula =IF(A2>=50,\"Pass\",\"Fail\"). The value displayed in B2 is",
       "options": {
+        "C": "Fail",
         "A": "Pass",
-        "B": "Fail",
-        "C": "TRUE",
+        "B": "TRUE",
         "D": "45"
       },
-      "correct": "B",
+      "correct": "C",
       "solutionSteps": [
         "The condition A2>=50 checks whether 45 is at least 50.",
         "45 is less than 50, so the condition is false.",
@@ -2383,12 +2382,12 @@
       "difficulty": "easy",
       "stem": "Which bus carries the memory address of the location that the CPU wants to read from or write to?",
       "options": {
-        "A": "The address bus",
-        "B": "The data bus",
-        "C": "The control bus",
+        "C": "The address bus",
+        "A": "The data bus",
+        "B": "The control bus",
         "D": "The power cable"
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "The address bus carries the address of a memory location or device.",
         "The data bus carries the actual data.",
@@ -2422,12 +2421,12 @@
       "difficulty": "easy",
       "stem": "Which of the following is application software?",
       "options": {
-        "A": "An operating system",
-        "B": "A device driver for a scanner",
-        "C": "A disk-defragmentation utility",
-        "D": "A spreadsheet program used to prepare a budget"
+        "A": "A spreadsheet program used to prepare a budget",
+        "B": "An operating system",
+        "C": "A device driver for a scanner",
+        "D": "A disk-defragmentation utility"
       },
-      "correct": "D",
+      "correct": "A",
       "solutionSteps": [
         "System software manages the computer and supports other software, e.g. operating systems, drivers and utilities.",
         "Application software helps the user do a specific task, such as preparing a budget in a spreadsheet."
@@ -2461,12 +2460,12 @@
       "difficulty": "easy",
       "stem": "Which of the following best describes a wide area network (WAN)?",
       "options": {
-        "A": "A network that covers a large geographical area, such as different cities or countries",
-        "B": "A network that connects only the devices in one room",
-        "C": "A cable used only to connect a keyboard",
-        "D": "A program that edits photographs"
+        "D": "A network that covers a large geographical area, such as different cities or countries",
+        "A": "A network that connects only the devices in one room",
+        "B": "A cable used only to connect a keyboard",
+        "C": "A program that edits photographs"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "A LAN covers a small area such as a home, office or school.",
         "A WAN covers a large geographical area and often connects LANs."
@@ -2499,12 +2498,12 @@
       "difficulty": "easy",
       "stem": "A user records a voice message and sends it to a friend, who listens to it later at a convenient time. Which Internet service is being used?",
       "options": {
-        "A": "Voice mail or an audio message service",
-        "B": "A file-compression utility",
+        "B": "Voice mail or an audio message service",
+        "A": "A file-compression utility",
         "C": "A web-page editor",
         "D": "A spreadsheet"
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "The message is recorded as audio and stored until the receiver listens to it.",
         "This is how voice mail works."
@@ -2538,12 +2537,12 @@
       "difficulty": "easy",
       "stem": "Which HTML element is used to create the largest heading on a web page?",
       "options": {
-        "A": "<h1>",
-        "B": "<h6>",
+        "B": "<h1>",
+        "A": "<h6>",
         "C": "<head>",
         "D": "<title>"
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "HTML headings go from <h1> (largest) to <h6> (smallest).",
         "<head> contains page information that is not displayed as page content, and <title> sets the browser tab title."
@@ -2576,12 +2575,12 @@
       "difficulty": "easy",
       "stem": "Malware that encrypts a user's files and demands payment before the files are unlocked is called",
       "options": {
-        "A": "ransomware.",
-        "B": "a firewall.",
-        "C": "a digital certificate.",
+        "C": "ransomware.",
+        "A": "a firewall.",
+        "B": "a digital certificate.",
         "D": "a cookie."
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "Ransomware is malware that blocks access to data, often by encryption, and demands a ransom.",
         "A firewall and a digital certificate are security measures, and a cookie stores small data for a website."
@@ -2665,12 +2664,12 @@
       "difficulty": "easy",
       "stem": "A student is asked to write a program to convert temperatures from Celsius to Fahrenheit. Which of the following is the output of the problem?",
       "options": {
-        "A": "The temperature in Fahrenheit",
-        "B": "The temperature in Celsius",
-        "C": "The programming language used",
-        "D": "The name of the student"
+        "D": "The temperature in Fahrenheit",
+        "A": "The temperature in Celsius",
+        "B": "The programming language used",
+        "C": "The name of the student"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "The input is the temperature in Celsius.",
         "The process converts it.",
@@ -2779,12 +2778,12 @@
       "difficulty": "medium",
       "stem": "A program is written to accept an age from 0 to 120. The programmer tests it with the ages -1, 0, 60, 120 and 121. The values -1, 0, 120 and 121 are examples of",
       "options": {
-        "A": "boundary test data.",
-        "B": "syntax errors.",
-        "C": "run-time errors.",
-        "D": "source code."
+        "D": "boundary test data.",
+        "A": "syntax errors.",
+        "B": "run-time errors.",
+        "C": "source code."
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "The limits of the valid range are 0 and 120.",
         "Test data at and just outside these limits are boundary values."
@@ -2854,12 +2853,12 @@
       "difficulty": "easy",
       "stem": "Which of the following is the best ergonomic practice when using a desktop computer for a long time?",
       "options": {
-        "A": "Set the top of the screen at about eye level and keep the wrists straight while typing",
-        "B": "Place the screen far below eye level so the user looks down sharply",
-        "C": "Sit with the back bent forward over the keyboard",
-        "D": "Work for many hours without any break"
+        "D": "Set the top of the screen at about eye level and keep the wrists straight while typing",
+        "A": "Place the screen far below eye level so the user looks down sharply",
+        "B": "Sit with the back bent forward over the keyboard",
+        "C": "Work for many hours without any break"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "Ergonomics aims to reduce strain on the body.",
         "The screen at eye level and straight wrists reduce neck and wrist strain."
@@ -2891,12 +2890,12 @@
       "difficulty": "easy",
       "stem": "A logo that identifies a company's products and distinguishes them from other companies' products is protected mainly by",
       "options": {
-        "A": "a trade mark.",
-        "B": "a patent.",
-        "C": "shareware.",
-        "D": "open-source licensing."
+        "D": "a trade mark.",
+        "A": "a patent.",
+        "B": "shareware.",
+        "C": "open-source licensing."
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "A trade mark protects signs such as logos and brand names that identify goods or services.",
         "A patent protects inventions."
@@ -2967,16 +2966,16 @@
       "difficulty": "easy",
       "stem": "Which SQL statement lists the names of students in the table STUDENT whose class is '3A'?",
       "options": {
-        "A": "SELECT Name FROM STUDENT WHERE Class = '3A'",
-        "B": "SELECT STUDENT FROM Name WHERE Class = '3A'",
+        "B": "SELECT Name FROM STUDENT WHERE Class = '3A'",
+        "A": "SELECT STUDENT FROM Name WHERE Class = '3A'",
         "C": "UPDATE STUDENT SET Class = '3A'",
         "D": "DELETE FROM STUDENT WHERE Class = '3A'"
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "SELECT chooses the columns to display, FROM names the table, and WHERE sets the condition."
       ],
-      "explanation": "Option A selects the Name column from STUDENT for rows where Class is '3A'. The others change or delete data or have the wrong syntax.",
+      "explanation": "Option B selects the Name column from STUDENT for rows where Class is '3A'. The others change or delete data or have the wrong syntax.",
       "source": "Original practice"
     },
     {
@@ -3058,12 +3057,12 @@
       "difficulty": "medium",
       "stem": "In a hospital database, one doctor treats many patients, and each patient is treated by only one doctor. What type of relationship is this, and where should the foreign key be placed?",
       "options": {
-        "A": "One-to-many; put the doctor's key as a foreign key in the patient table",
-        "B": "One-to-many; put the patient's key as a foreign key in the doctor table",
-        "C": "Many-to-many; add a linking table",
+        "C": "One-to-many; put the doctor's key as a foreign key in the patient table",
+        "A": "One-to-many; put the patient's key as a foreign key in the doctor table",
+        "B": "Many-to-many; add a linking table",
         "D": "One-to-one; merge the two tables into one"
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "One doctor is linked to many patients, but each patient is linked to only one doctor, so the relationship is one-to-many (doctor to patient).",
         "In a one-to-many relationship, the foreign key is placed on the 'many' side, which is the patient table."
@@ -3096,12 +3095,12 @@
       "difficulty": "easy",
       "stem": "Which server automatically assigns IP addresses to computers when they join a network?",
       "options": {
-        "A": "A DHCP server",
-        "B": "A print server",
+        "B": "A DHCP server",
+        "A": "A print server",
         "C": "A file server only",
         "D": "A database server"
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "DHCP stands for Dynamic Host Configuration Protocol."
       ],
@@ -3133,12 +3132,12 @@
       "difficulty": "medium",
       "stem": "Which of the following is an example of server-side processing in a web application?",
       "options": {
-        "A": "Checking a username and password against records stored in a database on the server",
-        "B": "Changing the colour of a button in the browser when the mouse moves over it, using a script in the browser",
-        "C": "Displaying a previously downloaded image from the browser cache",
-        "D": "Resizing the browser window"
+        "D": "Checking a username and password against records stored in a database on the server",
+        "A": "Changing the colour of a button in the browser when the mouse moves over it, using a script in the browser",
+        "B": "Displaying a previously downloaded image from the browser cache",
+        "C": "Resizing the browser window"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "Server-side processing happens on the server.",
         "Checking login details against a database is done on the server."
@@ -3171,12 +3170,12 @@
       "difficulty": "easy",
       "stem": "A stack is used to store the pages visited in a browser's back function. Which statement about a stack is correct?",
       "options": {
-        "A": "The item added last is the item removed first.",
-        "B": "The item added first is always the item removed first.",
-        "C": "Items can only be removed from the middle.",
-        "D": "A stack cannot contain more than two items."
+        "D": "The item added last is the item removed first.",
+        "A": "The item added first is always the item removed first.",
+        "B": "Items can only be removed from the middle.",
+        "C": "A stack cannot contain more than two items."
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "A stack is last-in, first-out (LIFO)."
       ],
