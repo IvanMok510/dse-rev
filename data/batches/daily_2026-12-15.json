@@ -4115,7 +4115,7 @@
             "Both conditions must be true.",
             "Use AND."
           ],
-          "answer": "if (it is dark) AND (motion is detected) then\n```\n    switch on the street light\nendif\n\nFor example: if lightLevel < threshold AND motionDetected = true then ...\n```",
+          "answer": "```\nif (it is dark) AND (motion is detected) then\n    switch on the street light\nendif\n```\n\nFor example: if lightLevel < threshold AND motionDetected = true then ...",
           "markingPoints": [
             "Includes the condition that it is dark (1 mark)",
             "Combines it with motion detected using AND (1 mark)"

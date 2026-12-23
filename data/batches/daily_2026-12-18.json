@@ -3280,7 +3280,7 @@
       "stem": "Write the HTML code for an ordered list containing the three items \"Register\", \"Choose a course\" and \"Confirm\". Then state which HTML element would be used instead if the order of the items did not matter.",
       "solutionSteps": [
         "An ordered list uses <ol>, and each item uses <li>:",
-        "<ol>\n```\n  <li>Register</li>\n  <li>Choose a course</li>\n  <li>Confirm</li>\n```\n</ol>",
+        "```\n<ol>\n  <li>Register</li>\n  <li>Choose a course</li>\n  <li>Confirm</li>\n</ol>\n```",
         "If the order did not matter, an unordered list using <ul> would be used."
       ],
       "finalAnswer": "<ol><li>Register</li><li>Choose a course</li><li>Confirm</li></ol>. Use <ul> if the order does not matter.",

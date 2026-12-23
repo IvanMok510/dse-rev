@@ -3283,7 +3283,7 @@
         "Each item is placed inside <li> and </li>.",
         "<ol><li>Collect data</li><li>Process data</li><li>Present information</li></ol>"
       ],
-      "finalAnswer": "<ol>\n```\n  <li>Collect data</li>\n  <li>Process data</li>\n  <li>Present information</li>\n```\n</ol>"
+      "finalAnswer": "```\n<ol>\n  <li>Collect data</li>\n  <li>Process data</li>\n  <li>Present information</li>\n</ol>\n```"
     },
     {
       "id": "ict-net-security-mc-1003",
