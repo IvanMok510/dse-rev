@@ -340,12 +340,15 @@
       "difficulty": "medium",
       "stem": "語譯以下文句。",
       "sourceText": "相如曰：「五步之內，相如請得以頸血濺大王矣！」左右欲刃相如，相如張目叱之，左右皆靡。",
-      "standardTranslation": "相如說：「在五步之內，我請求讓頸上的血濺到大王身上！」秦王左右的侍從想用刀殺相如，相如瞪大眼睛呵斥他們，左右的人都嚇得倒退。",
+      "standardTranslation": "相如說：「在五步的距離之內，我請求讓頸上的血濺到大王身上！」秦王左右的侍從想用刀殺相如，相如瞪大眼睛呵斥他們，左右的人都嚇得倒退。",
       "scoringPoints": [
         {
           "point": "五步之內：在五步的距離之內",
           "keywords": [
-            "五步"
+            "五步的距離",
+            "五步之內",
+            "五步以內",
+            "五步內"
           ]
         },
         {
@@ -976,12 +979,14 @@
       "difficulty": "easy",
       "stem": "語譯以下文句。",
       "sourceText": "噫！微斯人，吾誰與歸？",
-      "standardTranslation": "唉！如果沒有這樣的人，我還能和誰同道呢？",
+      "standardTranslation": "唉，可歎啊！如果沒有這樣的人，我還能和誰同道呢？",
       "scoringPoints": [
         {
           "point": "噫：唉，感嘆詞",
           "keywords": [
-            "唉"
+            "可歎",
+            "唉",
+            "可嘆"
           ]
         },
         {
@@ -1135,12 +1140,12 @@
       "difficulty": "easy",
       "stem": "The equation $3x^{2}-2x+1=0$",
       "options": {
+        "B": "has no real roots.",
         "A": "has two distinct real roots.",
-        "B": "has two equal real roots.",
-        "C": "has no real roots.",
+        "C": "has two equal real roots.",
         "D": "has one positive real root and one negative real root."
       },
-      "correct": "C",
+      "correct": "B",
       "solutionSteps": [
         "The discriminant is $\\Delta=b^{2}-4ac=(-2)^{2}-4(3)(1)=4-12=-8$.",
         "Since $\\Delta<0$, the equation has no real roots."
@@ -1192,12 +1197,12 @@
       "difficulty": "medium",
       "stem": "The solution of $2x-5>3x+1$ is",
       "options": {
-        "A": "$x>-6$",
-        "B": "$x<-6$",
+        "A": "$x<-6$",
+        "B": "$x>-6$",
         "C": "$x>6$",
         "D": "$x<-4$"
       },
-      "correct": "B",
+      "correct": "A",
       "solutionSteps": [
         "Subtract $3x$ from both sides: $-x-5>1$.",
         "Add $5$ to both sides: $-x>6$.",
@@ -1610,12 +1615,12 @@
       "difficulty": "medium",
       "stem": "Consider the straight lines $L_{1}:2x-y+1=0$ and $L_{2}:x+2y-3=0$. Which of the following is true?",
       "options": {
-        "A": "$L_{1}$ and $L_{2}$ are parallel.",
-        "B": "$L_{1}$ and $L_{2}$ are perpendicular.",
+        "A": "$L_{1}$ and $L_{2}$ are perpendicular.",
+        "B": "$L_{1}$ and $L_{2}$ are parallel.",
         "C": "$L_{1}$ and $L_{2}$ are the same line.",
         "D": "The slope of $L_{1}$ is $-2$."
       },
-      "correct": "B",
+      "correct": "A",
       "solutionSteps": [
         "$L_{1}$: $y=2x+1$, so its slope is $2$.",
         "$L_{2}$: $2y=-x+3$, so $y=-\\dfrac{1}{2}x+\\dfrac{3}{2}$ and its slope is $-\\dfrac{1}{2}$.",
@@ -1650,12 +1655,12 @@
       "difficulty": "medium",
       "stem": "The centre of the circle $x^{2}+y^{2}+6x-8y=0$ is",
       "options": {
+        "D": "$(-3,4)$",
         "A": "$(3,-4)$",
-        "B": "$(-3,4)$",
-        "C": "$(6,-8)$",
-        "D": "$(-6,8)$"
+        "B": "$(6,-8)$",
+        "C": "$(-6,8)$"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "Complete the square: $x^{2}+6x+y^{2}-8y=0$.",
         "$(x+3)^{2}-9+(y-4)^{2}-16=0$.",
@@ -1755,12 +1760,12 @@
       "difficulty": "easy",
       "stem": "Which of the following can be read directly from a box-and-whisker diagram?",
       "options": {
-        "A": "The mean and the standard deviation.",
-        "B": "The median, the quartiles and the least and greatest data.",
+        "A": "The median, the quartiles and the least and greatest data.",
+        "B": "The mean and the standard deviation.",
         "C": "The frequency of every individual datum.",
         "D": "The equation of a regression line."
       },
-      "correct": "B",
+      "correct": "A",
       "solutionSteps": [
         "A box-and-whisker diagram shows five values: the least datum, the lower quartile, the median, the upper quartile and the greatest datum.",
         "It does not show the mean or the standard deviation directly."
@@ -1811,12 +1816,12 @@
       "difficulty": "easy",
       "stem": "A weather station stores hourly temperature readings. At the end of each day it calculates the highest reading and prints a daily report. Which list gives the stages in the correct order?",
       "options": {
-        "A": "Input, processing, output",
-        "B": "Output, input, processing",
-        "C": "Processing, output, input",
-        "D": "Input, output, processing"
+        "D": "Input, processing, output",
+        "A": "Output, input, processing",
+        "B": "Processing, output, input",
+        "C": "Input, output, processing"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "The hourly readings are collected, so they are input.",
         "Finding the highest reading is processing.",
@@ -1886,12 +1891,12 @@
       "difficulty": "easy",
       "stem": "A spreadsheet column lists the prices of items sold in a week. A user wants to show only the rows whose price is greater than 100, and to hide the other rows without deleting them. Which feature should be used?",
       "options": {
+        "D": "Filter",
         "A": "Sort",
-        "B": "Filter",
-        "C": "Merge cells",
-        "D": "Find and replace"
+        "B": "Merge cells",
+        "C": "Find and replace"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "Sorting reorders all rows but does not hide any row.",
         "A filter shows only the rows that meet a condition and hides the others.",
@@ -1988,12 +1993,12 @@
       "difficulty": "medium",
       "stem": "Which of the following best describes a protocol in computer networking?",
       "options": {
+        "C": "A set of rules that governs how devices communicate",
         "A": "A physical cable that connects two computers",
-        "B": "A set of rules that governs how devices communicate",
-        "C": "A program that draws pictures on a web page",
+        "B": "A program that draws pictures on a web page",
         "D": "A device that only supplies electrical power"
       },
-      "correct": "B",
+      "correct": "C",
       "solutionSteps": [
         "Devices from different makers must agree on how data is formatted and exchanged.",
         "A protocol is that agreed set of rules.",
@@ -2011,12 +2016,12 @@
       "difficulty": "easy",
       "stem": "A student stores presentation files on an online storage service and later opens them from a different computer. Which Internet service is being used?",
       "options": {
-        "A": "Cloud storage",
-        "B": "A local printer queue",
-        "C": "A spreadsheet formula",
+        "C": "Cloud storage",
+        "A": "A local printer queue",
+        "B": "A spreadsheet formula",
         "D": "An offline keyboard driver"
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "The files are stored on servers accessed through the Internet, not only on one computer.",
         "They can be opened from another computer with the right account.",
@@ -2068,12 +2073,12 @@
       "difficulty": "medium",
       "stem": "Which of the following is the best description of encryption?",
       "options": {
-        "A": "Deleting a file so that nobody can find it",
-        "B": "Converting data into a form that cannot be understood without the correct key",
+        "A": "Converting data into a form that cannot be understood without the correct key",
+        "B": "Deleting a file so that nobody can find it",
         "C": "Making a backup copy of a file on the same disk",
         "D": "Increasing the brightness of a screen"
       },
-      "correct": "B",
+      "correct": "A",
       "solutionSteps": [
         "Encryption transforms readable data into ciphertext.",
         "Only someone with the correct key can convert it back into readable data.",
@@ -2108,12 +2113,12 @@
       "difficulty": "easy",
       "stem": "Before writing a program to calculate the area of a rectangle, a student lists what must be known and what must be produced. Which pair is the input and the output?",
       "options": {
+        "C": "Input: the length and the width; output: the area",
         "A": "Input: the area; output: the length and the width",
-        "B": "Input: the length and the width; output: the area",
-        "C": "Input: the colour of the rectangle; output: the brand of the computer",
+        "B": "Input: the colour of the rectangle; output: the brand of the computer",
         "D": "Input: the printer; output: the keyboard"
       },
-      "correct": "B",
+      "correct": "C",
       "solutionSteps": [
         "The area of a rectangle is length multiplied by width.",
         "The length and the width must be provided, so they are inputs.",
@@ -2146,7 +2151,7 @@
       "topicLabel": "Algorithm Design",
       "type": "short",
       "difficulty": "medium",
-      "stem": "Consider this pseudocode:\n\ncount ← 0\nfor i from 1 to 5\n    if i is odd then\n        count ← count + 1\n    endif\nendfor\noutput count\n\nWhat value is output?",
+      "stem": "Consider this pseudocode:\n\n```\ncount ← 0\nfor i from 1 to 5\n    if i is odd then\n        count ← count + 1\n    endif\nendfor\noutput count\n```\n\nWhat value is output?",
       "solutionSteps": [
         "The loop takes i = 1, 2, 3, 4 and 5.",
         "The odd values are 1, 3 and 5, so count is increased three times.",
@@ -2183,12 +2188,12 @@
       "difficulty": "medium",
       "stem": "Which control structure repeats a set of statements while a condition remains true?",
       "options": {
+        "D": "A loop (iteration)",
         "A": "Sequence",
-        "B": "A loop (iteration)",
-        "C": "A single assignment only",
-        "D": "A comment"
+        "B": "A single assignment only",
+        "C": "A comment"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "Sequence means statements are carried out one after another.",
         "Iteration means a set of statements is repeated.",
@@ -2246,12 +2251,12 @@
       "difficulty": "easy",
       "stem": "Which of the following is an example of the Internet of Things (IoT)?",
       "options": {
-        "A": "A smart thermostat that sends room-temperature readings to a phone app over the Internet",
-        "B": "A pencil used only on paper",
-        "C": "A printed book with no electronic parts",
-        "D": "A blackboard in a classroom"
+        "D": "A smart thermostat that sends room-temperature readings to a phone app over the Internet",
+        "A": "A pencil used only on paper",
+        "B": "A printed book with no electronic parts",
+        "C": "A blackboard in a classroom"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "The Internet of Things connects everyday physical devices to the Internet so that they can send or receive data.",
         "A smart thermostat that reports readings to an app is such a device.",
@@ -2343,12 +2348,12 @@
       "difficulty": "medium",
       "stem": "In a relational database, which of the following is true of a candidate key?",
       "options": {
-        "A": "It can identify each record uniquely, and it may be chosen as the primary key.",
-        "B": "It must be a field that stores only pictures.",
-        "C": "It is always the same as a foreign key in every table.",
-        "D": "It allows duplicate values for different records."
+        "D": "It can identify each record uniquely, and it may be chosen as the primary key.",
+        "A": "It must be a field that stores only pictures.",
+        "B": "It is always the same as a foreign key in every table.",
+        "C": "It allows duplicate values for different records."
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "A candidate key is a field, or a set of fields, that uniquely identifies each record.",
         "One candidate key is selected to be the primary key.",
@@ -2366,12 +2371,12 @@
       "difficulty": "medium",
       "stem": "The table Product has the columns ProductID, Name and Price. Which SQL statement lists the names of products with a price less than 50, in ascending order of price?",
       "options": {
-        "A": "SELECT Name FROM Product WHERE Price < 50 ORDER BY Price ASC;",
-        "B": "SELECT Name FROM Product WHERE Price > 50 ORDER BY Price ASC;",
-        "C": "SELECT * FROM Product ORDER BY Name WHERE Price < 50;",
-        "D": "UPDATE Product SET Price = 50;"
+        "D": "SELECT Name FROM Product WHERE Price < 50 ORDER BY Price ASC;",
+        "A": "SELECT Name FROM Product WHERE Price > 50 ORDER BY Price ASC;",
+        "B": "SELECT * FROM Product ORDER BY Name WHERE Price < 50;",
+        "C": "UPDATE Product SET Price = 50;"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "SELECT Name lists only the product names.",
         "WHERE Price < 50 keeps products cheaper than 50.",
@@ -2468,12 +2473,12 @@
       "difficulty": "easy",
       "stem": "Which protocol is commonly used by a web browser to request a web page from a web server?",
       "options": {
-        "A": "HTTP",
-        "B": "A spreadsheet formula",
-        "C": "A printer cable standard only",
+        "C": "HTTP",
+        "A": "A spreadsheet formula",
+        "B": "A printer cable standard only",
         "D": "A file-compression format only"
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "Web browsers and web servers use the Hypertext Transfer Protocol.",
         "HTTP defines how the request and the response are formatted.",
@@ -2548,12 +2553,12 @@
       "difficulty": "medium",
       "stem": "A queue is used at a ticket counter. Which statement about a queue is correct?",
       "options": {
-        "A": "The item added first is the item removed first.",
-        "B": "The item added last is always the item removed first.",
+        "B": "The item added first is the item removed first.",
+        "A": "The item added last is always the item removed first.",
         "C": "Items can be removed only from the middle.",
         "D": "A queue cannot store more than one item."
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "A queue follows first-in, first-out.",
         "The item that has waited longest is served first.",
@@ -2587,12 +2592,12 @@
       "difficulty": "easy",
       "stem": "A lift program receives a signal from a weight sensor in the lift car. If the total weight is above the limit, the program keeps the doors open and sounds a warning. Which statement is correct?",
       "options": {
-        "A": "The weight sensor is an input device, and the warning sound is an output.",
-        "B": "The weight sensor is an output device, and the warning sound is an input.",
-        "C": "Both the sensor and the warning sound are database records.",
+        "C": "The weight sensor is an input device, and the warning sound is an output.",
+        "A": "The weight sensor is an output device, and the warning sound is an input.",
+        "B": "Both the sensor and the warning sound are database records.",
         "D": "The lift program does not use any input."
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "The weight sensor measures the load and sends the reading to the program, so it is an input device.",
         "The program decides whether to keep the doors open and sound the warning.",

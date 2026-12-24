@@ -1138,12 +1138,12 @@
       "source": "Original practice",
       "stem": "A greenhouse uses sensors to record the soil moisture level every ten minutes. Which of the following processes turns these readings into a warning message telling the gardener that the plants need watering?",
       "options": {
+        "D": "Data processing",
         "A": "Data collection",
-        "B": "Data processing",
-        "C": "Data transmission only",
-        "D": "Data storage only"
+        "B": "Data transmission only",
+        "C": "Data storage only"
       },
-      "correct": "B",
+      "correct": "D",
       "explanation": "The readings are raw data. Comparing them with a threshold and producing a meaningful warning is data processing, which turns data into information."
     },
     {
@@ -1225,12 +1225,12 @@
       "source": "Original practice",
       "stem": "In a database, which of the following is the smallest unit of data that describes one characteristic of an entity?",
       "options": {
-        "A": "File",
-        "B": "Record",
-        "C": "Field",
+        "A": "Field",
+        "B": "File",
+        "C": "Record",
         "D": "Table"
       },
-      "correct": "C",
+      "correct": "A",
       "explanation": "A field stores one characteristic, such as a student's name. Records are made of fields, and files/tables are made of records."
     },
     {
@@ -1345,12 +1345,12 @@
       "source": "Original practice",
       "stem": "In a spreadsheet, cell B2 contains $15$ and cell B3 contains $25$. What is the result of the formula $=AVERAGE(B2:B3)*2$ ?",
       "options": {
+        "C": "$40$",
         "A": "$20$",
-        "B": "$40$",
-        "C": "$30$",
+        "B": "$30$",
         "D": "$80$"
       },
-      "correct": "B",
+      "correct": "C",
       "explanation": "AVERAGE(B2:B3) $=(15+25)/2=20$, and $20\\times 2=40$."
     },
     {
@@ -1430,12 +1430,12 @@
       "source": "Original practice",
       "stem": "A computer technician wants to increase the speed of data transfer between the CPU and main memory by storing frequently used data in a small, very fast memory located close to the CPU. What is this memory called?",
       "options": {
-        "A": "Cache memory",
-        "B": "Virtual memory on a hard disk",
-        "C": "Read-only memory used for the boot program",
-        "D": "Optical disc storage"
+        "D": "Cache memory",
+        "A": "Virtual memory on a hard disk",
+        "B": "Read-only memory used for the boot program",
+        "C": "Optical disc storage"
       },
-      "correct": "A",
+      "correct": "D",
       "explanation": "Cache memory is a small, high-speed memory that stores frequently used data and instructions so that the CPU can access them quickly."
     },
     {
@@ -1463,12 +1463,12 @@
       "source": "Original practice",
       "stem": "A user wants to make a backup copy of important files and reduce the total size of the backup. Which utility program is most useful for reducing the size?",
       "options": {
-        "A": "A file compression program",
-        "B": "A web browser",
-        "C": "A spreadsheet",
+        "C": "A file compression program",
+        "A": "A web browser",
+        "B": "A spreadsheet",
         "D": "A media player"
       },
-      "correct": "A",
+      "correct": "C",
       "explanation": "A file compression utility reduces file size, which is useful when making backups or sending files."
     },
     {
@@ -1548,12 +1548,12 @@
       "source": "Original practice",
       "stem": "Which of the following is an advantage of using fibre optic cable instead of copper cable for a long-distance network connection?",
       "options": {
+        "C": "It can transmit data at higher speeds with less signal loss over long distances",
         "A": "It is usually cheaper to install in every case",
-        "B": "It can transmit data at higher speeds with less signal loss over long distances",
-        "C": "It can be bent sharply without any risk of damage",
+        "B": "It can be bent sharply without any risk of damage",
         "D": "It transmits data using electrical signals only"
       },
-      "correct": "B",
+      "correct": "C",
       "explanation": "Fibre optic cable carries data as light pulses, allowing high speeds and lower signal loss over long distances, and it is immune to electromagnetic interference."
     },
     {
@@ -1719,12 +1719,12 @@
       "source": "Original practice",
       "stem": "In HTML, which attribute of the <a> element specifies the destination of a hyperlink?",
       "options": {
-        "A": "src",
-        "B": "href",
+        "A": "href",
+        "B": "src",
         "C": "alt",
         "D": "link"
       },
-      "correct": "B",
+      "correct": "A",
       "explanation": "The href attribute of the anchor element specifies the URL that the hyperlink points to."
     },
     {
@@ -1752,12 +1752,12 @@
       "source": "Original practice",
       "stem": "An employee receives a phone call from someone claiming to be from the company's IT department, asking for the employee's password to 'fix an account problem'. Which type of threat does this best illustrate?",
       "options": {
-        "A": "Social engineering",
-        "B": "Disk fragmentation",
-        "C": "Data compression",
-        "D": "Hardware failure"
+        "D": "Social engineering",
+        "A": "Disk fragmentation",
+        "B": "Data compression",
+        "C": "Hardware failure"
       },
-      "correct": "A",
+      "correct": "D",
       "explanation": "Social engineering manipulates people into revealing confidential information, such as passwords, rather than attacking the technology directly."
     },
     {
@@ -1838,12 +1838,12 @@
       "source": "Original practice",
       "stem": "When analysing a problem before designing a solution, which of the following identifies the data that must be provided to the solution?",
       "options": {
+        "D": "Input",
         "A": "Output",
-        "B": "Input",
-        "C": "Testing",
-        "D": "Documentation"
+        "B": "Testing",
+        "C": "Documentation"
       },
-      "correct": "B",
+      "correct": "D",
       "explanation": "Input is the data supplied to a solution. Output is what the solution produces."
     },
     {
@@ -1940,7 +1940,7 @@
       "type": "short",
       "difficulty": "medium",
       "source": "Original practice",
-      "stem": "Consider the following pseudocode:\n\n    x ← 3\n    y ← 0\n    while x < 20\n        y ← y + 1\n        x ← x * 2\n    output y\n\n(a) Trace the values of $x$ and $y$ each time the loop body is executed.\n(b) State the output.",
+      "stem": "Consider the following pseudocode:\n\n```\n    x ← 3\n    y ← 0\n    while x < 20\n        y ← y + 1\n        x ← x * 2\n    output y\n```\n\n(a) Trace the values of $x$ and $y$ each time the loop body is executed.\n(b) State the output.",
       "solutionSteps": [
         "(a) Start: x = 3, y = 0.",
         "1st time: y = 1, x = 6.",
@@ -1971,7 +1971,7 @@
             "Loop n times: read a number; if it is divisible by 2, increase the counter.",
             "Output the counter."
           ],
-          "answer": "Example:\ncount ← 0\ninput n\nfor i from 1 to n\n    input x\n    if x mod 2 = 0 then\n        count ← count + 1\noutput count",
+          "answer": "Example:\n```\ncount ← 0\ninput n\nfor i from 1 to n\n    input x\n    if x mod 2 = 0 then\n        count ← count + 1\noutput count\n```",
           "markingPoints": [
             "Initialises the counter (1 mark)",
             "Uses a loop to read each number (1 mark)",
@@ -2016,12 +2016,12 @@
       "source": "Original practice",
       "stem": "Which of the following is a feature of a high-level programming language?",
       "options": {
-        "A": "It consists only of binary codes.",
-        "B": "It is closer to human language and easier to read than machine code.",
+        "A": "It is closer to human language and easier to read than machine code.",
+        "B": "It consists only of binary codes.",
         "C": "It can be executed directly by the CPU without translation.",
         "D": "It is different for every CPU and cannot be translated."
       },
-      "correct": "B",
+      "correct": "A",
       "explanation": "High-level languages use statements closer to human language. They must be translated into machine code before execution."
     },
     {
@@ -2103,12 +2103,12 @@
       "source": "Original practice",
       "stem": "A program runs without error messages but produces an incorrect result. What type of error is this most likely to be?",
       "options": {
+        "C": "Logic error",
         "A": "Syntax error",
-        "B": "Logic error",
-        "C": "Compilation error caused by a missing bracket",
+        "B": "Compilation error caused by a missing bracket",
         "D": "Hardware failure only"
       },
-      "correct": "B",
+      "correct": "C",
       "explanation": "A logic error allows the program to run but produces incorrect results."
     },
     {
@@ -2136,12 +2136,12 @@
       "source": "Original practice",
       "stem": "Which of the following is an example of using artificial intelligence?",
       "options": {
+        "C": "A voice assistant that recognises spoken commands and responds",
         "A": "A calculator adding two numbers using fixed rules only",
-        "B": "A voice assistant that recognises spoken commands and responds",
-        "C": "A USB flash drive storing files",
+        "B": "A USB flash drive storing files",
         "D": "A printer printing a document"
       },
-      "correct": "B",
+      "correct": "C",
       "explanation": "Voice assistants use AI techniques such as speech recognition. The other options are ordinary computing tasks without AI."
     },
     {
@@ -2221,12 +2221,12 @@
       "source": "Original practice",
       "stem": "Which of the following is a good way to reduce the risk of repetitive strain injury when using a keyboard for long periods?",
       "options": {
-        "A": "Keep the wrists bent upwards all the time",
-        "B": "Keep the wrists in a neutral position and take regular breaks",
+        "A": "Keep the wrists in a neutral position and take regular breaks",
+        "B": "Keep the wrists bent upwards all the time",
         "C": "Type as quickly as possible without stopping",
         "D": "Place the keyboard far above elbow level"
       },
-      "correct": "B",
+      "correct": "A",
       "explanation": "Keeping the wrists neutral and taking regular breaks reduces strain. The other practices increase the risk of injury."
     },
     {
@@ -2307,12 +2307,12 @@
       "source": "Original practice",
       "stem": "A designer creates an original logo for a company. Which of the following rights mainly protects the logo as an original artistic work?",
       "options": {
-        "A": "Copyright",
-        "B": "A computer password",
+        "B": "Copyright",
+        "A": "A computer password",
         "C": "A network protocol",
         "D": "Data compression"
       },
-      "correct": "A",
+      "correct": "B",
       "explanation": "Copyright protects original creative works, such as artistic designs, by giving the creator exclusive rights over copying and distribution."
     },
     {
@@ -2478,12 +2478,12 @@
       "source": "Original practice",
       "stem": "Which SQL statement adds a new record to a table?",
       "options": {
+        "D": "INSERT INTO",
         "A": "SELECT",
-        "B": "INSERT INTO",
-        "C": "UPDATE",
-        "D": "DELETE"
+        "B": "UPDATE",
+        "C": "DELETE"
       },
-      "correct": "B",
+      "correct": "D",
       "explanation": "INSERT INTO adds new records. UPDATE modifies existing records and DELETE removes records."
     },
     {
@@ -2511,12 +2511,12 @@
       "source": "Original practice",
       "stem": "In an entity-relationship diagram, which of the following can describe the relationship between two entities?",
       "options": {
-        "A": "One-to-many",
-        "B": "Ascending order",
+        "B": "One-to-many",
+        "A": "Ascending order",
         "C": "Primary colour",
         "D": "File size"
       },
-      "correct": "A",
+      "correct": "B",
       "explanation": "Relationships can be one-to-one, one-to-many or many-to-many."
     },
     {
@@ -2595,12 +2595,12 @@
       "source": "Original practice",
       "stem": "Which device connects a home network to the Internet and forwards packets between the home network and the external network?",
       "options": {
-        "A": "Router",
-        "B": "Printer",
-        "C": "Keyboard",
-        "D": "Projector"
+        "D": "Router",
+        "A": "Printer",
+        "B": "Keyboard",
+        "C": "Projector"
       },
-      "correct": "A",
+      "correct": "D",
       "explanation": "A router forwards packets between networks, including between a home network and the Internet."
     },
     {
@@ -2763,12 +2763,12 @@
       "source": "Original practice",
       "stem": "In programming, what is an array mainly used for?",
       "options": {
-        "A": "Storing a collection of values of the same type",
-        "B": "Connecting to the Internet",
-        "C": "Displaying only one character",
+        "C": "Storing a collection of values of the same type",
+        "A": "Connecting to the Internet",
+        "B": "Displaying only one character",
         "D": "Replacing the operating system"
       },
-      "correct": "A",
+      "correct": "C",
       "explanation": "An array stores multiple values, usually of the same type, under one name."
     },
     {
@@ -2853,12 +2853,12 @@
       "source": "Original practice",
       "stem": "Which search method requires the list to be sorted and repeatedly divides the search range in half?",
       "options": {
-        "A": "Linear search",
-        "B": "Binary search",
+        "A": "Binary search",
+        "B": "Linear search",
         "C": "Bubble sort",
         "D": "Sequential search"
       },
-      "correct": "B",
+      "correct": "A",
       "explanation": "Binary search works on a sorted list by repeatedly halving the search range."
     },
     {
@@ -3607,12 +3607,12 @@
       "source": "Original practice",
       "stem": "Find the coordinates of the vertex of the graph of $y=x^2-6x+5$.",
       "options": {
-        "A": "$(3,-4)$",
-        "B": "$(3,4)$",
-        "C": "$(-3,-4)$",
-        "D": "$(6,5)$"
+        "D": "$(3,-4)$",
+        "A": "$(3,4)$",
+        "B": "$(-3,-4)$",
+        "C": "$(6,5)$"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "$y=x^2-6x+5=(x-3)^2-9+5=(x-3)^2-4$.",
         "The vertex is $(3,-4)$."
@@ -3983,12 +3983,12 @@
       "source": "Original practice",
       "stem": "The areas of two similar triangles are $18$ cm$^2$ and $32$ cm$^2$. If the shortest side of the smaller triangle is $6$ cm, find the shortest side of the larger triangle.",
       "options": {
-        "A": "$8$ cm",
-        "B": "$\\dfrac{32}{3}$ cm",
-        "C": "$10$ cm",
+        "C": "$8$ cm",
+        "A": "$\\dfrac{32}{3}$ cm",
+        "B": "$10$ cm",
         "D": "$12$ cm"
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "Ratio of areas $=18:32=9:16$.",
         "Ratio of corresponding sides $=\\sqrt{9}:\\sqrt{16}=3:4$.",
@@ -4120,12 +4120,12 @@
       "source": "Original practice",
       "stem": "If $180^\\circ<\\theta<270^\\circ$ and $\\tan\\theta=\\dfrac{3}{4}$, find $\\sin\\theta$.",
       "options": {
+        "C": "$-\\dfrac{3}{5}$",
         "A": "$\\dfrac{3}{5}$",
-        "B": "$-\\dfrac{3}{5}$",
-        "C": "$-\\dfrac{4}{5}$",
+        "B": "$-\\dfrac{4}{5}$",
         "D": "$\\dfrac{4}{5}$"
       },
-      "correct": "B",
+      "correct": "C",
       "solutionSteps": [
         "In the third quadrant, both sine and cosine are negative.",
         "The reference triangle has opposite side $3$ and adjacent side $4$, so the hypotenuse is $5$.",
@@ -4485,12 +4485,12 @@
       "source": "Original practice",
       "stem": "Find the radius of the circle $x^2+y^2-6x+8y=0$.",
       "options": {
-        "A": "$5$",
-        "B": "$10$",
-        "C": "$25$",
-        "D": "$\\sqrt{5}$"
+        "D": "$5$",
+        "A": "$10$",
+        "B": "$25$",
+        "C": "$\\sqrt{5}$"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "$x^2-6x+y^2+8y=0$.",
         "$(x-3)^2+(y+4)^2=9+16=25$.",
@@ -4807,12 +4807,12 @@
       "source": "Original practice",
       "stem": "A box contains $3$ red pens, $5$ blue pens and $2$ black pens. A pen is drawn at random. Find the probability that the pen is not blue.",
       "options": {
-        "A": "$\\dfrac{1}{2}$",
-        "B": "$\\dfrac{3}{10}$",
+        "B": "$\\dfrac{1}{2}$",
+        "A": "$\\dfrac{3}{10}$",
         "C": "$\\dfrac{1}{5}$",
         "D": "$\\dfrac{7}{10}$"
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "Total pens $=10$.",
         "Pens that are not blue $=3+2=5$.",

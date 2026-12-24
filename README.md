@@ -1,4 +1,4 @@
-# 試硯
+# DSE STUDY
 
 給香港中學文憑試考生的免費溫習網站，涵蓋：
 
@@ -23,13 +23,13 @@
 
 ## 免責聲明 / Disclaimer
 
-試硯是非官方的免費溫習資源，與香港考試及評核局、教育局或任何教科書出版社並無隸屬、授權或認可關係。「HKDSE」等名稱僅作識別科目用途。
+DSE STUDY 是非官方的免費溫習資源，與香港考試及評核局、教育局或任何教科書出版社並無隸屬、授權或認可關係。「HKDSE」等名稱僅作識別科目用途。
 
 指定文言經典為古代作品，屬公有領域。本站的語譯、字詞解釋、練習題和評分參考均為學習用途的原創內容，並非考評局試卷、教科書或正式評卷參考，亦不能代替教師評分。
 
 內容只供參考，不保證完整或正確。溫習進度只儲存在這部裝置的瀏覽器。
 
-Shi Yan is an unofficial free study aid. It is not affiliated with, endorsed by, or connected to the Hong Kong Examinations and Assessment Authority (HKEAA), the Education Bureau, or any textbook publisher. Names such as HKDSE are used only to identify the subjects.
+DSE STUDY is an unofficial free study aid. It is not affiliated with, endorsed by, or connected to the Hong Kong Examinations and Assessment Authority (HKEAA), the Education Bureau, or any textbook publisher. Names such as HKDSE are used only to identify the subjects.
 
 The prescribed classical texts are historical works in the public domain. Vernacular translations, notes, practice questions, and marking points on this site are original materials for study. They are not official examination papers or textbook content, and they do not replace a teacher or official marking.
 

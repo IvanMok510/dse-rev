@@ -495,12 +495,12 @@
       "difficulty": "easy",
       "stem": "Which statement about a private limited company is correct?",
       "options": {
-        "A": "The shareholders usually have unlimited liability for the company's debts.",
-        "B": "The company is a separate legal entity from its shareholders.",
+        "A": "The company is a separate legal entity from its shareholders.",
+        "B": "The shareholders usually have unlimited liability for the company's debts.",
         "C": "It must have at least twenty general partners before it can trade.",
         "D": "A shareholder who does not manage the company is called a limited partner."
       },
-      "correct": "B",
+      "correct": "A",
       "solutionSteps": [
         "A limited company is incorporated as a person in law, separate from the people who own it.",
         "Shareholders' liability is limited. They are not general partners, and the word 'limited partner' belongs to partnership law.",
@@ -558,12 +558,12 @@
       "difficulty": "easy",
       "stem": "Which statement best describes the functions of accounting?",
       "options": {
-        "A": "Recording, classifying, summarising and communicating financial information.",
-        "B": "Fixing, by law, the market price of every product the firm sells.",
-        "C": "Guaranteeing that the business will still be trading in ten years.",
+        "C": "Recording, classifying, summarising and communicating financial information.",
+        "A": "Fixing, by law, the market price of every product the firm sells.",
+        "B": "Guaranteeing that the business will still be trading in ten years.",
         "D": "Removing the need for managers to make decisions."
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "The four functions are recording, classifying, summarising and communicating.",
         "The product of those functions is information for decisions. Accounting does not replace the decision, set a legal selling price, or promise that the firm will survive."
@@ -664,12 +664,12 @@
       "difficulty": "easy",
       "stem": "Which statement about financial statements is correct?",
       "options": {
+        "D": "A lender can use them to learn about results and financial position, but they leave out much non-financial information.",
         "A": "They list every opportunity the firm might take in future, so a decision based on them cannot be wrong.",
-        "B": "A lender can use them to learn about results and financial position, but they leave out much non-financial information.",
-        "C": "Only the owner is allowed to have any interest in the figures.",
-        "D": "The income statement shows the cash in the bank on the last day of the year."
+        "B": "Only the owner is allowed to have any interest in the figures.",
+        "C": "The income statement shows the cash in the bank on the last day of the year."
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "Lenders are users. They want to judge whether the firm can meet its obligations. The statements help, and they are not complete.",
         "The bank balance is an asset on the statement of financial position. It is not the profit on the income statement.",
@@ -723,12 +723,12 @@
       "difficulty": "easy",
       "stem": "Which comparison of common types of consumer credit is fair?",
       "options": {
-        "A": "A personal loan is normally repaid by instalments over an agreed period, while a credit card allows spending up to a limit and may leave a balance to be carried if the statement is not paid in full.",
-        "B": "A bank overdraft never charges interest.",
+        "B": "A personal loan is normally repaid by instalments over an agreed period, while a credit card allows spending up to a limit and may leave a balance to be carried if the statement is not paid in full.",
+        "A": "A bank overdraft never charges interest.",
         "C": "Missing several credit-card payments improves a personal credit record.",
         "D": "Holding a credit card obliges the holder to spend the whole limit every month."
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "A personal loan has an agreed amount and a repayment schedule. A credit card is a revolving limit.",
         "Interest is charged on an overdraft that is used, and on a card balance that is not cleared.",
@@ -763,12 +763,12 @@
       "difficulty": "easy",
       "stem": "Why is the Hang Seng Index important to an investor in Hong Kong shares?",
       "options": {
-        "A": "It is a widely used indicator of how major shares listed in Hong Kong have moved.",
-        "B": "It sets the buying price of every share traded on GEM.",
-        "C": "It is the only platform on which shares may be traded.",
+        "C": "It is a widely used indicator of how major shares listed in Hong Kong have moved.",
+        "A": "It sets the buying price of every share traded on GEM.",
+        "B": "It is the only platform on which shares may be traded.",
         "D": "A rise in the index means that every listed company made a profit in that period."
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "The Hang Seng Index summarises the movement of major listed shares. Investors use it as a market barometer.",
         "Trading platforms are the Main Board and GEM. The index is not a platform and it does not fix each GEM price.",
@@ -843,12 +843,12 @@
       "difficulty": "easy",
       "stem": "Which statement best fits a typical small and medium enterprise?",
       "options": {
-        "A": "It is often owned and managed by the same person or a small group, and it has more limited capital than a large corporation.",
-        "B": "It has to be listed on the Main Board before it can sell anything.",
-        "C": "It employs nobody and is not allowed to trade with the Mainland.",
-        "D": "Entrepreneurship matters to multinational corporations and not to small firms."
+        "D": "It is often owned and managed by the same person or a small group, and it has more limited capital than a large corporation.",
+        "A": "It has to be listed on the Main Board before it can sell anything.",
+        "B": "It employs nobody and is not allowed to trade with the Mainland.",
+        "C": "Entrepreneurship matters to multinational corporations and not to small firms."
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "Owner-management and limited resources are the usual characteristics. Flexibility often follows from the same small scale.",
         "Listing is not a condition of being an SME. Many SMEs employ people and trade across the border.",
@@ -902,12 +902,12 @@
       "difficulty": "medium",
       "stem": "A bakery will buy an oven that it expects to use for six years. Which choice best applies the matching principle?",
       "options": {
-        "A": "Use long-term finance, because the oven should help the business earn returns over several years.",
-        "B": "Use only a seven-day trade credit, because every asset should be financed for the shortest possible time.",
+        "B": "Use long-term finance, because the oven should help the business earn returns over several years.",
+        "A": "Use only a seven-day trade credit, because every asset should be financed for the shortest possible time.",
         "C": "Prefer new equity because equity has no cost of any kind.",
         "D": "Prefer debt because debt never has to be repaid."
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "Matching links the life of the finance to the life of the asset. A six-year oven is a long-term need.",
         "Seven-day trade credit would have to be replaced again and again, and the lender of that credit may refuse to fund a fixed asset.",
@@ -961,12 +961,12 @@
       "difficulty": "easy",
       "stem": "A warehouse fits stronger locks and trains staff to check deliveries, in order to make theft less likely. Which risk-management strategy is this?",
       "options": {
-        "A": "Risk reduction",
-        "B": "Risk transfer",
+        "B": "Risk reduction",
+        "A": "Risk transfer",
         "C": "Risk avoidance",
         "D": "Risk assumption"
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "The warehouse still stores the goods, so the activity has not been avoided.",
         "Locks and training lower the chance of theft. That is reduction.",
@@ -1001,12 +1001,12 @@
       "difficulty": "easy",
       "stem": "Which statement about internal recruitment is correct?",
       "options": {
-        "A": "The firm fills the post with someone who already works for it, for example by promotion or transfer.",
-        "B": "Internal recruitment always brings in a skill that nobody in the firm has.",
-        "C": "A newspaper advertisement aimed at the public is an internal method.",
+        "C": "The firm fills the post with someone who already works for it, for example by promotion or transfer.",
+        "A": "Internal recruitment always brings in a skill that nobody in the firm has.",
+        "B": "A newspaper advertisement aimed at the public is an internal method.",
         "D": "Internal recruitment means the post is filled by a customer."
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "Internal candidates are current employees. Promotion and transfer are the usual methods.",
         "A public advertisement and an employment agency are external. They can reach skills the firm does not already have.",
@@ -1192,12 +1192,12 @@
       "difficulty": "easy",
       "stem": "A sportswear firm groups customers by age and by income before it chooses one group to serve. Grouping customers by age and income is an example of",
       "options": {
-        "A": "demographic segmentation.",
-        "B": "convenience sampling.",
-        "C": "a pure risk.",
-        "D": "the historical cost concept."
+        "D": "demographic segmentation.",
+        "A": "convenience sampling.",
+        "B": "a pure risk.",
+        "C": "the historical cost concept."
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "Age and income are demographic variables. Geographic segmentation would use region. Psychographic segmentation would use lifestyle. Behavioural segmentation would use, for example, how often the person trains.",
         "Choosing which group to serve is targeting, and the question asks about the grouping step.",

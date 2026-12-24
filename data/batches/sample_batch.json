@@ -41,12 +41,12 @@
       "difficulty": "easy",
       "stem": "Find the value of $3^{2}\\times 3^{3}$.",
       "options": {
-        "A": "$243$",
-        "B": "$3^{6}$",
-        "C": "$9$",
-        "D": "$3$"
+        "D": "$243$",
+        "A": "$3^{6}$",
+        "B": "$9$",
+        "C": "$3$"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "When multiplying powers with the same base, add the indices: $3^{2}\\times 3^{3}=3^{5}$.",
         "$3^{5}=243$."
@@ -63,12 +63,12 @@
       "difficulty": "medium",
       "stem": "Ransomware may encrypt both the local drive and any external hard disk that is connected at the time. Which backup is best placed to survive this?",
       "options": {
-        "A": "An offline copy that is left disconnected except while a backup is being made",
-        "B": "The only copy, kept on an external disk that is always plugged in",
-        "C": "The Recycle Bin alone",
+        "C": "An offline copy that is left disconnected except while a backup is being made",
+        "A": "The only copy, kept on an external disk that is always plugged in",
+        "B": "The Recycle Bin alone",
         "D": "The password written beside the screen so that the files can be restored"
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "A disk that is connected at the time of the attack can be encrypted together with the local drive.",
         "An offline copy is not connected during the attack, so the ransomware cannot reach it.",

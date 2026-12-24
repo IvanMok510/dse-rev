@@ -347,12 +347,12 @@
       "difficulty": "medium",
       "stem": "In a spreadsheet, cell C1 contains the formula =$A$1*B1. After the formula is copied to C2, the formula in C2 is",
       "options": {
-        "A": "=$A$1*B2",
-        "B": "=$A$2*B2",
-        "C": "=A2*B2",
-        "D": "=$A$1*B1"
+        "D": "=$A$1*B2",
+        "A": "=$A$2*B2",
+        "B": "=A2*B2",
+        "C": "=$A$1*B1"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "$A$1 is an absolute reference. Neither the column nor the row changes when the formula is copied.",
         "B1 is a relative reference. Copied from row 1 to row 2, it becomes B2.",
@@ -370,12 +370,12 @@
       "difficulty": "easy",
       "stem": "A system records temperatures from a sensor in a database and then produces a daily average chart. The chart belongs to which stage?",
       "options": {
-        "A": "Output",
-        "B": "Input",
+        "B": "Output",
+        "A": "Input",
         "C": "Processing",
         "D": "It is only a piece of collection hardware, not part of the system"
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "The sensor reading is input.",
         "Calculating the average is processing, and writing the values to the database is storage.",
@@ -484,12 +484,12 @@
       "difficulty": "easy",
       "stem": "Inside the CPU, addition and comparison are carried out mainly by the",
       "options": {
-        "A": "arithmetic and logic unit",
-        "B": "control unit",
-        "C": "read-only memory",
-        "D": "secondary storage device"
+        "D": "arithmetic and logic unit",
+        "A": "control unit",
+        "B": "read-only memory",
+        "C": "secondary storage device"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "The arithmetic and logic unit performs arithmetic and logical operations.",
         "The control unit fetches and decodes instructions and coordinates the other parts.",
@@ -530,12 +530,12 @@
       "difficulty": "easy",
       "stem": "The binary number 1011 is equal to the denary number",
       "options": {
-        "A": "11",
-        "B": "13",
-        "C": "9",
-        "D": "22"
+        "D": "11",
+        "A": "13",
+        "B": "9",
+        "C": "22"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "The place values are 8, 4, 2 and 1.",
         "1011 = 8 + 0 + 2 + 1 = 11."
@@ -552,12 +552,12 @@
       "difficulty": "easy",
       "stem": "Which of the following is a function of an operating system, rather than a typical function of word-processing software?",
       "options": {
-        "A": "Managing memory and deciding which program may use the processor",
-        "B": "Setting paragraph alignment",
-        "C": "Inserting page numbers",
+        "C": "Managing memory and deciding which program may use the processor",
+        "A": "Setting paragraph alignment",
+        "B": "Inserting page numbers",
         "D": "Counting words"
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "An operating system manages hardware resources, files, memory and processor time, and provides a user interface.",
         "Alignment, page numbers and a word count are functions of application software."
@@ -663,12 +663,12 @@
       "difficulty": "medium",
       "stem": "In a star topology, the network cable of one computer comes loose. The most likely result is that",
       "options": {
-        "A": "only that computer loses its connection. The others can still communicate through the central switch.",
-        "B": "the whole network must stop at once.",
+        "B": "only that computer loses its connection. The others can still communicate through the central switch.",
+        "A": "the whole network must stop at once.",
         "C": "the data on every computer's hard disk are deleted.",
         "D": "the network automatically becomes a ring."
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "In a star, each computer has its own link to the central device.",
         "A fault at one endpoint usually affects only that computer.",
@@ -686,12 +686,12 @@
       "difficulty": "easy",
       "stem": "The main purpose of the Domain Name System (DNS) is to",
       "options": {
-        "A": "translate a domain name into an IP address",
-        "B": "translate a MAC address into a domain name",
-        "C": "compress images on a web page",
-        "D": "encrypt email automatically"
+        "D": "translate a domain name into an IP address",
+        "A": "translate a MAC address into a domain name",
+        "B": "compress images on a web page",
+        "C": "encrypt email automatically"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "People use domain names, but hosts communicate using IP addresses.",
         "DNS looks up the IP address that corresponds to a domain name.",
@@ -732,12 +732,12 @@
       "difficulty": "medium",
       "stem": "On the same network, the difference between an IP address and a MAC address is that",
       "options": {
-        "A": "an IP address identifies a host at the network layer and can change with the network configuration; a MAC address is normally the hardware address given to a network interface when it is made.",
-        "B": "both are generated at random every time the computer is switched on, and neither has a fixed use.",
-        "C": "a MAC address is used only for email, and an IP address is used only for printing.",
+        "C": "an IP address identifies a host at the network layer and can change with the network configuration; a MAC address is normally the hardware address given to a network interface when it is made.",
+        "A": "both are generated at random every time the computer is switched on, and neither has a fixed use.",
+        "B": "a MAC address is used only for email, and an IP address is used only for printing.",
         "D": "an IP address is always longer than a MAC address because it contains a photograph."
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "An IP address lets a packet find the destination network and host.",
         "A MAC address identifies a network interface on the local link.",
@@ -846,12 +846,12 @@
       "difficulty": "medium",
       "stem": "A school badge, with large areas of flat colour and sharp text, is to be placed on a web page and must keep a transparent background. The more suitable choice is",
       "options": {
-        "A": "PNG, because it can be compressed without loss and it supports transparency.",
-        "B": "JPEG only, because JPEG never loses any pixel.",
-        "C": "converting the image into a plain text file.",
-        "D": "WAV, because WAV is designed for logos."
+        "D": "PNG, because it can be compressed without loss and it supports transparency.",
+        "A": "JPEG only, because JPEG never loses any pixel.",
+        "B": "converting the image into a plain text file.",
+        "C": "WAV, because WAV is designed for logos."
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "The badge needs sharp edges and transparency, so a heavily compressed lossy format is a poor first choice.",
         "PNG supports lossless compression and transparency.",
@@ -869,12 +869,12 @@
       "difficulty": "easy",
       "stem": "On a web page, which statement best describes the division of work between HTML and CSS?",
       "options": {
-        "A": "HTML describes the structure of the content, and CSS describes the appearance and layout.",
-        "B": "HTML is responsible only for colour, and CSS is responsible only for the wording.",
-        "C": "Both are image-compression formats.",
+        "C": "HTML describes the structure of the content, and CSS describes the appearance and layout.",
+        "A": "HTML is responsible only for colour, and CSS is responsible only for the wording.",
+        "B": "Both are image-compression formats.",
         "D": "CSS is used to replace every hyperlink."
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "HTML uses headings, paragraphs, lists and similar elements to organise the content.",
         "CSS controls type, colour, spacing and layout.",
@@ -892,12 +892,12 @@
       "difficulty": "medium",
       "stem": "An uncompressed bitmap keeps the same number of pixels, but the colour depth is increased from 8 bits per pixel to 24 bits per pixel. The pixel data in the file",
       "options": {
-        "A": "become about 3 times as large",
-        "B": "become about one third as large",
+        "B": "become about 3 times as large",
+        "A": "become about one third as large",
         "C": "do not change at all",
         "D": "must become exactly 1 KB"
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "Each pixel changes from 8 bits to 24 bits, which is 3 times as much.",
         "The number of pixels is unchanged, so the pixel data become about 3 times as large.",
@@ -1028,12 +1028,12 @@
       "difficulty": "easy",
       "stem": "In a student table, the most suitable primary key is",
       "options": {
-        "A": "a student number that is never repeated",
-        "B": "the student's name",
-        "C": "the class",
-        "D": "the month of birth"
+        "D": "a student number that is never repeated",
+        "A": "the student's name",
+        "B": "the class",
+        "C": "the month of birth"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "A primary key must identify each record uniquely.",
         "Names, classes and months of birth can be repeated.",
@@ -1051,12 +1051,12 @@
       "difficulty": "medium",
       "stem": "A loan table has a student-number field, and the value must already exist in the student table. This field is best defined as",
       "options": {
-        "A": "a foreign key",
-        "B": "a replacement for a primary key, so the loan table can have no primary key of its own",
+        "B": "a foreign key",
+        "A": "a replacement for a primary key, so the loan table can have no primary key of its own",
         "C": "an image field",
         "D": "a compression format"
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "A foreign key refers to the primary key of another table and links the records.",
         "This prevents a loan from pointing to a student who does not exist.",
@@ -1074,12 +1074,12 @@
       "difficulty": "easy",
       "stem": "In a flowchart, a diamond usually represents",
       "options": {
-        "A": "a decision or condition",
-        "B": "input or output",
-        "C": "a database, without exception",
-        "D": "the end of the program"
+        "D": "a decision or condition",
+        "A": "input or output",
+        "B": "a database, without exception",
+        "C": "the end of the program"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "A diamond chooses different paths according to a condition.",
         "A parallelogram often represents input or output, and a rounded rectangle often represents the start or the end.",
@@ -1097,12 +1097,12 @@
       "difficulty": "easy",
       "stem": "An unsorted list contains 100 names. Which method is the most direct way to decide, for certain, whether \"Chan Tai Man\" is in the list?",
       "options": {
-        "A": "Compare the names one by one from the start until the name is found or every name has been checked.",
-        "B": "Check only the 50th name.",
-        "C": "Turn the names into an image and then compress it.",
+        "C": "Compare the names one by one from the start until the name is found or every name has been checked.",
+        "A": "Check only the 50th name.",
+        "B": "Turn the names into an image and then compress it.",
         "D": "Look at one name at random, and if it does not match, conclude that the name is absent."
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "A binary search cannot be used while the list is unsorted.",
         "A linear search compares items in turn. In the worst case it checks all 100 names, and it does not miss the name.",
@@ -1238,12 +1238,12 @@
       "difficulty": "medium",
       "stem": "Which of the following is the best example of what copyright protects?",
       "options": {
-        "A": "An original article, photograph, piece of music or program code",
-        "B": "The patent right in a new industrial process",
+        "B": "An original article, photograph, piece of music or program code",
+        "A": "The patent right in a new industrial process",
         "C": "A registered trade mark used to identify a shop",
         "D": "A mathematical fact that has not been written down"
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "Copyright protects original expression, such as literature, art, music and software.",
         "A new technical solution is closer to a patent.",
@@ -1261,12 +1261,12 @@
       "difficulty": "medium",
       "stem": "A school mobile app asks students for their home addresses, but its only function is to display library opening hours. Which personal-data principle does this most clearly breach?",
       "options": {
-        "A": "The data collected should be relevant to the purpose and not excessive.",
-        "B": "Personal data must be published permanently on the Internet.",
-        "C": "All personal data must be converted to binary before they may be collected.",
-        "D": "A school may not use any computer."
+        "D": "The data collected should be relevant to the purpose and not excessive.",
+        "A": "Personal data must be published permanently on the Internet.",
+        "B": "All personal data must be converted to binary before they may be collected.",
+        "C": "A school may not use any computer."
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "The purpose is to display opening hours, which does not require a home address.",
         "Personal data should be collected only where they are relevant to the purpose, and the collection should not be excessive.",
@@ -1284,12 +1284,12 @@
       "difficulty": "easy",
       "stem": "A digital footprint is",
       "options": {
-        "A": "the record a person leaves while using digital services, which may still be found later.",
-        "B": "the physical track of a mouse moving across a desk.",
-        "C": "the spin speed of a hard disk.",
+        "C": "the record a person leaves while using digital services, which may still be found later.",
+        "A": "the physical track of a mouse moving across a desk.",
+        "B": "the spin speed of a hard disk.",
         "D": "only a signature on a paper attendance sheet."
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "Browsing history, posts, location and login records can all form a digital footprint.",
         "Deleting something from the screen does not mean that the server, and other people's copies, disappear at the same time.",
@@ -1398,12 +1398,12 @@
       "difficulty": "easy",
       "stem": "A club wants a program that reads how many tickets were sold and the price of one ticket, then shows the total takings. Which statement of the problem is the most useful starting point?",
       "options": {
-        "A": "Inputs: tickets sold and the price of one ticket. Process: multiply them. Output: the total takings.",
-        "B": "Input: the total takings. Process: guess a price. Output: the club's name.",
-        "C": "Input: a photograph of the club room. Process: print the photograph. Output: the price of one ticket.",
+        "C": "Inputs: tickets sold and the price of one ticket. Process: multiply them. Output: the total takings.",
+        "A": "Input: the total takings. Process: guess a price. Output: the club's name.",
+        "B": "Input: a photograph of the club room. Process: print the photograph. Output: the price of one ticket.",
         "D": "Inputs need not be named, because the program can invent any missing numbers."
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "A useful statement names what comes in, what is done, and what the user should see.",
         "The tickets sold and the price are the inputs. Multiplying them is the process. The total takings is the output.",
@@ -1493,12 +1493,12 @@
       "difficulty": "easy",
       "stem": "Which of the following is the best example of a technological innovation used to present extra information about a real object?",
       "options": {
-        "A": "A tablet shows the name of a painting over the camera view when the tablet is pointed at that painting.",
-        "B": "A monitor is placed so that the user has to twist their neck to see it.",
-        "C": "A student copies a paragraph and does not name the writer.",
+        "C": "A tablet shows the name of a painting over the camera view when the tablet is pointed at that painting.",
+        "A": "A monitor is placed so that the user has to twist their neck to see it.",
+        "B": "A student copies a paragraph and does not name the writer.",
         "D": "A website asks for a home address that the service never uses."
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "The tablet adds a label to the view of a real painting. That is augmented reality: extra information presented on top of the real object.",
         "A poorly placed monitor is an ergonomic problem.",
@@ -1516,12 +1516,12 @@
       "difficulty": "medium",
       "stem": "The table Member has the columns MemberID, Name and YearJoined. Which statement lists the names of members who joined in 2024?",
       "options": {
-        "A": "SELECT Name FROM Member WHERE YearJoined = 2024;",
-        "B": "SELECT Member FROM Name WHERE YearJoined;",
+        "B": "SELECT Name FROM Member WHERE YearJoined = 2024;",
+        "A": "SELECT Member FROM Name WHERE YearJoined;",
         "C": "DELETE FROM Member WHERE Name = 2024;",
         "D": "UPDATE Member SET YearJoined = Name;"
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "SELECT Name chooses the column to show. FROM Member names the table.",
         "WHERE YearJoined = 2024 keeps only the rows for that year.",
@@ -1556,12 +1556,12 @@
       "difficulty": "medium",
       "stem": "A web form checks in the browser that a quantity is from 1 to 5. The program on the server repeats the same check. Why is the server check still needed?",
       "options": {
-        "A": "A person can bypass or alter the check in the browser, so the server must not trust it.",
-        "B": "The browser check makes a server check impossible.",
-        "C": "A server can read only pictures, not numbers.",
-        "D": "Repeating the check doubles the quantity."
+        "D": "A person can bypass or alter the check in the browser, so the server must not trust it.",
+        "A": "The browser check makes a server check impossible.",
+        "B": "A server can read only pictures, not numbers.",
+        "C": "Repeating the check doubles the quantity."
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "The browser check is convenient: it can warn the user before the form is sent.",
         "The page in the browser can be edited, or the request can be sent by another program.",
@@ -1579,12 +1579,12 @@
       "difficulty": "medium",
       "stem": "A sub-program works out a discount. The price is passed in as a parameter. Which statement is correct?",
       "options": {
-        "A": "The sub-program can use that parameter as its input, so the caller does not have to store the price in a global variable.",
-        "B": "A parameter can store only the programmer's name.",
+        "B": "The sub-program can use that parameter as its input, so the caller does not have to store the price in a global variable.",
+        "A": "A parameter can store only the programmer's name.",
         "C": "Passing a parameter always deletes the caller's copy of the price.",
         "D": "A sub-program cannot receive a number."
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "A parameter is a named input to a sub-program.",
         "The caller supplies the price at the call. The sub-program uses that value.",

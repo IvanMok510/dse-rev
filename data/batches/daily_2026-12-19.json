@@ -1225,12 +1225,12 @@
       "source": "Original practice",
       "stem": "The quadratic equation $x^{2}-4x+k=0$ has two distinct real roots, where $k$ is a constant. Which of the following can be the value of $k$?",
       "options": {
+        "B": "$3$",
         "A": "$5$",
-        "B": "$4$",
-        "C": "$3$",
+        "C": "$4$",
         "D": "$6$"
       },
-      "correct": "C",
+      "correct": "B",
       "solutionSteps": [
         "For two distinct real roots, the discriminant $16-4k>0$, so $k<4$.",
         "Among the options, only $3<4$. $k=4$ gives equal roots, and $k=5$ and $k=6$ give no real roots."
@@ -1320,12 +1320,12 @@
       "source": "Original practice",
       "stem": "Which of the following is the solution of the compound inequality $-2\\le 3x+4<10$?",
       "options": {
-        "A": "$-2\\le x<2$",
-        "B": "$-2<x\\le 2$",
-        "C": "$-6\\le x<2$",
+        "C": "$-2\\le x<2$",
+        "A": "$-2<x\\le 2$",
+        "B": "$-6\\le x<2$",
         "D": "$2\\le x<6$"
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "Subtract $4$ from all parts: $-6\\le 3x<6$.",
         "Divide by $3$: $-2\\le x<2$."
@@ -1605,12 +1605,12 @@
       "source": "Original practice",
       "stem": "Let $f(x)=2x+1$. Which of the following is equal to $f(x+2)-f(x)$?",
       "options": {
+        "D": "$4$",
         "A": "$2$",
         "B": "$3$",
-        "C": "$4$",
-        "D": "$2x+5$"
+        "C": "$2x+5$"
       },
-      "correct": "C",
+      "correct": "D",
       "solutionSteps": [
         "$f(x+2)=2(x+2)+1=2x+5$.",
         "$f(x+2)-f(x)=(2x+5)-(2x+1)=4$."
@@ -1645,12 +1645,12 @@
       "source": "Original practice",
       "stem": "The vertex of the graph of $y=(x-3)^{2}-4$ is",
       "options": {
-        "A": "$(3,-4)$",
-        "B": "$(-3,-4)$",
-        "C": "$(3,4)$",
-        "D": "$(-3,4)$"
+        "D": "$(3,-4)$",
+        "A": "$(-3,-4)$",
+        "B": "$(3,4)$",
+        "C": "$(-3,4)$"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "In the form $y=(x-h)^{2}+k$, the vertex is $(h,k)$.",
         "Here $h=3$ and $k=-4$, so the vertex is $(3,-4)$."
@@ -2204,12 +2204,12 @@
       "source": "Original practice",
       "stem": "In $\\triangle ABC$, $AB=10\\text{ cm}$, $\\angle BAC=30^\\circ$ and $\\angle ABC=45^\\circ$. $BC=$",
       "options": {
-        "A": "$5(\\sqrt{6}-\\sqrt{2})\\text{ cm}$",
-        "B": "$5(\\sqrt{6}+\\sqrt{2})\\text{ cm}$",
-        "C": "$5\\sqrt{2}\\text{ cm}$",
+        "C": "$5(\\sqrt{6}-\\sqrt{2})\\text{ cm}$",
+        "A": "$5(\\sqrt{6}+\\sqrt{2})\\text{ cm}$",
+        "B": "$5\\sqrt{2}\\text{ cm}$",
         "D": "$10\\text{ cm}$"
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "$\\angle ACB=180^\\circ-30^\\circ-45^\\circ=105^\\circ$.",
         "By the sine formula, $\\dfrac{BC}{\\sin\\angle BAC}=\\dfrac{AB}{\\sin\\angle ACB}$.",
@@ -2524,12 +2524,12 @@
       "source": "Original practice",
       "stem": "Which of the following points lies on the circle $x^{2}+y^{2}=25$?",
       "options": {
+        "D": "$(3,4)$",
         "A": "$(1,5)$",
-        "B": "$(3,4)$",
-        "C": "$(4,4)$",
-        "D": "$(5,1)$"
+        "B": "$(4,4)$",
+        "C": "$(5,1)$"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "Substitute each point into $x^{2}+y^{2}$.",
         "$(3,4)$: $9+16=25$. The others give $26$, $32$ and $26$."
@@ -2736,12 +2736,12 @@
       "source": "Original practice",
       "stem": "A number is chosen at random from the integers $1$ to $20$ inclusive. The probability that the number is a multiple of $3$ or a multiple of $5$ is",
       "options": {
-        "A": "$\\dfrac{9}{20}$",
-        "B": "$\\dfrac{1}{2}$",
+        "B": "$\\dfrac{9}{20}$",
+        "A": "$\\dfrac{1}{2}$",
         "C": "$\\dfrac{11}{20}$",
         "D": "$\\dfrac{3}{5}$"
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "Multiples of $3$: $3,6,9,12,15,18$ ($6$ numbers).",
         "Multiples of $5$: $5,10,15,20$ ($4$ numbers).",
@@ -2829,12 +2829,12 @@
       "source": "Original practice",
       "stem": "Which of the following best describes the relationship between data and information?",
       "options": {
-        "A": "Data and information are always the same thing.",
-        "B": "Information is data that has been processed and given meaning.",
+        "A": "Information is data that has been processed and given meaning.",
+        "B": "Data and information are always the same thing.",
         "C": "Data is information that has been deleted from a database.",
         "D": "Information can only exist in printed form."
       },
-      "correct": "B",
+      "correct": "A",
       "explanation": "Data are raw facts. When data are processed, organised or interpreted so that they become meaningful and useful, they become information."
     },
     {
@@ -2918,12 +2918,12 @@
       "source": "Original practice",
       "stem": "A student enters '31/02/2026' as a date of birth. Which validation check can detect that this date is invalid?",
       "options": {
+        "D": "A check that the day is valid for the given month",
         "A": "Length check only",
-        "B": "A check that the day is valid for the given month",
-        "C": "Presence check only",
-        "D": "Spell check"
+        "B": "Presence check only",
+        "C": "Spell check"
       },
-      "correct": "B",
+      "correct": "D",
       "explanation": "February does not have 31 days, so a consistency/validity check on the day for the given month can detect the error. A presence check only checks that a value is entered, and a length check only checks the number of characters."
     },
     {
@@ -2951,12 +2951,12 @@
       "source": "Original practice",
       "stem": "Convert the binary number $10110110_2$ into hexadecimal.",
       "options": {
-        "A": "$A6_{16}$",
-        "B": "$B6_{16}$",
+        "A": "$B6_{16}$",
+        "B": "$A6_{16}$",
         "C": "$B5_{16}$",
         "D": "$C6_{16}$"
       },
-      "correct": "B",
+      "correct": "A",
       "explanation": "Group the bits into nibbles: $1011\\,0110$. $1011_2=B_{16}$ and $0110_2=6_{16}$, so the result is $B6_{16}$."
     },
     {
@@ -3075,12 +3075,12 @@
       "source": "Original practice",
       "stem": "Which of the following memories loses its contents when the power is switched off?",
       "options": {
-        "A": "ROM",
-        "B": "RAM",
+        "A": "RAM",
+        "B": "ROM",
         "C": "Flash memory used as a USB drive",
         "D": "A hard disk"
       },
-      "correct": "B",
+      "correct": "A",
       "explanation": "RAM is volatile, so its contents are lost when the power is switched off. ROM, flash memory and hard disks are non-volatile."
     },
     {
@@ -3108,12 +3108,12 @@
       "source": "Original practice",
       "stem": "A computer runs several programs at the same time by switching the CPU between them very quickly. What is this technique called?",
       "options": {
-        "A": "Multitasking",
-        "B": "Defragmentation",
-        "C": "Formatting",
-        "D": "Compression"
+        "D": "Multitasking",
+        "A": "Defragmentation",
+        "B": "Formatting",
+        "C": "Compression"
       },
-      "correct": "A",
+      "correct": "D",
       "explanation": "Multitasking allows several programs to run apparently at the same time by sharing CPU time. Defragmentation rearranges files on a disk, formatting prepares a storage medium, and compression reduces file size."
     },
     {
@@ -3261,12 +3261,12 @@
       "source": "Original practice",
       "stem": "In HTML, which attribute of the <img> element specifies the path of the image file?",
       "options": {
+        "C": "src",
         "A": "href",
-        "B": "src",
-        "C": "alt",
+        "B": "alt",
         "D": "link"
       },
-      "correct": "B",
+      "correct": "C",
       "explanation": "The src attribute specifies the path of the image. The alt attribute gives alternative text, and href is used with the <a> element for links."
     },
     {
@@ -3283,7 +3283,7 @@
         "Each item is placed inside <li> and </li>.",
         "<ol><li>Collect data</li><li>Process data</li><li>Present information</li></ol>"
       ],
-      "finalAnswer": "<ol>\n  <li>Collect data</li>\n  <li>Process data</li>\n  <li>Present information</li>\n</ol>"
+      "finalAnswer": "```\n<ol>\n  <li>Collect data</li>\n  <li>Process data</li>\n  <li>Present information</li>\n</ol>\n```"
     },
     {
       "id": "ict-net-security-mc-1003",
@@ -3383,12 +3383,12 @@
       "source": "Original practice",
       "stem": "Which of the following is an example of decomposition in computational thinking?",
       "options": {
-        "A": "Breaking a large problem into smaller sub-problems",
-        "B": "Ignoring all details of a problem",
+        "B": "Breaking a large problem into smaller sub-problems",
+        "A": "Ignoring all details of a problem",
         "C": "Writing a program without testing it",
         "D": "Copying a solution from another program"
       },
-      "correct": "A",
+      "correct": "B",
       "explanation": "Decomposition means breaking a complex problem into smaller, more manageable sub-problems."
     },
     {
@@ -3416,12 +3416,12 @@
       "source": "Original practice",
       "stem": "In a flowchart, which symbol is usually used to represent a decision?",
       "options": {
+        "B": "Diamond",
         "A": "Oval",
-        "B": "Rectangle",
-        "C": "Diamond",
+        "C": "Rectangle",
         "D": "Parallelogram"
       },
-      "correct": "C",
+      "correct": "B",
       "explanation": "A diamond represents a decision. An oval represents the start or end, a rectangle represents a process, and a parallelogram represents input or output."
     },
     {
@@ -3453,12 +3453,12 @@
       "source": "Original practice",
       "stem": "Which of the following translates the whole source program into machine code before the program is executed?",
       "options": {
-        "A": "Compiler",
-        "B": "Interpreter",
-        "C": "Editor",
-        "D": "Linker only"
+        "D": "Compiler",
+        "A": "Interpreter",
+        "B": "Editor",
+        "C": "Linker only"
       },
-      "correct": "A",
+      "correct": "D",
       "explanation": "A compiler translates the whole source program into object/machine code before execution. An interpreter translates and executes the program line by line."
     },
     {
@@ -3486,12 +3486,12 @@
       "source": "Original practice",
       "stem": "A program should accept ages from 0 to 120 inclusive. Which of the following sets of test data is the most suitable for boundary testing?",
       "options": {
-        "A": "30, 45, 60",
-        "B": "-1, 0, 120, 121",
+        "A": "-1, 0, 120, 121",
+        "B": "30, 45, 60",
         "C": "50, 50, 50",
         "D": "abc, 10, 200"
       },
-      "correct": "B",
+      "correct": "A",
       "explanation": "Boundary testing uses values at and just outside the boundaries. The boundaries are 0 and 120, so -1, 0, 120 and 121 test the values just below, at, and just above the boundaries."
     },
     {
@@ -3553,12 +3553,12 @@
       "source": "Original practice",
       "stem": "Which of the following is a symptom commonly associated with prolonged use of a keyboard and mouse in an unsuitable posture?",
       "options": {
-        "A": "Repetitive strain injury",
-        "B": "Improved blood circulation only",
+        "B": "Repetitive strain injury",
+        "A": "Improved blood circulation only",
         "C": "Increased storage capacity",
         "D": "Faster network speed"
       },
-      "correct": "A",
+      "correct": "B",
       "explanation": "Repeated movements and poor posture can cause repetitive strain injury (RSI) in the hands, wrists, arms or neck."
     },
     {
@@ -3586,12 +3586,12 @@
       "source": "Original practice",
       "stem": "A student downloads a copyrighted song from an unauthorised website and shares copies with classmates. Which of the following statements is correct?",
       "options": {
-        "A": "The student has infringed copyright because the song was copied and distributed without permission.",
-        "B": "The student has not infringed copyright because the song was free on the website.",
+        "B": "The student has infringed copyright because the song was copied and distributed without permission.",
+        "A": "The student has not infringed copyright because the song was free on the website.",
         "C": "Copyright applies only to printed books, not to music.",
         "D": "Sharing copies with classmates is always allowed for personal use."
       },
-      "correct": "A",
+      "correct": "B",
       "explanation": "Copying and distributing a copyrighted work without the permission of the copyright owner infringes copyright, even if the file was obtained for free. Copyright protects music as well as printed works."
     },
     {
@@ -3619,12 +3619,12 @@
       "source": "Original practice",
       "stem": "In a relational database, a primary key is a field that",
       "options": {
-        "A": "can contain duplicate values",
-        "B": "uniquely identifies each record in a table",
+        "A": "uniquely identifies each record in a table",
+        "B": "can contain duplicate values",
         "C": "must store only numeric values",
         "D": "is used only to sort records"
       },
-      "correct": "B",
+      "correct": "A",
       "explanation": "A primary key uniquely identifies each record in a table, so its values must be unique and cannot be null."
     },
     {
@@ -3652,12 +3652,12 @@
       "source": "Original practice",
       "stem": "Which SQL keyword is used to sort the records in the result of a query?",
       "options": {
-        "A": "WHERE",
-        "B": "ORDER BY",
+        "A": "ORDER BY",
+        "B": "WHERE",
         "C": "INSERT",
         "D": "UPDATE"
       },
-      "correct": "B",
+      "correct": "A",
       "explanation": "ORDER BY sorts the result. WHERE filters records, INSERT adds records and UPDATE modifies records."
     },
     {
@@ -3742,12 +3742,12 @@
       "source": "Original practice",
       "stem": "Which of the following is a main purpose of normalising a relational database?",
       "options": {
+        "C": "To reduce data redundancy and avoid update anomalies",
         "A": "To increase data redundancy",
-        "B": "To reduce data redundancy and avoid update anomalies",
-        "C": "To encrypt all data in the database",
+        "B": "To encrypt all data in the database",
         "D": "To convert the database into a spreadsheet"
       },
-      "correct": "B",
+      "correct": "C",
       "explanation": "Normalisation organises data to reduce redundancy and prevent insertion, update and deletion anomalies."
     },
     {
@@ -3863,12 +3863,12 @@
       "source": "Original practice",
       "stem": "A web form checks that a username is not empty before the form is submitted, and the check is performed by the browser without contacting the server. Where is this validation carried out?",
       "options": {
-        "A": "On the client side",
-        "B": "On the database server only",
-        "C": "By the DNS server",
+        "C": "On the client side",
+        "A": "On the database server only",
+        "B": "By the DNS server",
         "D": "By the printer driver"
       },
-      "correct": "A",
+      "correct": "C",
       "explanation": "Validation performed by the browser before data are sent to the server is client-side validation."
     },
     {
@@ -3918,7 +3918,7 @@
         "Compare each remaining element with min and update min if a smaller value is found.",
         "Output min."
       ],
-      "finalAnswer": "min ← A[1]\nfor i from 2 to 5\n    if A[i] < min then\n        min ← A[i]\noutput min"
+      "finalAnswer": "```\nmin ← A[1]\nfor i from 2 to 5\n    if A[i] < min then\n        min ← A[i]\noutput min\n```"
     },
     {
       "id": "ict-el-algo-apps-mc-1003",
@@ -3930,12 +3930,12 @@
       "source": "Original practice",
       "stem": "A linear search is used to find a target value in a list of n items. In the worst case, how many comparisons are needed?",
       "options": {
+        "D": "n",
         "A": "1",
         "B": "log₂ n",
-        "C": "n",
-        "D": "n²"
+        "C": "n²"
       },
-      "correct": "C",
+      "correct": "D",
       "explanation": "In the worst case, linear search examines every item, so n comparisons are needed."
     },
     {

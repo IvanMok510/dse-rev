@@ -821,13 +821,14 @@
       "difficulty": "medium",
       "stem": "語譯以下文句。",
       "sourceText": "三杯兩盞淡酒，怎敵他、晚來風急！",
-      "standardTranslation": "三杯兩盞淡酒，怎麼抵擋得住那傍晚吹來的急風呢！",
+      "standardTranslation": "三杯兩盞味道淡薄的酒，怎麼抵擋得住那傍晚吹來的急風呢！",
       "scoringPoints": [
         {
           "point": "淡酒：味道淡薄的酒",
           "keywords": [
-            "淡酒",
-            "淡"
+            "味道淡薄的酒",
+            "淡薄的酒",
+            "味道很淡的酒"
           ]
         },
         {
@@ -1072,12 +1073,12 @@
       "source": "Original practice",
       "stem": "When $x^{3}+2x^{2}-5x+1$ is divided by $x-1$, the remainder is",
       "options": {
-        "A": "$1$",
-        "B": "$-1$",
+        "A": "$-1$",
+        "B": "$1$",
         "C": "$3$",
         "D": "$-3$"
       },
-      "correct": "B",
+      "correct": "A",
       "solutionSteps": [
         "By the remainder theorem, the remainder is $f(1)$.",
         "$f(1)=1+2-5+1=-1$."
@@ -1163,12 +1164,12 @@
       "source": "Original practice",
       "stem": "If the equation $x^{2}+kx+9=0$ has equal roots and $k>0$, find $k$.",
       "options": {
+        "C": "$6$",
         "A": "$-6$",
         "B": "$9$",
-        "C": "$3$",
-        "D": "$6$"
+        "D": "$3$"
       },
-      "correct": "D",
+      "correct": "C",
       "solutionSteps": [
         "Equal roots means the discriminant is zero: $k^{2}-36=0$.",
         "$k=\\pm 6$. Since $k>0$, $k=6$."
@@ -1445,12 +1446,12 @@
       "source": "Original practice",
       "stem": "The $3$rd term of an arithmetic sequence is $11$ and the $7$th term is $27$. Find the common difference.",
       "options": {
-        "A": "$8$",
-        "B": "$16$",
-        "C": "$2$",
-        "D": "$4$"
+        "A": "$4$",
+        "B": "$8$",
+        "C": "$16$",
+        "D": "$2$"
       },
-      "correct": "D",
+      "correct": "A",
       "solutionSteps": [
         "From the $3$rd term to the $7$th term there are $4$ common differences.",
         "$d=\\dfrac{27-11}{4}=4$."
@@ -1630,12 +1631,12 @@
       "source": "Original practice",
       "stem": "Find the range of values of $k$ such that the graph of $y=x^{2}-4x+k$ lies entirely above the $x$-axis.",
       "options": {
-        "A": "$k\\ge 4$",
-        "B": "$k<4$",
-        "C": "$k>16$",
-        "D": "$k>4$"
+        "A": "$k>4$",
+        "B": "$k\\ge 4$",
+        "C": "$k<4$",
+        "D": "$k>16$"
       },
-      "correct": "D",
+      "correct": "A",
       "solutionSteps": [
         "The parabola opens upwards, so it lies above the $x$-axis when it has no $x$-intercepts.",
         "Discriminant $<0$: $16-4k<0\\Rightarrow k>4$."
@@ -1725,12 +1726,12 @@
       "source": "Original practice",
       "stem": "If $\\log x+\\log 4=\\log 20$, find $x$.",
       "options": {
+        "D": "$5$",
         "A": "$16$",
         "B": "$24$",
-        "C": "$5$",
-        "D": "$80$"
+        "C": "$80$"
       },
-      "correct": "C",
+      "correct": "D",
       "solutionSteps": [
         "$\\log(4x)=\\log 20$.",
         "$4x=20$, so $x=5$."
@@ -1816,12 +1817,12 @@
       "source": "Original practice",
       "stem": "A sector of a circle of radius $6$ cm has an angle of $120^{\\circ}$ at the centre. Find the area of the sector.",
       "options": {
-        "A": "$4\\pi$ cm$^{2}$",
-        "B": "$36\\pi$ cm$^{2}$",
-        "C": "$12\\pi$ cm$^{2}$",
+        "A": "$12\\pi$ cm$^{2}$",
+        "B": "$4\\pi$ cm$^{2}$",
+        "C": "$36\\pi$ cm$^{2}$",
         "D": "$24\\pi$ cm$^{2}$"
       },
-      "correct": "C",
+      "correct": "A",
       "solutionSteps": [
         "Area $=\\dfrac{120}{360}\\times\\pi\\times 6^{2}=\\dfrac{1}{3}\\times 36\\pi=12\\pi$ cm$^{2}$."
       ],
@@ -1898,12 +1899,12 @@
       "source": "Original practice",
       "stem": "A regular polygon has $15$ sides. Find the size of each interior angle.",
       "options": {
-        "A": "$156^{\\circ}$",
-        "B": "$150^{\\circ}$",
-        "C": "$160^{\\circ}$",
+        "C": "$156^{\\circ}$",
+        "A": "$150^{\\circ}$",
+        "B": "$160^{\\circ}$",
         "D": "$168^{\\circ}$"
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "Each exterior angle $=\\dfrac{360^{\\circ}}{15}=24^{\\circ}$.",
         "Each interior angle $=180^{\\circ}-24^{\\circ}=156^{\\circ}$."
@@ -1937,12 +1938,12 @@
       "source": "Original practice",
       "stem": "Two similar solids have volumes $54$ cm$^{3}$ and $128$ cm$^{3}$. If the surface area of the smaller solid is $27$ cm$^{2}$, find the surface area of the larger solid.",
       "options": {
+        "D": "$48$ cm$^{2}$",
         "A": "$40.5$ cm$^{2}$",
-        "B": "$48$ cm$^{2}$",
-        "C": "$64$ cm$^{2}$",
-        "D": "$36$ cm$^{2}$"
+        "B": "$64$ cm$^{2}$",
+        "C": "$36$ cm$^{2}$"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "Ratio of volumes $=54:128=27:64$, so ratio of lengths $=3:4$.",
         "Ratio of areas $=9:16$.",
@@ -1977,12 +1978,12 @@
       "source": "Original practice",
       "stem": "In a circle with centre $O$, $A$, $B$ and $C$ are points on the circumference. $\\angle AOB=140^{\\circ}$, where $\\angle AOB$ and $\\angle ACB$ stand on the same arc $AB$. Find $\\angle ACB$.",
       "options": {
-        "A": "$140^{\\circ}$",
-        "B": "$40^{\\circ}$",
-        "C": "$110^{\\circ}$",
-        "D": "$70^{\\circ}$"
+        "A": "$70^{\\circ}$",
+        "B": "$140^{\\circ}$",
+        "C": "$40^{\\circ}$",
+        "D": "$110^{\\circ}$"
       },
-      "correct": "D",
+      "correct": "A",
       "solutionSteps": [
         "The angle at the centre is twice the angle at the circumference standing on the same arc.",
         "$\\angle ACB=\\dfrac{140^{\\circ}}{2}=70^{\\circ}$."
@@ -2016,12 +2017,12 @@
       "source": "Original practice",
       "stem": "Simplify $\\sin\\theta\\cos\\theta\\left(\\tan\\theta+\\dfrac{1}{\\tan\\theta}\\right)$, where $\\sin\\theta\\ne 0$ and $\\cos\\theta\\ne 0$.",
       "options": {
+        "B": "$1$",
         "A": "$\\sin^{2}\\theta$",
-        "B": "$\\tan\\theta$",
-        "C": "$2\\sin\\theta\\cos\\theta$",
-        "D": "$1$"
+        "C": "$\\tan\\theta$",
+        "D": "$2\\sin\\theta\\cos\\theta$"
       },
-      "correct": "D",
+      "correct": "B",
       "solutionSteps": [
         "$\\tan\\theta+\\dfrac{1}{\\tan\\theta}=\\dfrac{\\sin\\theta}{\\cos\\theta}+\\dfrac{\\cos\\theta}{\\sin\\theta}=\\dfrac{\\sin^{2}\\theta+\\cos^{2}\\theta}{\\sin\\theta\\cos\\theta}=\\dfrac{1}{\\sin\\theta\\cos\\theta}$.",
         "Multiplying by $\\sin\\theta\\cos\\theta$ gives $1$."
@@ -2150,12 +2151,12 @@
       "source": "Original practice",
       "stem": "A ladder of length $5$ m leans against a vertical wall. The foot of the ladder is $1.8$ m from the wall. Find the angle between the ladder and the ground, correct to the nearest $0.1^{\\circ}$.",
       "options": {
-        "A": "$68.9^{\\circ}$",
-        "B": "$21.1^{\\circ}$",
-        "C": "$20.5^{\\circ}$",
-        "D": "$69.5^{\\circ}$"
+        "D": "$68.9^{\\circ}$",
+        "A": "$21.1^{\\circ}$",
+        "B": "$20.5^{\\circ}$",
+        "C": "$69.5^{\\circ}$"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "$\\cos\\theta=\\dfrac{1.8}{5}=0.36$.",
         "$\\theta=\\cos^{-1}0.36\\approx 68.9^{\\circ}$."
@@ -2189,12 +2190,12 @@
       "source": "Original practice",
       "stem": "The slope of the line passing through $(2,-1)$ and $(5,8)$ is",
       "options": {
-        "A": "$-3$",
-        "B": "$3$",
+        "A": "$3$",
+        "B": "$-3$",
         "C": "$\\dfrac{1}{3}$",
         "D": "$9$"
       },
-      "correct": "B",
+      "correct": "A",
       "solutionSteps": [
         "Slope $=\\dfrac{8-(-1)}{5-2}=\\dfrac{9}{3}=3$."
       ],
@@ -2227,12 +2228,12 @@
       "source": "Original practice",
       "stem": "Find the equation of the straight line passing through $(2,1)$ and perpendicular to the line $x+2y-5=0$.",
       "options": {
-        "A": "$x+2y-4=0$",
-        "B": "$2x-y+3=0$",
-        "C": "$2x-y-3=0$",
+        "A": "$2x-y-3=0$",
+        "B": "$x+2y-4=0$",
+        "C": "$2x-y+3=0$",
         "D": "$x-2y+4=0$"
       },
-      "correct": "C",
+      "correct": "A",
       "solutionSteps": [
         "$x+2y-5=0\\Rightarrow y=-\\dfrac{1}{2}x+\\dfrac{5}{2}$, slope $-\\dfrac{1}{2}$.",
         "Perpendicular slope $=2$.",
@@ -2267,12 +2268,12 @@
       "source": "Original practice",
       "stem": "Find the radius of the circle $x^{2}+y^{2}+4x-10y-7=0$.",
       "options": {
+        "D": "$6$",
         "A": "$8$",
-        "B": "$6$",
-        "C": "$32$",
-        "D": "$\\sqrt{7}$"
+        "B": "$32$",
+        "C": "$\\sqrt{7}$"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "$(x+2)^{2}+(y-5)^{2}=7+4+25=36$.",
         "Radius $=\\sqrt{36}=6$."
@@ -2387,12 +2388,12 @@
       "source": "Original practice",
       "stem": "In a pie chart, a sector has an angle of $72^{\\circ}$. What percentage of the data does this sector represent?",
       "options": {
+        "C": "$20\\%$",
         "A": "$25\\%$",
         "B": "$72\\%$",
-        "C": "$18\\%$",
-        "D": "$20\\%$"
+        "D": "$18\\%$"
       },
-      "correct": "D",
+      "correct": "C",
       "solutionSteps": [
         "Percentage $=\\dfrac{72}{360}\\times 100\\%=20\\%$."
       ],
@@ -2551,12 +2552,12 @@
       "source": "Original practice",
       "stem": "A library catalogue is searched many times a day for books by title, but new books are added only once a week. Which file organisation is most suitable for the catalogue?",
       "options": {
-        "A": "Indexed sequential or indexed organisation",
-        "B": "A file with no keys",
-        "C": "A file stored in random order without an index",
-        "D": "Serial organisation only"
+        "D": "Indexed sequential or indexed organisation",
+        "A": "A file with no keys",
+        "B": "A file stored in random order without an index",
+        "C": "Serial organisation only"
       },
-      "correct": "A",
+      "correct": "D",
       "explanation": "Indexed organisation allows fast direct access to records by key, which suits frequent searches, while records can still be processed in order."
     },
     {
@@ -2807,12 +2808,12 @@
       "source": "Original practice",
       "stem": "Which component of the CPU decodes instructions and directs the other components to carry them out?",
       "options": {
+        "D": "Control unit",
         "A": "Hard disk",
-        "B": "Control unit",
-        "C": "Cache memory",
-        "D": "Arithmetic and logic unit"
+        "B": "Cache memory",
+        "C": "Arithmetic and logic unit"
       },
-      "correct": "B",
+      "correct": "D",
       "explanation": "The control unit fetches and decodes instructions and coordinates the operations of other components."
     },
     {
@@ -3064,12 +3065,12 @@
       "source": "Original practice",
       "stem": "Which protocol is commonly used by an email client to retrieve emails from a mail server while keeping a copy on the server?",
       "options": {
-        "A": "IMAP",
-        "B": "DHCP",
-        "C": "FTP",
-        "D": "SMTP"
+        "D": "IMAP",
+        "A": "DHCP",
+        "B": "FTP",
+        "C": "SMTP"
       },
-      "correct": "A",
+      "correct": "D",
       "explanation": "IMAP retrieves email and keeps messages on the server so they can be accessed from different devices. SMTP is used to send email."
     },
     {
@@ -3149,12 +3150,12 @@
       "source": "Original practice",
       "stem": "Which HTML element is used to create a numbered (ordered) list?",
       "options": {
+        "D": "<ol>",
         "A": "<li>",
         "B": "<ul>",
-        "C": "<ol>",
-        "D": "<table>"
+        "C": "<table>"
       },
-      "correct": "C",
+      "correct": "D",
       "explanation": "<ol> creates an ordered list, while <ul> creates an unordered list."
     },
     {
@@ -3269,12 +3270,12 @@
       "source": "Original practice",
       "stem": "When defining a problem for a computer solution, which of the following describes the required results of the program?",
       "options": {
-        "A": "Processing",
-        "B": "Output",
+        "A": "Output",
+        "B": "Processing",
         "C": "Input",
         "D": "Pseudocode"
       },
-      "correct": "B",
+      "correct": "A",
       "explanation": "The output describes the results the program must produce; the input describes the data supplied to it."
     },
     {
@@ -3301,7 +3302,7 @@
       "type": "long",
       "difficulty": "medium",
       "source": "Original practice",
-      "stem": "A car park charges $12 for the first hour and $8 for each additional hour or part of an hour. A program is to be written to calculate the parking fee from the entry time and exit time.",
+      "stem": "A car park charges \\$12 for the first hour and \\$8 for each additional hour or part of an hour. A program is to be written to calculate the parking fee from the entry time and exit time.",
       "parts": [
         {
           "label": "a",
@@ -3373,7 +3374,7 @@
       "type": "short",
       "difficulty": "medium",
       "source": "Original practice",
-      "stem": "Consider the following pseudocode.\n\nsum ← 0\ni ← 1\nwhile i <= 4\n    sum ← sum + i * i\n    i ← i + 1\noutput sum\n\n(a) Trace the values of sum after each iteration.\n(b) What is the output?",
+      "stem": "Consider the following pseudocode.\n\n```\nsum ← 0\ni ← 1\nwhile i <= 4\n    sum ← sum + i * i\n    i ← i + 1\noutput sum\n```\n\n(a) Trace the values of sum after each iteration.\n(b) What is the output?",
       "solutionSteps": [
         "(a) After iteration 1: 1; after iteration 2: 1 + 4 = 5; after iteration 3: 5 + 9 = 14; after iteration 4: 14 + 16 = 30.",
         "(b) 30"
@@ -3388,7 +3389,7 @@
       "type": "long",
       "difficulty": "medium",
       "source": "Original practice",
-      "stem": "The following pseudocode finds a value in a list.\n\nA ← [3, 8, 12, 17, 21, 30]\nlow ← 1\nhigh ← 6\nfound ← FALSE\ninput target\nwhile low <= high AND NOT found\n    mid ← (low + high) DIV 2\n    if A[mid] = target then\n        found ← TRUE\n    else if A[mid] < target then\n        low ← mid + 1\n    else\n        high ← mid − 1\noutput found",
+      "stem": "The following pseudocode finds a value in a list.\n\n```\nA ← [3, 8, 12, 17, 21, 30]\nlow ← 1\nhigh ← 6\nfound ← FALSE\ninput target\nwhile low <= high AND NOT found\n    mid ← (low + high) DIV 2\n    if A[mid] = target then\n        found ← TRUE\n    else if A[mid] < target then\n        low ← mid + 1\n    else\n        high ← mid − 1\noutput found\n```",
       "parts": [
         {
           "label": "a",
@@ -3442,12 +3443,12 @@
       "source": "Original practice",
       "stem": "Which type of error is found when a program is translated because the program breaks the grammar rules of the programming language?",
       "options": {
+        "C": "Syntax error",
         "A": "Runtime error caused by dividing by zero",
-        "B": "Syntax error",
-        "C": "Logic error",
+        "B": "Logic error",
         "D": "Hardware error"
       },
-      "correct": "B",
+      "correct": "C",
       "explanation": "Syntax errors occur when code does not follow the rules of the language and are reported by the translator."
     },
     {
@@ -3527,12 +3528,12 @@
       "source": "Original practice",
       "stem": "Which of the following is an example of boundary (extreme) test data for a program that accepts an age from 0 to 120 inclusive?",
       "options": {
-        "A": "50",
-        "B": "120",
+        "A": "120",
+        "B": "50",
         "C": "−30",
         "D": "200"
       },
-      "correct": "B",
+      "correct": "A",
       "explanation": "Boundary test data lies at the edge of the valid range, such as 0 or 120. 50 is normal data; −30 and 200 are invalid data."
     },
     {
@@ -3558,7 +3559,7 @@
       "type": "long",
       "difficulty": "medium",
       "source": "Original practice",
-      "stem": "A program calculates the delivery charge for an order. If the order amount is $300 or more, delivery is free; otherwise the charge is $25. The programmer writes:\n\nif amount > 300 then\n    charge ← 0\nelse\n    charge ← 25",
+      "stem": "A program calculates the delivery charge for an order. If the order amount is \\$300 or more, delivery is free; otherwise the charge is \\$25. The programmer writes:\n\n```\nif amount > 300 then\n    charge ← 0\nelse\n    charge ← 25\n```",
       "parts": [
         {
           "label": "a",
@@ -3590,7 +3591,7 @@
         },
         {
           "label": "c",
-          "stem": "Give one normal test case for an order below $300 and its expected output.",
+          "stem": "Give one normal test case for an order below \\$300 and its expected output.",
           "marks": 1,
           "solutionSteps": [
             "For example, amount = 150, expected charge 25."
@@ -3612,12 +3613,12 @@
       "source": "Original practice",
       "stem": "Which technology allows everyday objects such as home appliances to be connected to the Internet and exchange data?",
       "options": {
+        "B": "Internet of Things",
         "A": "Optical character recognition",
-        "B": "Dot matrix printing",
-        "C": "Internet of Things",
+        "C": "Dot matrix printing",
         "D": "Floppy disk storage"
       },
-      "correct": "C",
+      "correct": "B",
       "explanation": "The Internet of Things (IoT) connects physical objects to the Internet so that they can collect and exchange data."
     },
     {
@@ -3697,12 +3698,12 @@
       "source": "Original practice",
       "stem": "An office worker types for long hours and develops pain in the wrists and fingers. Which practice best helps prevent this problem?",
       "options": {
+        "C": "Keeping the wrists straight and taking regular breaks from typing",
         "A": "Typing faster to finish work sooner",
         "B": "Using a keyboard placed higher than shoulder level",
-        "C": "Resting the wrists on a hard desk edge while typing",
-        "D": "Keeping the wrists straight and taking regular breaks from typing"
+        "D": "Resting the wrists on a hard desk edge while typing"
       },
-      "correct": "D",
+      "correct": "C",
       "explanation": "Keeping the wrists straight and taking regular breaks reduces the repeated strain on the wrists and fingers that can lead to repetitive strain injury."
     },
     {
@@ -3834,12 +3835,12 @@
       "source": "Original practice",
       "stem": "A programmer releases software that anyone may use, study, modify and redistribute, and whose source code is publicly available. What is this software called?",
       "options": {
-        "A": "Open-source software",
-        "B": "Proprietary software that cannot be modified",
-        "C": "Shareware",
-        "D": "Pirated software"
+        "D": "Open-source software",
+        "A": "Proprietary software that cannot be modified",
+        "B": "Shareware",
+        "C": "Pirated software"
       },
-      "correct": "A",
+      "correct": "D",
       "explanation": "Open-source software makes its source code available and allows modification and redistribution under its licence."
     },
     {
@@ -4303,12 +4304,12 @@
       "source": "Original practice",
       "stem": "In programming, which data type is most suitable for storing the value TRUE or FALSE?",
       "options": {
+        "C": "Boolean",
         "A": "Real",
         "B": "String",
-        "C": "Integer",
-        "D": "Boolean"
+        "D": "Integer"
       },
-      "correct": "D",
+      "correct": "C",
       "explanation": "A Boolean variable stores one of two values, TRUE or FALSE."
     },
     {
@@ -4319,7 +4320,7 @@
       "type": "short",
       "difficulty": "medium",
       "source": "Original practice",
-      "stem": "An array B stores the values 7, 3, 9, 4, 6 in B[1] to B[5]. Consider the pseudocode:\n\ntotal ← 0\nfor i from 1 to 5\n    if B[i] MOD 2 = 0 then\n        total ← total + B[i]\noutput total\n\nWhat is the output? Explain briefly.",
+      "stem": "An array B stores the values 7, 3, 9, 4, 6 in B[1] to B[5]. Consider the pseudocode:\n\n```\ntotal ← 0\nfor i from 1 to 5\n    if B[i] MOD 2 = 0 then\n        total ← total + B[i]\noutput total\n```\n\nWhat is the output? Explain briefly.",
       "solutionSteps": [
         "The condition B[i] MOD 2 = 0 is true for even numbers.",
         "The even values are 4 and 6.",
@@ -4335,7 +4336,7 @@
       "type": "long",
       "difficulty": "medium",
       "source": "Original practice",
-      "stem": "A program uses the following sub-program:\n\nFUNCTION calc(n)\n    result ← 1\n    for i from 1 to n\n        result ← result * i\n    return result",
+      "stem": "A program uses the following sub-program:\n\n```\nFUNCTION calc(n)\n    result ← 1\n    for i from 1 to n\n        result ← result * i\n    return result\n```",
       "parts": [
         {
           "label": "a",
@@ -4389,12 +4390,12 @@
       "source": "Original practice",
       "stem": "A list of 8 numbers is sorted using bubble sort in ascending order. In the first pass, adjacent elements are compared and swapped if they are in the wrong order. After the first pass, which element is guaranteed to be in its final position?",
       "options": {
+        "B": "The largest element, at the end of the list",
         "A": "The largest element, at the start of the list",
-        "B": "The middle element",
-        "C": "The largest element, at the end of the list",
+        "C": "The middle element",
         "D": "The smallest element, at the end of the list"
       },
-      "correct": "C",
+      "correct": "B",
       "explanation": "In ascending bubble sort, each pass moves the largest unsorted element to the end, so after the first pass the largest element is in its final position."
     },
     {

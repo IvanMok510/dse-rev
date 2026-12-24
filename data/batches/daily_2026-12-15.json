@@ -855,8 +855,9 @@
         {
           "point": "玉壘浮雲：玉壘山上的浮雲",
           "keywords": [
-            "玉壘",
-            "浮雲"
+            "玉壘山上",
+            "山上的浮雲",
+            "玉壘山"
           ]
         },
         {
@@ -1188,12 +1189,12 @@
       "difficulty": "medium",
       "stem": "Let $\\alpha$ and $\\beta$ be the roots of the equation $x^{2}-3x-5=0$. The value of $\\dfrac{1}{\\alpha}+\\dfrac{1}{\\beta}$ is",
       "options": {
-        "A": "$-\\dfrac{3}{5}$",
-        "B": "$-\\dfrac{5}{3}$",
+        "B": "$-\\dfrac{3}{5}$",
+        "A": "$-\\dfrac{5}{3}$",
         "C": "$\\dfrac{3}{5}$",
         "D": "$\\dfrac{5}{3}$"
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "$\\alpha+\\beta=3$ and $\\alpha\\beta=-5$.",
         "$\\dfrac{1}{\\alpha}+\\dfrac{1}{\\beta}=\\dfrac{\\alpha+\\beta}{\\alpha\\beta}=\\dfrac{3}{-5}=-\\dfrac{3}{5}$."
@@ -1687,12 +1688,12 @@
       "difficulty": "medium",
       "stem": "If $\\theta$ is an acute angle and $\\sin\\theta=\\dfrac{5}{13}$, then $\\tan\\theta=$",
       "options": {
-        "A": "$\\dfrac{5}{12}$",
-        "B": "$\\dfrac{12}{13}$",
-        "C": "$\\dfrac{12}{5}$",
-        "D": "$\\dfrac{13}{12}$"
+        "D": "$\\dfrac{5}{12}$",
+        "A": "$\\dfrac{12}{13}$",
+        "B": "$\\dfrac{12}{5}$",
+        "C": "$\\dfrac{13}{12}$"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "$\\cos\\theta=\\sqrt{1-\\sin^{2}\\theta}=\\sqrt{1-\\dfrac{25}{169}}=\\sqrt{\\dfrac{144}{169}}=\\dfrac{12}{13}$.",
         "$\\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta}=\\dfrac{5/13}{12/13}=\\dfrac{5}{12}$."
@@ -1726,12 +1727,12 @@
       "difficulty": "medium",
       "stem": "In $\\triangle ABC$, $AB=7\\ \\mathrm{cm}$, $AC=8\\ \\mathrm{cm}$ and $\\angle BAC=60^{\\circ}$. The length of $BC$ is",
       "options": {
-        "A": "$\\sqrt{57}\\ \\mathrm{cm}$",
-        "B": "$\\sqrt{113}\\ \\mathrm{cm}$",
-        "C": "$\\sqrt{169}\\ \\mathrm{cm}$",
-        "D": "$\\sqrt{15}\\ \\mathrm{cm}$"
+        "D": "$\\sqrt{57}\\ \\mathrm{cm}$",
+        "A": "$\\sqrt{113}\\ \\mathrm{cm}$",
+        "B": "$\\sqrt{169}\\ \\mathrm{cm}$",
+        "C": "$\\sqrt{15}\\ \\mathrm{cm}$"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "By the cosine formula, $BC^{2}=AB^{2}+AC^{2}-2(AB)(AC)\\cos\\angle BAC$.",
         "$BC^{2}=49+64-2(7)(8)\\cos 60^{\\circ}=113-112\\times\\dfrac{1}{2}=113-56=57$.",
@@ -1882,12 +1883,12 @@
       "difficulty": "medium",
       "stem": "The centre of the circle $x^{2}+y^{2}-6x+4y-12=0$ is",
       "options": {
+        "D": "$(3,-2)$",
         "A": "$(-3,2)$",
-        "B": "$(3,-2)$",
-        "C": "$(6,-4)$",
-        "D": "$(-6,4)$"
+        "B": "$(6,-4)$",
+        "C": "$(-6,4)$"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "Rewrite as $(x-3)^{2}+(y+2)^{2}-9-4-12=0$.",
         "$(x-3)^{2}+(y+2)^{2}=25$.",
@@ -2381,16 +2382,16 @@
       "source": "Original practice",
       "stem": "A spreadsheet stores the marks of $30$ students in cells B2:B31. Which formula counts the number of students whose marks are greater than $80$?",
       "options": {
+        "C": "$\\texttt{=COUNTIF(B2:B31,\">80\")}$",
         "A": "$\\texttt{=COUNT(B2:B31)}$",
-        "B": "$\\texttt{=COUNTIF(B2:B31,\">80\")}$",
-        "C": "$\\texttt{=SUMIF(B2:B31,\">80\")}$",
+        "B": "$\\texttt{=SUMIF(B2:B31,\">80\")}$",
         "D": "$\\texttt{=AVERAGE(B2:B31)}$"
       },
-      "correct": "B",
+      "correct": "C",
       "solutionSteps": [
         "COUNTIF counts the cells in a range that satisfy a given condition.",
         "COUNT counts numeric cells, SUMIF adds values that satisfy a condition, and AVERAGE finds the mean.",
-        "So the answer is B."
+        "So the answer is C."
       ],
       "explanation": "$\\texttt{=COUNTIF(B2:B31,\">80\")}$ counts how many cells in B2:B31 contain a value greater than $80$."
     },
@@ -2420,16 +2421,16 @@
       "difficulty": "easy",
       "stem": "Which of the following registers in the CPU holds the address of the next instruction to be fetched?",
       "options": {
-        "A": "Accumulator",
-        "B": "Program counter",
+        "A": "Program counter",
+        "B": "Accumulator",
         "C": "Memory data register",
         "D": "Instruction register"
       },
-      "correct": "B",
+      "correct": "A",
       "solutionSteps": [
         "The program counter stores the address of the next instruction to be fetched.",
         "The instruction register holds the current instruction, and the accumulator holds intermediate results of the ALU.",
-        "So the answer is B."
+        "So the answer is A."
       ],
       "explanation": "The program counter (PC) holds the memory address of the next instruction to be fetched. The instruction register holds the instruction currently being decoded.",
       "source": "Original practice"
@@ -2514,16 +2515,16 @@
       "difficulty": "easy",
       "stem": "A user notices that files on a hard disk take longer to open because parts of the same file are stored in different places on the disk. Which utility program is designed to reorganise the files so that the parts of each file are stored together?",
       "options": {
-        "A": "A file compression program",
-        "B": "A disk defragmenter",
+        "A": "A disk defragmenter",
+        "B": "A file compression program",
         "C": "An antivirus program",
         "D": "A screen saver"
       },
-      "correct": "B",
+      "correct": "A",
       "solutionSteps": [
         "When parts of files are scattered on a disk, the disk is fragmented.",
         "A disk defragmenter rearranges the parts of files so that each file is stored in contiguous areas, which can speed up access.",
-        "So the answer is B."
+        "So the answer is A."
       ],
       "explanation": "A disk defragmenter reorganises fragmented files so that the parts of each file are stored together, which can improve access speed.",
       "source": "Original practice"
@@ -2608,16 +2609,16 @@
       "difficulty": "easy",
       "stem": "In a school computer room, $30$ computers are connected to a switch to form a local area network. Compared with a hub, which of the following is an advantage of using a switch?",
       "options": {
-        "A": "A switch sends data only to the device it is addressed to, which reduces unnecessary traffic",
-        "B": "A switch broadcasts every frame to all connected devices",
-        "C": "A switch converts digital signals into sound",
+        "C": "A switch sends data only to the device it is addressed to, which reduces unnecessary traffic",
+        "A": "A switch broadcasts every frame to all connected devices",
+        "B": "A switch converts digital signals into sound",
         "D": "A switch replaces the need for network interface cards"
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "A switch learns the addresses of connected devices and forwards data only to the intended destination.",
         "A hub broadcasts incoming data to all connected devices.",
-        "So the answer is A."
+        "So the answer is C."
       ],
       "explanation": "A switch forwards data only to the destination device, reducing unnecessary traffic and collisions, whereas a hub broadcasts data to all ports.",
       "source": "Original practice"
@@ -2649,16 +2650,16 @@
       "source": "Original practice",
       "stem": "A user watches a live sports match over the Internet. The video starts playing within a few seconds, without the whole file being saved on the user's device first. Which technology is being used?",
       "options": {
-        "A": "Streaming",
-        "B": "File compression",
+        "B": "Streaming",
+        "A": "File compression",
         "C": "Optical character recognition",
         "D": "Disk defragmentation"
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "Streaming delivers media continuously so that it can be played while it is being received.",
         "The other options are not methods of delivering live media.",
-        "So the answer is A."
+        "So the answer is B."
       ],
       "explanation": "Streaming allows audio or video to be played as it is received, without downloading the whole file first."
     },
@@ -2837,16 +2838,16 @@
       "source": "Original practice",
       "stem": "An office computer is infected by malware that encrypts the files on the hard disk. The attacker then demands payment before providing a key to decrypt the files. Which type of malware is this?",
       "options": {
-        "A": "Ransomware",
-        "B": "Adware",
-        "C": "A firewall",
-        "D": "A backup utility"
+        "D": "Ransomware",
+        "A": "Adware",
+        "B": "A firewall",
+        "C": "A backup utility"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "Ransomware encrypts or locks a victim's files or system and demands payment for restoring access.",
         "Adware displays unwanted advertisements.",
-        "So the answer is A."
+        "So the answer is D."
       ],
       "explanation": "Malware that encrypts files and demands payment for the decryption key is ransomware."
     },
@@ -3024,7 +3025,7 @@
       "topicLabel": "Algorithm Design",
       "type": "mc",
       "difficulty": "medium",
-      "stem": "Consider the following pseudocode.\n\nx ← 3\ny ← 0\nwhile x < 10\n    y ← y + x\n    x ← x + 2\nendwhile\noutput y\n\nThe value of y output is",
+      "stem": "Consider the following pseudocode.\n\n```\nx ← 3\ny ← 0\nwhile x < 10\n    y ← y + x\n    x ← x + 2\nendwhile\noutput y\n```\n\nThe value of y output is",
       "options": {
         "A": "$15$",
         "B": "$18$",
@@ -3056,7 +3057,7 @@
         "Output max.",
         "Trace: max = 55; 78 > 55, max = 78; 62 < 78; 91 > 78, max = 91; 47 < 91; 84 < 91. Output 91."
       ],
-      "finalAnswer": "max ← MARK[1]\nfor i from 2 to 6\n    if MARK[i] > max then\n        max ← MARK[i]\n    endif\nendfor\noutput max\n\nThe output is $91$.",
+      "finalAnswer": "```\nmax ← MARK[1]\nfor i from 2 to 6\n    if MARK[i] > max then\n        max ← MARK[i]\n    endif\nendfor\noutput max\n```\n\nThe output is $91$.",
       "explanation": "The algorithm starts with the first mark as the current maximum and replaces it whenever a larger mark is found. The highest mark is $91$.",
       "source": "Original practice"
     },
@@ -3078,7 +3079,7 @@
             "Loop through the array and increase the counter when TEMP[i] > 33.",
             "Output the counter."
           ],
-          "answer": "count ← 0\nfor i from 1 to n\n    if TEMP[i] > 33 then\n        count ← count + 1\n    endif\nendfor\noutput count",
+          "answer": "```\ncount ← 0\nfor i from 1 to n\n    if TEMP[i] > 33 then\n        count ← count + 1\n    endif\nendfor\noutput count\n```",
           "markingPoints": [
             "Initialises the counter to 0 and uses a loop over all n elements (1 mark)",
             "Uses the condition TEMP[i] > 33 to increase the counter (1 mark)",
@@ -3106,7 +3107,7 @@
             "Keep a total of the temperatures above 33 as well as the count.",
             "After the loop, divide the total by the count, checking that the count is not zero."
           ],
-          "answer": "Add a variable total, initialised to 0, and add TEMP[i] to total whenever TEMP[i] > 33. After the loop, if count > 0, output total / count; otherwise output a message that there were no such days.\n\ncount ← 0\ntotal ← 0\nfor i from 1 to n\n    if TEMP[i] > 33 then\n        count ← count + 1\n        total ← total + TEMP[i]\n    endif\nendfor\nif count > 0 then\n    output total / count\nelse\n    output \"No such days\"\nendif",
+          "answer": "Add a variable total, initialised to 0, and add TEMP[i] to total whenever TEMP[i] > 33. After the loop, if count > 0, output total / count; otherwise output a message that there were no such days.\n\n```\ncount ← 0\ntotal ← 0\nfor i from 1 to n\n    if TEMP[i] > 33 then\n        count ← count + 1\n        total ← total + TEMP[i]\n    endif\nendfor\nif count > 0 then\n    output total / count\nelse\n    output \"No such days\"\nendif\n```",
           "markingPoints": [
             "Accumulates the total of temperatures above 33 (1 mark)",
             "Divides the total by the count, with a check to avoid division by zero (1 mark)"
@@ -3124,16 +3125,16 @@
       "difficulty": "easy",
       "stem": "Which of the following is a high-level programming language?",
       "options": {
-        "A": "Machine code",
-        "B": "Assembly language",
-        "C": "Python",
+        "A": "Python",
+        "B": "Machine code",
+        "C": "Assembly language",
         "D": "Object code"
       },
-      "correct": "C",
+      "correct": "A",
       "solutionSteps": [
         "Machine code and object code are low-level machine instructions.",
         "Assembly language is a low-level language.",
-        "Python is a high-level language, so the answer is C."
+        "Python is a high-level language, so the answer is A."
       ],
       "explanation": "Python is a high-level programming language with statements closer to human language. Machine code, object code and assembly language are low-level.",
       "source": "Original practice"
@@ -3260,16 +3261,16 @@
       "source": "Original practice",
       "stem": "A training company lets learners practise operating dangerous machinery in a computer-generated three-dimensional environment while wearing a headset. Which technology is mainly used?",
       "options": {
-        "A": "Virtual reality",
-        "B": "Optical character recognition",
-        "C": "Spreadsheet software",
-        "D": "Data compression"
+        "D": "Virtual reality",
+        "A": "Optical character recognition",
+        "B": "Spreadsheet software",
+        "C": "Data compression"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "Virtual reality places the user in a computer-generated environment, often through a headset.",
         "The other options do not create an immersive simulated environment.",
-        "So the answer is A."
+        "So the answer is D."
       ],
       "explanation": "Virtual reality creates an immersive computer-generated environment, which is useful for practising dangerous tasks safely."
     },
@@ -3537,17 +3538,17 @@
       "difficulty": "medium",
       "stem": "A school database has the tables CLASS (ClassID, ClassName, TeacherID) and TEACHER (TeacherID, TeacherName). Which of the following best describes CLASS.TeacherID?",
       "options": {
+        "D": "It is a foreign key in CLASS that refers to TEACHER",
         "A": "It is the primary key of CLASS",
-        "B": "It is a foreign key in CLASS that refers to TEACHER",
-        "C": "It is a foreign key in TEACHER that refers to CLASS",
-        "D": "It is a field that must contain different values in every record of CLASS"
+        "B": "It is a foreign key in TEACHER that refers to CLASS",
+        "C": "It is a field that must contain different values in every record of CLASS"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "ClassID uniquely identifies each class, so it is the primary key of CLASS.",
         "CLASS.TeacherID refers to the primary key TEACHER.TeacherID to link each class to its teacher.",
         "A class teacher may teach more than one class, so TeacherID can repeat in CLASS.",
-        "So the answer is B."
+        "So the answer is D."
       ],
       "explanation": "CLASS.TeacherID links each class record to a record in TEACHER, so it is a foreign key in CLASS referring to TEACHER.",
       "source": "Original practice"
@@ -3633,19 +3634,19 @@
       "difficulty": "easy",
       "stem": "A table CLUB has the fields MemberID, Name and Age. Which SQL statement lists the names of members older than $15$, sorted by name in ascending order?",
       "options": {
-        "A": "SELECT Name FROM CLUB WHERE Age > 15 ORDER BY Name",
-        "B": "SELECT Name FROM CLUB WHERE Age > 15 ORDER BY Age",
+        "B": "SELECT Name FROM CLUB WHERE Age > 15 ORDER BY Name",
+        "A": "SELECT Name FROM CLUB WHERE Age > 15 ORDER BY Age",
         "C": "SELECT * FROM CLUB ORDER BY Name WHERE Age > 15",
         "D": "SELECT Name FROM CLUB HAVING Age > 15"
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "SELECT Name chooses the Name field.",
         "WHERE Age > 15 filters the records.",
         "ORDER BY Name sorts by name in ascending order by default.",
-        "So the answer is A."
+        "So the answer is B."
       ],
-      "explanation": "Option A selects names, filters by Age > 15 and sorts by name. Option C puts WHERE after ORDER BY, which is invalid, and option B sorts by age.",
+      "explanation": "Option B selects names, filters by Age > 15 and sorts by name. Option C puts WHERE after ORDER BY, which is invalid, and option A sorts by age.",
       "source": "Original practice"
     },
     {
@@ -3728,12 +3729,12 @@
       "difficulty": "medium",
       "stem": "In an entity-relationship diagram, a customer can place many orders, but each order is placed by only one customer. The relationship between CUSTOMER and ORDER is",
       "options": {
+        "D": "one-to-many",
         "A": "one-to-one",
-        "B": "one-to-many",
-        "C": "many-to-many",
-        "D": "no relationship"
+        "B": "many-to-many",
+        "C": "no relationship"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "One customer can place many orders.",
         "Each order belongs to one customer.",
@@ -3768,16 +3769,16 @@
       "difficulty": "medium",
       "stem": "A company wants its internal file server to be reachable by staff from outside the office at the same address at all times. Which type of IP address is most suitable for this server?",
       "options": {
+        "D": "A static IP address",
         "A": "A dynamic IP address",
-        "B": "A static IP address",
-        "C": "A MAC address",
-        "D": "A subnet mask"
+        "B": "A MAC address",
+        "C": "A subnet mask"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "A static IP address does not change, so the server can always be found at the same address.",
         "A dynamic IP address may change, and a MAC address or subnet mask is not used to locate a server over the Internet.",
-        "So the answer is B."
+        "So the answer is D."
       ],
       "explanation": "A static IP address remains fixed, so users can always reach the server at the same address. A dynamic IP address may change over time.",
       "source": "Original practice"
@@ -3954,7 +3955,7 @@
       "topicLabel": "Programming",
       "type": "mc",
       "difficulty": "medium",
-      "stem": "Consider the following pseudocode.\n\nA ← [4, 7, 2, 9, 5]\ns ← 0\nfor i from 1 to 5\n    if A[i] mod 2 = 0 then\n        s ← s + A[i]\n    endif\nendfor\noutput s\n\nThe value of s output is",
+      "stem": "Consider the following pseudocode.\n\n```\nA ← [4, 7, 2, 9, 5]\ns ← 0\nfor i from 1 to 5\n    if A[i] mod 2 = 0 then\n        s ← s + A[i]\n    endif\nendfor\noutput s\n```\n\nThe value of s output is",
       "options": {
         "A": "$6$",
         "B": "$11$",
@@ -3977,7 +3978,7 @@
       "topicLabel": "Programming",
       "type": "short",
       "difficulty": "medium",
-      "stem": "A two-dimensional array GRID has 2 rows and 3 columns:\n\nGRID[1,1] = 3, GRID[1,2] = 8, GRID[1,3] = 1\nGRID[2,1] = 6, GRID[2,2] = 4, GRID[2,3] = 7\n\nConsider the following pseudocode.\n\nt ← 0\nfor r from 1 to 2\n    for c from 1 to 3\n        if GRID[r,c] > 4 then\n            t ← t + GRID[r,c]\n        endif\n    endfor\nendfor\noutput t\n\nWrite down the value of t output, and describe what the pseudocode does.",
+      "stem": "A two-dimensional array GRID has 2 rows and 3 columns:\n\nGRID[1,1] = 3, GRID[1,2] = 8, GRID[1,3] = 1\nGRID[2,1] = 6, GRID[2,2] = 4, GRID[2,3] = 7\n\nConsider the following pseudocode.\n\n```\nt ← 0\nfor r from 1 to 2\n    for c from 1 to 3\n        if GRID[r,c] > 4 then\n            t ← t + GRID[r,c]\n        endif\n    endfor\nendfor\noutput t\n```\n\nWrite down the value of t output, and describe what the pseudocode does.",
       "solutionSteps": [
         "Elements greater than 4: GRID[1,2] = 8, GRID[2,1] = 6 and GRID[2,3] = 7.",
         "t = 8 + 6 + 7 = 21.",
@@ -4005,7 +4006,7 @@
             "Compare each remaining member's points with the current highest.",
             "Output the name of the member with the highest points."
           ],
-          "answer": "pos ← 1\nfor i from 2 to n\n    if POINT[i] > POINT[pos] then\n        pos ← i\n    endif\nendfor\noutput NAME[pos]",
+          "answer": "```\npos ← 1\nfor i from 2 to n\n    if POINT[i] > POINT[pos] then\n        pos ← i\n    endif\nendfor\noutput NAME[pos]\n```",
           "markingPoints": [
             "Initialises the position of the highest points and loops through the arrays (1 mark)",
             "Updates the position when a higher value in POINT is found (1 mark)",
@@ -4052,16 +4053,16 @@
       "difficulty": "easy",
       "stem": "A greenhouse uses a microcontroller to control a fan. A temperature sensor sends readings to the microcontroller, and the fan is switched on when the temperature is too high. In this system, the temperature sensor is",
       "options": {
-        "A": "an input device",
-        "B": "an output device",
-        "C": "a storage device",
+        "C": "an input device",
+        "A": "an output device",
+        "B": "a storage device",
         "D": "a network switch"
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "The sensor collects temperature data and sends them to the microcontroller.",
         "Devices that provide data to a system are input devices.",
-        "So the answer is A."
+        "So the answer is C."
       ],
       "explanation": "A sensor collects data from the environment and sends it to the processor, so it is an input device. The fan is an output device.",
       "source": "Original practice"
@@ -4114,7 +4115,7 @@
             "Both conditions must be true.",
             "Use AND."
           ],
-          "answer": "if (it is dark) AND (motion is detected) then\n    switch on the street light\nendif\n\nFor example: if lightLevel < threshold AND motionDetected = true then ...",
+          "answer": "```\nif (it is dark) AND (motion is detected) then\n    switch on the street light\nendif\n```\n\nFor example: if lightLevel < threshold AND motionDetected = true then ...",
           "markingPoints": [
             "Includes the condition that it is dark (1 mark)",
             "Combines it with motion detected using AND (1 mark)"

@@ -195,13 +195,22 @@
         {
           "point": "樹：種植",
           "keywords": [
-            "種"
+            "把它種下",
+            "種下",
+            "種植"
           ]
         },
         {
           "point": "實五石：結出的果實有五石之大",
           "keywords": [
-            "五石"
+            "五石那麼大",
+            "容納五石",
+            "盛五石",
+            "裝五石",
+            "五石之大",
+            "五石容量",
+            "五石容積",
+            "有五石"
           ]
         }
       ],
@@ -904,7 +913,6 @@
           "keywords": [
             "淘洗",
             "沖洗",
-            "淘汰",
             "沖刷"
           ]
         },
@@ -1141,12 +1149,12 @@
       "difficulty": "medium",
       "stem": "If $\\alpha$ and $\\beta$ are the roots of the equation $x^{2}-5x+3=0$, then $\\dfrac{1}{\\alpha}+\\dfrac{1}{\\beta}=$",
       "options": {
-        "A": "$\\dfrac{3}{5}$",
-        "B": "$-\\dfrac{5}{3}$",
-        "C": "$\\dfrac{5}{3}$",
+        "A": "$\\dfrac{5}{3}$",
+        "B": "$\\dfrac{3}{5}$",
+        "C": "$-\\dfrac{5}{3}$",
         "D": "$5$"
       },
-      "correct": "C",
+      "correct": "A",
       "solutionSteps": [
         "By the relations between roots and coefficients, $\\alpha+\\beta=5$ and $\\alpha\\beta=3$.",
         "$\\dfrac{1}{\\alpha}+\\dfrac{1}{\\beta}=\\dfrac{\\alpha+\\beta}{\\alpha\\beta}=\\dfrac{5}{3}$."
@@ -1254,12 +1262,12 @@
       "difficulty": "medium",
       "stem": "It is given that $z$ varies directly as $x$ and inversely as the square root of $y$. If $x$ is increased by $20\\%$ and $y$ is decreased by $36\\%$, then $z$ is",
       "options": {
+        "D": "increased by $50\\%$",
         "A": "decreased by $4\\%$",
         "B": "increased by $25\\%$",
-        "C": "increased by $50\\%$",
-        "D": "increased by $87.5\\%$"
+        "C": "increased by $87.5\\%$"
       },
-      "correct": "C",
+      "correct": "D",
       "solutionSteps": [
         "$z=\\dfrac{kx}{\\sqrt{y}}$ for some non-zero constant $k$.",
         "The new value is $z'=\\dfrac{k(1.2x)}{\\sqrt{0.64y}}=\\dfrac{1.2}{0.8}\\cdot\\dfrac{kx}{\\sqrt{y}}=1.5z$.",
@@ -1336,12 +1344,12 @@
       "difficulty": "medium",
       "stem": "The graph of $y=f(x)$ is reflected about the $x$-axis and then translated upwards by $3$ units. The equation of the resulting graph is",
       "options": {
+        "D": "$y=-f(x)+3$",
         "A": "$y=-f(x)-3$",
-        "B": "$y=-f(x)+3$",
-        "C": "$y=f(-x)+3$",
-        "D": "$y=-f(x+3)$"
+        "B": "$y=f(-x)+3$",
+        "C": "$y=-f(x+3)$"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "Reflecting about the $x$-axis gives $y=-f(x)$.",
         "Translating upwards by $3$ units adds $3$ to the $y$-value, giving $y=-f(x)+3$."
@@ -1449,12 +1457,12 @@
       "difficulty": "medium",
       "stem": "If $\\log x+\\log(x-3)=1$, where the logarithms are of base $10$, then $x=$",
       "options": {
+        "D": "$5$",
         "A": "$-2$",
-        "B": "$5$",
-        "C": "$-2$ or $5$",
-        "D": "$2$ or $5$"
+        "B": "$-2$ or $5$",
+        "C": "$2$ or $5$"
       },
-      "correct": "B",
+      "correct": "D",
       "solutionSteps": [
         "$\\log[x(x-3)]=1$, so $x(x-3)=10$.",
         "$x^{2}-3x-10=0$, so $(x-5)(x+2)=0$ and $x=5$ or $x=-2$.",
@@ -1772,12 +1780,12 @@
       "difficulty": "medium",
       "stem": "The angles of elevation of the top of a vertical tower from two points $A$ and $B$ on level ground are $30^\\circ$ and $60^\\circ$ respectively. $A$ and $B$ are on the same straight line from the foot of the tower, and $AB=40\\ \\mathrm{m}$, with $B$ nearer the tower. The height of the tower is",
       "options": {
-        "A": "$20\\ \\mathrm{m}$",
-        "B": "$20\\sqrt{3}\\ \\mathrm{m}$",
+        "A": "$20\\sqrt{3}\\ \\mathrm{m}$",
+        "B": "$20\\ \\mathrm{m}$",
         "C": "$40\\sqrt{3}\\ \\mathrm{m}$",
         "D": "$60\\ \\mathrm{m}$"
       },
-      "correct": "B",
+      "correct": "A",
       "solutionSteps": [
         "Let the height be $h$ and let $B$ be at distance $d$ from the foot.",
         "$\\tan 60^\\circ=\\dfrac{h}{d}$, so $d=\\dfrac{h}{\\sqrt{3}}$.",
@@ -1886,12 +1894,12 @@
       "difficulty": "medium",
       "stem": "The straight line $L$ passes through the point $(2,-1)$ and is perpendicular to the straight line $3x-y+4=0$. The equation of $L$ is",
       "options": {
-        "A": "$x+3y+1=0$",
-        "B": "$3x-y-7=0$",
-        "C": "$x+3y-5=0$",
-        "D": "$x-3y-5=0$"
+        "D": "$x+3y+1=0$",
+        "A": "$3x-y-7=0$",
+        "B": "$x+3y-5=0$",
+        "C": "$x-3y-5=0$"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "$3x-y+4=0$ can be written as $y=3x+4$, so its slope is $3$.",
         "The slope of $L$ is $-\\dfrac{1}{3}$.",
@@ -1927,12 +1935,12 @@
       "difficulty": "medium",
       "stem": "The equation of the circle with centre $(3,-2)$ which passes through the point $(7,1)$ is",
       "options": {
-        "A": "$x^{2}+y^{2}-6x+4y-12=0$",
-        "B": "$x^{2}+y^{2}+6x-4y-12=0$",
-        "C": "$x^{2}+y^{2}-6x+4y-25=0$",
-        "D": "$x^{2}+y^{2}-6x-4y-12=0$"
+        "D": "$x^{2}+y^{2}-6x+4y-12=0$",
+        "A": "$x^{2}+y^{2}+6x-4y-12=0$",
+        "B": "$x^{2}+y^{2}-6x+4y-25=0$",
+        "C": "$x^{2}+y^{2}-6x-4y-12=0$"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "Radius $=\\sqrt{(7-3)^{2}+(1-(-2))^{2}}=\\sqrt{16+9}=5$.",
         "$(x-3)^{2}+(y+2)^{2}=25$.",
@@ -2164,12 +2172,12 @@
       "difficulty": "medium",
       "stem": "A box contains $4$ red pens and $6$ blue pens. Two pens are drawn at random one after the other without replacement. The probability that the two pens are of different colours is",
       "options": {
-        "A": "$\\dfrac{4}{15}$",
-        "B": "$\\dfrac{8}{15}$",
+        "A": "$\\dfrac{8}{15}$",
+        "B": "$\\dfrac{4}{15}$",
         "C": "$\\dfrac{2}{5}$",
         "D": "$\\dfrac{7}{15}$"
       },
-      "correct": "B",
+      "correct": "A",
       "solutionSteps": [
         "Probability of red then blue $=\\dfrac{4}{10}\\times\\dfrac{6}{9}=\\dfrac{24}{90}$.",
         "Probability of blue then red $=\\dfrac{6}{10}\\times\\dfrac{4}{9}=\\dfrac{24}{90}$.",
@@ -2382,12 +2390,12 @@
       "difficulty": "easy",
       "stem": "A web page uses an external CSS file to set the text colour of all its paragraphs. Which of the following is an advantage of using an external CSS file rather than formatting each paragraph separately?",
       "options": {
+        "C": "The appearance of many pages can be changed by editing one file.",
         "A": "The page will be displayed without using a web browser.",
-        "B": "The appearance of many pages can be changed by editing one file.",
-        "C": "The HTML file no longer needs any tags.",
+        "B": "The HTML file no longer needs any tags.",
         "D": "Images on the page are automatically compressed."
       },
-      "correct": "B",
+      "correct": "C",
       "solutionSteps": [
         "An external CSS file stores presentation rules separately from the content.",
         "Several web pages can link to the same CSS file.",
@@ -2438,7 +2446,7 @@
       "topicLabel": "Algorithm Design",
       "type": "mc",
       "difficulty": "medium",
-      "stem": "Consider the following algorithm, where A is a list indexed from 1.\n\nA ← [4, 9, 2, 7]\nS ← 0\nfor i from 1 to 4\n    if A[i] > 5 then\n        S ← S + A[i]\nOutput S\n\nThe output is",
+      "stem": "Consider the following algorithm, where A is a list indexed from 1.\n\n```\nA ← [4, 9, 2, 7]\nS ← 0\nfor i from 1 to 4\n    if A[i] > 5 then\n        S ← S + A[i]\nOutput S\n```\n\nThe output is",
       "options": {
         "A": "$9$",
         "B": "$16$",
@@ -2464,12 +2472,12 @@
       "difficulty": "medium",
       "stem": "Which of the following best describes the difference between a compiler and an interpreter?",
       "options": {
-        "A": "A compiler translates the whole source program before it is run, while an interpreter translates and executes the program statement by statement.",
-        "B": "A compiler executes a program, while an interpreter only checks spelling in the source code.",
-        "C": "A compiler is used only for web pages, while an interpreter is used only for spreadsheets.",
+        "C": "A compiler translates the whole source program before it is run, while an interpreter translates and executes the program statement by statement.",
+        "A": "A compiler executes a program, while an interpreter only checks spelling in the source code.",
+        "B": "A compiler is used only for web pages, while an interpreter is used only for spreadsheets.",
         "D": "A compiler removes all logic errors, while an interpreter removes all syntax errors."
       },
-      "correct": "A",
+      "correct": "C",
       "solutionSteps": [
         "A compiler translates the entire source program into object code, which can then be executed.",
         "An interpreter translates and executes the source program one statement at a time.",
@@ -2487,12 +2495,12 @@
       "difficulty": "medium",
       "stem": "A program should accept a mark from 0 to 100 inclusive. Which of the following sets of test data is most suitable for checking the boundary values of the valid range?",
       "options": {
-        "A": "25, 50 and 75",
-        "B": "-1, 0, 100 and 101",
+        "A": "-1, 0, 100 and 101",
+        "B": "25, 50 and 75",
         "C": "10, 20 and 30",
         "D": "50 only"
       },
-      "correct": "B",
+      "correct": "A",
       "solutionSteps": [
         "Boundary testing uses values at and just outside the limits of the valid range.",
         "The limits are 0 and 100.",
@@ -2625,12 +2633,12 @@
       "difficulty": "medium",
       "stem": "A computer in a school network is configured to obtain its IP address automatically. Which service assigns the IP address to this computer?",
       "options": {
-        "A": "DNS",
-        "B": "DHCP",
+        "A": "DHCP",
+        "B": "DNS",
         "C": "HTTP",
         "D": "SMTP"
       },
-      "correct": "B",
+      "correct": "A",
       "solutionSteps": [
         "DNS translates domain names into IP addresses.",
         "DHCP automatically assigns IP addresses and other network settings to computers.",
@@ -2684,12 +2692,12 @@
       "difficulty": "medium",
       "stem": "A smart street lamp turns on automatically when a light sensor detects that the surroundings are dark, and turns off when it is bright. This is an example of",
       "options": {
-        "A": "a control system that uses sensor input to control an output device",
-        "B": "a database query that sorts records",
-        "C": "a spreadsheet formula that calculates an average",
-        "D": "a word processor checking spelling"
+        "D": "a control system that uses sensor input to control an output device",
+        "A": "a database query that sorts records",
+        "B": "a spreadsheet formula that calculates an average",
+        "C": "a word processor checking spelling"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "The light sensor provides input about the brightness of the surroundings.",
         "The program decides whether the lamp should be on or off.",

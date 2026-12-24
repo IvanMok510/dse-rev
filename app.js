@@ -1,4 +1,4 @@
-/* 試硯 — vanilla loader. New questions arrive as JSON; this file does not list them. */
+/* DSE STUDY — vanilla loader. New questions arrive as JSON; this file does not list them. */
 (function () {
   const STORAGE_KEY = "hkdse-revision-progress-v1";
   const UI_KEY = "hkdse-revision-ui-v1";
@@ -43,7 +43,7 @@
       noneYet: "尚未有題目",
       eyebrow: "香港中學文憑試 · 溫習室",
       skip: "跳至主要內容",
-      title: "試硯｜中國語文",
+      title: "DSE STUDY｜中國語文",
       extra: "補充",
       practise: "前往練習",
     },
@@ -78,7 +78,7 @@
       noneYet: "No questions yet",
       eyebrow: "HKDSE · Revision",
       skip: "Skip to content",
-      title: "試硯 | HKDSE Mathematics, ICT and BAFS",
+      title: "DSE STUDY | HKDSE Mathematics, ICT and BAFS",
       extra: "Extra",
       practise: "Practise",
     },
@@ -128,8 +128,196 @@
       .replace(/"/g, "&quot;");
   }
 
+  function looksLikeMath(inner) {
+    const text = String(inner || "");
+    if (!text || text.length > 240) return false;
+    if (/\\[A-Za-z%]+/.test(text) || /[\^_{}]/.test(text)) return true;
+    const words = text.match(/[A-Za-z]{3,}/g) || [];
+    const mathWords = /^(sin|cos|tan|cot|sec|csc|log|ln|max|min|lim|det|mod|deg|rad|cdot|times|div|leq|geq|neq|approx|mathrm|text|left|right|frac|sqrt|sum|prod|int)$/i;
+    if (words.some((w) => !mathWords.test(w))) return false;
+    if (/^[=<>+\-*/:(),.\\]+$/.test(text)) return true;
+    if (/[=<>+\-*/:(),.]/.test(text) && /[A-Za-z0-9]/.test(text)) return true;
+    if (/^[A-Za-z][A-Za-z0-9]*$/.test(text)) return true;
+    if (/^-?\d+(?:\.\d+)?(?:\\,?\d+)*$/.test(text.replace(/\\,/g, ""))) return true;
+    if (/^[\d\s:(),.+\-\\]+$/.test(text)) return true;
+    if (/[A-Za-z]/.test(text) && !/[A-Za-z]{3,}/.test(text.replace(/\\[A-Za-z]+/g, ""))) return true;
+    if (words.length && words.every((w) => mathWords.test(w))) return true;
+    return false;
+  }
+
+  function takeSpreadsheetRef(src, i) {
+    const abs = src.slice(i).match(/^\$[A-Za-z]{1,3}\$\d+/);
+    if (abs) return abs[0];
+    if (src[i] === "$") return "";
+    const mixed = src.slice(i).match(/^[A-Za-z]{1,3}\$\d+/);
+    if (!mixed) return "";
+    if (i > 0 && /[A-Za-z0-9]/.test(src[i - 1])) return "";
+    return mixed[0];
+  }
+
+  function stashToken(slots, html) {
+    const key = "\u0000SLOT" + slots.length + "\u0000";
+    slots.push(html);
+    return key;
+  }
+
+  function protectMathAndLiterals(src, slots) {
+    let out = "";
+    let i = 0;
+    while (i < src.length) {
+      if (src[i] === "\\" && src[i + 1] === "$") {
+        out += stashToken(slots, '<span class="literal-dollar">$</span>');
+        i += 2;
+        continue;
+      }
+      const sheet = takeSpreadsheetRef(src, i);
+      if (sheet) {
+        out += stashToken(slots, '<span class="literal-dollar">' + esc(sheet) + "</span>");
+        i += sheet.length;
+        continue;
+      }
+      if (src.startsWith("$$", i)) {
+        const end = src.indexOf("$$", i + 2);
+        if (end !== -1) {
+          const inner = src.slice(i + 2, end);
+          out += stashToken(slots, "$$" + esc(inner.replace(/\$([A-Za-z]{1,3}\$\d+)/g, "\\$$$1")) + "$$");
+          i = end + 2;
+          continue;
+        }
+      }
+      if (src[i] === "$") {
+        let end = -1;
+        for (let j = i + 1; j < src.length; j++) {
+          if (src[j] === "\\" && src[j + 1] === "$") {
+            j += 1;
+            continue;
+          }
+          if (src[j] === "$") {
+            end = j;
+            break;
+          }
+        }
+        if (end !== -1) {
+          const inner = src.slice(i + 1, end);
+          const mathInner = inner.replace(/\\\$/g, "");
+          const currencyLead = /^\d/.test(inner) && !looksLikeMath(mathInner);
+          if (!currencyLead && (looksLikeMath(mathInner) || /\\\$/.test(inner))) {
+            const safeInner = inner.replace(/\$([A-Za-z]{1,3}\$\d+)/g, "\\$$$1");
+            out += stashToken(slots, "$" + esc(safeInner) + "$");
+            i = end + 1;
+            continue;
+          }
+        }
+        if (/^\$\d/.test(src.slice(i))) {
+          const money = src.slice(i).match(/^\$\d[\d,]*(?:\.\d+)?/);
+          out += stashToken(slots, '<span class="literal-dollar">' + esc(money[0]) + "</span>");
+          i += money[0].length;
+          continue;
+        }
+        out += stashToken(slots, '<span class="literal-dollar">$</span>');
+        i += 1;
+        continue;
+      }
+      out += src[i];
+      i += 1;
+    }
+    return out;
+  }
+
+  function restoreSlots(html, slots) {
+    return html.replace(/\u0000SLOT(\d+)\u0000/g, (_, n) => slots[Number(n)] || "");
+  }
+
+  function renderInlineMarkdown(text, slots) {
+    let src = String(text || "");
+    src = src.replace(/`([^`\n]+)`/g, (_, code) => stashToken(slots, "<code>" + esc(code) + "</code>"));
+    src = protectMathAndLiterals(src, slots);
+    src = esc(src);
+    src = src.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+    return restoreSlots(src, slots);
+  }
+
+  function isTableDivider(line) {
+    return /^\s*\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|?\s*$/.test(line);
+  }
+
+  function splitTableRow(line) {
+    let row = line.trim();
+    if (row.startsWith("|")) row = row.slice(1);
+    if (row.endsWith("|")) row = row.slice(0, -1);
+    return row.split("|").map((cell) => cell.trim());
+  }
+
+  function renderTable(lines, slots) {
+    const rows = lines.filter((line) => !isTableDivider(line)).map(splitTableRow);
+    if (!rows.length) return "";
+    const head = rows[0];
+    const body = rows.slice(1);
+    const thead =
+      "<thead><tr>" +
+      head.map((cell) => "<th>" + renderInlineMarkdown(cell, slots) + "</th>").join("") +
+      "</tr></thead>";
+    const tbody =
+      "<tbody>" +
+      body
+        .map(
+          (row) =>
+            "<tr>" + row.map((cell) => "<td>" + renderInlineMarkdown(cell, slots) + "</td>").join("") + "</tr>"
+        )
+        .join("") +
+      "</tbody>";
+    return '<div class="md-table-wrap"><table class="md-table">' + thead + tbody + "</table></div>";
+  }
+
+  function isIndentedLine(line) {
+    return /^(?:\t| {2,})\S/.test(line) || /^(?:\t| {4,})$/.test(line);
+  }
+
   function rich(value) {
-    return esc(value).replace(/\n/g, "<br>");
+    const slots = [];
+    let src = String(value ?? "").replace(/\r\n/g, "\n");
+    src = src.replace(/```[^\n`]*\n?([\s\S]*?)```/g, (_, code) =>
+      stashToken(slots, '<pre class="code-block"><code>' + esc(String(code).replace(/\n$/, "")) + "</code></pre>")
+    );
+
+    const lines = src.split("\n");
+    const html = [];
+    let i = 0;
+    while (i < lines.length) {
+      const line = lines[i];
+      if (/^\u0000SLOT\d+\u0000$/.test(line.trim()) && line.trim() === line) {
+        html.push(restoreSlots(line, slots));
+        i += 1;
+        continue;
+      }
+      if (line.includes("|") && i + 1 < lines.length && isTableDivider(lines[i + 1])) {
+        const block = [line, lines[i + 1]];
+        i += 2;
+        while (i < lines.length && lines[i].includes("|") && lines[i].trim() !== "") {
+          block.push(lines[i]);
+          i += 1;
+        }
+        html.push(renderTable(block, slots));
+        continue;
+      }
+      if (isIndentedLine(line)) {
+        const block = [];
+        while (i < lines.length && (isIndentedLine(lines[i]) || (lines[i].trim() === "" && i + 1 < lines.length && isIndentedLine(lines[i + 1])))) {
+          block.push(lines[i]);
+          i += 1;
+        }
+        html.push('<pre class="code-block indent-block"><code>' + renderInlineMarkdown(block.join("\n"), slots) + "</code></pre>");
+        continue;
+      }
+      if (line.trim() === "") {
+        html.push("<br>");
+        i += 1;
+        continue;
+      }
+      html.push("<p>" + renderInlineMarkdown(line, slots) + "</p>");
+      i += 1;
+    }
+    return restoreSlots(html.join(""), slots);
   }
 
   function typeset(el) {
@@ -140,6 +328,8 @@
           { left: "$$", right: "$$", display: true },
           { left: "$", right: "$", display: false },
         ],
+        ignoredTags: ["script", "noscript", "style", "textarea", "pre", "code", "option"],
+        ignoredClasses: ["literal-dollar", "no-math"],
         throwOnError: false,
         strict: "ignore",
       });
@@ -281,7 +471,7 @@
     const pack = en ? COPY.en : COPY.zh;
     if (eyebrow) eyebrow.textContent = overview ? "香港中學文憑試 · HKDSE" : pack.eyebrow;
     if (skip) skip.textContent = overview ? "跳至主要內容 · Skip to content" : pack.skip;
-    document.title = overview ? "試硯｜大綱 · Overview" : pack.title;
+    document.title = overview ? "DSE STUDY｜大綱 · Overview" : pack.title;
   }
 
   function persistUi() {
@@ -782,7 +972,7 @@
           if (keywords.length) hit = keywords.some((k) => k && answerNorm.includes(norm(k)));
           return (
             "<li>" +
-            pill(hit ? "mastered" : "review", hit ? "答案似已涵蓋" : "請對照") +
+            pill(hit ? "mastered" : "review", hit ? "見到相關用語，請再對照" : "請對照") +
             " " +
             esc(point) +
             "</li>"
@@ -795,7 +985,7 @@
         '</p></div><div><h4>標準白話語譯</h4><p>' +
         rich(q.standardTranslation || "") +
         "</p></div></div>" +
-        '<div class="result"><p>關鍵詞提示只幫助自評，不是正式分數。開放題請對照評分點後自行標記掌握程度。</p><ul class="points">' +
+        '<div class="result"><p>關鍵詞提示只供自評參考，不能當作批改結果，也不是正式分數。即使見到相關用語，仍可能未譯出原意；請對照標準語譯和得分點後，自行標記掌握程度。</p><ul class="points">' +
         items +
         "</ul></div>";
     }
@@ -854,7 +1044,7 @@
               pill(q.type, L().types[q.type] || q.type) +
               pill(statusOf(q.id), L().status[statusOf(q.id)]) +
               "</span><span class=\"stem-preview\">" +
-              esc(preview) +
+              rich(preview) +
               "</span></button>"
             );
           })

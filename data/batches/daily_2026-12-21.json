@@ -540,7 +540,6 @@
           "point": "三人行：幾個人一起行走",
           "keywords": [
             "幾個人",
-            "三人",
             "一起行走"
           ]
         },
@@ -1115,12 +1114,12 @@
       "source": "Original practice",
       "stem": "Find the sum of the roots of $2x^{2}-7x+3=0$.",
       "options": {
+        "B": "$\\dfrac{7}{2}$",
         "A": "$-\\dfrac{7}{2}$",
-        "B": "$\\dfrac{3}{2}$",
-        "C": "$\\dfrac{7}{2}$",
+        "C": "$\\dfrac{3}{2}$",
         "D": "$7$"
       },
-      "correct": "C",
+      "correct": "B",
       "solutionSteps": [
         "For $ax^{2}+bx+c=0$, the sum of roots is $-\\dfrac{b}{a}$.",
         "Here $a=2$ and $b=-7$, so the sum is $-\\dfrac{-7}{2}=\\dfrac{7}{2}$."
@@ -1154,12 +1153,12 @@
       "source": "Original practice",
       "stem": "Solve $2x-5>3$.",
       "options": {
-        "A": "$x>4$",
-        "B": "$x<4$",
+        "B": "$x>4$",
+        "A": "$x<4$",
         "C": "$x>1$",
         "D": "$x<-4$"
       },
-      "correct": "A",
+      "correct": "B",
       "solutionSteps": [
         "$2x-5>3$.",
         "$2x>8$.",
@@ -1413,12 +1412,12 @@
       "source": "Original practice",
       "stem": "Find the vertex of the graph of $y=(x-2)^{2}+3$.",
       "options": {
-        "A": "$(-2,3)$",
-        "B": "$(2,-3)$",
-        "C": "$(2,3)$",
+        "A": "$(2,3)$",
+        "B": "$(-2,3)$",
+        "C": "$(2,-3)$",
         "D": "$(3,2)$"
       },
-      "correct": "C",
+      "correct": "A",
       "solutionSteps": [
         "The graph of $y=(x-h)^{2}+k$ has vertex $(h,k)$.",
         "Here $h=2$ and $k=3$, so the vertex is $(2,3)$."
@@ -1977,12 +1976,12 @@
       "source": "Original practice",
       "stem": "The angle of elevation of the top of a vertical tower from a point $20$ m from its base is $45^{\\circ}$. Find the height of the tower.",
       "options": {
+        "C": "$20$ m",
         "A": "$10$ m",
-        "B": "$20$ m",
-        "C": "$20\\sqrt{2}$ m",
+        "B": "$20\\sqrt{2}$ m",
         "D": "$40$ m"
       },
-      "correct": "B",
+      "correct": "C",
       "solutionSteps": [
         "$\\tan 45^{\\circ}=\\dfrac{\\text{height}}{20}$.",
         "$\\tan 45^{\\circ}=1$, so the height is $20$ m."
@@ -2159,12 +2158,12 @@
       "source": "Original practice",
       "stem": "Find the equation of the straight line with slope $3$ that passes through $(0,2)$.",
       "options": {
-        "A": "$y=3x+2$",
-        "B": "$y=2x+3$",
-        "C": "$y=3x-2$",
-        "D": "$y=-3x+2$"
+        "D": "$y=3x+2$",
+        "A": "$y=2x+3$",
+        "B": "$y=3x-2$",
+        "C": "$y=-3x+2$"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "The slope-intercept form is $y=mx+c$.",
         "Here $m=3$ and the $y$-intercept is $2$, so $y=3x+2$."
@@ -2253,12 +2252,12 @@
       "source": "Original practice",
       "stem": "Find the centre and radius of the circle $x^{2}+y^{2}-6x+4y-12=0$.",
       "options": {
-        "A": "Centre $(3,-2)$, radius $5$",
-        "B": "Centre $(-3,2)$, radius $5$",
-        "C": "Centre $(3,-2)$, radius $25$",
-        "D": "Centre $(6,-4)$, radius $12$"
+        "D": "Centre $(3,-2)$, radius $5$",
+        "A": "Centre $(-3,2)$, radius $5$",
+        "B": "Centre $(3,-2)$, radius $25$",
+        "C": "Centre $(6,-4)$, radius $12$"
       },
-      "correct": "A",
+      "correct": "D",
       "solutionSteps": [
         "Completing the square: $(x-3)^{2}-9+(y+2)^{2}-4-12=0$.",
         "$(x-3)^{2}+(y+2)^{2}=25$.",
@@ -2768,12 +2767,12 @@
       "source": "Original practice",
       "stem": "Convert the denary number 173 to hexadecimal.",
       "options": {
-        "A": "AD",
-        "B": "BD",
-        "C": "A13",
+        "C": "AD",
+        "A": "BD",
+        "B": "A13",
         "D": "DA"
       },
-      "correct": "A",
+      "correct": "C",
       "explanation": "173 = 10×16 + 13, and 10 is A while 13 is D, so the hexadecimal value is AD."
     },
     {
@@ -2801,12 +2800,12 @@
       "source": "Original practice",
       "stem": "A spreadsheet cell contains the formula =B2+C2. If B2 stores 18 and C2 stores 7, what value is displayed?",
       "options": {
+        "B": "25",
         "A": "11",
-        "B": "18",
-        "C": "25",
+        "C": "18",
         "D": "B2+C2"
       },
-      "correct": "C",
+      "correct": "B",
       "explanation": "The formula adds the values in B2 and C2, so 18 + 7 = 25."
     },
     {
@@ -2885,12 +2884,12 @@
       "source": "Original practice",
       "stem": "Which unit of the CPU performs arithmetic and logical operations?",
       "options": {
-        "A": "Control unit",
-        "B": "Arithmetic and logic unit",
+        "A": "Arithmetic and logic unit",
+        "B": "Control unit",
         "C": "Hard disk",
         "D": "Power supply"
       },
-      "correct": "B",
+      "correct": "A",
       "explanation": "The arithmetic and logic unit carries out arithmetic calculations and logical comparisons."
     },
     {
@@ -2970,12 +2969,12 @@
       "source": "Original practice",
       "stem": "A school computer runs a browser and a spreadsheet at the same time. Which operating-system task makes this possible?",
       "options": {
-        "A": "Allocating memory and CPU time to the running programs",
-        "B": "Drawing the school logo for a poster",
-        "C": "Composing the melody of the school song",
-        "D": "Choosing the paper size of a printed photograph only"
+        "D": "Allocating memory and CPU time to the running programs",
+        "A": "Drawing the school logo for a poster",
+        "B": "Composing the melody of the school song",
+        "C": "Choosing the paper size of a printed photograph only"
       },
-      "correct": "A",
+      "correct": "D",
       "explanation": "The operating system manages resources such as memory and processor time so that more than one program can run."
     },
     {
@@ -3086,12 +3085,12 @@
       "source": "Original practice",
       "stem": "Which protocol is mainly used to transfer web pages from a web server to a browser?",
       "options": {
-        "A": "HTTP",
-        "B": "SMTP",
+        "B": "HTTP",
+        "A": "SMTP",
         "C": "FTP only, and never HTTP",
         "D": "A printer driver"
       },
-      "correct": "A",
+      "correct": "B",
       "explanation": "HTTP is the protocol used to request and transfer web pages between a browser and a web server."
     },
     {
@@ -3169,12 +3168,12 @@
       "source": "Original practice",
       "stem": "A club page needs a clickable link to the meeting timetable. Which HTML element should be used for that link?",
       "options": {
-        "A": "<a>",
-        "B": "<p>",
+        "B": "<a>",
+        "A": "<p>",
         "C": "<br>",
         "D": "<hr>"
       },
-      "correct": "A",
+      "correct": "B",
       "explanation": "The <a> element, together with an href attribute, creates a clickable hyperlink."
     },
     {
@@ -3252,12 +3251,12 @@
       "source": "Original practice",
       "stem": "A fake email asks a user to enter a password on a forged login page. What is this attack commonly called?",
       "options": {
-        "A": "Phishing",
-        "B": "Defragmentation",
-        "C": "Lossless compression",
+        "C": "Phishing",
+        "A": "Defragmentation",
+        "B": "Lossless compression",
         "D": "Packet switching"
       },
-      "correct": "A",
+      "correct": "C",
       "explanation": "Phishing uses a disguised message or website to trick a user into revealing confidential information such as a password."
     },
     {
@@ -3285,12 +3284,12 @@
       "source": "Original practice",
       "stem": "When analysing a problem, which of the following is an output requirement?",
       "options": {
+        "C": "The average that the program must display",
         "A": "The list of numbers typed by the user",
-        "B": "The average that the program must display",
-        "C": "The brand of keyboard used",
+        "B": "The brand of keyboard used",
         "D": "The colour of the classroom wall"
       },
-      "correct": "B",
+      "correct": "C",
       "explanation": "An output requirement describes the result the solution must produce, such as the average to be displayed."
     },
     {
@@ -3371,12 +3370,12 @@
       "source": "Original practice",
       "stem": "Which control structure is most suitable when a set of statements must be repeated while a condition remains true?",
       "options": {
-        "A": "A while loop",
-        "B": "A single assignment statement",
-        "C": "A comment",
+        "C": "A while loop",
+        "A": "A single assignment statement",
+        "B": "A comment",
         "D": "A constant declaration only"
       },
-      "correct": "A",
+      "correct": "C",
       "explanation": "A while loop repeats statements for as long as its condition is true."
     },
     {
@@ -3387,7 +3386,7 @@
       "type": "short",
       "difficulty": "medium",
       "source": "Original practice",
-      "stem": "Consider the following pseudocode.\n\nn ← 1\nwhile n ≤ 4\n    output n × n\n    n ← n + 1\n\nWrite down the four values that are output.",
+      "stem": "Consider the following pseudocode.\n\n```\nn ← 1\nwhile n ≤ 4\n    output n × n\n    n ← n + 1\n```\n\nWrite down the four values that are output.",
       "solutionSteps": [
         "When n = 1, output 1.",
         "When n = 2, output 4.",
@@ -3456,12 +3455,12 @@
       "source": "Original practice",
       "stem": "Which of the following is a high-level programming language construct rather than a machine instruction?",
       "options": {
-        "A": "A for loop written in a programming language",
-        "B": "A binary opcode stored in memory",
-        "C": "A voltage level in a register",
+        "C": "A for loop written in a programming language",
+        "A": "A binary opcode stored in memory",
+        "B": "A voltage level in a register",
         "D": "A disk sector address"
       },
-      "correct": "A",
+      "correct": "C",
       "explanation": "A for loop is a high-level construct. It must be translated before the CPU can execute it."
     },
     {
@@ -3539,12 +3538,12 @@
       "source": "Original practice",
       "stem": "A program runs without crashing but prints an incorrect total. What type of error is this?",
       "options": {
-        "A": "A logic error",
-        "B": "A syntax error that always prevents execution",
-        "C": "A missing power cable",
-        "D": "A monitor resolution setting"
+        "D": "A logic error",
+        "A": "A syntax error that always prevents execution",
+        "B": "A missing power cable",
+        "C": "A monitor resolution setting"
       },
-      "correct": "A",
+      "correct": "D",
       "explanation": "A logic error allows the program to run but produces the wrong result."
     },
     {
@@ -3571,7 +3570,7 @@
       "type": "long",
       "difficulty": "medium",
       "source": "Original practice",
-      "stem": "The following pseudocode is intended to find the sum of the integers from 1 to 5.\n\nsum ← 0\nk ← 1\nwhile k < 5\n    sum ← sum + k\n    k ← k + 1\noutput sum",
+      "stem": "The following pseudocode is intended to find the sum of the integers from 1 to 5.\n\n```\nsum ← 0\nk ← 1\nwhile k < 5\n    sum ← sum + k\n    k ← k + 1\noutput sum\n```",
       "parts": [
         {
           "label": "a",
@@ -3625,12 +3624,12 @@
       "source": "Original practice",
       "stem": "Which of the following is an example of using the Internet of Things?",
       "options": {
-        "A": "A sensor that sends classroom temperature readings to a monitoring system",
-        "B": "A printed textbook with no electronic parts",
-        "C": "A handwritten shopping list",
-        "D": "A wooden ruler"
+        "D": "A sensor that sends classroom temperature readings to a monitoring system",
+        "A": "A printed textbook with no electronic parts",
+        "B": "A handwritten shopping list",
+        "C": "A wooden ruler"
       },
-      "correct": "A",
+      "correct": "D",
       "explanation": "The Internet of Things connects everyday devices and sensors so that they can collect and exchange data."
     },
     {
@@ -3708,12 +3707,12 @@
       "source": "Original practice",
       "stem": "Which practice best reduces the risk of eye strain when using a computer for a long time?",
       "options": {
-        "A": "Taking regular short breaks and looking at a distant object",
-        "B": "Sitting as close as possible to the screen",
-        "C": "Using the highest possible brightness in a dark room only",
-        "D": "Avoiding all blinking"
+        "D": "Taking regular short breaks and looking at a distant object",
+        "A": "Sitting as close as possible to the screen",
+        "B": "Using the highest possible brightness in a dark room only",
+        "C": "Avoiding all blinking"
       },
-      "correct": "A",
+      "correct": "D",
       "explanation": "Regular breaks and looking into the distance help reduce eye strain during prolonged screen use."
     },
     {
@@ -3741,12 +3740,12 @@
       "source": "Original practice",
       "stem": "A student copies a copyrighted song and uploads it to a public website without permission. Which right is mainly infringed?",
       "options": {
-        "A": "Copyright",
-        "B": "The right to change the screen brightness",
-        "C": "A file compression setting",
+        "C": "Copyright",
+        "A": "The right to change the screen brightness",
+        "B": "A file compression setting",
         "D": "The right to rename a local folder"
       },
-      "correct": "A",
+      "correct": "C",
       "explanation": "Copyright gives the owner exclusive rights over copying and distributing the song. Uploading it without permission infringes those rights."
     },
     {
@@ -3909,12 +3908,12 @@
       "source": "Original practice",
       "stem": "Which SQL clause is used to choose the records that satisfy a condition?",
       "options": {
-        "A": "WHERE",
-        "B": "ORDER BY only, with no condition",
+        "B": "WHERE",
+        "A": "ORDER BY only, with no condition",
         "C": "CREATE TABLE",
         "D": "DROP DATABASE"
       },
-      "correct": "A",
+      "correct": "B",
       "explanation": "The WHERE clause filters records according to a condition."
     },
     {
@@ -4028,12 +4027,12 @@
       "source": "Original practice",
       "stem": "Which device forwards packets between different networks using IP addresses?",
       "options": {
-        "A": "Router",
-        "B": "Keyboard",
-        "C": "Monitor",
-        "D": "Speaker"
+        "D": "Router",
+        "A": "Keyboard",
+        "B": "Monitor",
+        "C": "Speaker"
       },
-      "correct": "A",
+      "correct": "D",
       "explanation": "A router forwards packets between networks by examining destination IP addresses."
     },
     {
@@ -4113,12 +4112,12 @@
       "source": "Original practice",
       "stem": "Which of the following runs mainly on the client side in a web browser?",
       "options": {
-        "A": "JavaScript used to validate a form before submission",
-        "B": "A database query executed only on the database server",
-        "C": "A server backup job",
-        "D": "A router firmware update"
+        "D": "JavaScript used to validate a form before submission",
+        "A": "A database query executed only on the database server",
+        "B": "A server backup job",
+        "C": "A router firmware update"
       },
-      "correct": "A",
+      "correct": "D",
       "explanation": "Client-side JavaScript runs in the browser and can check form input before it is sent to the server."
     },
     {
@@ -4196,12 +4195,12 @@
       "source": "Original practice",
       "stem": "An array A stores the values 4, 9, 2, 7. What is the value of A[2] if the index starts at 0?",
       "options": {
+        "D": "2",
         "A": "4",
         "B": "9",
-        "C": "2",
-        "D": "7"
+        "C": "7"
       },
-      "correct": "C",
+      "correct": "D",
       "explanation": "With zero-based indexing, A[0] = 4, A[1] = 9 and A[2] = 2."
     },
     {
@@ -4227,7 +4226,7 @@
       "type": "long",
       "difficulty": "medium",
       "source": "Original practice",
-      "stem": "An array Score stores 6, 11, 4, 11, 9. The following algorithm is used.\n\ncount ← 0\nfor i from 0 to 4\n    if Score[i] = 11 then\n        count ← count + 1\noutput count",
+      "stem": "An array Score stores 6, 11, 4, 11, 9. The following algorithm is used.\n\n```\ncount ← 0\nfor i from 0 to 4\n    if Score[i] = 11 then\n        count ← count + 1\noutput count\n```",
       "parts": [
         {
           "label": "a",
@@ -4279,12 +4278,12 @@
       "source": "Original practice",
       "stem": "A program controls a greenhouse fan. The fan is switched on when the temperature sensor reading is above 30°C. Which programming construct is essential for this decision?",
       "options": {
-        "A": "A selection statement such as if",
-        "B": "A comment that is never executed",
-        "C": "A blank line",
+        "C": "A selection statement such as if",
+        "A": "A comment that is never executed",
+        "B": "A blank line",
         "D": "A file rename operation only"
       },
-      "correct": "A",
+      "correct": "C",
       "explanation": "The program must choose whether to switch the fan on, so a selection statement is required."
     },
     {
